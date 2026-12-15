@@ -5,3 +5,26 @@
 2026-11-25T15:09:09 end   track=v2-categorical model=qwen3.5-9b exit=0 rows=9580 seconds=1154
 2026-11-25T15:09:09 start track=v2-numeric model=gpt-oss-20b -> results/v2/results_v2-numeric_gpt-oss-20b.jsonl
 2026-11-26T10:30:00 chain stopped by user (battery); resume with scripts/run_v2_chain.sh
+2026-12-14T19:41:35 chain resumed by user request (on battery at start)
+2026-12-14T19:41:35 chain start models=qwen3.5-9b gpt-oss-20b qwen3.8-27b n=5 distributions=off
+2026-12-14T19:41:35 start track=v2-numeric model=qwen3.5-9b -> results/v2/results_v2-numeric_qwen3.5-9b.jsonl
+2026-12-14T19:41:38 end   track=v2-numeric model=qwen3.5-9b exit=0 rows=38320 seconds=3
+2026-12-14T19:41:38 start track=v2-categorical model=qwen3.5-9b -> results/v2/results_v2-categorical_qwen3.5-9b.jsonl
+2026-12-14T19:41:39 end   track=v2-categorical model=qwen3.5-9b exit=0 rows=19160 seconds=1
+2026-12-14T19:41:39 start track=v2-numeric model=gpt-oss-20b -> results/v2/results_v2-numeric_gpt-oss-20b.jsonl
+2026-12-15T09:21:04 end   track=v2-numeric model=gpt-oss-20b exit=0 rows=31192 seconds=49165
+2026-12-15T09:21:04 start track=v2-categorical model=gpt-oss-20b -> results/v2/results_v2-categorical_gpt-oss-20b.jsonl
+2026-12-15T09:57:31 end   track=v2-categorical model=gpt-oss-20b exit=0 rows=9580 seconds=2187
+2026-12-15T09:57:31 start track=v2-numeric model=qwen3.8-27b -> results/v2/results_v2-numeric_qwen3.8-27b.jsonl
+2026-12-15T12:03:21 end   track=v2-numeric model=qwen3.8-27b exit=0 rows=19160 seconds=7550
+2026-12-15T12:03:21 start track=v2-categorical model=qwen3.8-27b -> results/v2/results_v2-categorical_qwen3.8-27b.jsonl
+2026-12-15T12:51:31 end   track=v2-categorical model=qwen3.8-27b exit=143 rows=3904 seconds=2890
+2026-12-15T12:51:31 chain end total_seconds=61796
+2026-12-15T12:51:34 chain paused by user (battery) during qwen3.8-27b v2-categorical
+2026-12-15T13:59:12 chain resumed by user request (qwen3.8-27b v2-categorical remaining)
+2026-12-15T13:59:12 chain start models=qwen3.8-27b n=5 distributions=off
+2026-12-15T13:59:12 start track=v2-numeric model=qwen3.8-27b -> results/v2/results_v2-numeric_qwen3.8-27b.jsonl
+2026-12-15T13:59:14 end   track=v2-numeric model=qwen3.8-27b exit=0 rows=38320 seconds=2
+2026-12-15T13:59:14 start track=v2-categorical model=qwen3.8-27b -> results/v2/results_v2-categorical_qwen3.8-27b.jsonl
+2026-12-15T14:18:37 end   track=v2-categorical model=qwen3.8-27b exit=0 rows=13484 seconds=1163
+2026-12-15T14:18:37 chain end total_seconds=1165
