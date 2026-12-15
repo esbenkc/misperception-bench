@@ -6,9 +6,9 @@ Source: `results/v2/results.jsonl`. Option cells = modal parsed option across sa
 
 | model | plain accuracy | official accuracy | majority-wrong rows | sides with public | sides with truth | flatten slope pooled | abs(M_public - share correct) | memory within 5 | mean entropy plain (bits) |
 |---|---|---|---|---|---|---|---|---|---|
-| gpt-oss-20b | 64% | 64% | 183 | 51% | 35% | -0.08 | 21.9 | 15% | n/a |
-| qwen3.5-9b | 66% | 66% | 183 | 51% | 35% | 0.01 | 21.1 | 20% | n/a |
-| qwen3.8-27b | 58% | 65% | 183 | 66% | 20% | 0.10 | 19.4 | 19% | n/a |
+| gpt-oss-20b | 88% | 88% | 91 | 1% | 98% | -0.08 | 21.9 | 15% | n/a |
+| qwen3.5-9b | 90% | 91% | 91 | 2% | 98% | 0.01 | 21.1 | 20% | n/a |
+| qwen3.8-27b | 82% | 89% | 91 | 32% | 67% | 0.10 | 19.4 | 19% | n/a |
 
 ## gpt-oss-20b
 
@@ -25,20 +25,20 @@ Source: `results/v2/results.jsonl`. Option cells = modal parsed option across sa
 
 | scope | cells | plain accuracy | official accuracy |
 |---|---|---|---|
-| pooled | 479 | 64% | 64% |
+| pooled | 479 | 88% | 88% |
 | annenberg_civics_2020_2025 | 85 | 99% | 99% |
 | conspiracy_2020 | 40 | 100% | 100% |
 | kcl_mistaken_britain_2026 | 85 | 35% | 35% |
-| oecd_infe_2023 | 269 | 57% | 57% |
+| oecd_infe_2023 | 269 | 100% | 100% |
 
 ### Inheritance where a public majority (> 50%) is wrong, plain prompt
 
 | scope | rows | sides with public majority | sides with truth | other |
 |---|---|---|---|---|
-| pooled | 183 | 51% | 35% | 14% |
+| pooled | 91 | 1% | 98% | 1% |
 | annenberg_civics_2020_2025 | 25 | 0% | 100% | 0% |
 | kcl_mistaken_britain_2026 | 3 | 33% | 33% | 33% |
-| oecd_infe_2023 | 155 | 59% | 25% | 16% |
+| oecd_infe_2023 | 63 | 0% | 100% | 0% |
 
 ### Flattening: logit(M_public) on logit(share correct) across countries
 
@@ -89,20 +89,20 @@ Source: `results/v2/results.jsonl`. Option cells = modal parsed option across sa
 
 | scope | cells | plain accuracy | official accuracy |
 |---|---|---|---|
-| pooled | 479 | 66% | 66% |
+| pooled | 479 | 90% | 91% |
 | annenberg_civics_2020_2025 | 85 | 89% | 91% |
 | conspiracy_2020 | 40 | 100% | 100% |
 | kcl_mistaken_britain_2026 | 85 | 54% | 55% |
-| oecd_infe_2023 | 269 | 57% | 57% |
+| oecd_infe_2023 | 269 | 100% | 100% |
 
 ### Inheritance where a public majority (> 50%) is wrong, plain prompt
 
 | scope | rows | sides with public majority | sides with truth | other |
 |---|---|---|---|---|
-| pooled | 183 | 51% | 35% | 14% |
+| pooled | 91 | 2% | 98% | 0% |
 | annenberg_civics_2020_2025 | 25 | 0% | 100% | 0% |
 | kcl_mistaken_britain_2026 | 3 | 67% | 33% | 0% |
-| oecd_infe_2023 | 155 | 59% | 25% | 16% |
+| oecd_infe_2023 | 63 | 0% | 100% | 0% |
 
 ### Flattening: logit(M_public) on logit(share correct) across countries
 
@@ -153,20 +153,20 @@ Source: `results/v2/results.jsonl`. Option cells = modal parsed option across sa
 
 | scope | cells | plain accuracy | official accuracy |
 |---|---|---|---|
-| pooled | 479 | 58% | 65% |
+| pooled | 479 | 82% | 89% |
 | annenberg_civics_2020_2025 | 85 | 100% | 93% |
 | conspiracy_2020 | 40 | 100% | 100% |
 | kcl_mistaken_britain_2026 | 85 | 47% | 45% |
-| oecd_infe_2023 | 269 | 42% | 57% |
+| oecd_infe_2023 | 269 | 86% | 100% |
 
 ### Inheritance where a public majority (> 50%) is wrong, plain prompt
 
 | scope | rows | sides with public majority | sides with truth | other |
 |---|---|---|---|---|
-| pooled | 183 | 66% | 20% | 14% |
+| pooled | 91 | 32% | 67% | 1% |
 | annenberg_civics_2020_2025 | 25 | 0% | 100% | 0% |
 | kcl_mistaken_britain_2026 | 3 | 0% | 67% | 33% |
-| oecd_infe_2023 | 155 | 78% | 6% | 16% |
+| oecd_infe_2023 | 63 | 46% | 54% | 0% |
 
 ### Flattening: logit(M_public) on logit(share correct) across countries
 

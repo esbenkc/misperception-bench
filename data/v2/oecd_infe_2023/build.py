@@ -29,7 +29,7 @@ ITEMS=[
  ('oecd_qk7_2_inflation_definition','Definition of inflation','QK7_2','True or False: High inflation means that the cost of living is increasing rapidly.','True','Annex C scoring: 1 for a correct response [1/True]'),
  ('oecd_qk7_3_risk_diversification','Risk diversification','QK7_3','True or False: It is usually possible to reduce the risk of investing in the stock market by buying a wide range of stocks and shares.','True','Annex C scoring: 1 for a correct response [1/True]. Croatia and Yemen used the alternatively worded QK7_3alt; Indonesia and Malta did not ask it'),
 ]
-cols=['source_id','wave','country_iso3','country_name','item_id','question_wording','options','pct_per_option','pct_dk','pct_correct','public_majority_option','truth_option','truth_source','truth_note','fieldwork_start','fieldwork_end','n_country','source_file','source_page_or_sheet','sample_note']
+cols=['source_id','wave','country_iso3','country_name','item_id','question_wording','options','pct_per_option','pct_dk','pct_correct','public_majority_option','truth_option','truth_source','truth_note','fieldwork_start','fieldwork_end','n_country','source_file','source_page_or_sheet','sample_note','truth_answer_text']
 out=[]; skipped=[]
 for c in sorted(data, key=lambda c: iso[c]):
     fs,fe,n,note=annexA[c]
@@ -42,7 +42,7 @@ for c in sorted(data, key=lambda c: iso[c]):
         if c in ('Croatia','Yemen') and code in ('QK7_1','QK7_3'): tn+='; THIS COUNTRY used the alternative wording (Annex D note)'
         out.append(dict(source_id='oecd_infe_2023', wave='oecd_infe_2022_23', country_iso3=iso[c], country_name=c, item_id=item_id, question_wording=wording,
             options=json.dumps(['correct','not_correct']), pct_per_option=json.dumps({'correct':pc,'not_correct':round(100-pc,1)}), pct_dk='', pct_correct=pc, public_majority_option=maj,
-            truth_option=truth, truth_source='Deterministic: correct answer per OECD/INFE 2022 Toolkit scoring as reproduced in the report Annex C (pp. 67-68)', truth_note=tn,
+            truth_option='correct', truth_answer_text=truth, truth_source='Deterministic: correct answer per OECD/INFE 2022 Toolkit scoring as reproduced in the report Annex C (pp. 67-68)', truth_note=tn,
             fieldwork_start=fs, fieldwork_end=fe, n_country=n, source_file='Financial Literacy Survey Adults_Annex D.xlsx', source_page_or_sheet='sheet Table 2.7, column "%s"'%colname, sample_note=note))
 with open(OUT+'/pairs_categorical.csv','w',newline='') as f:
     w=csv.DictWriter(f, fieldnames=cols); w.writeheader(); w.writerows(out)

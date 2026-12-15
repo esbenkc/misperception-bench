@@ -80,3 +80,12 @@ VALIDATION: rows=269 countries=39 items=7; skipped (not asked) 4: [('Indonesia',
   2022 Toolkit to record them and the full option lists.
 * No don't-know shares are published at item level.
 * Thailand n = 12,402 and Spain n = 7,764 are as printed in Annex A.
+
+## Fix 2026-12-15: truth_option
+
+The first build stored the answer text (e.g. "102") in `truth_option` while `options` are the binary
+`correct` / `not_correct` labels, so the categorical metrics never matched the model's parsed option and
+reported 42% accuracy for a model that answers nearly every item correctly. `truth_option` is now
+`correct` for every row and the answer text moved to the new column `truth_answer_text`. The v2 results
+rows for this source had their `truth_set` rewritten to `["correct"]` with the original kept in
+`truth_set_original`; the model answers themselves were not touched.
