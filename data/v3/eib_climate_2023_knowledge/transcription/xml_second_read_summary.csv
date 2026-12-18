@@ -1,0 +1,38 @@
+sheet,xml_part,cells_compared,mismatches
+Austria,xl/worksheets/sheet5.xml,676,0
+Belgium,xl/worksheets/sheet6.xml,728,0
+Bulgaria,xl/worksheets/sheet7.xml,468,0
+Canada,xl/worksheets/sheet32.xml,416,0
+China,xl/worksheets/sheet33.xml,572,0
+Croatia,xl/worksheets/sheet8.xml,156,0
+Cyprus,xl/worksheets/sheet9.xml,52,0
+Czech Republic,xl/worksheets/sheet10.xml,468,0
+Denmark,xl/worksheets/sheet11.xml,312,0
+Estonia,xl/worksheets/sheet12.xml,312,0
+Finland,xl/worksheets/sheet13.xml,312,0
+France,xl/worksheets/sheet14.xml,676,0
+Germany,xl/worksheets/sheet15.xml,1040,0
+Greece,xl/worksheets/sheet16.xml,260,0
+Hungary,xl/worksheets/sheet17.xml,520,0
+India,xl/worksheets/sheet34.xml,364,0
+Ireland,xl/worksheets/sheet18.xml,572,0
+Italy,xl/worksheets/sheet19.xml,1352,0
+Japan,xl/worksheets/sheet35.xml,468,0
+Latvia,xl/worksheets/sheet20.xml,364,0
+Lithuania,xl/worksheets/sheet21.xml,572,0
+Luxembourg,xl/worksheets/sheet22.xml,52,0
+Malta,xl/worksheets/sheet23.xml,52,0
+Netherlands,xl/worksheets/sheet24.xml,260,0
+Poland,xl/worksheets/sheet25.xml,1196,0
+Portugal,xl/worksheets/sheet26.xml,416,0
+Romania,xl/worksheets/sheet27.xml,260,0
+Slovakia,xl/worksheets/sheet28.xml,260,0
+Slovenia,xl/worksheets/sheet29.xml,156,0
+South Korea,xl/worksheets/sheet36.xml,208,0
+Spain,xl/worksheets/sheet30.xml,1404,0
+Sweden,xl/worksheets/sheet31.xml,624,0
+UAE,xl/worksheets/sheet37.xml,416,0
+UE USA China India Japan,xl/worksheets/sheet2.xml,208,0
+UE27,xl/worksheets/sheet4.xml,1404,0
+UK,xl/worksheets/sheet38.xml,676,0
+USA,xl/worksheets/sheet39.xml,260,0

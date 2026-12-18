@@ -1,0 +1,291 @@
+sheet,country_iso3,xlsx_col,region_label,unweighted_base,region_level,decision
+Austria,AUT,U,Ostösterreich,432,aggregate,built
+Austria,AUT,V,Burgenland,35,leaf,built
+Austria,AUT,W,Niederösterreich,192,leaf,built
+Austria,AUT,X,Wien,205,leaf,built
+Austria,AUT,Y,Südösterreich,213,aggregate,built
+Austria,AUT,Z,Kärnten,67,leaf,built
+Austria,AUT,AA,Steiermark,146,leaf,built
+Austria,AUT,AB,Westösterreich,355,aggregate,built
+Austria,AUT,AC,Oberösterreich,167,leaf,built
+Austria,AUT,AD,Salzburg,63,leaf,built
+Austria,AUT,AE,Tirol,82,leaf,built
+Austria,AUT,AF,Vorarlberg,43,leaf,built
+Belgium,BEL,U,Région De Bruxelles-Capitale / Brussels Hoofdstedelijk Gewest,103,leaf,built
+Belgium,BEL,V,Vlaams Gewest,580,aggregate,built
+Belgium,BEL,W,Prov. Antwerpen,162,leaf,built
+Belgium,BEL,X,Prov. Limburg (Be),78,leaf,built
+Belgium,BEL,Y,Prov. Oost-Vlaanderen,133,leaf,built
+Belgium,BEL,Z,Prov. Vlaams-Brabant,99,leaf,built
+Belgium,BEL,AA,Prov. West-Vlaanderen,108,leaf,built
+Belgium,BEL,AB,Région Wallonne,320,aggregate,built
+Belgium,BEL,AC,Prov. Brabant Wallon,35,leaf,built
+Belgium,BEL,AD,Prov. Hainaut,119,leaf,built
+Belgium,BEL,AE,Prov. Liège,98,leaf,built
+Belgium,BEL,AF,Prov. Luxembourg (Be),24,leaf,not built: unweighted base 24 < 30
+Belgium,BEL,AG,Prov. Namur,44,leaf,built
+Bulgaria,BGR,U,Severna I Yugoiztochna Bulgaria,518,aggregate,built
+Bulgaria,BGR,V,Severen Tsentralen,120,leaf,built
+Bulgaria,BGR,W,Severoiztochen,134,leaf,built
+Bulgaria,BGR,X,Severozapaden,117,leaf,built
+Bulgaria,BGR,Y,Yugoiztochen,147,leaf,built
+Bulgaria,BGR,Z,Yugozapadna I Yuzhna Tsentralna Bulgaria,491,aggregate,built
+Bulgaria,BGR,AA,Yugozapaden,296,leaf,built
+Bulgaria,BGR,AB,Yuzhen Tsentralen,195,leaf,built
+Croatia,HRV,U,Jadranska Hrvatska,310,leaf,built
+Croatia,HRV,V,Kontinentalna Hrvatska,690,leaf,built
+Czech Republic,CZE,U,Jihozápad,105,leaf,built
+Czech Republic,CZE,V,Severozápad,109,leaf,built
+Czech Republic,CZE,W,Severovýchod,145,leaf,built
+Czech Republic,CZE,X,Jihovýchod,165,leaf,built
+Czech Republic,CZE,Y,Moravskoslezsko,116,leaf,built
+Czech Republic,CZE,Z,Praha,130,leaf,built
+Czech Republic,CZE,AA,Strední Cechy,113,leaf,built
+Czech Republic,CZE,AB,Strední Morava,117,leaf,built
+Denmark,DNK,U,Hovedstaden,310,leaf,built
+Denmark,DNK,V,Midtjylland,226,leaf,built
+Denmark,DNK,W,Nordjylland,95,leaf,built
+Denmark,DNK,X,Sjælland,151,leaf,built
+Denmark,DNK,Y,Syddanmark,218,leaf,built
+Estonia,EST,U,"Kesk-Eesti (Järve, Lääne-Viru and Rapla county)",51,leaf,built
+Estonia,EST,V,Kirde-Eesti (Ida-Viru county),55,leaf,built
+Estonia,EST,W,"Lääne-Eesti (Hiiu, Lääne, Pärnu and Saare county)",58,leaf,built
+Estonia,EST,X,"Lõuna-Eesti (Jõgeva, Põlva, Tartu, Valga, Viljandi and Võru county)",125,leaf,built
+Estonia,EST,Y,Põhja-Eesti (Harju county),213,leaf,built
+Finland,FIN,U,Länsi-Suomi,253,leaf,built
+Finland,FIN,V,Helsinki-Uusimaa,284,leaf,built
+Finland,FIN,W,Etelä-Suomi,218,leaf,built
+Finland,FIN,X,Pohjois- Ja Itä-Suomi,240,leaf,built
+Finland,FIN,Y,Åland,5,leaf,not built: unweighted base 5 < 30
+France,FRA,U,Auvergne - Rhône-Alpes,121,leaf,built
+France,FRA,V,Bourgogne- Franche-Comté,45,leaf,built
+France,FRA,W,Bretagne,51,leaf,built
+France,FRA,X,Centre-Val de Loire,41,leaf,built
+France,FRA,Y,Grand Est,88,leaf,built
+France,FRA,Z,Hauts-de-France,94,leaf,built
+France,FRA,AA,Île De France,185,leaf,built
+France,FRA,AB,Normandie,52,leaf,built
+France,FRA,AC,Nouvelle-Aquitaine,94,leaf,built
+France,FRA,AD,Occitanie,89,leaf,built
+France,FRA,AE,Pays De La Loire,56,leaf,built
+France,FRA,AF,Provence-Alpes-Côte D'Azur + Corse,84,leaf,built
+Germany,DEU,U,Baden-Württemberg,130,leaf,built
+Germany,DEU,V,Bayern,143,leaf,built
+Germany,DEU,W,Berlin,44,leaf,built
+Germany,DEU,X,Brandenburg,31,leaf,built
+Germany,DEU,Y,Bremen,8,leaf,not built: unweighted base 8 < 30
+Germany,DEU,Z,Hamburg,24,leaf,not built: unweighted base 24 < 30
+Germany,DEU,AA,Hessen,74,leaf,built
+Germany,DEU,AB,Mecklenburg-Vorpommern,20,leaf,not built: unweighted base 20 < 30
+Germany,DEU,AC,Niedersachsen,96,leaf,built
+Germany,DEU,AD,Nordrhein-Westfalen,219,leaf,built
+Germany,DEU,AE,Rheinland-Pfalz,50,leaf,built
+Germany,DEU,AF,Saarland,14,leaf,not built: unweighted base 14 < 30
+Germany,DEU,AG,Sachsen,52,leaf,built
+Germany,DEU,AH,Sachsen-Anhalt,30,leaf,built
+Germany,DEU,AI,Schleswig-Holstein,36,leaf,built
+Germany,DEU,AJ,Thüringen,29,leaf,not built: unweighted base 29 < 30
+Germany,DEU,AK,Former West Germany,794,aggregate,built
+Germany,DEU,AL,Former East Germany,162,aggregate,built
+Germany,DEU,AM,Berlin,44,leaf,not built: duplicate column of 'Berlin' (same base and identical values)
+Greece,GRC,U,Voreia Ellada,333,leaf,built
+Greece,GRC,V,Kentriki Ellada,204,leaf,built
+Greece,GRC,W,Attiki,367,leaf,built
+Greece,GRC,X,"Nisia Aigaiou, Kriti",105,leaf,built
+Hungary,HUN,U,Közép-Magyarország,299,leaf,built
+Hungary,HUN,V,Dunántúl,303,aggregate,built
+Hungary,HUN,W,Közép-Dunántúl,109,leaf,built
+Hungary,HUN,X,Nyugat-Dunántúl,100,leaf,built
+Hungary,HUN,Y,Dél-Dunántúl,94,leaf,built
+Hungary,HUN,Z,Alföld És Észak,398,aggregate,built
+Hungary,HUN,AA,Észak-Magyarország,119,leaf,built
+Hungary,HUN,AB,Észak-Alföld,148,leaf,built
+Hungary,HUN,AC,Dél-Alföld,131,leaf,built
+Ireland,IRL,U,"Border, Midland And Western",271,aggregate,built
+Ireland,IRL,V,Border,111,leaf,built
+Ireland,IRL,W,Midland,58,leaf,built
+Ireland,IRL,X,West,102,leaf,built
+Ireland,IRL,Y,Southern And Eastern,740,aggregate,built
+Ireland,IRL,Z,Dublin,290,leaf,built
+Ireland,IRL,AA,Mid-East,113,leaf,built
+Ireland,IRL,AB,Mid-West,83,leaf,built
+Ireland,IRL,AC,South-East,110,leaf,built
+Ireland,IRL,AD,South-West,144,leaf,built
+Italy,ITA,U,Nord-Ovest,268,aggregate,built
+Italy,ITA,V,Liguria,27,leaf,not built: unweighted base 27 < 30
+Italy,ITA,W,Lombardia,164,leaf,built
+Italy,ITA,X,Piemonte,75,leaf,built
+Italy,ITA,Y,Valle D'Aosta/Vallée D'Aoste,2,leaf,not built: unweighted base 2 < 30
+Italy,ITA,Z,Sud,237,aggregate,built
+Italy,ITA,AA,Abruzzo,22,leaf,not built: unweighted base 22 < 30
+Italy,ITA,AB,Basilicata,10,leaf,not built: unweighted base 10 < 30
+Italy,ITA,AC,Calabria,33,leaf,built
+Italy,ITA,AD,Campania,97,leaf,built
+Italy,ITA,AE,Molise,6,leaf,not built: unweighted base 6 < 30
+Italy,ITA,AF,Puglia,69,leaf,built
+Italy,ITA,AG,Isole,116,aggregate,built
+Italy,ITA,AH,Sardegna,31,leaf,built
+Italy,ITA,AI,Sicilia,85,leaf,built
+Italy,ITA,AJ,Nord-Est,187,aggregate,built
+Italy,ITA,AK,Emilia-Romagna,74,leaf,built
+Italy,ITA,AL,Friuli-Venezia Giulia,21,leaf,not built: unweighted base 21 < 30
+Italy,ITA,AM,Provincia Autonoma Di Bolzano o Di Trento,10,leaf,not built: unweighted base 10 < 30
+Italy,ITA,AN,Veneto,82,leaf,built
+Italy,ITA,AO,Centro (It),201,aggregate,built
+Italy,ITA,AP,Lazio,95,leaf,built
+Italy,ITA,AQ,Marche,28,leaf,not built: unweighted base 28 < 30
+Italy,ITA,AR,Toscana,63,leaf,built
+Italy,ITA,AS,Umbria,15,leaf,not built: unweighted base 15 < 30
+Latvia,LVA,U,Kurzeme,67,leaf,built
+Latvia,LVA,V,Latgale,67,leaf,built
+Latvia,LVA,W,Pieriga,88,leaf,built
+Latvia,LVA,X,Riga,165,leaf,built
+Latvia,LVA,Y,Vidzeme,51,leaf,built
+Latvia,LVA,Z,Zemgale,62,leaf,built
+Lithuania,LTU,U,Alytaus Apskritis,26,leaf,not built: unweighted base 26 < 30
+Lithuania,LTU,V,Kauno Apskritis,101,leaf,built
+Lithuania,LTU,W,Klaipedos Apskritis,55,leaf,built
+Lithuania,LTU,X,Marijampoles Apskritis,26,leaf,not built: unweighted base 26 < 30
+Lithuania,LTU,Y,Panevezio Apskritis,40,leaf,built
+Lithuania,LTU,Z,Siauliu Apskritis,50,leaf,built
+Lithuania,LTU,AA,Taurages Apskritis,18,leaf,not built: unweighted base 18 < 30
+Lithuania,LTU,AB,Telsiu Apskritis,25,leaf,not built: unweighted base 25 < 30
+Lithuania,LTU,AC,Utenos Apskritis,26,leaf,not built: unweighted base 26 < 30
+Lithuania,LTU,AD,Vilniaus Apskritis,133,leaf,built
+Netherlands,NLD,U,Noord-Nederland,106,leaf,built
+Netherlands,NLD,V,Oost-Nederland,210,leaf,built
+Netherlands,NLD,W,West-Nederland,472,leaf,built
+Netherlands,NLD,X,Zuid-Nederland,216,leaf,built
+Poland,POL,U,Region Centralny,207,aggregate,built
+Poland,POL,V,Lódzkie,69,leaf,built
+Poland,POL,W,Mazowieckie,138,leaf,built
+Poland,POL,X,Region Poludniowy,209,aggregate,built
+Poland,POL,Y,Malopolskie,86,leaf,built
+Poland,POL,Z,Slaskie,123,leaf,built
+Poland,POL,AA,Region Wschodni,177,aggregate,built
+Poland,POL,AB,Lubelskie,57,leaf,built
+Poland,POL,AC,Podkarpackie,54,leaf,built
+Poland,POL,AD,Podlaskie,31,leaf,built
+Poland,POL,AE,Swietokrzyskie,35,leaf,built
+Poland,POL,AF,Region Pólnocno-Zachodni,162,aggregate,built
+Poland,POL,AG,Lubuskie,27,leaf,not built: unweighted base 27 < 30
+Poland,POL,AH,Wielkopolskie,90,leaf,built
+Poland,POL,AI,Zachodniopomorskie,45,leaf,built
+Poland,POL,AJ,Region Poludniowo-Zachodni,102,aggregate,built
+Poland,POL,AK,Dolnoslaskie,77,leaf,built
+Poland,POL,AL,Opolskie,25,leaf,not built: unweighted base 25 < 30
+Poland,POL,AM,Region Pólnocny,152,aggregate,built
+Poland,POL,AN,Kujawsko-Pomorskie,55,leaf,built
+Poland,POL,AO,Pomorskie,60,leaf,built
+Poland,POL,AP,Warminsko-Mazurskie,37,leaf,built
+Portugal,PRT,U,Alentejo,73,leaf,built
+Portugal,PRT,V,Algarve,43,leaf,built
+Portugal,PRT,W,Centro,223,leaf,built
+Portugal,PRT,X,Lisboa,265,leaf,built
+Portugal,PRT,Y,Norte,348,leaf,built
+Portugal,PRT,Z,Região Autónoma Da Madeira,25,leaf,not built: unweighted base 25 < 30
+Portugal,PRT,AA,Região Autónoma Dos Açores,23,leaf,not built: unweighted base 23 < 30
+Romania,ROU,U,Macroregiunea Unu,245,leaf,built
+Romania,ROU,V,Macroregiunea Doi,284,leaf,built
+Romania,ROU,W,Macroregiunea Trei,274,leaf,built
+Romania,ROU,X,Macroregiunea Patru,198,leaf,built
+Slovakia,SVK,U,Bratislavský Kraj,63,leaf,built
+Slovakia,SVK,V,Západné Slovensko,176,leaf,built
+Slovakia,SVK,W,Stredné Slovensko,120,leaf,built
+Slovakia,SVK,X,Východné Slovensko,141,leaf,built
+Slovenia,SVN,U,Vzhodna Slovenija,261,leaf,built
+Slovenia,SVN,V,Zahodna Slovenija,239,leaf,built
+Spain,ESP,U,Noroeste,99,aggregate,built
+Spain,ESP,V,Cantabria,13,leaf,not built: unweighted base 13 < 30
+Spain,ESP,W,Galicia,62,leaf,built
+Spain,ESP,X,Principado De Asturias,24,leaf,not built: unweighted base 24 < 30
+Spain,ESP,Y,Noreste,98,aggregate,built
+Spain,ESP,Z,Aragón,29,leaf,not built: unweighted base 29 < 30
+Spain,ESP,AA,Comunidad Foral De Navarra,14,leaf,not built: unweighted base 14 < 30
+Spain,ESP,AB,La Rioja,7,leaf,not built: unweighted base 7 < 30
+Spain,ESP,AC,País Vasco,48,leaf,built
+Spain,ESP,AD,Comunidad De Madrid,139,leaf,built
+Spain,ESP,AE,Comunidad De Madrid,139,leaf,not built: duplicate column of 'Comunidad De Madrid' (same base and identical values)
+Spain,ESP,AF,Centro (Es),124,aggregate,built
+Spain,ESP,AG,Castilla Y León,55,leaf,built
+Spain,ESP,AH,Castilla-La Mancha,45,leaf,built
+Spain,ESP,AI,Extremadura,24,leaf,not built: unweighted base 24 < 30
+Spain,ESP,AJ,Este (Es),289,aggregate,built
+Spain,ESP,AK,Cataluña,160,leaf,built
+Spain,ESP,AL,Comunidad Valenciana,108,leaf,built
+Spain,ESP,AM,Illes Balears,21,leaf,not built: unweighted base 21 < 30
+Spain,ESP,AN,Sur,210,aggregate,built
+Spain,ESP,AO,Andalucía,178,leaf,built
+Spain,ESP,AP,Ciudad Autónoma De Ceuta,2,leaf,not built: unweighted base 2 < 30
+Spain,ESP,AQ,Ciudad Autónoma De Melilla,0,leaf,not built: unweighted base 0 < 30
+Spain,ESP,AR,Región De Murcia,30,leaf,built
+Spain,ESP,AS,Canarias (Es),46,leaf,built
+Spain,ESP,AT,Canarias,46,leaf,not built: duplicate column of 'Canarias (Es)' (same base and identical values)
+Sweden,SWE,U,Östra Sverige,384,aggregate,built
+Sweden,SWE,V,Stockholm,217,leaf,built
+Sweden,SWE,W,Östra Mellansverige,167,leaf,built
+Sweden,SWE,X,Södra Sverige,434,aggregate,built
+Sweden,SWE,Y,Småland Med Öarna,87,leaf,built
+Sweden,SWE,Z,Sydsverige,148,leaf,built
+Sweden,SWE,AA,Västsverige,199,leaf,built
+Sweden,SWE,AB,Norra Sverige,182,aggregate,built
+Sweden,SWE,AC,Norra Mellansverige,89,leaf,built
+Sweden,SWE,AD,Mellersta Norrland,39,leaf,built
+Sweden,SWE,AE,Övre Norrland,54,leaf,built
+Canada,CAN,U,Alberta,112,leaf,built
+Canada,CAN,V,British Columbia,135,leaf,built
+Canada,CAN,W,Ontario,384,leaf,built
+Canada,CAN,X,Quebec,233,leaf,built
+Canada,CAN,Y,Manitoba/Saskatchewan,65,leaf,built
+Canada,CAN,Z,Atlantic Canada,69,leaf,built
+Canada,CAN,AA,Territories,2,leaf,not built: unweighted base 2 < 30
+China,CHN,U,Tier1,99,classification,built
+China,CHN,V,Tier2,399,classification,built
+China,CHN,W,Tier3,502,classification,built
+China,CHN,X,South,128,leaf,built
+China,CHN,Y,East,276,leaf,built
+China,CHN,Z,Central,114,leaf,built
+China,CHN,AA,North,166,leaf,built
+China,CHN,AB,Southwest,144,leaf,built
+China,CHN,AC,Northeast,118,leaf,built
+China,CHN,AD,Northwest,54,leaf,built
+India,IND,U,Northern Zonal Council,137,leaf,built
+India,IND,V,North Eastern Council,36,leaf,built
+India,IND,W,Central Zonal Council,257,leaf,built
+India,IND,X,Eastern Zonal Council,212,leaf,built
+India,IND,Y,Western Zonal Council,147,leaf,built
+India,IND,Z,Southern Zonal Council,218,leaf,built
+Japan,JPN,U,Hokkaido,43,leaf,built
+Japan,JPN,V,Tohoku,69,leaf,built
+Japan,JPN,W,Kanto,341,leaf,built
+Japan,JPN,X,Chubu,168,leaf,built
+Japan,JPN,Y,Kansai,177,leaf,built
+Japan,JPN,Z,Chugoku,58,leaf,built
+Japan,JPN,AA,Shikoku,31,leaf,built
+Japan,JPN,AB,Kyushu and Okinawa,113,leaf,built
+South Korea,KOR,U,Special city,195,classification,built
+South Korea,KOR,V,Metropolitain city,246,classification,built
+South Korea,KOR,W,Province,559,classification,built
+UAE,ARE,U,Abu Dhabi,139,leaf,built
+UAE,ARE,V,Ajman,25,leaf,not built: unweighted base 25 < 30
+UAE,ARE,W,Dubai,204,leaf,built
+UAE,ARE,X,Fujairah,7,leaf,not built: unweighted base 7 < 30
+UAE,ARE,Y,Ras Al Khaimah,20,leaf,not built: unweighted base 20 < 30
+UAE,ARE,Z,Sharjah,111,leaf,built
+UAE,ARE,AA,Umm Al Quwain,3,leaf,not built: unweighted base 3 < 30
+UK,GBR,U,East Midlands UK,72,leaf,built
+UK,GBR,V,East of England,92,leaf,built
+UK,GBR,W,London,128,leaf,built
+UK,GBR,X,North East UK,42,leaf,built
+UK,GBR,Y,North West UK,112,leaf,built
+UK,GBR,Z,Northern Ireland,28,leaf,not built: unweighted base 28 < 30
+UK,GBR,AA,Scotland,85,leaf,built
+UK,GBR,AB,South East UK,136,leaf,built
+UK,GBR,AC,South West UK,85,leaf,built
+UK,GBR,AD,Wales,49,leaf,built
+UK,GBR,AE,West Midlands UK,88,leaf,built
+UK,GBR,AF,Yorkshire And the Humber,83,leaf,built
+USA,USA,U,Northeast Region,190,leaf,built
+USA,USA,V,Midwest Region,220,leaf,built
+USA,USA,W,South Region,360,leaf,built
+USA,USA,X,West Region,230,leaf,built
