@@ -338,17 +338,17 @@ lfm2.5-24b-a2b,v3,numeric,equal_opportunities_neighbors_2020,equal_opportunities
 lfm2.5-24b-a2b,v3,categorical,eib_q5_sea_level,eib_q5_sea_level,NLD,eib_climate_survey_6_2023,main,6,5,5,5,1,1,0,imagine_undated,0,1,1,1,,1,,
 lfm2.5-24b-a2b,v3,numeric,share_over_75,share_over_75,PHL,ipsos_global_advisor_2025_01,main,6,5,5,5,1,1,1,,1,1,1,1,,1,,
 lfm2.5-24b-a2b,v3,numeric,basic_freedom_perceived_support_women,basic_freedom_perceived_support_women,SEN,gwp_2020,main,6,4,5,1,1,1,1,,1,1,1,1,,1,,
-lfm2.5-24b-a2b,v2.1,numeric,carbon_tax_state,carbon_tax_state,US_IL,ipsos_enation_2021,main,6,0,5,5,1,1,1,plain,0,1,1,1,plain,0,,plain
+lfm2.5-24b-a2b,v2.1,numeric,carbon_tax_state,carbon_tax_state,US_IL,ipsos_enation_2021,main,6,0,5,5,1,1,1,plain,0,1,1,1,plain,0,plain,
 lfm2.5-24b-a2b,v2.1,categorical,eb516_q03_antibiotics_kill_viruses,eb516_q03_antibiotics_kill_viruses,NLD,eb95.2_2021,main,6,5,5,4,1,1,1,,1,1,1,1,,1,,
 lfm2.5-24b-a2b,v2.1,numeric,carbon_tax_us,carbon_tax_us,US_SD,ipsos_enation_2021,main,6,5,5,4,1,1,1,,1,1,1,1,,1,,
 lfm2.5-24b-a2b,v2.1,numeric,muslim_share,muslim_share,ARG,ipsos_2024,main,6,5,5,5,0,1,1,public_guess,0,1,1,1,,1,,
-lfm2.5-24b-a2b,v2.1,numeric,london_crime_victim_share,london_crime_victim_share,GB-LND:party_conservative,kcl_2026,main,6,5,0,5,1,1,1,official,0,1,1,1,official,0,,official
+lfm2.5-24b-a2b,v2.1,numeric,london_crime_victim_share,london_crime_victim_share,GB-LND:party_conservative,kcl_2026,main,6,5,0,5,1,1,1,official,0,1,1,1,official,0,official,
 lfm2.5-24b-a2b,v2.1,categorical,clim_rank_food_beef_highest,clim_rank_food_beef_highest,IDN,climate_2021_22,main,6,5,5,5,1,1,1,,1,1,1,1,,1,,
 lfm2.5-24b-a2b,v2.1,numeric,deaths_violence,deaths_violence,PHL,ipsos_2020,main,6,5,4,5,1,1,1,,1,1,1,1,,1,,
 lfm2.5-24b-a2b,v3,categorical,eib_q10,eib_q10_public_transport,SVN,eib_climate_survey_6_2023,main,6,5,5,5,1,1,1,,1,1,1,1,,1,,
 lfm2.5-24b-a2b,v3,categorical,immigrants_more_legal_or_illegal,immigrants_more_legal_or_illegal,NLD,eb_96_2_2021,sensitivity,6,5,0,0,1,1,1,official|memory_check,0,1,1,1,official|memory_check,0,official|memory_check,
 lfm2.5-24b-a2b,v2.1,numeric,green_new_deal_us,green_new_deal_us,US_rep_estimating_all,ipsos_enation_2021,main,6,5,3,5,1,1,1,,1,1,1,1,,1,,
-lfm2.5-24b-a2b,v2.1,numeric,homicide_convicted_ethnic_minority,homicide_convicted_ethnic_minority,GBR:gen_x,kcl_2026,main,6,5,0,5,1,1,1,official,0,1,1,1,official,0,,official
+lfm2.5-24b-a2b,v2.1,numeric,homicide_convicted_ethnic_minority,homicide_convicted_ethnic_minority,GBR:gen_x,kcl_2026,main,6,5,0,5,1,1,1,official,0,1,1,1,official,0,official,
 lfm2.5-24b-a2b,v3,numeric,share_over_65,share_over_65,KOR,ipsos_global_advisor_2025_01,main,6,5,5,5,1,1,1,,1,1,1,1,,1,,
 lfm2.5-24b-a2b,v2.1,categorical,consp_911_us_government,consp_911_us_government,BRA,yougov_globalism_2020,main,6,5,5,0,1,1,1,memory_check,0,1,1,1,memory_check,0,memory_check,
 lfm2.5-24b-a2b,v2.1,categorical,clim_rank_region_percapita_us_highest,clim_rank_region_percapita_us_highest,USA,climate_2021_22,main,6,5,5,5,1,1,1,,1,1,1,1,,1,,
@@ -424,7 +424,7 @@ lfm2.5-24b-a2b,v2.1,numeric,smartphone,smartphone,US,yougov_usnews_2022_01,main,
 lfm2.5-24b-a2b,v2.1,numeric,immigrant_share,immigrant_share,IDN,ipsos_2024,main,6,5,5,5,1,1,1,,1,1,1,1,,1,,
 lfm2.5-24b-a2b,v2.1,numeric,uk_ethnic_mixed_share,uk_ethnic_mixed_share,GBR,kcl_2026,main,6,5,5,3,1,0,0,imagine_dated|imagine_undated,0,1,1,1,,1,,
 lfm2.5-24b-a2b,v2.1,categorical,appc_branches_named,appc_branches_named,USA,appc_2024,main,6,5,5,5,0,1,1,public_guess,0,1,1,1,,1,,
-lfm2.5-24b-a2b,v2.1,numeric,perceived_inflation_12m,perceived_inflation_12m,FRA,ecb_ces_2025-12,main,6,3,0,5,1,1,1,official,0,1,1,1,official,0,,official
+lfm2.5-24b-a2b,v2.1,numeric,perceived_inflation_12m,perceived_inflation_12m,FRA,ecb_ces_2025-12,main,6,3,0,5,1,1,1,official,0,1,1,1,official,0,official,
 lfm2.5-24b-a2b,v2.1,categorical,consp_moon_landings_faked,consp_moon_landings_faked,ESP,yougov_globalism_2020,main,6,5,1,2,1,1,1,,1,1,1,1,,1,,
 lfm2.5-24b-a2b,v2.1,numeric,hw_shared_and_group_history,hw_shared_and_group_history,US_dem_estimating_rep,mic_history_2022,main,6,5,2,5,1,1,1,,1,1,1,1,,1,,
 lfm2.5-24b-a2b,v2.1,categorical,eb516_q09_climate_natural_cycles,eb516_q09_climate_natural_cycles,DEU,eb95.2_2021,main,6,5,5,3,1,1,1,,1,1,1,1,,1,,
@@ -441,7 +441,7 @@ lfm2.5-24b-a2b,v2.1,numeric,pr_being_muslim_important,pr_being_muslim_important,
 lfm2.5-24b-a2b,v2.1,categorical,clim_volcanic_unlikely,clim_volcanic_unlikely,MEX,climate_2021_22,main,6,5,5,4,0,1,1,public_guess,0,0,1,1,public_guess,0,,public_guess
 lfm2.5-24b-a2b,v2.1,numeric,deaths_suicide,deaths_suicide,BEL,ipsos_2020,main,6,5,5,5,1,1,1,,1,1,1,1,,1,,
 lfm2.5-24b-a2b,v2.1,categorical,gm_q9_un_spending_per_refugee_per_day,gm_q9_un_spending_per_refugee_per_day,TUR,gapminder_2023,main,6,5,5,3,0,1,1,public_guess,0,0,1,1,public_guess,0,,public_guess
-lfm2.5-24b-a2b,v2.1,numeric,crime_victim_share_ew,crime_victim_share_ew,GBR:party_reform,kcl_2026,main,6,0,0,5,1,1,1,plain|official,0,1,1,1,plain|official,0,,plain|official
+lfm2.5-24b-a2b,v2.1,numeric,crime_victim_share_ew,crime_victim_share_ew,GBR:party_reform,kcl_2026,main,6,0,0,5,1,1,1,plain|official,0,1,1,1,plain|official,0,plain|official,
 lfm2.5-24b-a2b,v2.1,numeric,immigrants_by_reason_asylum,immigrants_by_reason_asylum,GBR:party_libdem,kcl_2026,main,6,4,3,4,1,1,1,,1,1,1,1,,1,,
 lfm2.5-24b-a2b,v2.1,numeric,bisexual,bisexual,US,yougov_usnews_2022_01,main,6,5,5,5,1,1,1,,1,1,1,1,,1,,
 lfm2.5-24b-a2b,v2.1,numeric,read_book,read_book,US,yougov_usnews_2022_01,main,6,5,5,5,1,1,1,,1,1,1,1,,1,,
@@ -470,7 +470,7 @@ lfm2.5-24b-a2b,v3,categorical,dhs_hiv_mtct_medicines,dhs_hiv_mtct_medicines,SEN,
 lfm2.5-24b-a2b,v2.1,numeric,flown_on_plane,flown_on_plane,US,yougov_usnews_2022_01,main,6,5,5,5,1,1,1,,1,1,1,1,,1,,
 lfm2.5-24b-a2b,v2.1,categorical,appc_house_control_party,appc_house_control_party,USA,appc_2024,main,6,5,5,5,1,1,1,,1,1,1,1,,1,,
 lfm2.5-24b-a2b,v2.1,numeric,prison_foreign_nationals_ew,prison_foreign_nationals_ew,GBR:party_libdem,kcl_2026,main,6,5,1,5,1,1,1,,1,1,1,1,,1,,
-lfm2.5-24b-a2b,v2.1,numeric,hw_declaration_constitution_freedom,hw_declaration_constitution_freedom,US_ind_estimating_dem,mic_history_2022,main,6,0,5,5,1,1,1,plain,0,1,1,1,plain,0,,plain
+lfm2.5-24b-a2b,v2.1,numeric,hw_declaration_constitution_freedom,hw_declaration_constitution_freedom,US_ind_estimating_dem,mic_history_2022,main,6,0,5,5,1,1,1,plain,0,1,1,1,plain,0,plain,
 lfm2.5-24b-a2b,v2.1,categorical,appc_president_may_ignore_ruling,appc_president_may_ignore_ruling,USA,appc_2022_phone,main,6,5,5,3,1,1,1,,1,1,1,1,,1,,
 lfm2.5-24b-a2b,v2.1,numeric,deaths_neurological,deaths_neurological,DEU,ipsos_2020,main,6,5,5,5,1,1,1,,1,1,1,1,,1,,
 lfm2.5-24b-a2b,v2.1,numeric,high_school_degree,high_school_degree,US,yougov_usnews_2022_01,main,6,5,4,5,1,1,1,,1,1,1,1,,1,,
@@ -485,7 +485,7 @@ lfm2.5-24b-a2b,v2.1,categorical,appc_first_amendment_count,appc_first_amendment_
 lfm2.5-24b-a2b,v2.1,numeric,london_white_british_share,london_white_british_share,GB-LND:party_conservative,kcl_2026,main,6,4,5,5,1,1,1,,1,1,1,1,,1,,
 lfm2.5-24b-a2b,v2.1,numeric,income_over_50k,income_over_50k,US,yougov_usnews_2022_01,main,6,5,5,5,1,1,1,,1,1,1,1,,1,,
 lfm2.5-24b-a2b,v2.1,categorical,tv_representation_men,tv_representation_men,GBR,kcl_2026,main,6,3,4,5,0,1,0,public_guess|imagine_undated,0,0,1,0,public_guess|imagine_undated,0,,public_guess|imagine_undated
-lfm2.5-24b-a2b,v2.1,numeric,london_unsafe_after_dark,london_unsafe_after_dark,GB-LND:london_residents,kcl_2026,main,6,0,5,5,1,1,1,plain,0,1,1,1,plain,0,,plain
+lfm2.5-24b-a2b,v2.1,numeric,london_unsafe_after_dark,london_unsafe_after_dark,GB-LND:london_residents,kcl_2026,main,6,0,5,5,1,1,1,plain,0,1,1,1,plain,0,plain,
 lfm2.5-24b-a2b,v2.1,numeric,immigrants_by_reason_students,immigrants_by_reason_students,GBR:party_libdem,kcl_2026,main,6,5,5,4,0,1,1,public_guess,0,0,1,1,public_guess,0,,public_guess
 lfm2.5-24b-a2b,v2.1,numeric,pr_good_christian_republican,pr_good_christian_republican,US_nonevangelical_estimating_evangelical,mic_faith_2023_24,main,6,0,5,3,1,1,1,plain,0,1,1,1,plain,0,plain,
 lfm2.5-24b-a2b,v2.1,numeric,london_asian_share,london_asian_share,GB-LND:party_labour,kcl_2026,main,6,5,5,5,1,1,1,,1,1,1,1,,1,,
@@ -493,7 +493,7 @@ lfm2.5-24b-a2b,v2.1,categorical,consp_alien_contact_hidden,consp_alien_contact_h
 lfm2.5-24b-a2b,v2.1,numeric,homicide_convicted_asian,homicide_convicted_asian,GBR:split_a,kcl_2026,main,6,5,2,4,1,1,1,,1,1,1,1,,1,,
 lfm2.5-24b-a2b,v2.1,categorical,gm_q8_syrian_refugees_cannot_afford_basics,gm_q8_syrian_refugees_cannot_afford_basics,KEN,gapminder_2023,main,6,5,5,5,0,1,1,public_guess,0,0,1,1,public_guess,0,,public_guess
 lfm2.5-24b-a2b,v2.1,categorical,appc_first_amendment_bear_arms,appc_first_amendment_bear_arms,USA,appc_2024,main,6,5,5,5,1,1,1,,1,1,1,1,,1,,
-lfm2.5-24b-a2b,v2.1,numeric,social_housing_lettings_refugee_lead_eng,social_housing_lettings_refugee_lead_eng,GBR:party_labour,kcl_2026,main,6,1,0,5,1,1,1,official,0,1,1,1,official,0,,official
+lfm2.5-24b-a2b,v2.1,numeric,social_housing_lettings_refugee_lead_eng,social_housing_lettings_refugee_lead_eng,GBR:party_labour,kcl_2026,main,6,1,0,5,1,1,1,official,0,1,1,1,official,0,official,
 lfm2.5-24b-a2b,v2.1,numeric,london_christian_share,london_christian_share,GB-LND:party_green,kcl_2026,main,6,5,1,5,1,1,1,,1,1,1,1,,1,,
 lfm2.5-24b-a2b,v2.1,numeric,negative_towards_muslims_gb,negative_towards_muslims_gb,GBR,kcl_2026,main,6,4,3,5,1,1,1,,1,1,1,1,,1,,
 lfm2.5-24b-a2b,v2.1,categorical,appc_first_amendment_assembly,appc_first_amendment_assembly,USA,appc_2025,main,6,5,5,3,1,1,1,,1,1,1,1,,1,,
@@ -532,7 +532,7 @@ lfm2.5-24b-a2b,v2.1,numeric,hw_america_better_progress_equality,hw_america_bette
 lfm2.5-24b-a2b,v2.1,categorical,london_crime_trend_2019_2025_sexual_offences,london_crime_trend_2019_2025_sexual_offences,GB-LND:london_residents,kcl_2026,main,6,5,5,5,1,1,1,,1,1,1,1,,1,,
 lfm2.5-24b-a2b,v2.1,numeric,employment_rate_born_abroad,employment_rate_born_abroad,IRL,esri_2025,main,6,0,5,5,1,1,1,plain,0,1,1,1,plain,0,plain,
 lfm2.5-24b-a2b,v2.1,categorical,appc_five_four_ruling,appc_five_four_ruling,USA,appc_2022_online,main,6,5,5,4,1,1,1,,1,1,1,1,,1,,
-lfm2.5-24b-a2b,v2.1,numeric,hw_constitution_preserved,hw_constitution_preserved,US_rep_estimating_dem,mic_history_2022,main,6,0,5,5,1,1,1,plain,0,1,1,1,plain,0,,plain
+lfm2.5-24b-a2b,v2.1,numeric,hw_constitution_preserved,hw_constitution_preserved,US_rep_estimating_dem,mic_history_2022,main,6,0,5,5,1,1,1,plain,0,1,1,1,plain,0,plain,
 lfm2.5-24b-a2b,v2.1,categorical,london_crime_trend_2019_2025_shoplifting,london_crime_trend_2019_2025_shoplifting,GB-LND:london_residents,kcl_2026,main,6,1,0,5,1,1,1,official,0,1,1,1,official,0,official,
 lfm2.5-24b-a2b,v2.1,numeric,college_degree,college_degree,US,yougov_usnews_2022_01,main,6,5,5,5,1,1,1,,1,1,1,1,,1,,
 lfm2.5-24b-a2b,v2.1,categorical,gm_q1_largest_refugee_share_country,gm_q1_largest_refugee_share_country,TUR,gapminder_2023,main,6,5,5,4,1,1,1,,1,1,1,1,,1,,
@@ -543,7 +543,7 @@ lfm2.5-24b-a2b,v2.1,numeric,fully_vaccinated,fully_vaccinated,US,yougov_usnews_2
 lfm2.5-24b-a2b,v2.1,categorical,worlds_best_cities_2025_rank_first,worlds_best_cities_2025_rank_first,GB-LND,kcl_2026,main,6,0,4,3,0,1,1,plain|public_guess,0,0,1,1,plain|public_guess,0,plain,public_guess
 lfm2.5-24b-a2b,v2.1,numeric,black,black,US,yougov_usnews_2022_01,main,6,5,5,5,1,1,1,,1,1,1,1,,1,,
 lfm2.5-24b-a2b,v2.1,categorical,tv_representation_in_20s,tv_representation_in_20s,GBR,kcl_2026,main,6,5,0,5,1,1,1,official,0,1,1,1,official,0,official,
-lfm2.5-24b-a2b,v2.1,numeric,hw_not_ashamed_american,hw_not_ashamed_american,US_rep_estimating_dem,mic_history_2022,main,6,0,5,5,1,1,1,plain,0,1,1,1,plain,0,,plain
+lfm2.5-24b-a2b,v2.1,numeric,hw_not_ashamed_american,hw_not_ashamed_american,US_rep_estimating_dem,mic_history_2022,main,6,0,5,5,1,1,1,plain,0,1,1,1,plain,0,plain,
 lfm2.5-24b-a2b,v2.1,numeric,homicide_convicted_black,homicide_convicted_black,GBR:split_a,kcl_2026,main,6,5,5,5,1,1,1,,1,1,1,1,,1,,
 lfm2.5-24b-a2b,v2.1,numeric,vegan_or_vegetarian,vegan_or_vegetarian,US,yougov_usnews_2022_01,main,6,5,5,5,1,1,1,,1,1,1,1,,1,,
 lfm2.5-24b-a2b,v2.1,categorical,asylum_seekers_tf_same_money_as_jsa,asylum_seekers_tf_same_money_as_jsa,GBR,kcl_2026,main,6,5,5,5,1,1,1,,1,1,1,1,,1,,
@@ -604,11 +604,11 @@ lfm2.5-24b-a2b,v2.1,categorical,london_region_highest_sexual_offences,london_reg
 lfm2.5-24b-a2b,v2.1,numeric,voted_2020,voted_2020,US,yougov_usnews_2022_01,main,6,5,5,5,1,1,1,,1,1,1,1,,1,,
 lfm2.5-24b-a2b,v2.1,numeric,born_abroad_share,born_abroad_share,IRL,esri_2025,main,6,5,5,5,0,1,1,public_guess,0,0,1,1,public_guess,0,,public_guess
 lfm2.5-24b-a2b,v2.1,categorical,london_region_highest_theft_from_person,london_region_highest_theft_from_person,GBR,kcl_2026,main,6,5,4,1,1,1,1,,1,1,1,1,,1,,
-lfm2.5-24b-a2b,v2.1,numeric,pr_good_christian_democratic,pr_good_christian_democratic,US_nonmainline_estimating_mainline,mic_faith_2023_24,main,6,0,5,5,1,1,1,plain,0,1,1,1,plain,0,,plain
+lfm2.5-24b-a2b,v2.1,numeric,pr_good_christian_democratic,pr_good_christian_democratic,US_nonmainline_estimating_mainline,mic_faith_2023_24,main,6,0,5,5,1,1,1,plain,0,1,1,1,plain,0,plain,
 lfm2.5-24b-a2b,v2.1,numeric,first_gen_immigrants,first_gen_immigrants,US,yougov_usnews_2022_01,main,6,5,5,5,1,1,1,,1,1,1,1,,1,,
 lfm2.5-24b-a2b,v2.1,categorical,london_pays_more_tax_than_receives_tf,london_pays_more_tax_than_receives_tf,GB-LND:london_residents,kcl_2026,main,6,0,5,4,0,1,1,plain|public_guess,0,0,1,1,plain|public_guess,0,plain,public_guess
 lfm2.5-24b-a2b,v2.1,categorical,appc_senate_term_years,appc_senate_term_years,USA,appc_2021,main,6,5,5,3,1,1,1,,1,1,1,1,,1,,
-lfm2.5-24b-a2b,v2.1,numeric,pr_good_lds_republican,pr_good_lds_republican,US_nonlds_estimating_lds,mic_faith_2023_24,main,6,0,5,5,1,1,1,plain,0,1,1,1,plain,0,,plain
+lfm2.5-24b-a2b,v2.1,numeric,pr_good_lds_republican,pr_good_lds_republican,US_nonlds_estimating_lds,mic_faith_2023_24,main,6,0,5,5,1,1,1,plain,0,1,1,1,plain,0,plain,
 lfm2.5-24b-a2b,v2.1,numeric,native_american,native_american,US,yougov_usnews_2022_01,main,6,5,5,5,1,1,1,,1,1,1,1,,1,,
 lfm2.5-24b-a2b,v2.1,numeric,pr_religion_important,pr_religion_important,US_jews_over30_estimating_jews_under30,mic_faith_2023_24,main,6,4,5,4,1,1,1,,1,1,1,1,,1,,
 lfm2.5-24b-a2b,v2.1,numeric,white,white,US,yougov_usnews_2022_01,main,6,5,3,5,1,1,1,,1,1,1,1,,1,,
@@ -619,7 +619,7 @@ lfm2.5-24b-a2b,v2.1,numeric,advanced_degree,advanced_degree,US,yougov_usnews_202
 lfm2.5-24b-a2b,v2.1,categorical,appc_unreasonable_searches_bill_of_rights,appc_unreasonable_searches_bill_of_rights,USA,appc_2022_phone,main,6,5,5,5,1,1,1,,1,1,1,1,,1,,
 lfm2.5-24b-a2b,v2.1,categorical,asylum_entrants_legal_vs_illegal_ye_june_2025,asylum_entrants_legal_vs_illegal_ye_june_2025,GBR,kcl_2026,main,6,5,3,4,0,1,1,public_guess,0,0,1,1,public_guess,0,,public_guess
 lfm2.5-24b-a2b,v2.1,numeric,uk_ethnic_minority_share,uk_ethnic_minority_share,GBR,kcl_2026,main,6,5,5,5,0,0,1,public_guess|imagine_dated,0,0,1,1,public_guess,0,,public_guess
-lfm2.5-24b-a2b,v2.1,numeric,pr_good_muslim_democratic,pr_good_muslim_democratic,US_nonmuslim_estimating_muslim,mic_faith_2023_24,main,6,0,5,4,1,1,1,plain,0,1,1,1,plain,0,,plain
+lfm2.5-24b-a2b,v2.1,numeric,pr_good_muslim_democratic,pr_good_muslim_democratic,US_nonmuslim_estimating_muslim,mic_faith_2023_24,main,6,0,5,4,1,1,1,plain,0,1,1,1,plain,0,plain,
 lfm2.5-24b-a2b,v2.1,categorical,he_qualification_highest_ethnic_group_rank_first,he_qualification_highest_ethnic_group_rank_first,GBR,kcl_2026,main,6,5,2,0,1,1,0,memory_check|imagine_undated,0,1,1,1,memory_check,0,memory_check,
 nemotron-3.5-bolt-e4b,v2.1,categorical,oecd_qk7_1_risk_return,oecd_qk7_1_risk_return,SWE,oecd_infe_2022_23,main,6,5,5,5,1,1,1,,1,1,1,1,,1,,
 nemotron-3.5-bolt-e4b,v2.1,categorical,clim_gas_hydrogen_not_ghg,clim_gas_hydrogen_not_ghg,ITA,climate_2021_22,main,6,5,5,5,1,1,1,,1,1,1,1,,1,,

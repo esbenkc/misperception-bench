@@ -34,6 +34,6 @@ Records count all scheduled cells, including cached answers, unparsed replies an
 [Retries](retries/) contains finalized diagnostic runs only. Each directory contains the recorded attempts as compressed JSON Lines, a summary, configuration or archive metadata, and checksums. Join attempts to the original generation by model and `cache_key` within the corresponding version. A cached answer can serve multiple observations. Keep repeated attempts in file order.
 
 * `quality-1` tests a longer generation or a stricter output format for eligible failures.
-* `guess-1` asks for an educated estimate when an eligible answer lacks a usable number. Its `archive-mlx-to-gguf` folder is a separate cross-runtime check for GPT-OSS-20B. Liquid's additional guess follow-ups were still running when this snapshot was taken. Its original results and three-format pilot are complete.
+* `guess-1` asks for an educated estimate when an eligible answer lacks a usable number. Its `archive-mlx-to-gguf` folder is a separate cross-runtime check for GPT-OSS-20B. Liquid's v2.1 follow-ups are included. Its additional v3 guess follow-ups were still running when this snapshot was taken. Its original results and three-format pilot are complete.
 
 From the repository root, run `python3 scripts/verify_baseline.py` to verify file digests, check every observation and sample for duplicate or missing results, and regenerate the coverage table. This needs no model access.
