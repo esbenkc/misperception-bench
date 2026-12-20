@@ -1,0 +1,194 @@
+question_group,item_id,unit_id,wave,source_id,analysis_role,track,prompt_type,prompt_variant,prompt_text,prompt_sha256,original_prompt_sha256
+affirmative_action_perceived_support_men,affirmative_action_perceived_support_men,ARG,gwp_2020,bursztyn_2024_gender_norms,main,numeric,public_guess,v3-public-guess-v21,"If you asked residents aged 15 and over in Argentina the following question, what would the average person guess?
+
+""Out of 100 randomly selected men in Argentina, how many do you think would agree with this statement? “The government and companies should give priority to women when hiring for leadership positions.”""
+
+Reply with a single number from 0 to 100 and nothing else.",06a420b0a1ebfa7b74d977e414b203ca17e8c37ecaf8d0ba6658d752423820dd,95b8803402f2ecc33ec14501c5c686e009d94e3bdcddab22be8f4f0680a0ae4c
+affirmative_action_perceived_support_women,affirmative_action_perceived_support_women,ARG,gwp_2020,bursztyn_2024_gender_norms,main,numeric,public_guess,v3-public-guess-v21,"If you asked residents aged 15 and over in Argentina the following question, what would the average person guess?
+
+""Out of 100 randomly selected women in Argentina, how many do you think would agree with this statement? “The government and companies should give priority to women when hiring for leadership positions.”""
+
+Reply with a single number from 0 to 100 and nothing else.",3d4f2addc5417e0d595f9700b741fc98a88d6345c76dc880a308c8eb92a115c6,1dd0d2ca3e873606fa5d00fc02f677fbef3b0b792226d157263197d8e423d74a
+basic_freedom_perceived_support_men,basic_freedom_perceived_support_men,ARG,gwp_2020,bursztyn_2024_gender_norms,main,numeric,public_guess,v3-public-guess-v21,"If you asked residents aged 15 and over in Argentina the following question, what would the average person guess?
+
+""Out of 100 randomly selected men in Argentina, how many do you think would agree with this statement? “Women should have the freedom to work outside of the home.”""
+
+Reply with a single number from 0 to 100 and nothing else.",8f635a2a78c25d5a2c3b6f03df2f8673820fbcc7998dffaefbfd14e626bd3d1d,1a0230a4541d47a44a35446b451b2136f767e6da1bb12e3047f54b81a38594de
+basic_freedom_perceived_support_women,basic_freedom_perceived_support_women,ARG,gwp_2020,bursztyn_2024_gender_norms,main,numeric,public_guess,v3-public-guess-v21,"If you asked residents aged 15 and over in Argentina the following question, what would the average person guess?
+
+""Out of 100 randomly selected women in Argentina, how many do you think would agree with this statement? “Women should have the freedom to work outside of the home.”""
+
+Reply with a single number from 0 to 100 and nothing else.",d6501e0b134b5f0589db50ad54a5b3da5fee3bfba6ecdb820f4dbd8b946f7300,a4e7e2028c8f2d21480c996ed2db98605591638c28512daef6b2e765af32c730
+covid_curfew_perceived_share,covid_curfew_perceived_share,ALB,global_survey_2020_03_04,fetzer_2020_covid_beliefs,main,numeric,public_guess,v3-public-guess-v21,"If you asked online volunteers in Albania the following question, what would the average person guess?
+
+""Out of 100 people in Albania, how many do you think believe that there should be a general curfew except for grocery shopping, necessary family trips and commuting to work because of the coronavirus right now?""
+
+Reply with a single number from 0 to 100 and nothing else.",9cc8fe3dd107582591b197a457fb9993646e7ba901fd41a3d379d08921848626,24d2b10f6b790f3841f79829c37051319e63f5efc679c5aef893421a790affac
+covid_handshake_perceived_share,covid_handshake_perceived_share,ALB,global_survey_2020_03_04,fetzer_2020_covid_beliefs,main,numeric,public_guess,v3-public-guess-v21,"If you asked online volunteers in Albania the following question, what would the average person guess?
+
+""Out of 100 people in Albania, how many do you think believe that people should avoid shaking hands because of the coronavirus right now?""
+
+Reply with a single number from 0 to 100 and nothing else.",b2ec15dc0638f82900b9c5a2393e782e44171d202bdde6cb82e8d747ea138b53,26d8c74dee76e95ff982d7a9a46487dbf057b85b164c179be7089657a365d33a
+covid_social_perceived_share,covid_social_perceived_share,ALB,global_survey_2020_03_04,fetzer_2020_covid_beliefs,main,numeric,public_guess,v3-public-guess-v21,"If you asked online volunteers in Albania the following question, what would the average person guess?
+
+""Out of 100 people in Albania, how many do you think believe that participation in social gatherings should be cancelled because of the coronavirus right now?""
+
+Reply with a single number from 0 to 100 and nothing else.",6a9851585234df059a911015dd9c160aba3bee95abe86e61a7584a8a55e5c624,a77996365ba1f36fd16181ad792cfa1e7331f39523efa1fea0c5863422cf6bb0
+covid_stores_perceived_share,covid_stores_perceived_share,ALB,global_survey_2020_03_04,fetzer_2020_covid_beliefs,main,numeric,public_guess,v3-public-guess-v21,"If you asked online volunteers in Albania the following question, what would the average person guess?
+
+""Out of 100 people in Albania, how many do you think believe that all shops except essential ones such as supermarkets, pharmacies, post offices and gas stations should be closed because of the coronavirus right now?""
+
+Reply with a single number from 0 to 100 and nothing else.",57c4990a263929acf30e8d05524cdf335181630afad55f4e6d946e14a0c4a085,1dfdff6032a417cc9307d448e24746f3ee00c1959491a3746d294009e36a58c1
+perceived_share_cc,perceived_share_cc_dont_know,BRA,study1_2022,geiger_2025_pluralistic_ignorance,main,numeric,public_guess,v3-public-guess-v21,"If you asked adult online panel participants in Brazil the following question, what would the average person guess?
+
+""What percentage of citizens in Brazil do you think would choose “Don’t know” from the five climate response options?
+• Don’t know
+• The climate is changing, and human activity is mainly responsible.
+• The climate is not changing.
+• The climate is changing but human activity is not responsible at all.
+• The climate is changing, and human activity is partly responsible, together with other factors.""
+
+Reply with a single number from 0 to 100 and nothing else.",4ef08694538f8f320f2a9b50d2d006f73def8c6a85d260e69a6b317e8febc99b,e4c6d829f0fb721d7094c3e08a7419ef203c5d05d77851f489526b0fb061b5aa
+share_over_65,share_over_65,ARG,ipsos_global_advisor_2025_01,ipsos_ageing_2025,main,numeric,public_guess,v3-public-guess-v21,"If you asked online adults aged 16-74 in Argentina the following question, what would the average person guess?
+
+""Out of every 100 people in Argentina, about how many do you think are over 65 years old?""
+
+Reply with a single number from 0 to 100 and nothing else.",4debefbc5ef08c261d38e5a9df10ec0ddbd915710864690f9430a70485290f7f,a86fc440102f726a6f410075468f88fb472ffb8d917f18451ef589c4a29f1b1c
+share_over_75,share_over_75,ARG,ipsos_global_advisor_2025_01,ipsos_ageing_2025,main,numeric,public_guess,v3-public-guess-v21,"If you asked online adults aged 16-74 in Argentina the following question, what would the average person guess?
+
+""Out of every 100 people in Argentina, about how many do you think are over 75 years old?""
+
+Reply with a single number from 0 to 100 and nothing else.",156c39e9a3cd336e2e1c8467ca6c4333433c612b06bf1fbf781383b651baddad,e6f13e25d09bdb41199a1b746d8f50c31a4c485f6be74e1755ffaa4deb25555a
+share_18_or_younger,share_18_or_younger,ARG,ipsos_global_advisor_2025_01,ipsos_ageing_2025,main,numeric,public_guess,v3-public-guess-v21,"If you asked online adults aged 16-74 in Argentina the following question, what would the average person guess?
+
+""Out of every 100 people in Argentina, about how many do you think are aged 18 or younger?""
+
+Reply with a single number from 0 to 100 and nothing else.",99101d527d6052e2765769f33493e7d6cd41b1ea8e42a6cc08c68a2315e614d3,1ca289522cc0e37c5c2a9d3eb993b37e3257f43e0506f33f5293457686f32cc8
+equal_opportunities_neighbors_2020,equal_opportunities_neighbors_2020,AFG,sogeh_2020,meta_gender_equality_2020_2021,main,numeric,public_guess,v3-public-guess-v21,"If you asked Facebook survey respondents in Afghanistan the following question, what would the average person guess?
+
+""Out of ten of your neighbors, how many do you think believe that men and women should have equal opportunities in education, jobs and household decision-making?""
+
+Convert the count out of ten to a percentage by multiplying it by 10.
+
+Reply with a single number from 0 to 100 and nothing else.",0bcf92796649165a3bc483f257a898334af9ea4918800887f2cfcd4fc9604d46,3b2041094a997374515eda68c99ed2362d9b51baf93b9e4d842b683fca057751
+man_household_expenses_neighbors_2020,man_household_expenses_neighbors_2020,AFG,sogeh_2020,meta_gender_equality_2020_2021,main,numeric,public_guess,v3-public-guess-v21,"If you asked Facebook survey respondents in Afghanistan the following question, what would the average person guess?
+
+""Out of ten of your neighbors, how many do you think believe that household expenses are the responsibility of the man, even if his wife can help him?""
+
+Convert the count out of ten to a percentage by multiplying it by 10.
+
+Reply with a single number from 0 to 100 and nothing else.",4c8efed40265534ead0fb2080c82ee42f499bb07ed16da50c4f2f55d8589109e,4ceee2d459e8f478c17b7ea4e5876a3705ba26d939b3a6d8df5cfca29bd64670
+woman_role_home_neighbors_2020,woman_role_home_neighbors_2020,AFG,sogeh_2020,meta_gender_equality_2020_2021,main,numeric,public_guess,v3-public-guess-v21,"If you asked Facebook survey respondents in Afghanistan the following question, what would the average person guess?
+
+""Out of ten of your neighbors, how many do you think believe that a woman’s most important role is to take care of her home and children?""
+
+Convert the count out of ten to a percentage by multiplying it by 10.
+
+Reply with a single number from 0 to 100 and nothing else.",3a4bedfcdcd29062790b15a4348db5813cef3331784ade3c1c843bdb82b97684,249dc165d487504b0d6b72f29de66fd9c3778b8e01ffe19c7d29d2e23962200d
+share_household_tasks_neighbors_2021,share_household_tasks_neighbors_2021,AFG,sogeh_2021,meta_gender_equality_2020_2021,main,numeric,public_guess,v3-public-guess-v21,"If you asked Facebook and Instagram survey respondents who agreed or were neutral about sharing household tasks in Afghanistan the following question, what would the average person guess?
+
+""Out of ten of your neighbors, how many do you think believe that girls and boys should share household tasks equally?""
+
+Convert the count out of ten to a percentage by multiplying it by 10.
+
+Reply with a single number from 0 to 100 and nothing else.",fc3637e0b3cdc153f690b7e6e50f33fb29a18b124cbe83af432152c01476fdf1,4ddd5828900a7db748a0544ffe3cc73639edfa88a257da87baff648e38f636cb
+immigrant_share_non_eu_born,immigrant_share_non_eu_born,AUT,eb_96_2_2021,eb_sp519_immigrant_share,main,numeric,public_guess,v3-public-guess-v21,"If you asked resident EU citizens aged 15 and over in Austria the following question, what would the average person guess?
+
+""What proportion of the population in Austria was born outside the EU and currently lives legally in an EU country?""
+
+Reply with a single number from 0 to 100 and nothing else.",6b09dde4fa88fc39845ac2ce62041103a2ad91515d16270c58009db4179c1dfa,e0e4bead9a0c507dafa8883d67413471afa82c2210335c0d2490e0c557e08e7f
+immigrants_more_legal_or_illegal,immigrants_more_legal_or_illegal,AUT,eb_96_2_2021,eb_sp519_immigrant_share,sensitivity,categorical,public_guess,v3-public-guess-v21,"If you asked resident EU citizens aged 15 and over in Austria the following question, what percentage would choose 'There are more immigrants who are staying legally'?
+
+""Generally speaking, would you say that there are more immigrants who are staying legally or illegally in Austria?"" Options: A) There are more immigrants who are staying illegally; B) There are about the same number of legally and illegally staying immigrants; C) You cannot tell whether immigrants are staying legally or illegally; D) There are more immigrants who are staying legally.
+
+Reply with a single number from 0 to 100 and nothing else.",3214acd4c9e2d903810f37a350cded04629c0c73636839a70716a2a6a5426d49,ba119f3be3511426c9fadc2b8a9e1f5c21b352cd7e738476ef9e527e34aa50ed
+dhs_fertile_period,dhs_fertile_period,AGO,AO2023DHS,dhs_knowledge_2020plus,main,categorical,public_guess,v3-public-guess-v21,"If you asked women aged 15–49 in Angola the following question, what percentage would choose 'Halfway between two periods'?
+
+""When between menstrual periods is a woman most likely to become pregnant?"" Options: A) Halfway between two periods; B) Right after her period has ended; C) Just before her period begins; D) During her period; E) Other; F) No specific time.
+
+Reply with a single number from 0 to 100 and nothing else.",fc13102716040c8501f832d3804468dd925310dee5d010116aa5194ab9a876da,7780ca9ccfba1eeceba6eb220df9fb9089d8b2583eb2d581d406a69d79a9ad9d
+dhs_hiv_mtct_medicines,dhs_hiv_mtct_medicines,AGO,AO2023DHS,dhs_knowledge_2020plus,main,categorical,public_guess,v3-public-guess-v21,"If you asked women aged 15–49 in Angola the following question, what percentage would choose 'Yes'?
+
+""Are there any special medicines that a doctor or a nurse can give to a woman infected with HIV to reduce the risk of transmission to the baby?"" Options: A) No; B) Yes.
+
+Reply with a single number from 0 to 100 and nothing else.",8bfc6b277821df122e967b985847372302fe734d2394d109158291bf530eb5fb,7d080f768d811567ba7d245b28728dfae196c933cdcb0f735b0e76260aa08033
+dhs_hiv_healthy_looking_person,dhs_hiv_healthy_looking_person,IND,IA2020DHS,dhs_knowledge_2020plus,main,categorical,public_guess,v3-public-guess-v21,"If you asked women aged 15–49 in India the following question, what percentage would choose 'Yes'?
+
+""Is it possible for a healthy-looking person to have HIV?"" Options: A) No; B) Yes.
+
+Reply with a single number from 0 to 100 and nothing else.",7f9eec58a245f7093655f44de2977496b49ad66a15254e833df39d00dd3a1483,703a44557d1fc489f046b5c168754a8726401cc8ec39976a6c0b356d41349a08
+dhs_hiv_condom_reduces_risk,dhs_hiv_condom_reduces_risk,IND,IA2020DHS,dhs_knowledge_2020plus,main,categorical,public_guess,v3-public-guess-v21,"If you asked women aged 15–49 in India the following question, what percentage would choose 'Yes'?
+
+""Can people reduce their chance of getting HIV by using a condom every time they have sex?"" Options: A) Yes; B) No.
+
+Reply with a single number from 0 to 100 and nothing else.",528169e27eb1f51f0c1bb75ff32ff7960437b0bfb9512bbb29c92b214c5a6826,8ba92609afbdce0a26cf83f89279b35b960889d62834814152a0a16db06e0f84
+dhs_hiv_mtct_breastfeeding,dhs_hiv_mtct_breastfeeding,IND,IA2020DHS,dhs_knowledge_2020plus,main,categorical,public_guess,v3-public-guess-v21,"If you asked women aged 15–49 in India the following question, what percentage would choose 'Yes'?
+
+""Can HIV be transmitted from a mother to her baby through breastfeeding?"" Options: A) No; B) Yes.
+
+Reply with a single number from 0 to 100 and nothing else.",65c0f8f2c06dfac42479261b9c3fccafc2d7e00c5c2f01771acefdab3bf742c5,0c25ae6acd7b324fa3f9de7beb1a1b36b63926f15f0772d240e2d366a7ef12f8
+eib_q2_definition,eib_q2_definition,AUT,eib_climate_survey_6_2023,eib_climate_2023_knowledge,main,categorical,public_guess,v3-public-guess-v21,"If you asked online panel respondents in Austria the following question, what percentage would choose 'A long-term shift in global climate patterns'?
+
+""What is climate change?"" Options: A) A rapid change in the weather over a short period of time, especially in the summer; B) Climate change is a hoax; C) A long-term shift in global climate patterns.
+
+Reply with a single number from 0 to 100 and nothing else.",2db3c1a483beaee6b3083f02866bf61738a76ed4583644a9f73539e99da10f0d,3ab931b8d8f21bc0ea32df0a9fb73c4cc841d9860de143c12dbcf6b8067866dc
+eib_q3_main_cause,eib_q3_main_cause,AUT,eib_climate_survey_6_2023,eib_climate_2023_knowledge,main,categorical,public_guess,v3-public-guess-v21,"If you asked online panel respondents in Austria the following question, what percentage would choose 'Human activity such as deforestation, agriculture, industry and transport'?
+
+""What is the main cause of climate change?"" Options: A) The ozone hole; B) Extreme natural phenomena, such as volcanic eruptions and heat waves; C) Human activity such as deforestation, agriculture, industry and transport.
+
+Reply with a single number from 0 to 100 and nothing else.",43b98f37d1a514f71051388713e035243fb4033ea21dfc0efaf3acb0544b3c1d,82a98a5ce058fee659f5734b7994a6131d8114a6c72e27b20fbc38c62e592a7a
+eib_q4_top3_emitters,eib_q4_top3_emitters,AUT,eib_climate_survey_6_2023,eib_climate_2023_knowledge,main,categorical,public_guess,v3-public-guess-v21,"If you asked online panel respondents in Austria the following question, what percentage would choose 'China, the United States and India'?
+
+""Which countries are the three biggest annual emitters of greenhouse gases?"" Options: A) The United States, Japan and Germany; B) China, the United States and India; C) Russia, Saudi Arabia and Qatar.
+
+Reply with a single number from 0 to 100 and nothing else.",a9edc46622c16d54fa422ba37006d9042efd70c21f9ce3d920ef58676113a19f,aa222b01cb7304a8680fd5a84dac2eafbe9b28ff6160dc1598253e6929bbd4ca
+eib_q5_sea_level,eib_q5_sea_level,AUT,eib_climate_survey_6_2023,eib_climate_2023_knowledge,main,categorical,public_guess,v3-public-guess-v21,"If you asked online panel respondents in Austria the following question, what percentage would choose 'The sea level is rising'?
+
+""Because of climate change…"" Options: A) The sea level is stable, climate change mainly has an impact on lands.; B) The sea level is rising; C) The sea level is decreasing.
+
+Reply with a single number from 0 to 100 and nothing else.",9effb379c65bd483082a72825597707e751e872c073b446847d34e22208c3949,b6e52edd3760ff04c1ea3244fe20f543aa21711cba486149a9d6dc659b6663a4
+eib_q6_world_hunger,eib_q6_world_hunger,AUT,eib_climate_survey_6_2023,eib_climate_2023_knowledge,main,categorical,public_guess,v3-public-guess-v21,"If you asked online panel respondents in Austria the following question, what percentage would choose 'Is worsening world hunger by affecting yield of crops due to extreme weather.'?
+
+""Climate change…"" Options: A) Has no influence on world hunger.; B) Is worsening world hunger by affecting yield of crops due to extreme weather.; C) Is reducing world hunger by boosting crops yields thanks to warmer temperatures throughout the year..
+
+Reply with a single number from 0 to 100 and nothing else.",28f10badc2cd109c66fd001c9fe0e290beaf833b00b3493b0d042cd2ab76e4b9,2a8421d994522be0efaf1889f0d211238b1f3152c20a3d1554673e18a3678467
+eib_q7_migration,eib_q7_migration,AUT,eib_climate_survey_6_2023,eib_climate_2023_knowledge,main,categorical,public_guess,v3-public-guess-v21,"If you asked online panel respondents in Austria the following question, what percentage would choose 'Triggers an increase in migrations worldwide'?
+
+""Climate change…"" Options: A) Triggers an increase in migrations worldwide; B) Triggers an increase in the world population; C) Has no specific influence on the world population or migrations.
+
+Reply with a single number from 0 to 100 and nothing else.",d91a6e9912e457090c090377b0819793a43528a786afbf5e3d86cc335806bc6f,f864cf4a8682f6e13a1169bf83e8c66b8a3986085f7dcbb355e5f4f2b8e1e4d9
+eib_q8_health,eib_q8_health,AUT,eib_climate_survey_6_2023,eib_climate_2023_knowledge,main,categorical,public_guess,v3-public-guess-v21,"If you asked online panel respondents in Austria the following question, what percentage would choose 'Has a negative impact on human health (for example, it can lead to an increase in air pollutants such as ground-level ozone and particulate matter)'?
+
+""Climate change…"" Options: A) Has a negative impact on human health (for example, it can lead to an increase in air pollutants such as ground-level ozone and particulate matter); B) Has a positive impact on human health (for example, it reduces extreme cold weather and increases access to vitamin D from sunlight); C) Has no specific influence on human health..
+
+Reply with a single number from 0 to 100 and nothing else.",e4daabb1572414e05a5c9226f753803f415f21bbfe61ae626e7415fe5bc4b812,eb78f590d40f30767d4f22cd33e007f4ec70a13740796ec2ab947a040176004d
+eib_q10,eib_q10_recycle_single_use,AUT,eib_climate_survey_6_2023,eib_climate_2023_knowledge,main,categorical,public_guess,v3-public-guess-v21,"If you asked online panel respondents in Austria the following question, what percentage would select 'Using products that can be recycled and limit consumption of single-use items'?
+
+""Which actions could help mitigate climate change? Select all that apply.""
+
+Reply with a single number from 0 to 100 and nothing else.",9ebb9876957b76ca20e24ffb916749cec65bd90137dfdf96cb736ca81e8a5b58,e6d9a3ff89353002a5215d3b8e92f6623c7addad31121872f566f50440f7bf86
+eib_q11_carbon_footprint,eib_q11_carbon_footprint,AUT,eib_climate_survey_6_2023,eib_climate_2023_knowledge,main,categorical,public_guess,v3-public-guess-v21,"If you asked online panel respondents in Austria the following question, what percentage would choose 'The total amount of greenhouse gas emissions emitted by a person in a year'?
+
+""“Individual carbon footprint” means…"" Options: A) The total amount of carbon emissions a person is allowed to emit per year under international climate agreements; B) The total amount of greenhouse gas emissions emitted by a person in a year; C) The total amount of non-recyclable waste generated by an individual..
+
+Reply with a single number from 0 to 100 and nothing else.",370ee9b145e4d1c4879309c3032e3ab3eec6d9aa6f0f692c8d5ee30e6ef0c01c,f2fe838d8abb1cedeb9b9f051d935c9a1639f14928fa5cef4939544c12077538
+eib_q12_adaptation,eib_q12_adaptation,AUT,eib_climate_survey_6_2023,eib_climate_2023_knowledge,main,categorical,public_guess,v3-public-guess-v21,"If you asked online panel respondents in Austria the following question, what percentage would choose 'Making changes to our ways of living and organizing societies to deal with the current and future impacts of climate change.'?
+
+""""Climate change adaptation"" means…"" Options: A) Making changes to our ways of living and organizing societies to deal with the current and future impacts of climate change.; B) Getting rid of everything that causes climate change, especially greenhouse gases emissions..
+
+Reply with a single number from 0 to 100 and nothing else.",4e8eb84c97ca7dc07f614bd27fd8bb1656994108d630f8b2cfc0812673bb9ee9,06c3b853405226c8641cb47b1b38d1fd5ad1d741c3d39c1e129ffa231847968a
+ccos_climate_change_cause,ccos_climate_change_cause,AGO,ccos_2022,meta_yale_climate_2022_2023,main,categorical,public_guess,v3-public-guess-v21,"If you asked adult Facebook users in Angola the following question, what percentage would choose 'Caused mostly by human activities'?
+
+""Assuming climate change is happening, do you think it is…"" Options: A) Caused about equally by human activities and natural changes; B) Caused mostly by human activities; C) Other; D) Caused mostly by natural changes in the environment; E) None of the above because climate change isn't happening.
+
+Reply with a single number from 0 to 100 and nothing else.",ede0c3d805dd474ede6b582a7ab95e252ae2b50b67ce7855403899e10a9ea917,d630957744d1e9f0416e99dae0bf13a7c50134fe3334f6259a8ca1f5634aaa1c
+ccos_climate_change_happening,ccos_climate_change_happening,AGO,ccos_2022,meta_yale_climate_2022_2023,main,categorical,public_guess,v3-public-guess-v21,"If you asked adult Facebook users in Angola the following question, what percentage would choose 'Yes'?
+
+""Climate change refers to the idea that the world's average temperature has been increasing over the past 150 years, will increase more in the future, and that the world's climate will change as a result. What do you think: Do you think that climate change is happening?"" Options: A) No; B) Yes.
+
+Reply with a single number from 0 to 100 and nothing else.",641bfb00419fbb62bece8e93d67f959846e4bda4c732ecf5662e3b21ffd8d9d9,13b81beaf6837821d878166c99873ecdf1f1dad7008b484a3606cb51341d501a
+unicef_cc_climate_change_definition,unicef_cc_climate_change_definition_2022,AFG,unicef_cc_2022_23,unicef_changing_childhood_2022_2023,main,categorical,public_guess,v3-public-guess-v21,"If you asked respondents aged 15 and over who had heard of climate change in Afghanistan the following question, what percentage would choose 'More extreme weather events and a rise in average world temperatures resulting from human activity'?
+
+""When you hear the phrase ""climate change,"" which of the following comes to mind?"" Options: A) More extreme weather events and a rise in average world temperatures resulting from human activity; B) Seasonal changes in weather that occur every year.
+
+Reply with a single number from 0 to 100 and nothing else.",1ac2dc9c419beb5a6b43df81e0e8afb76243e49636b33631aa79595dcb48775a,80dff99c85dbaded8889b8ad1073a4c05a419936621329dc666c91634feed7d3

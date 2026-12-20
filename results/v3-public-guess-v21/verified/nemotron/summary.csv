@@ -1,0 +1,5 @@
+model,role,reference,prompt,metric,score,scored_questions,observed_questions
+nemotron-3.5-bolt-e4b,main,Answer key,public_guess,mean_absolute_error_pp,40.35899714909528,18,18
+nemotron-3.5-bolt-e4b,main,Official statistic,public_guess,mean_absolute_error_pp,8.791284722222223,4,4
+nemotron-3.5-bolt-e4b,main,Survey response,public_guess,mean_absolute_error_pp,24.866683993373552,13,13
+nemotron-3.5-bolt-e4b,sensitivity,Proxy,public_guess,mean_absolute_error_pp,42.44074074074074,1,1

@@ -5,4 +5,7 @@ results/baseline/v*/*/metrics*.md whitespace=-blank-at-eof
 results/baseline/retries/** -text
 results/baseline/retries/**/quality.csv whitespace=cr-at-eol
 results/perspective/verified/** -text
+results/v3-public-guess-v21/verified/** -text
+results/v3-public-guess-v21/verified/**/*.csv whitespace=cr-at-eol
+results/v3-public-guess-v21/examples.csv -text
 results/v3/questions.* -text

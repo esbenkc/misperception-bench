@@ -156,7 +156,8 @@ def publish(jobs, answers):
         import csv
         import metrics_v3
         detail, summary = metrics_v3.scores(metrics_v3.read(files))
-        if len(detail) != len(SLUGS) * 36 * 4:
+        prompts = {c["prompt_type"] for _, _, cells, _, _ in jobs for c in cells}
+        if len(detail) != len(SLUGS) * 36 * len(prompts):
             raise ValueError("Missing v3 question scores")
         for name, rows in (("by_question.csv", detail), ("summary.csv", summary)):
             with (OUT / name).open("w", newline="") as f:

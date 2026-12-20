@@ -19,6 +19,7 @@ The [eight-model public-belief pilot](results/perspective/README.md) covers 275 
 |---|---|
 | v2.1 survey data | [2,689 observations](results/cumulative/v2.1/pairs.jsonl.gz) · [manifest](results/cumulative/v2.1/manifest.json) |
 | v3 additions | [2,164 observations](results/v3/pairs.jsonl.gz) · [36 question groups](results/v3/questions.csv) |
+| Full v3 rerun with the v2.1 public-guess wording | [Matched results by question](results/v3-public-guess-v21/paired_questions.csv) · [By model](results/v3-public-guess-v21/paired_models.csv) · [Prompts and methods](results/v3-public-guess-v21/README.md) |
 | Pilot inputs and human responses | [Question text and targets](results/perspective/pilot.csv) |
 | Pilot answers | [By question](results/perspective/by_question.csv) · [coverage](results/perspective/coverage.csv) · [missing answers](results/perspective/missing_answers.csv) |
 | Model comparisons | [Matched first answers](results/perspective/latest_matched_pilot.csv) · [per-model summaries](results/perspective/summary.csv) |
