@@ -9,4 +9,3 @@ results/v3-public-guess-v21/verified/** -text
 results/v3-public-guess-v21/verified/**/*.csv whitespace=cr-at-eol
 results/v3-public-guess-v21/examples.csv -text
 results/v3/questions.* -text
-results/unified/*.csv -text
