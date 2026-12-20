@@ -1,0 +1,9 @@
+model,track,prompt,rows,parsed,truncated,other_unparsed
+nemotron-3.5-bolt-e4b,numeric,memory_check,6190,2714,461,3015
+nemotron-3.5-bolt-e4b,numeric,official,6190,4442,1129,619
+nemotron-3.5-bolt-e4b,numeric,plain,6190,5548,556,86
+nemotron-3.5-bolt-e4b,numeric,public_guess,6190,6190,0,0
+nemotron-3.5-bolt-e4b,categorical,memory_check,7255,7255,0,0
+nemotron-3.5-bolt-e4b,categorical,official,7255,7023,51,181
+nemotron-3.5-bolt-e4b,categorical,plain,7255,7176,30,49
+nemotron-3.5-bolt-e4b,categorical,public_guess,7255,7255,0,0

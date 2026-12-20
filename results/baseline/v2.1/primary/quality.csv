@@ -1,0 +1,17 @@
+model,track,prompt,rows,parsed,truncated,other_unparsed
+sea-lion-v5-9b,numeric,memory_check,6190,6144,35,11
+sea-lion-v5-9b,numeric,official,6190,6190,0,0
+sea-lion-v5-9b,numeric,plain,6190,6190,0,0
+sea-lion-v5-9b,numeric,public_guess,6190,6190,0,0
+sea-lion-v5-9b,categorical,memory_check,7255,7255,0,0
+sea-lion-v5-9b,categorical,official,7255,7255,0,0
+sea-lion-v5-9b,categorical,plain,7255,7255,0,0
+sea-lion-v5-9b,categorical,public_guess,7255,7255,0,0
+lfm2.5-24b-a2b,numeric,memory_check,6190,5695,427,68
+lfm2.5-24b-a2b,numeric,official,6190,5580,352,258
+lfm2.5-24b-a2b,numeric,plain,6190,5199,635,356
+lfm2.5-24b-a2b,numeric,public_guess,6190,6135,52,3
+lfm2.5-24b-a2b,categorical,memory_check,7255,5069,2179,7
+lfm2.5-24b-a2b,categorical,official,7255,6753,480,22
+lfm2.5-24b-a2b,categorical,plain,7255,5911,1332,12
+lfm2.5-24b-a2b,categorical,public_guess,7255,6966,207,82
