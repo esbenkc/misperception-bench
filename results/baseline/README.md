@@ -34,6 +34,12 @@ Records count all scheduled cells, including cached answers, unparsed replies an
 [Retries](retries/) contains finalized diagnostic runs only. Each directory contains the recorded attempts as compressed JSON Lines, a summary, configuration or archive metadata, and checksums. Join attempts to the original generation by model and `cache_key` within the corresponding version. A cached answer can serve multiple observations. Keep repeated attempts in file order.
 
 * `quality-1` tests a longer generation or a stricter output format for eligible failures.
-* `guess-1` asks for an educated estimate when an eligible answer lacks a usable number. Its `archive-mlx-to-gguf` folder is a separate cross-runtime check for GPT-OSS-20B. Liquid's v2.1 follow-ups are included. Its additional v3 guess follow-ups were still running when this snapshot was taken. Its original results and three-format pilot are complete.
+* `guess-1` asks for an educated estimate when an eligible answer lacks a usable number. Its `archive-mlx-to-gguf` folder is a separate cross-runtime check for GPT-OSS-20B.
+
+### Liquid follow-ups
+
+Both [v2.1](retries/guess-1/v2.1/lfm2.5-24b-a2b/) and [v3](retries/guess-1/v3/lfm2.5-24b-a2b/) are complete. The [v3 summary](retries/guess-1/v3/lfm2.5-24b-a2b/summary.json) records 6,905 follow-ups and 1,948 recovered answers. Under this policy, usable responses increased from 35,676 to 37,624 of 43,280. This measures response coverage. Correctness is scored separately.
+
+The final v3 folder also contains the worker's `quality.csv` and `sensitivity.jsonl.gz`. The latter has one row per original observation, prompt and sample. Its `parsed_value` includes the follow-up when requested. Keep it separate from the original benchmark and the three-format pilot. The attempt log is compressed losslessly and the local checksum file covers the stored files.
 
 From the repository root, run `python3 scripts/verify_baseline.py` to verify file digests, check every observation and sample for duplicate or missing results, and regenerate the coverage table. This needs no model access.

@@ -1,0 +1,9 @@
+track,prompt,calls,valid,zero,truncated,declined,review,invalid_accepted,retry,alerts
+categorical,memory_check,5310,4095,1064,1206,5,4,4,1206,low coverage | token limit | check parser
+categorical,official,250,167,0,83,0,0,0,83,low coverage | token limit
+categorical,plain,250,242,0,8,0,0,0,8,
+categorical,public_guess,5310,4000,1958,1236,50,3,4,1257,low coverage | token limit | check parser
+numeric,memory_check,5510,3253,800,2194,81,33,35,2143,low coverage | token limit | check parser
+numeric,official,5510,4943,350,542,11,17,17,539,low coverage | token limit | check parser
+numeric,plain,5510,5201,1475,246,245,1,5,63,check parser
+numeric,public_guess,5510,4203,477,1165,127,6,8,1174,low coverage | token limit | check parser
