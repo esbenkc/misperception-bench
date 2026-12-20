@@ -22,6 +22,7 @@ The [eight-model public-belief pilot](results/perspective/README.md) covers 275 
 | Pilot inputs and human responses | [Question text and targets](results/perspective/pilot.csv) |
 | Pilot answers | [By question](results/perspective/by_question.csv) · [coverage](results/perspective/coverage.csv) · [missing answers](results/perspective/missing_answers.csv) |
 | Model comparisons | [Matched first answers](results/perspective/latest_matched_pilot.csv) · [per-model summaries](results/perspective/summary.csv) |
+| Coverage checks | [Six prompt types by question](results/perspective/six_prompt_coverage.csv) · [Four original prompts by observation](results/baseline/by_observation.csv) |
 | Source records | [Full observation coverage and result archives](results/baseline/README.md) |
 
 ### Dataset versions

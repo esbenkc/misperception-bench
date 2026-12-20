@@ -18,6 +18,14 @@ Use the three `pilot_*_first` fields for a matched comparison of prompt wording.
 
 Only the [original source records](../baseline/README.md) cover the other countries, subgroups and waves. To rebuild this combined table, first regenerate the pilot tables as described below, then run `python3 scripts/verify_baseline.py`.
 
+### Did every model get all six questions?
+
+The [six-prompt audit](six_prompt_coverage.csv) covers every model and selected question. It counts `plain`, `official` and `memory_check` from the original run, then `public_guess`, `imagine_dated` and `imagine_undated` from the newer pilot. The older public-guess wording stays in the combined file for reference.
+
+* All 2,488 model–question pairs have records for all six types. The first three columns of response counts range from zero to five. The three pilot indicators per stage are zero or one. Counts measure the availability of parsed answers, regardless of accuracy. A model prediction of 0% counts as an answer.
+* `complete_first` requires at least one parsed answer for each original type and all three initial pilot answers. This holds for 2,266 pairs. `complete_final` uses eligible pilot follow-ups and holds for 2,278 pairs.
+* `missing_final` lists remaining gaps. `separate_retry_available` flags any of those gaps with a usable answer in the archived same-runtime diagnostic attempts. Those attempts have different instructions or generation settings. They are excluded from the primary counts.
+
 ## Eight-model results
 
 All eight models completed 933 pilot records each. The [coverage table](coverage.csv) counts questions with three usable answers and gives the count for each format. The [35 missing answers](missing_answers.csv) remain missing. Zero is a valid prediction.

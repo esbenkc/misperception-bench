@@ -2,6 +2,8 @@
 
 For a single table with all prompt types on the selected survey observations, use [combined results by question](../perspective/combined_questions.csv).
 
+The [observation audit](by_observation.csv) lists all 38,824 model–observation pairs. Every prompt was attempted five times. Columns ending in `_parsed` count how many of those five original responses yielded a value, including valid zero answers. The [six-prompt audit](../perspective/six_prompt_coverage.csv) covers the smaller selection with the additional prompts.
+
 Use [coverage.csv](coverage.csv) to find the result file for each model, version, track and prompt. Each observation has five samples per prompt. The [three-format public-belief pilot](../perspective/README.md) uses one selected observation per question and one sample. Its standardized public-guess wording differs from the earlier prompts. Keep the experiments separate when scoring.
 
 | Prompt | What the model is asked to do |
