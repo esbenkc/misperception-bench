@@ -1,0 +1,9 @@
+{
+  "model_id": "gpt-oss-20b",
+  "version": "v3",
+  "policy": "quality-1",
+  "inputs": {
+    "gpt-oss-20b-numeric.jsonl.gz": "be752973552bf1c44fcf58fd2a188010858af84d5369c4933296ed29179efa9e",
+    "gpt-oss-20b-categorical.jsonl.gz": "2ef01cc8524ec9e2f0ade45069d4cdbb53386c75ea400703f66c90342eb5604a"
+  }
+}

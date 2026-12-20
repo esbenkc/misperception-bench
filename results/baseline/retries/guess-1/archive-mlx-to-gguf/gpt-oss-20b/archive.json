@@ -1,0 +1,31 @@
+{
+  "archive_sha256": "30a4ff2d0c4a106c57ca5d5288998cfe5cd8daf7fb1b5104223a8a8669ca13ef",
+  "eligible_sha256": "f2af6be1b1257c05e7a84392a98bd8af0f18c2d0f8e4719dbe7c7c1c7879288f",
+  "models": {
+    "gpt-oss-20b": {
+      "ok": 32455,
+      "declined": 1228,
+      "eligible": 1441,
+      "range": 1,
+      "truncated": 60,
+      "empty": 82,
+      "blocked": 259,
+      "format": 70,
+      "distinct": 34155,
+      "questions_eligible": 187
+    },
+    "qwen3.5-9b": {
+      "ok": 34155,
+      "distinct": 34155,
+      "questions_eligible": 0
+    },
+    "qwen3.8-27b": {
+      "ok": 33975,
+      "truncated": 130,
+      "eligible": 180,
+      "declined": 50,
+      "distinct": 34155,
+      "questions_eligible": 48
+    }
+  }
+}

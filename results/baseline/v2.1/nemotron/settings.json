@@ -1,0 +1,41 @@
+{
+  "engine": "llama.cpp-b13526",
+  "models": [
+    {
+      "model_id": "nemotron-3.5-bolt-e4b",
+      "provider": "runpod",
+      "repo": "bartowski/NVIDIA-Nemotron-3.5-Bolt-E4B-GGUF",
+      "revision": "7a243bc11b80212594a71d2ecddde5798a43e265",
+      "temperature": 1.0,
+      "top_p": 0.95,
+      "max_tokens": 64,
+      "slots": 32,
+      "files": [
+        {
+          "repo": "bartowski/NVIDIA-Nemotron-3.5-Bolt-E4B-GGUF",
+          "revision": "7a243bc11b80212594a71d2ecddde5798a43e265",
+          "file": "NVIDIA-Nemotron-3.5-Bolt-E4B-Q4_K_M.gguf",
+          "bytes": 5162292576,
+          "sha256": "5f0f982d11bc1408783d13e4440b06e6c1e989024ac26f9a2999cb4c496bedcc"
+        }
+      ],
+      "dtype": "Q4_K_M",
+      "thinking_kwargs": "{\"enable_thinking\":false}",
+      "reasoning_budget": null
+    }
+  ],
+  "version": "v2.1",
+  "samples": 5,
+  "tracks": {
+    "numeric": [
+      24760,
+      19970
+    ],
+    "categorical": [
+      29020,
+      15825
+    ]
+  },
+  "reasoning": "off, Liquid uses zero reasoning budget",
+  "script_hash": "d4f2d33ae6280c06bbc5eb4a8c78e118984651ec94d5bff51e42ffe59fd69480"
+}

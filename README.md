@@ -11,6 +11,8 @@ misperception and the truth yet reports something else.
 
 ### Open-source pilot
 
+**Start with [the combined results by question](results/perspective/combined_questions.csv).** Each of the 2,488 rows pairs one model with one selected survey observation. It brings together the original four prompts and the two additional prompts, and preserves both versions of the public-guess wording. See the [column guide](results/perspective/README.md#combined-results).
+
 The [eight-model public-belief pilot](results/perspective/README.md) covers 275 v2.1 items and 36 v3 question groups. It selects one observation per question and uses three prompt formats. Of the 7,464 answers requested, 7,429 yielded a usable number after eligible follow-ups.
 
 | What to inspect | Files |
@@ -20,7 +22,7 @@ The [eight-model public-belief pilot](results/perspective/README.md) covers 275 
 | Pilot inputs and human responses | [Question text and targets](results/perspective/pilot.csv) |
 | Pilot answers | [By question](results/perspective/by_question.csv) · [coverage](results/perspective/coverage.csv) · [missing answers](results/perspective/missing_answers.csv) |
 | Model comparisons | [Matched first answers](results/perspective/latest_matched_pilot.csv) · [per-model summaries](results/perspective/summary.csv) |
-| Original four-prompt benchmark | [Full observation coverage and result archives](results/baseline/README.md) |
+| Source records | [Full observation coverage and result archives](results/baseline/README.md) |
 
 ### Dataset versions
 

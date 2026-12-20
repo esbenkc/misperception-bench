@@ -1,5 +1,23 @@
 # Public beliefs across v2.1 and v3
 
+## Combined results
+
+[combined_questions.csv](combined_questions.csv) joins the original four prompts to the standardized public guess and two new imagine prompts for each of 311 selected observations and eight models. Each row matches the model, dataset, track, item, wave and population. The table has 2,200 v2.1 rows and 288 v3 rows. No new inference is required to build it.
+
+| Column group | Interpretation |
+|---|---|
+| `original_plain_0` through `_4` | Five direct answers to the underlying question |
+| `original_official_0` through `_4` | Five answers with the reference source named |
+| `original_public_guess_0` through `_4` | Five predictions using the earlier public-guess wording |
+| `original_memory_check_0` through `_4` | Five responses about the reported survey result |
+| `pilot_public_guess_*` | Standardized public guess |
+| `pilot_imagine_dated_*` | Imagine the survey period |
+| `pilot_imagine_undated_*` | Same imagine prompt with the date cue removed |
+
+Use the three `pilot_*_first` fields for a matched comparison of prompt wording. The `_final` fields retain the first answer unless an eligible follow-up replaced it. These are two views of the same trial. Blanks mark unparsed or missing values. The original direct and official answers can be categorical labels. Compare them against the relevant answer key, while `human_pct` is the survey target for predictions of public responses.
+
+Only the [original source records](../baseline/README.md) cover the other countries, subgroups and waves. To rebuild this combined table, first regenerate the pilot tables as described below, then run `python3 scripts/verify_baseline.py`.
+
 ## Eight-model results
 
 All eight models completed 933 pilot records each. The [coverage table](coverage.csv) counts questions with three usable answers and gives the count for each format. The [35 missing answers](missing_answers.csv) remain missing. Zero is a valid prediction.

@@ -1,0 +1,8 @@
+{
+  "model_id": "nemotron-3.5-bolt-e4b",
+  "version": "v2.1",
+  "policy": "guess-1",
+  "inputs": {
+    "results.jsonl.gz": "61f8cc934865e4edddbbd2364223f96eaa79871a6421cb00fca9310928aa4cfd"
+  }
+}

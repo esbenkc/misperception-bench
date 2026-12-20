@@ -1,0 +1,9 @@
+model,track,prompt,rows,parsed,truncated,other_unparsed
+qwen4-35b-a3b,numeric,memory_check,6190,5698,264,228
+qwen4-35b-a3b,numeric,official,6190,6169,21,0
+qwen4-35b-a3b,numeric,plain,6190,6163,27,0
+qwen4-35b-a3b,numeric,public_guess,6190,6185,5,0
+qwen4-35b-a3b,categorical,memory_check,7255,6759,407,89
+qwen4-35b-a3b,categorical,official,7255,7074,134,47
+qwen4-35b-a3b,categorical,plain,7255,7131,116,8
+qwen4-35b-a3b,categorical,public_guess,7255,7242,13,0
