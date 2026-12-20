@@ -11,7 +11,9 @@ misperception and the truth yet reports something else.
 
 ### Open-source pilot
 
-**Start with [the combined results by question](results/perspective/combined_questions.csv).** Each of the 2,488 rows pairs one model with one selected survey observation. It brings together the original four prompts and the two additional prompts, and preserves both versions of the public-guess wording. See the [column guide](results/perspective/README.md#combined-results).
+**Start with the [unified pilot](results/unified/pilot.csv)** or the [numerical average-person subset](results/unified/average_person.csv). Each model has one row for each selected question. The [guide](results/unified/README.md) explains the aligned v2.1 and v3 public guesses, the separate group predictions and missing answers. The [exact prompts](results/unified/questions.csv) are available by question.
+
+The [earlier combined table](results/perspective/combined_questions.csv) preserves the historical v3 survey wording. For the full rerun use the [unified results across all 4,853 observations](results/unified/all_observations.csv.gz).
 
 The [eight-model public-belief pilot](results/perspective/README.md) covers 275 v2.1 items and 36 v3 question groups. It selects one observation per question and uses three prompt formats. Of the 7,464 answers requested, 7,429 yielded a usable number after eligible follow-ups.
 
