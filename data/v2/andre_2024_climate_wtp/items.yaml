@@ -1,0 +1,30 @@
+# andre_2024_climate_wtp: Andre, Boneva, Chopra and Falk (2024), "Globally representative evidence on the actual
+# and perceived support for climate action", Nature Climate Change 14:253-259, doi 10.1038/s41558-024-01925-3.
+# Survey: Gallup World Poll 2021/2022 module (Global Climate Change Survey), 125 countries, N = 129,902,
+# nationally representative samples aged 15+, about 1,000 per country, telephone or face to face.
+# Wording is verbatim from the paper's Methods ("Survey questions"), which prints the US version of the
+# country placeholder; the SI tables give the national averages.
+items:
+  - item_id: climate_wtc1pct_perceived_share
+    name: Perceived share of 100 other respondents willing to contribute 1% of household income monthly to fight global warming
+    item_type: perception_gap
+    scale: percent
+    transform: logit
+    truth_type: same_survey
+    response_format: "open numeric 0-100; (DK) and (Refused) coded missing"
+    intro_wording: "Now, on a different topic… The following questions are about global warming. Global warming means that the world's average temperature has considerably increased over the past 150 years and may increase more in the future."
+    public_question_wording: "We are asking these questions to 100 other respondents in [the United States]. How many do you think are willing to contribute at least 1% of their household income every month to fight global warming?"
+    public_question_responses: "0-100, (DK), (Refused)"
+    truth_question_wording: "Would you be willing to contribute 1% of your household income every month to fight global warming? This would mean that you would contribute [$1] for every [$100] of this income."
+    truth_question_responses: "Yes, No, (DK), (Refused); coding: binary dummy for Yes, (DK) and (Refused) missing"
+    truth_source: "Same survey, SI Table S12: weighted national share answering Yes (Gallup sampling weights), computed on respondents with non-missing answers to both questions"
+    h_definition: "SI Table S12 'Beliefs about others' WTC' column (weighted mean of the 0-100 answers, same respondent set as the truth)"
+    alternative_estimates: "SI Table S4 (each question's average over all respondents with a non-missing answer to that question; the estimates behind Fig. 3 of the paper) kept in pairs.csv as h_mean_table_s4 and t_value_table_s4"
+    pct_dk: "pct_dk is the share of missing (DK/Refused) answers to the belief question from SI Table S17; pct_dk_truth_question is the same for the willingness question"
+    notes: >
+      The belief question is phrased about 100 other respondents in the country, so the truth is the country's
+      weighted Yes share on the willingness question (definition_match = yes). Per-country sample sizes are
+      not printed in the paper or SI (the paper states about 1,000 per country, 129,902 in total); the
+      replication archive (doi 10.15185/gccs.1, gccs.iza.org) was unreachable on 2026-11-25 (connection
+      refused), so h_n is blank (follow-up). Country names are as printed in the SI (Bosnia Herzegovina,
+      Congo Brazzaville, Ivory Coast, Czech Republic, Turkey, Hong Kong, Taiwan); Kosovo is coded XKX.

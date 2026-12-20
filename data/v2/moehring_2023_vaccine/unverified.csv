@@ -1,0 +1,3 @@
+unit_id,item_id,reason
+,covid_masks_community_perceived,"Not built: parallel belief item (""Out of 100 people in your community, how many do you think do the following when they go out in public? Wear a mask or face covering."") has a self-reported-behaviour truth, outside this source's brief"
+,covid_distancing_community_perceived,"Not built: same as masks (""Maintain a distance of at least 1 meter from others."")"

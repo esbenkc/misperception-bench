@@ -1,0 +1,11 @@
+item_id,location,pass,method,actual_printed,perceived_printed
+worry_climate,worry text p.3,1,pdftotext -layout,66.0,43.3
+worry_climate,worry text p.3,2,pdftotext -raw,66.0,43.3
+carbon_tax,Table 1 p.3,1,pdftotext -layout,67.0,36.6
+carbon_tax,Table 1 p.3,2,pdftotext -raw,67.0,36.6
+site_re_public_land,Table 1 p.3,1,pdftotext -layout,80.0,43.4
+site_re_public_land,Table 1 p.3,2,pdftotext -raw,80.0,43.4
+re100_by_2035,Table 1 p.3,1,pdftotext -layout,66.0,39.5
+re100_by_2035,Table 1 p.3,2,pdftotext -raw,66.0,39.5
+green_new_deal,Table 1 p.3,1,pdftotext -layout,66.0,37.9
+green_new_deal,Table 1 p.3,2,pdftotext -raw,66.0,37.9

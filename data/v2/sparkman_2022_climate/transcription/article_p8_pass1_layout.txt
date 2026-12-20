@@ -1,0 +1,73 @@
+Article                                                                                                                   https://doi.org/10.1038/s41467-022-32412-y
+
+
+Table 2 | Norm items: what percent of Americans hold the following opinions?
+ Item                                                Wording
+ Climate change Worry                                Feel at least “somewhat” worried about climate change.
+ Carbon tax                                          Support requiring fossil fuel companies to pay a carbon tax and use the money to reduce other taxes (such as income tax)
+                                                     by an equal amount.
+ 100-percent Renewable energy mandate                Requiring electric utilities to produce 100% of their electricity from renewable energy sources by the year 2035.
+ Siting renewable Energy on public lands             Support generating renewable energy (solar and wind) on public land in the USA
+ Green new deal                                      Support a “Green New Deal” to produce jobs and strengthen America’s economy by accelerating the transition from fossil
+                                                     fuels to clean, renewable energy. The “Deal” would generate 100% of the nation’s electricity from clean, renewable
+                                                     sources within the next 10 years, upgrade the nation’s energy grid, buildings and transportation infrastructure, increase
+                                                     energy efﬁciency, invest in “green” technology research and development, and provide training for jobs in the new
+                                                     “green” economy.
+Note. Wording used in the four policy items is the same as used in polling by YPCCC11,12.
+
+
+
+
+body of work YPCCC has collected, sampling tens of thousands of                             level data used; and Source Data for all ﬁgure source data). Source data
+observations from nationally representative polls regularly for over a                      are provided with this paper.
+decade. However, one could choose to ignore the broader body of
+work and use a two-sample t-test comparing the perceived value to the                       References
+speciﬁc poll selected for comparison. Doing so does not meaningfully                        1.    Fischer, P. et al. The bystander-effect: a meta-analytic review on
+change the results (Supplementary Table 1).                                                       bystander intervention in dangerous and non-dangerous emer-
+      Next participants were asked for their media consumption of the                             gencies. Psychol. Bull. 137, 517–537 (2011).
+following outlets: “Mainstream cable news (CNN, MSNBC)”, “New York                          2.    Latane, B. & Darley, J. M. Group inhibition of bystander intervention
+Times, Hufﬁngton Post, or the Washington Post”, “News from ABC,                                   in emergencies. J. Personal. Soc. Psychol. 10, 215–221 (1968).
+CBS, NBC, or similar local or national TV broadcast news”, “NPR (radio                      3.    Frantz, C. M. & Mayer, F. S. The emergency of climate change: why
+or online)”, “Fox Cable News”, “Other conservative news, shows or                                 are we failing to take action? Anal. Soc. Issues Public Policy 9,
+radio (Breitbart, Drudge Report, Newsmax, Rush Limbaugh, The Blaze,                               205–222 (2009).
+OAN, etc.)”, and “Liberal news outlets (Democracy Now, The Intercept,                       4.    Biel, A. & Thøgersen, J. Activation of social norms in social dilem-
+The Nation, Salon, Mother Jones, Common Dreams, etc.)”. These were                                mas: a review of the evidence and reﬂections on the implications for
+shown in a matrix with the following frequency options: “Never”,                                  environmental behaviour. J. Econ. Psychol. 28, 93–112 (2007).
+“Every few weeks”, “Once a week”, “Every few days”, “Almost every day                       5.    Ostrom, E. Collective action and the evolution of social norms. J.
+or more”.                                                                                         Econ. Perspect. 14, 137–158 (2000).
+      We used up-to-date polling data available from YPCCC, including                       6.    Bolsen, T., Leeper, T. J. & Shapiro, M. A. Doing what others do:
+the polling results published in 2021 on worry about climate change43                             norms, science, and collective action on global warming. Am. Pol-
+and climate policy items12.                                                                       itics Res. 42, 65–89 (2014).
+      For the state levels of environmental and climate protests, we                        7.    Howe, L. C., Carr, P. B. & Walton, G. M. Normative appeals motivate
+utilized the protest event data collected by the Crowd Counting                                   people to contribute to collective action problems more when they
+Consortium44. Of these records, we selected protests from the past                                invite people to work together toward a common goal. J. Personal.
+5 years published in May 2021, and pertaining to climate, the envir-                              Soc. Psychol. 121, 215–238 (2021).
+onment, and/or energy. This dataset includes protests events with as                        8.    Geiger, N. & Swim, J. K. Climate of silence: pluralistic ignorance as a
+few as 1 people in attendance, and many of these smaller events lack                              barrier to climate change discussion. J. Environ. Psychol. 47,
+clear conﬁrmation. Therefore, we only included protests with at least                             79–90 (2016).
+100 attendees. This yielded 1046 protests of interest spread across the                     9.    Taylor, D. G. Pluralistic ignorance and the spiral of silence: a formal
+US. We then calculated protests per capita using the 2019 US Census                               analysis. Public Opin. Q. 46, 311–335 (1982).
+estimates for each states’ population and logged the result to obtain a                     10.   Maibach, E. et al. Oxford Research Encyclopedia of Climate Science
+fairly normal distribution (skew = −0.28, kurtosis = 1.2; vs. skew = 6,                           (Oxford University Press, 2016)
+kurtosis = 58.1 when not logged).                                                           11.   Howe, P. D., Mildenberger, M., Marlon, J. R. & Leiserowitz, A. Geo-
+      Demographic variables provided by IPSOS include political                                   graphic variation in opinions on climate change at state and local
+orientation, age, race, gender, education, income, employment, mar-                               scales in the USA. Nat. Clim. Change 5, 596–603 (2015).
+riage and housing status, number of children, and whether participants                      12.   Leiserowitz, A. et al. Politics & Global Warming (Climate Change
+live in an urban, rural or suburban area. This research was approved by                           Communication, 2021).
+an Internal Review Board at the home institution of the corresponding                       13.   Yeager, D., Krosnick, J., Visser, P., Holbrook, A. Tahk, A. et al.
+author and informed consent was obtained from all participants. Par-                              Moderation of classic social psychological effects by demo-
+ticipants provided their informed consent prior to completing the                                 graphics in the U.S. adult population: new opportunities for theo-
+survey. Data were analyzed in R (version 3.6.1)45.                                                retical advancement J. Pers. Soc. Psychol. 117, e84–e99 (2019).
+                                                                                            14.   Searle, J. R. The Construction of Social Reality (Free Press, 1995).
+Reporting summary                                                                           15.   Durkheim, E. Rules of Sociological Method (Simon and Schus-
+Further information on research design is available in the Nature                                 ter, 1982).
+Research Reporting Summary linked to this article.                                          16.   Snyder, M. & Swann, W. B. Behavioral conﬁrmation in social inter-
+                                                                                                  action: from social perception to social reality. J. Exp. Soc. Psychol.
+Data availability                                                                                 14, 148–162 (1978).
+All data analyzed are included in the supplementary data ﬁles (Sup-                         17.   Sargent, R. H. & Newman, L. S. Pluralistic ignorance research in
+plementary Data File 1 for participant data; Supplementary Data File 2                            psychology: a scoping review of topic and method variation and
+for a participant data codebook; Supplementary Data File 3 for state-                             directions for future research. Rev. Gen. Psychol. 25, 163–184 (2021).
+
+
+Nature Communications | (2022)13:4779                                                                                                                                        8
+

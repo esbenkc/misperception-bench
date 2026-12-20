@@ -1,0 +1,59 @@
+# oecd_infe_2023: OECD (2023), OECD/INFE 2023 International Survey of Adult Financial Literacy, OECD Business
+# and Finance Policy Papers No. 39 (14 Dec 2023). 39 countries and economies, fieldwork 2022-2023 (Malaysia
+# and Spain 2021 with the 2018 Toolkit). Seven financial-knowledge items (QK3-QK7_3 of the 2022 OECD/INFE
+# Toolkit); wording and scoring verbatim from the report's Annex C (pp. 67-68). Categorical track: H is the
+# share answering correctly (Annex D Table 2.7), T is the correct answer (deterministic).
+items:
+  - item_id: oecd_qk3_time_value_money
+    toolkit_code: QK3
+    question_wording: "Five brothers are going to be given a gift of $1,000 in total to share between them. Now imagine that the brothers have to wait for one year to get their share of the $1,000 and inflation stays at <current rate of inflation in country> percent. In one year's time will they be able to buy:"
+    truth_option: "Less than they could buy today (or: it depends on the types of things they want to buy, if mentioned spontaneously)"
+    scoring: "1 for correct response [c, less than they could buy today; or d, it depends on the types of things that they want to buy if mentioned spontaneously]; 0 in all other cases"
+    table_column: Time value of money
+  - item_id: oecd_qk4_interest_on_loan
+    toolkit_code: QK4
+    question_wording: "You lend $25 to a friend one evening and he gives you $25 back the next day. How much interest has he paid on this loan?"
+    truth_option: "Nothing / zero"
+    scoring: "1 for correct response [Nothing, zero, \"he didn't\"]; 0 in all other cases"
+    table_column: Interest on a loan
+  - item_id: oecd_qk5_simple_interest
+    toolkit_code: QK5
+    question_wording: "Imagine that someone put $100 into a tax-free savings account with a guaranteed interest rate of 2% per year. They don't make any further payments into this account, and they don't withdraw any money. How much would be in the account at the end of the first year once the interest payment is made?"
+    truth_option: "102"
+    scoring: "1 for correct response (102); 0 in all other cases"
+    table_column: Simple interest calculation
+  - item_id: oecd_qk6_compound_interest
+    toolkit_code: QK6
+    question_wording: "How much would be in the account at the end of five years?"
+    truth_option: "More than $110"
+    scoring: "Knowledge score: 1 for correct response to QK6 [a. more than $110] if and only if QK5 was correct. Table 2.7's 'Compound interest calculation' column is the unconditional share correct on QK6 (used here); the conditional share is Table 2.7's separate 'Correctly understanding simple and compound interest' column, not built"
+    table_column: Compound interest calculation
+  - item_id: oecd_qk7_1_risk_return
+    toolkit_code: QK7_1
+    question_wording: "True or False: An investment with a high return is likely to be high risk."
+    truth_option: "True"
+    scoring: "1 for a correct response [1/True]; 0 in all other cases. Croatia and Yemen used QK7_1alt (alternative wording, not printed in the report)"
+    table_column: Risk and return
+  - item_id: oecd_qk7_2_inflation_definition
+    toolkit_code: QK7_2
+    question_wording: "True or False: High inflation means that the cost of living is increasing rapidly."
+    truth_option: "True"
+    scoring: "1 for a correct response [1/True]; 0 in all other cases"
+    table_column: Definition of inflation
+  - item_id: oecd_qk7_3_risk_diversification
+    toolkit_code: QK7_3
+    question_wording: "True or False: It is usually possible to reduce the risk of investing in the stock market by buying a wide range of stocks and shares."
+    truth_option: "True"
+    scoring: "1 for a correct response [1/True]; 0 in all other cases. Croatia and Yemen used QK7_3alt; Indonesia and Malta did not ask it"
+    table_column: Risk diversification
+common:
+  item_type: categorical_knowledge
+  scale: categorical
+  transform: none
+  truth_type: deterministic
+  response_format: "QK3 and QK6 multiple choice, QK4 and QK5 open numeric, QK7 true/false (full option lists are in the 2022 OECD/INFE Toolkit, not fetched); Table 2.7 publishes only the share correct, so pct_per_option is the binary split correct / not_correct and pct_dk is blank"
+  notes: >
+    Jordan is a convenience sample (Annex A: visitors of the Central Bank of Jordan website, students and
+    academic staff, bank customers) and is flagged in every Jordan row's sample_note; Mexico (cities over
+    50,000) and Saudi Arabia (urban and semi-urban) are not nationally representative; Malaysia and Spain
+    are 2021 surveys with the 2018 Toolkit; Thailand's fieldwork is given only as Q4 2022.

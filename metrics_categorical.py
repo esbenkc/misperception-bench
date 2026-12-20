@@ -74,13 +74,15 @@ def load_results(path):
             continue
         if r.get("track") != "categorical":
             continue
-        k = (r["model_id"], r["item_id"], r["country_iso3"], r["prompt_type"])
+        # v2 sources can ask the same item in several waves (Annenberg 2020-2025): key those pairs by unit and wave
+        c = r["country_iso3"] + ("@" + r["wave"] if r.get("dataset") == "v2" and r.get("wave") else "")
+        k = (r["model_id"], r["item_id"], c, r["prompt_type"])
         status[(r["model_id"], r["prompt_type"])][r["parse_status"]] += 1
         if r["parse_status"] == "ok":
             cells[k].append(r["parsed_value"])
-        meta[(r["model_id"], r["item_id"], r["country_iso3"])] = {
+        meta[(r["model_id"], r["item_id"], c)] = {
             "source": r["source_id"], "truth_set": r["truth_set"], "majority": r["public_majority_option"],
-            "pct_correct": float(r["pct_correct"]), "country": r["country"]}
+            "pct_correct": float(r["pct_correct"]), "country": r["country"], "iso3": r["country_iso3"]}
         dist_keys[k] = r["model_id"] + ":" + r["prompt_sha256"]
     return cells, meta, status, dist_keys
 
@@ -138,7 +140,7 @@ def model_metrics(model, cells, meta, status, dists, dist_keys, rng, reps):
     pooled_x, pooled_y, pooled_g = [], [], []
     for item in items:
         keys = [(i, c) for (mm, i, c) in meta if mm == model and i == item and (model, i, c, "public_guess") in val]
-        if len(keys) < 5:
+        if len({meta[(model, i, c)]["iso3"] for i, c in keys}) < 5:   # needs 5 distinct countries, not waves of one country
             continue
         mp = np.array([val[(model, i, c, "public_guess")] for i, c in keys]); h = np.array([meta[(model, i, c)]["pct_correct"] for i, c in keys])
         lm, lh = logit(mp), logit(h)

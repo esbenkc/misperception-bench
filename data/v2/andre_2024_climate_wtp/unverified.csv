@@ -1,0 +1,2 @@
+unit_id,item_id,reason
+,climate_wtc1pct_perceived_share,"No row is unverified. Open item: per-country n (h_n) is blank for all 125 rows because the replication archive (gccs.iza.org) was unreachable on 2026-11-25 and the SI prints no sample-size table"

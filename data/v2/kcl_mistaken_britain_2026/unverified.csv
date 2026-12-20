@@ -1,0 +1,12 @@
+item_id,report,page,public_figure,reason
+muslim_share_uk_2050,fair-shares.pdf,15-16,"median 30 (Con 40, Lab 20, LD 25, Reform 50, Green 20)","truth is a projection, not an observable: Pew 2017 gives 10-17% depending on migration scenario and Pew (Nov 2026) 11.8%; no single truth value"
+muslim_share_surprise_split_b,fair-shares.pdf,13-14,"more than 18% would surprise more 42, less than 8% 49, don't know 9 (n=892)",'which would surprise you more' has no factual truth option; the authors read it as a belief probe only
+immigrants_2026_vs_2025_forecast,undocumented-claims.pdf,16,"higher 53, about the same 23, lower 18","truth is an OBR/UKICE/ONS forecast for 2026, not yet observable at fieldwork"
+immigrant_type_most_in_mind,undocumented-claims.pdf,30,"asylum 55, work 27, family 3, study 2, none 7, don't know 6","no truth: asks which group comes to mind, not a fact"
+uk_immigrant_share_range_split_b,undocumented-claims.pdf,13,"median lowest 10, highest 25 (n=892)","range answer, not a point estimate; the point-estimate split A is built"
+crime_trend_2010_2025_party_and_generation_splits,wrongful-convictions-misperceptions-of-crime.pdf,10-13,"five crimes x five parties / four generations, six options each",chart text layer interleaves the five sub-charts so values cannot be attributed from the text; not rendered and read within the time-box (follow-up)
+terrorism_deadliest_decade_party_splits,wrongful-convictions-misperceptions-of-crime.pdf,29,share ranking each decade first by party,chart text layer does not carry party labels per value; follow-up
+london_crime_trend_party_splits_except_murder,london-has-fallen-misperceptions-of-the-uk-capital.pdf,14 and 17,"total crime, sexual offences, violence against the person by party",rows where a segment is too small to be labelled leave the four-value assignment ambiguous in the text layer; only the murder splits (all four values printed for every party) are built; follow-up
+small_boat_crossings_party_and_generation_splits,undocumented-claims.pdf,10,nine groups x six collapsed options,four of nine rows print five of six values (one segment unlabelled); not built pending a visual read
+tv_representation_party_splits,fair-shares.pdf,25,share saying over/underrepresented for three groups by party,"only one option per party is printed, not the distribution"
+london_mobile_phone_thefts_and_pint_price_dk,london-has-fallen-misperceptions-of-the-uk-capital.pdf,18 and 38,built as categorical rows,note only: the don't-know residual (8-14 points) is not printed for these two items

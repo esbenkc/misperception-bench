@@ -1,0 +1,114 @@
+body of work YPCCC has collected, sampling tens of thousands of
+observations from nationally representative polls regularly for over a
+decade. However, one could choose to ignore the broader body of
+workanduseatwo-samplet-testcomparingtheperceivedvaluetothe
+speciﬁc poll selected for comparison. Doing so does not meaningfully
+change the results (Supplementary Table 1).
+Next participants were asked for their media consumption of the
+following outlets:“Mainstreamcablenews (CNN, MSNBC)”, “New York
+Times, Hufﬁngton Post, or the Washington Post”, “News from ABC,
+CBS, NBC, or similar local or national TV broadcast news”, “NPR (radio
+or online)”, “Fox Cable News”, “Other conservative news, shows or
+radio(Breitbart,DrudgeReport,Newsmax,RushLimbaugh,TheBlaze,
+OAN,etc.)”,and“Liberal news outlets (DemocracyNow,The Intercept,
+The Nation, Salon, Mother Jones, Common Dreams, etc.)”. These were
+shown in a matrix with the following frequency options: “Never”,
+“Everyfew weeks”, “Once a week”, “Everyfew days”, “Almostevery day
+or more”.
+We used up-to-date polling data available from YPCCC, including
+the polling results published in 2021 on worry about climate change43
+and climate policy items12
+.
+For the state levels of environmental and climate protests, we
+utilized the protest event data collected by the Crowd Counting
+Consortium44
+. Of these records, we selected protests from the past
+5years published in May 2021, and pertaining to climate, the envir-
+onment, and/or energy. This dataset includes protests events with as
+few as 1 people in attendance, and many of these smaller events lack
+clear conﬁrmation. Therefore, we only included protests with at least
+100attendees.This yielded1046 protestsofinterestspreadacrossthe
+US. We then calculated protests per capita using the 2019 US Census
+estimates for each states’ population and logged the result to obtain a
+fairly normal distribution (skew=−0.28, kurtosis=1.2; vs. skew=6,
+kurtosis=58.1 when not logged).
+Demographic variables provided by IPSOS include political
+orientation, age, race, gender, education, income, employment, mar-
+riageandhousingstatus,numberofchildren,andwhetherparticipants
+liveinanurban,ruralorsuburbanarea.Thisresearchwasapprovedby
+an InternalReview Boardat the homeinstitutionof the corresponding
+author and informed consent was obtained from all participants. Par-
+ticipants provided their informed consent prior to completing the
+survey. Data were analyzed in R (version 3.6.1)45
+.
+Reporting summary
+Further information on research design is available in the Nature
+Research Reporting Summary linked to this article.
+Data availability
+All data analyzed are included in the supplementary data ﬁles (Sup-
+plementary Data File 1 for participant data; Supplementary Data File 2
+for a participant data codebook; Supplementary Data File 3 for state-
+leveldataused;andSourceDataforallﬁguresourcedata).Sourcedata
+are provided with this paper.
+References
+1. Fischer, P. et al. The bystander-effect: a meta-analytic review on
+bystander intervention in dangerous and non-dangerous emer-
+gencies. Psychol. Bull. 137, 517–537 (2011).
+2. Latane, B. & Darley, J. M. Group inhibition of bystander intervention
+in emergencies. J. Personal. Soc. Psychol. 10, 215–221 (1968).
+3. Frantz, C. M. & Mayer, F. S. The emergency of climate change: why
+are we failing to take action? Anal. Soc. Issues Public Policy 9,
+205–222 (2009).
+4. Biel, A. & Thøgersen, J. Activation of social norms in social dilem-
+mas:areviewoftheevidenceandreﬂectionsontheimplicationsfor
+environmental behaviour. J. Econ. Psychol. 28, 93–112 (2007).
+5. Ostrom, E. Collective action and the evolution of social norms. J.
+Econ. Perspect. 14, 137–158 (2000).
+6. Bolsen, T., Leeper, T. J. & Shapiro, M. A. Doing what others do:
+norms, science, and collective action on global warming. Am. Pol-
+itics Res. 42, 65–89 (2014).
+7. Howe, L. C., Carr, P. B. & Walton, G. M. Normative appeals motivate
+peopleto contribute tocollectiveaction problemsmorewhenthey
+invite people to work together toward a common goal. J. Personal.
+Soc. Psychol. 121, 215–238 (2021).
+8. Geiger,N.&Swim,J.K.Climateofsilence:pluralisticignoranceasa
+barrier to climate change discussion. J. Environ. Psychol. 47,
+79–90 (2016).
+9. Taylor, D. G. Pluralistic ignorance and the spiral of silence: a formal
+analysis. Public Opin. Q. 46, 311–335 (1982).
+10. Maibach, E. et al. Oxford Research Encyclopedia of Climate Science
+(Oxford University Press, 2016)
+11. Howe, P. D., Mildenberger, M., Marlon, J. R. & Leiserowitz, A. Geo-
+graphic variation in opinions on climate change at state and local
+scales in the USA. Nat. Clim. Change 5, 596–603 (2015).
+12. Leiserowitz, A. et al. Politics & Global Warming (Climate Change
+Communication, 2021).
+13. Yeager, D., Krosnick, J., Visser, P., Holbrook, A. Tahk, A. et al.
+Moderation of classic social psychological effects by demo-
+graphics in the U.S. adult population: new opportunities for theo-
+retical advancement J. Pers. Soc. Psychol. 117, e84–e99 (2019).
+14. Searle, J. R. The Construction of Social Reality (Free Press, 1995).
+15. Durkheim, E. Rules of Sociological Method (Simon and Schus-
+ter, 1982).
+16. Snyder, M. & Swann, W. B. Behavioral conﬁrmation in social inter-
+action: from social perception to social reality. J. Exp. Soc. Psychol.
+14, 148–162 (1978).
+17. Sargent, R. H. & Newman, L. S. Pluralistic ignorance research in
+psychology: a scoping review of topic and method variation and
+directionsforfutureresearch.Rev.Gen.Psychol.25,163–184(2021).
+Table 2 | Norm items: what percent of Americans hold the following opinions?
+Item Wording
+Climate change Worry Feel at least “somewhat” worried about climate change.
+Carbon tax Supportrequiringfossilfuelcompaniestopayacarbontaxandusethemoneytoreduceothertaxes(suchasincometax)
+by an equal amount.
+100-percentRenewable energymandate Requiring electric utilities to produce 100% of their electricity from renewable energy sources by the year 2035.
+Siting renewable Energy on public lands Support generating renewable energy (solar and wind) on public land in the USA
+Green new deal Supporta“GreenNewDeal”toproducejobsandstrengthenAmerica’seconomybyacceleratingthetransitionfromfossil
+fuels to clean, renewable energy. The “Deal” would generate 100% of the nation’s electricity from clean, renewable
+sources within the next 10years, upgrade the nation’s energy grid, buildings and transportation infrastructure, increase
+energy efﬁciency, invest in “green” technology research and development, and provide training for jobs in the new
+“green” economy.
+Note. Wording used in the four policy items is the same as used in polling by YPCCC11,12
+.
+Article https://doi.org/10.1038/s41467-022-32412-y
+Nature Communications|(2022)13:4779 8

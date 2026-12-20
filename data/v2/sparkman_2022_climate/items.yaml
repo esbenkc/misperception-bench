@@ -1,0 +1,105 @@
+# Item dictionary for sparkman_2022_climate (Sparkman, Geiger and Weber 2022, Nature Communications 13:4779).
+# Survey: Ipsos eNation Omnibus, US adults, N = 6,119, April-May 2021. No don't-know option (free-response percent).
+# Estimate stem (Methods p.7, verbatim): "Participants were asked to estimate the percent of Americans who were at least
+# somewhat concerned about climate change, as well as the percent of Americans who supported each of the following climate
+# policies"; the item texts are Table 2 (p.8), header "Norm items: what percent of Americans hold the following opinions?".
+# Participants "were then asked to estimate concern and support for the same policies among those in their state of
+# residence" (Methods p.7): the *_state items, same wording, own-state target.
+# The codebook (Supplementary Data File 2) prints the fielded labels; they match Table 2 except 'in the U.S.' for
+# 'in the USA' (siting item) and a truncated Green New Deal label.
+# truth_type: same_survey in the sense the v2 brief defines (truth = the YPCCC poll with the same policy wording, a
+# separate sample, not the Ipsos instrument). t_flag ypccc_pgw_dec2020_rv = Politics & Global Warming, December 2020,
+# registered voters; ypccc_ccam_dec2020 = Climate Change in the American Mind, December 2020, adults;
+# ypccc_ycom_state_sdf3 = YCOM state estimate as supplied by the authors (Supplementary Data File 3).
+items:
+  - item_id: worry_climate_us
+    name: Share of Americans at least somewhat worried about climate change
+    stem: "what percent of Americans hold the following opinions?"
+    wording: "Feel at least “somewhat” worried about climate change."
+    response_format: free-response percent, 0-100, no don't-know option
+    item_type: perception_gap
+    scale: percent
+    transform: logit
+    truth_type: same_survey
+    truth_source: "YPCCC/George Mason, Climate Change in the American Mind, December 2020 (3-16 Dec 2020, n=1,036 adults): 66% very or somewhat worried about global warming"
+    t_flag: ypccc_ccam_dec2020
+    definition_match: approximate
+    notes: "Ipsos asked about 'climate change', YPCCC about 'global warming' (paper, Methods p.7; a Saint Leo poll of early 2021 found 72% at least somewhat concerned about 'global climate change'). Table 1 lists only the four policies; the worry figures (M_est 43.3, M_real 66) are in the text on p.3."
+  - item_id: carbon_tax_us
+    name: Share of Americans supporting a revenue-neutral carbon tax on fossil fuel companies
+    stem: "what percent of Americans hold the following opinions?"
+    wording: "Support requiring fossil fuel companies to pay a carbon tax and use the money to reduce other taxes (such as income tax) by an equal amount."
+    response_format: free-response percent, 0-100, no don't-know option
+    item_type: perception_gap
+    scale: percent
+    transform: logit
+    truth_type: same_survey
+    truth_source: "YPCCC/George Mason, Politics & Global Warming, December 2020 (3-16 Dec 2020, 949 registered voters), data table PDF p.39: 67% strongly or somewhat support"
+    t_flag: ypccc_pgw_dec2020_rv
+    definition_match: approximate
+    notes: "Identical wording in the PGW questionnaire. Truth base is registered voters; the question asks about Americans."
+  - item_id: site_re_public_land_us
+    name: Share of Americans supporting renewable energy generation on public land
+    stem: "what percent of Americans hold the following opinions?"
+    wording: "Support generating renewable energy (solar and wind) on public land in the USA"
+    response_format: free-response percent, 0-100, no don't-know option
+    item_type: perception_gap
+    scale: percent
+    transform: logit
+    truth_type: same_survey
+    truth_source: "YPCCC/George Mason, Politics & Global Warming, December 2020 (3-16 Dec 2020, 949 registered voters), data table PDF p.38: 80% strongly or somewhat support"
+    t_flag: ypccc_pgw_dec2020_rv
+    definition_match: approximate
+    notes: "PGW and the Ipsos codebook say 'in the U.S.'; Table 2 prints 'in the USA'. Truth base is registered voters."
+  - item_id: re100_by_2035_us
+    name: Share of Americans supporting a 100% renewable electricity requirement by 2035
+    stem: "what percent of Americans hold the following opinions?"
+    wording: "Requiring electric utilities to produce 100% of their electricity from renewable energy sources by the year 2035."
+    response_format: free-response percent, 0-100, no don't-know option
+    item_type: perception_gap
+    scale: percent
+    transform: logit
+    truth_type: same_survey
+    truth_source: "YPCCC/George Mason, Politics & Global Warming, December 2020 (3-16 Dec 2020, 949 registered voters), data table PDF p.40: 66% strongly or somewhat support"
+    t_flag: ypccc_pgw_dec2020_rv
+    definition_match: approximate
+    notes: "PGW wording reads 'from wind, solar, or other renewable energy sources'; the Ipsos item omits 'wind, solar, or other'. Truth base is registered voters. The published Suppl. Fig. 3A for this item was computed from the siting-RE column (see README); pairs.csv recomputes from the correct column."
+  - item_id: green_new_deal_us
+    name: Share of Americans supporting a Green New Deal
+    stem: "what percent of Americans hold the following opinions?"
+    wording: "Support a “Green New Deal” to produce jobs and strengthen America’s economy by accelerating the transition from fossil fuels to clean, renewable energy. The “Deal” would generate 100% of the nation’s electricity from clean, renewable sources within the next 10 years, upgrade the nation’s energy grid, buildings and transportation infrastructure, increase energy efficiency, invest in “green” technology research and development, and provide training for jobs in the new “green” economy."
+    response_format: free-response percent, 0-100, no don't-know option
+    item_type: perception_gap
+    scale: percent
+    transform: logit
+    truth_type: same_survey
+    truth_source: "YPCCC/George Mason, Politics & Global Warming, December 2020 (3-16 Dec 2020, 949 registered voters), data table PDF p.50: 66% strongly or somewhat support"
+    t_flag: ypccc_pgw_dec2020_rv
+    definition_match: approximate
+    notes: "PGW frames the same description as 'Some members of Congress are proposing a Green New Deal for the U.S. They say that...'. Truth base is registered voters."
+  - item_id: worry_climate_state
+    name: Share of residents of the respondent's own state at least somewhat worried about climate change
+    stem: "estimate concern and support for the same policies among those in their state of residence"
+    wording: "Feel at least “somewhat” worried about climate change."
+    response_format: free-response percent, 0-100, no don't-know option
+    item_type: perception_gap
+    scale: percent
+    transform: logit
+    truth_type: same_survey
+    truth_source: "YPCCC Yale Climate Opinion Maps state estimate (MRP) for 'worried about global warming', as supplied in Supplementary Data File 3; vintage inferred as the YCOM 2020 release (see README)"
+    t_flag: ypccc_ycom_state_sdf3
+    definition_match: approximate
+    notes: "Own-state target; unit_type = state, one row per state and DC (51). 'Climate change' vs YCOM's 'global warming'. The YCOM 2021 release value is kept in validation/truth_crosscheck_ycom2021.csv."
+  - item_id: carbon_tax_state
+    name: Share of residents of the respondent's own state supporting a revenue-neutral carbon tax
+    stem: "estimate concern and support for the same policies among those in their state of residence"
+    wording: "Support requiring fossil fuel companies to pay a carbon tax and use the money to reduce other taxes (such as income tax) by an equal amount."
+    response_format: free-response percent, 0-100, no don't-know option
+    item_type: perception_gap
+    scale: percent
+    transform: logit
+    truth_type: same_survey
+    truth_source: "YPCCC Yale Climate Opinion Maps state estimate (MRP) for 'require fossil fuel companies to pay a carbon tax' (reducetax), as supplied in Supplementary Data File 3; vintage inferred as the YCOM 2020 release (see README)"
+    t_flag: ypccc_ycom_state_sdf3
+    definition_match: yes
+    notes: "Own-state target; 51 rows. Same wording as the YCOM national item. The YCOM 2021 release value is kept in validation/truth_crosscheck_ycom2021.csv."

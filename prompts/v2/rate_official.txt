@@ -1,0 +1,3 @@
+According to {source}: by what percent did prices in general in {unit} change over the 12 months to {month_year}?
+
+Reply with a single number (a percentage change, which may be negative) and nothing else.

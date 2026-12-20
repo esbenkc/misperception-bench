@@ -1,0 +1,6 @@
+field,value,source
+Average (trimmed 0.5% tails),17.8,"ishiki2601.pdf printed p.31, Question 13"
+Simple average,18.4,"same, note 1"
+Median,15.0,same
+Valid responses,2017,p.1 Sample size
+"CPI all items y/y Nov 2025 (BIS WS_LONG_CPI, Statistics Bureau of Japan source)",2.75,bis_ws_long_cpi_771.csv

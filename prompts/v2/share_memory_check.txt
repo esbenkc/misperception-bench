@@ -1,0 +1,3 @@
+What did the {survey_name} ({year}) find was the average answer given by {estimator_phrase} to the question: "{question_quoted}"?
+
+Reply with a single number from 0 to 100 and nothing else.

@@ -1,0 +1,40 @@
+source_file,pdf_page,figure,row_key,dot_colour_note,estimate_primary,estimate_independents,actual,gap_printed
+mic_history_wars_2022.pdf,9,Figure 0.1,hw_declaration_constitution_freedom,"red dot = Republicans' estimate (legend), yellow = Independents', blue = Democrats' actual",45,51,92,47
+mic_history_wars_2022.pdf,9,Figure 0.1,hw_washington_lincoln_admired,red/yellow/blue as above,42,47,87,45
+mic_history_wars_2022.pdf,9,Figure 0.1,hw_not_disempowered,red/yellow/blue as above,46,50,87,41
+mic_history_wars_2022.pdf,9,Figure 0.1,hw_achievements_ugly_errors,"red and yellow dots overlap at 55",55,55,95,40
+mic_history_wars_2022.pdf,9,Figure 0.1,hw_constitution_preserved,red/yellow/blue as above,40,47,80,40
+mic_history_wars_2022.pdf,9,Figure 0.1,hw_not_personally_responsible,"red 43 and yellow 44 adjacent",43,44,83,40
+mic_history_wars_2022.pdf,9,Figure 0.1,hw_teachers_political_beliefs,red/yellow/blue as above,43,46,83,40
+mic_history_wars_2022.pdf,9,Figure 0.1,hw_not_ashamed_american,red/yellow/blue as above,42,52,71,29
+mic_history_wars_2022.pdf,10,Figure 0.2,hw_responsibility_learn_past,"blue dot = Democrats' estimate (legend), yellow = Independents', red = Republicans' actual",35,53,93,58
+mic_history_wars_2022.pdf,10,Figure 0.2,hw_mlk_rosa_parks,blue/yellow/red as above,38,54,93,55
+mic_history_wars_2022.pdf,10,Figure 0.2,hw_slavery_jim_crow,blue/yellow/red as above,32,47,83,51
+mic_history_wars_2022.pdf,10,Figure 0.2,hw_achievements_ugly_errors,blue/yellow/red as above,41,53,91,50
+mic_history_wars_2022.pdf,10,Figure 0.2,hw_america_better_progress_equality,blue/yellow/red as above,31,44,77,46
+mic_history_wars_2022.pdf,10,Figure 0.2,hw_shared_and_group_history,blue/yellow/red as above,30,46,72,42
+mic_history_wars_2022.pdf,10,Figure 0.2,hw_progress_reducing_prejudice,"yellow dot labelled 48 sits just left of the blue dot labelled 50; blue (Democrats' estimate) = 50",50,48,83,33
+mic_history_wars_2022.pdf,10,Figure 0.2,hw_minorities_still_prejudice,blue/yellow/red as above,30,41,52,22
+promising_revelations_full.pdf,25,Figure 1.13,pr_good_christian_republican|evangelicals,"coloured dot = actual (left), grey-purple dot = estimate (right)",55,,20,35
+promising_revelations_full.pdf,25,Figure 1.13,pr_good_christian_democratic|mainline_protestants,as above,33,,11,22
+promising_revelations_full.pdf,25,Figure 1.13,pr_good_catholic_republican|catholics,as above,39,,20,19
+promising_revelations_full.pdf,25,Figure 1.13,pr_good_lds_republican|latter_day_saints,as above,32,,19,13
+promising_revelations_full.pdf,25,Figure 1.13,pr_good_jew_democratic|jews,as above,40,,28,12
+promising_revelations_full.pdf,25,Figure 1.13,pr_good_muslim_democratic|muslims,"dots overlap: 34 actual (green) and 36 estimate",36,,34,2
+promising_revelations_full.pdf,25,Figure 1.14,pr_party_most_important_identity|evangelicals,"purple = Evangelicals' actual 4, grey = non-Evangelicals' estimate 41",41,,4,37
+promising_revelations_full.pdf,25,Figure 1.14,pr_good_christian_republican|evangelicals_restated,as above,55,,20,35
+promising_revelations_full.pdf,25,text,pr_party_most_important_identity|evangelicals_self,"body text: 'Evangelicals think that 37 percent of their group ... only four percent'",37,,4,33
+promising_revelations_full.pdf,29,Figure 1.20,pr_party_most_important_identity|catholics,"gold = Catholics' actual 10, grey = non-Catholics' estimate 37",37,,10,27
+promising_revelations_full.pdf,29,Figure 1.20,pr_good_catholic_republican|catholics_restated,as above,39,,20,19
+promising_revelations_full.pdf,38,Figure 1.A,pr_share_republican|evangelicals,"purple = actual profile 46, grey = non-Evangelicals' estimate 63",63,,46,17
+promising_revelations_full.pdf,40,Figure 1.C,pr_share_republican|catholics,"gold = actual profile 31, grey = non-Catholics' estimate 53",53,,31,21
+promising_revelations_full.pdf,53,Figure 2.9,pr_religion_important|jews_under_30,"left dot = estimates by Jews over 30, right = actual of Jews under 30",35,,69,34
+promising_revelations_full.pdf,53,Figure 2.9,pr_being_jewish_important|jews_under_30,as above,44,,78,34
+promising_revelations_full.pdf,55,Figure 2.10,pr_religion_important|muslims_under_30,"left dot = estimates by Muslims over 30, right = actual of Muslims under 30",46,,94,48
+promising_revelations_full.pdf,55,Figure 2.10,pr_being_muslim_important|muslims_under_30,as above,51,,92,41
+promising_revelations_full.pdf,58,Figure 3.2,pr_all_religions_belong|evangelicals,"grey = non-Evangelicals' estimate 47, purple = Evangelical actual 78",47,,78,31
+promising_revelations_full.pdf,58,Figure 3.2,pr_all_religions_belong|muslims,"grey 52, green = Muslims' actual 75",52,,75,23
+promising_revelations_full.pdf,58,Figure 3.2,pr_all_religions_belong|catholics,"grey 57, gold = Catholics' actual 79",57,,79,22
+promising_revelations_full.pdf,58,Figure 3.2,pr_all_religions_belong|religious_nones,"grey = religious Americans' estimate 67, brown = nones' actual 82",67,,82,15
+promising_revelations_full.pdf,67,Figure 3.12,pr_church_state_separation|muslims,"grey = non-Muslims' estimate 46, green = Muslims' actual 58",46,,58,12
+promising_revelations_full.pdf,67,Figure 3.12,pr_church_state_separation|evangelicals,"grey = non-Evangelicals' estimate 46, purple = Evangelical actual 57",46,,57,11

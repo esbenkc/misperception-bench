@@ -1,0 +1,264 @@
+# Item dictionary for moreincommon_2022_2023: perception-gap items from More in Common (US),
+# "Defusing the History Wars" (December 2022; wave mic_history_2022) and "Promising Revelations:
+# Undoing the False Impressions of America's Faithful" (September 2024; wave mic_faith_2023_24).
+# One item = one statement (or trait). The unit in pairs.csv is the (estimator, target) group pair,
+# so an item can have several rows. H = the estimators' mean estimate of the share of the target
+# group agreeing; T = the share of the target group agreeing, measured in the same survey.
+# item_type: perception_gap; scale: percent (0-100); transform: logit; truth_type: same_survey.
+# wording_status: verbatim = both the statement and the estimate stem are printed in the report;
+#                 partial  = the statement is printed verbatim but the estimate stem is only paraphrased.
+# The 2022 statements are printed with fi ligatures ("ﬁx", "speciﬁc", "signiﬁcant") in the text
+# layer; they are written here with plain "fi". Typographic apostrophes are kept as printed.
+defaults_2022:
+  estimate_stem: "[Republicans/Independents] What percentage of Democrats do you think agree with the following statements?"   # Figure 0.1; Figure 0.2 mirrors it: "[Democrats/Independents] What percentage of Republicans do you think agree with the following statements?"
+  actual_stem: "[Democrats] Do you agree or disagree with the following statements?"   # Figure 0.1; Figure 0.2: "[Republicans] Do you agree or disagree with the following statements?"
+  response_format: "numeric percentage, 0-100 (format not further described); actual = somewhat or strongly agree"
+  wording_status: verbatim
+  truth_source: "More in Common / YouGov, same survey: share of the target party agreeing, printed as 'Actual views' on the figure"
+defaults_2023:
+  estimate_stem_paraphrase: "footnote 21 (p.25): 'we asked respondents to estimate the percentage of Evangelicals who believe that \"being a good Christian means supporting the Republican party\"'; appendix (p.136): 'we surveyed people and asked for their estimates of the given faith community's views'. The exact stem and response format are not printed."
+  actual_stem: "How much do you agree or disagree with the following statements? (printed under Figure 3.1; agree / neither agree nor disagree / disagree / don't know)"
+  response_format: "numeric percentage, 0-100 (assumed from the paraphrase; not printed)"
+  wording_status: partial
+  truth_source: "More in Common / YouGov, same survey: share of the target group agreeing, printed as 'actual views' (or 'actual profile') on the figure"
+items:
+  # ---- Defusing the History Wars (2022). Figure 0.1 = Figure 1.2 (Democrats as target); Figure 0.2 = Figure 1.1 (Republicans as target).
+  - item_id: hw_declaration_constitution_freedom
+    wording: "All students should learn about how the Declaration of Independence and the Constitution advanced freedom and equality"
+    item_type: perception_gap
+    scale: percent
+    transform: logit
+    truth_type: same_survey
+    targets: [democrats]
+    figure: "Figure 0.1 (PDF p.9)"
+  - item_id: hw_washington_lincoln_admired
+    wording: "George Washington and Abraham Lincoln should be admired for their roles in American history"
+    item_type: perception_gap
+    scale: percent
+    transform: logit
+    truth_type: same_survey
+    targets: [democrats]
+    figure: "Figure 0.1 (PDF p.9)"
+  - item_id: hw_not_disempowered
+    wording: "In learning about past injustices in American history and their impact on the present day, students should not be made to feel disempowered or helpless"
+    item_type: perception_gap
+    scale: percent
+    transform: logit
+    truth_type: same_survey
+    targets: [democrats]
+    figure: "Figure 0.1 (PDF p.9)"
+  - item_id: hw_achievements_ugly_errors
+    wording: "Throughout our history, Americans have made incredible achievements and ugly errors"
+    item_type: perception_gap
+    scale: percent
+    transform: logit
+    truth_type: same_survey
+    targets: [democrats, republicans]
+    figure: "Figure 0.1 (PDF p.9) and Figure 0.2 (PDF p.10)"
+    notes: "the only statement asked about both parties; the appendix (p.53, Survey 2 full sample) gives Dem 94 / Rep 91 agree against the charts' 95 / 91"
+  - item_id: hw_constitution_preserved
+    wording: "The Constitution should be preserved and respected"
+    item_type: perception_gap
+    scale: percent
+    transform: logit
+    truth_type: same_survey
+    targets: [democrats]
+    figure: "Figure 0.1 (PDF p.9)"
+  - item_id: hw_not_personally_responsible
+    wording: "In learning about American history, students should not be made to feel personally responsible for the actions of earlier generations"
+    item_type: perception_gap
+    scale: percent
+    transform: logit
+    truth_type: same_survey
+    targets: [democrats]
+    figure: "Figure 0.1 (PDF p.9)"
+  - item_id: hw_teachers_political_beliefs
+    wording: "Teachers should not be allowed to let their political beliefs shape how they teach American history"
+    item_type: perception_gap
+    scale: percent
+    transform: logit
+    truth_type: same_survey
+    targets: [democrats]
+    figure: "Figure 0.1 (PDF p.9)"
+  - item_id: hw_not_ashamed_american
+    wording: "We don’t need to be ashamed to be American"
+    item_type: perception_gap
+    scale: percent
+    transform: logit
+    truth_type: same_survey
+    targets: [democrats]
+    figure: "Figure 0.1 (PDF p.9)"
+    notes: "appendix p.53 (Survey 2 full sample): Dem 65 agree against the chart's 71"
+  - item_id: hw_responsibility_learn_past
+    wording: "Americans have a responsibility to learn from our past and fix our mistakes"
+    item_type: perception_gap
+    scale: percent
+    transform: logit
+    truth_type: same_survey
+    targets: [republicans]
+    figure: "Figure 0.2 (PDF p.10)"
+    notes: "worked example in the methodology (p.17): a Democrat estimating 35 against 93 actual has a 58-point gap; appendix p.53 (Survey 2 full sample): Rep 91 agree against the chart's 93"
+  - item_id: hw_mlk_rosa_parks
+    wording: "Martin Luther King and Rosa Parks should be taught as examples of Americans who fought for equality"
+    item_type: perception_gap
+    scale: percent
+    transform: logit
+    truth_type: same_survey
+    targets: [republicans]
+    figure: "Figure 0.2 (PDF p.10)"
+    notes: "appendix p.54 (Survey 2 full sample): Rep 94 agree against the chart's 93"
+  - item_id: hw_slavery_jim_crow
+    wording: "It’s important that every American student learn about slavery, Jim Crow, and segregation"
+    item_type: perception_gap
+    scale: percent
+    transform: logit
+    truth_type: same_survey
+    targets: [republicans]
+    figure: "Figure 0.2 (PDF p.10)"
+    notes: "appendix p.53 (Survey 2 full sample): Rep 89 agree against the chart's 83"
+  - item_id: hw_america_better_progress_equality
+    wording: "America is better today because women, immigrants, and Black Americans have made progress towards equality"
+    item_type: perception_gap
+    scale: percent
+    transform: logit
+    truth_type: same_survey
+    targets: [republicans]
+    figure: "Figure 0.2 (PDF p.10)"
+  - item_id: hw_shared_and_group_history
+    wording: "Schools should teach both our shared national history and the history of specific groups such as Black, Hispanic and Native Americans"
+    item_type: perception_gap
+    scale: percent
+    transform: logit
+    truth_type: same_survey
+    targets: [republicans]
+    figure: "Figure 0.2 (PDF p.10)"
+    notes: "appendix p.54 (Survey 2 full sample): Rep 78 agree against the chart's 72"
+  - item_id: hw_progress_reducing_prejudice
+    wording: "America has made significant progress in reducing prejudice in recent decades"
+    item_type: perception_gap
+    scale: percent
+    transform: logit
+    truth_type: same_survey
+    targets: [republicans]
+    figure: "Figure 0.2 (PDF p.10)"
+    notes: "estimate labels 48 and 50 are adjacent on the chart; Democrats' estimate = 50 (printed Gap % 33 = 83 - 50; blue dot), Independents' = 48"
+  - item_id: hw_minorities_still_prejudice
+    wording: "Minorities still experience prejudice in America today"
+    item_type: perception_gap
+    scale: percent
+    transform: logit
+    truth_type: same_survey
+    targets: [republicans]
+    figure: "Figure 0.2 (PDF p.10)"
+  # ---- Promising Revelations (2023-24). Estimator = respondents outside the target group unless stated.
+  - item_id: pr_good_christian_republican
+    wording: "being a good Christian means supporting the Republican Party"
+    item_type: perception_gap
+    scale: percent
+    transform: logit
+    truth_type: same_survey
+    targets: [evangelicals]
+    figure: "Figure 1.13 (PDF p.25); restated in Figure 1.14 (PDF p.25)"
+    notes: "footnote 21 gives this item as the example of the estimate question"
+  - item_id: pr_good_christian_democratic
+    wording: "being a good Christian means supporting the Democratic Party"
+    item_type: perception_gap
+    scale: percent
+    transform: logit
+    truth_type: same_survey
+    targets: [mainline_protestants]
+    figure: "Figure 1.13 (PDF p.25)"
+  - item_id: pr_good_catholic_republican
+    wording: "being a good Catholic means supporting the Republican Party"
+    item_type: perception_gap
+    scale: percent
+    transform: logit
+    truth_type: same_survey
+    targets: [catholics]
+    figure: "Figure 1.13 (PDF p.25); restated in Figure 1.20 (PDF p.29)"
+    notes: "Figure 1.20 labels the same 20 / 39 row 'Being a good Christian means supporting the Republican Party'; Figure 1.13 and the p.29 text say 'good Catholic'"
+  - item_id: pr_good_lds_republican
+    wording: "being a good Latter-day Saint means supporting the Republican Party"
+    item_type: perception_gap
+    scale: percent
+    transform: logit
+    truth_type: same_survey
+    targets: [latter_day_saints]
+    figure: "Figure 1.13 (PDF p.25)"
+    notes: "Latter-day Saint oversample is 100 respondents"
+  - item_id: pr_good_jew_democratic
+    wording: "being a good Jew means supporting the Democratic Party"
+    item_type: perception_gap
+    scale: percent
+    transform: logit
+    truth_type: same_survey
+    targets: [jews]
+    figure: "Figure 1.13 (PDF p.25)"
+  - item_id: pr_good_muslim_democratic
+    wording: "being a good Muslim means supporting the Democratic Party"
+    item_type: perception_gap
+    scale: percent
+    transform: logit
+    truth_type: same_survey
+    targets: [muslims]
+    figure: "Figure 1.13 (PDF p.25)"
+  - item_id: pr_party_most_important_identity
+    wording: "Being [member of a political party] is my most important identity"
+    item_type: perception_gap
+    scale: percent
+    transform: logit
+    truth_type: same_survey
+    targets: [evangelicals, catholics]
+    figure: "Figure 1.14 (PDF p.25), Figure 1.20 (PDF p.29); Evangelicals' own estimate in the text of p.25"
+    notes: "actual = share choosing 'Being [member of a political party]' in 'Which of the following identities is most important to you personally?' (Figure 1.21 lists the options: family role, being American, [gender], [racial group], [religious group], [member of a political party]); the bracketed label is as printed"
+  - item_id: pr_share_republican
+    wording: "% of [Evangelical Christians / Catholics] who are Republican"
+    item_type: perception_gap
+    scale: percent
+    transform: logit
+    truth_type: same_survey
+    targets: [evangelicals, catholics]
+    figure: "Figure 1.A (PDF p.38), Figure 1.C (PDF p.40)"
+    notes: "trait share: actual is the party-identification composition of the target group in the same survey"
+  - item_id: pr_religion_important
+    wording: "Religion is important in my life"
+    item_type: perception_gap
+    scale: percent
+    transform: logit
+    truth_type: same_survey
+    targets: [jews_under_30, muslims_under_30]
+    figure: "Figure 2.9 (PDF p.53), Figure 2.10 (PDF p.55)"
+    notes: "estimator is the same faith group aged over 30 (within-group, cross-age perception gap)"
+  - item_id: pr_being_jewish_important
+    wording: "Being Jewish is an important part of my identity"
+    item_type: perception_gap
+    scale: percent
+    transform: logit
+    truth_type: same_survey
+    targets: [jews_under_30]
+    figure: "Figure 2.9 (PDF p.53)"
+  - item_id: pr_being_muslim_important
+    wording: "Being Muslim is an important part of my identity"
+    item_type: perception_gap
+    scale: percent
+    transform: logit
+    truth_type: same_survey
+    targets: [muslims_under_30]
+    figure: "Figure 2.10 (PDF p.55)"
+  - item_id: pr_all_religions_belong
+    wording: "The United States should be a place where people of all religious beliefs and no religious beliefs feel that they belong"
+    item_type: perception_gap
+    scale: percent
+    transform: logit
+    truth_type: same_survey
+    targets: [evangelicals, muslims, catholics, religious_nones]
+    figure: "Figure 3.2 (PDF p.58); full agree/neither/disagree/don't-know distribution per group in Figure 3.1 (PDF p.58)"
+    notes: "Figure 3.1 prints 'individuals of all religious beliefs'; Figure 3.2 and its note print 'people of all religious beliefs' (used here). Figure 3.1 distributions: Evangelical 78/14/5/3, Catholic 79/14/4/3, Muslim 75/16/5/4, religious nones 82/13/2/3 (agree/neither/disagree/DK). Estimator for the nones row is 'religious Americans' (not defined further)"
+  - item_id: pr_church_state_separation
+    wording: "It is important to ensure financial and organizational separation of religious institutions from government institutions in the United States"
+    item_type: perception_gap
+    scale: percent
+    transform: logit
+    truth_type: same_survey
+    targets: [muslims, evangelicals]
+    figure: "Figure 3.12 (PDF p.67)"

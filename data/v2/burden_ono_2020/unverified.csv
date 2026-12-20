@@ -1,0 +1,2 @@
+unit_id,unit_name,item_id,h_mean,h_median,h_n,reason
+US_DC,District of Columbia,women_share_state_legislature,35.33,35.0,10,no state legislature in NCSL 2019 table (DC Council / territory); no truth value

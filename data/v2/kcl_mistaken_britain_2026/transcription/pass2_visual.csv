@@ -1,0 +1,393 @@
+item_id,page,unit,field,value,read_from
+crime_victim_share_ew,6,GBR,h,27,image
+crime_victim_share_ew,6,truth,t,9.7,image
+crime_victim_share_ew,7,Conservative,h,25,image
+crime_victim_share_ew,7,Labour,h,20,image
+crime_victim_share_ew,7,Lib Dem,h,20,image
+crime_victim_share_ew,7,Reform UK,h,34,image
+crime_victim_share_ew,7,Green,h,20,image
+unsafe_after_dark_gb,15,GBR,h,60,image
+unsafe_after_dark_gb,15,truth,t,39,image
+unsafe_after_dark_gb,15,Conservative,h,60,image
+unsafe_after_dark_gb,15,Labour,h,55,image
+unsafe_after_dark_gb,15,Lib Dem,h,59,image
+unsafe_after_dark_gb,15,Reform UK,h,75,image
+unsafe_after_dark_gb,15,Green,h,55,image
+homicide_convicted_white,18,GBR,h,45,image
+homicide_convicted_white,18,truth,t,64,image
+homicide_convicted_white,18,Conservative,h,40,image
+homicide_convicted_white,18,Labour,h,60,image
+homicide_convicted_white,18,Lib Dem,h,52,image
+homicide_convicted_white,18,Reform UK,h,30,image
+homicide_convicted_white,18,Green,h,63,image
+homicide_convicted_white,19,Gen Z,h,58,image
+homicide_convicted_white,19,Millennial,h,50,image
+homicide_convicted_white,19,Gen X,h,50,image
+homicide_convicted_white,19,Baby Boomer,h,35,image
+homicide_convicted_ethnic_minority,18,GBR,h,55,image
+homicide_convicted_ethnic_minority,18,truth,t,35,image
+homicide_convicted_ethnic_minority,18,Conservative,h,60,image
+homicide_convicted_ethnic_minority,18,Labour,h,40,image
+homicide_convicted_ethnic_minority,18,Lib Dem,h,48,image
+homicide_convicted_ethnic_minority,18,Reform UK,h,70,image
+homicide_convicted_ethnic_minority,18,Green,h,37,image
+homicide_convicted_ethnic_minority,19,Gen Z,h,42,image
+homicide_convicted_ethnic_minority,19,Millennial,h,50,image
+homicide_convicted_ethnic_minority,19,Gen X,h,50,image
+homicide_convicted_ethnic_minority,19,Baby Boomer,h,65,image
+homicide_convicted_white,2,GBR,h,45,executive summary
+homicide_convicted_white,2,truth,t,64,executive summary
+homicide_convicted_ethnic_minority,2,GBR,h,55,executive summary
+homicide_convicted_ethnic_minority,2,truth,t,35,executive summary
+prison_foreign_nationals_ew,20,GBR,h,25,image
+prison_foreign_nationals_ew,20,truth,t,12,image
+prison_foreign_nationals_ew,21,Conservative,h,30,image
+prison_foreign_nationals_ew,21,Labour,h,15,image
+prison_foreign_nationals_ew,21,Lib Dem,h,20,image
+prison_foreign_nationals_ew,21,Reform UK,h,35,image
+prison_foreign_nationals_ew,21,Green,h,15,image
+sexual_offences_foreign_nationals_ew,20,GBR,h,30,image
+sexual_offences_foreign_nationals_ew,20,truth,t,15,image
+sexual_offences_foreign_nationals_ew,21,Conservative,h,30,image
+sexual_offences_foreign_nationals_ew,21,Labour,h,20,image
+sexual_offences_foreign_nationals_ew,21,Lib Dem,h,20,image
+sexual_offences_foreign_nationals_ew,21,Reform UK,h,50,image
+sexual_offences_foreign_nationals_ew,21,Green,h,12,image
+crime_trend_2010_2025_shoplifting,9,GBR,Increased by more than 70%,34,image
+crime_trend_2010_2025_shoplifting,9,GBR,Increased by around 70%,16,image
+crime_trend_2010_2025_shoplifting,9,GBR,Increased by around 50%,19,image
+crime_trend_2010_2025_shoplifting,9,GBR,Increased by around 20%,15,image
+crime_trend_2010_2025_shoplifting,9,GBR,Stayed the same,4,image
+crime_trend_2010_2025_shoplifting,9,GBR,Decreased,2,image
+crime_trend_2010_2025_mobile_phone_theft,9,GBR,Increased by more than 70%,31,image
+crime_trend_2010_2025_mobile_phone_theft,9,GBR,Increased by around 70%,16,image
+crime_trend_2010_2025_mobile_phone_theft,9,GBR,Increased by around 50%,21,image
+crime_trend_2010_2025_mobile_phone_theft,9,GBR,Increased by around 20%,15,image
+crime_trend_2010_2025_mobile_phone_theft,9,GBR,Stayed the same,5,image
+crime_trend_2010_2025_mobile_phone_theft,9,GBR,Decreased,1,image
+crime_trend_2010_2025_vehicle_theft,9,GBR,Increased by more than 70%,11,image
+crime_trend_2010_2025_vehicle_theft,9,GBR,Increased by around 70%,10,image
+crime_trend_2010_2025_vehicle_theft,9,GBR,Increased by around 50%,17,image
+crime_trend_2010_2025_vehicle_theft,9,GBR,Increased by around 20%,24,image
+crime_trend_2010_2025_vehicle_theft,9,GBR,Stayed the same,19,image
+crime_trend_2010_2025_vehicle_theft,9,GBR,Decreased,7,image
+crime_trend_2010_2025_burglary,9,GBR,Increased by more than 70%,8,image
+crime_trend_2010_2025_burglary,9,GBR,Increased by around 70%,7,image
+crime_trend_2010_2025_burglary,9,GBR,Increased by around 50%,16,image
+crime_trend_2010_2025_burglary,9,GBR,Increased by around 20%,25,image
+crime_trend_2010_2025_burglary,9,GBR,Stayed the same,21,image
+crime_trend_2010_2025_burglary,9,GBR,Decreased,11,image
+crime_trend_2010_2025_murder,9,GBR,Increased by more than 70%,5,image
+crime_trend_2010_2025_murder,9,GBR,Increased by around 70%,3,image
+crime_trend_2010_2025_murder,9,GBR,Increased by around 50%,8,image
+crime_trend_2010_2025_murder,9,GBR,Increased by around 20%,21,image
+crime_trend_2010_2025_murder,9,GBR,Stayed the same,32,image
+crime_trend_2010_2025_murder,9,GBR,Decreased,18,image
+police_officers_change_2018_2025_ew,24,GBR,Increased by more than 20%,2,image
+police_officers_change_2018_2025_ew,24,GBR,Increased by 20%,4,image
+police_officers_change_2018_2025_ew,24,GBR,Increased by 5%,12,image
+police_officers_change_2018_2025_ew,24,GBR,Stayed the same,7,image
+police_officers_change_2018_2025_ew,24,GBR,Decreased by 5%,22,image
+police_officers_change_2018_2025_ew,24,GBR,Decreased by 20%,29,image
+police_officers_change_2018_2025_ew,24,GBR,Decreased by more than 20%,12,image
+police_officers_change_2018_2025_ew,25,Green,Increased by more than 20%,1,image
+police_officers_change_2018_2025_ew,25,Green,Increased by 20%,8,image
+police_officers_change_2018_2025_ew,25,Green,Increased by 5%,14,image
+police_officers_change_2018_2025_ew,25,Green,Stayed the same,7,image
+police_officers_change_2018_2025_ew,25,Green,Decreased by 5%,23,image
+police_officers_change_2018_2025_ew,25,Green,Decreased by 20%,27,image
+police_officers_change_2018_2025_ew,25,Green,Decreased by more than 20%,8,image
+police_officers_change_2018_2025_ew,25,Labour,Increased by more than 20%,1,image
+police_officers_change_2018_2025_ew,25,Labour,Increased by 20%,5,image
+police_officers_change_2018_2025_ew,25,Labour,Increased by 5%,14,image
+police_officers_change_2018_2025_ew,25,Labour,Stayed the same,6,image
+police_officers_change_2018_2025_ew,25,Labour,Decreased by 5%,22,image
+police_officers_change_2018_2025_ew,25,Labour,Decreased by 20%,29,image
+police_officers_change_2018_2025_ew,25,Labour,Decreased by more than 20%,12,image
+police_officers_change_2018_2025_ew,25,Lib Dem,Increased by more than 20%,2,image
+police_officers_change_2018_2025_ew,25,Lib Dem,Increased by 20%,3,image
+police_officers_change_2018_2025_ew,25,Lib Dem,Increased by 5%,14,image
+police_officers_change_2018_2025_ew,25,Lib Dem,Stayed the same,10,image
+police_officers_change_2018_2025_ew,25,Lib Dem,Decreased by 5%,21,image
+police_officers_change_2018_2025_ew,25,Lib Dem,Decreased by 20%,29,image
+police_officers_change_2018_2025_ew,25,Lib Dem,Decreased by more than 20%,10,image
+police_officers_change_2018_2025_ew,25,Conservative,Increased by 20%,3,image
+police_officers_change_2018_2025_ew,25,Conservative,Increased by 5%,14,image
+police_officers_change_2018_2025_ew,25,Conservative,Stayed the same,8,image
+police_officers_change_2018_2025_ew,25,Conservative,Decreased by 5%,23,image
+police_officers_change_2018_2025_ew,25,Conservative,Decreased by 20%,34,image
+police_officers_change_2018_2025_ew,25,Conservative,Decreased by more than 20%,9,image
+police_officers_change_2018_2025_ew,25,Reform UK,Increased by more than 20%,1,image
+police_officers_change_2018_2025_ew,25,Reform UK,Increased by 5%,10,image
+police_officers_change_2018_2025_ew,25,Reform UK,Stayed the same,6,image
+police_officers_change_2018_2025_ew,25,Reform UK,Decreased by 5%,23,image
+police_officers_change_2018_2025_ew,25,Reform UK,Decreased by 20%,33,image
+police_officers_change_2018_2025_ew,25,Reform UK,Decreased by more than 20%,18,image
+police_officers_change_2018_2025_ew,26,Gen Z,Increased by more than 20%,2,image
+police_officers_change_2018_2025_ew,26,Gen Z,Increased by 20%,9,image
+police_officers_change_2018_2025_ew,26,Gen Z,Increased by 5%,17,image
+police_officers_change_2018_2025_ew,26,Gen Z,Stayed the same,10,image
+police_officers_change_2018_2025_ew,26,Gen Z,Decreased by 5%,21,image
+police_officers_change_2018_2025_ew,26,Gen Z,Decreased by 20%,17,image
+police_officers_change_2018_2025_ew,26,Gen Z,Decreased by more than 20%,4,image
+police_officers_change_2018_2025_ew,26,Millennial,Increased by more than 20%,3,image
+police_officers_change_2018_2025_ew,26,Millennial,Increased by 20%,5,image
+police_officers_change_2018_2025_ew,26,Millennial,Increased by 5%,10,image
+police_officers_change_2018_2025_ew,26,Millennial,Stayed the same,7,image
+police_officers_change_2018_2025_ew,26,Millennial,Decreased by 5%,22,image
+police_officers_change_2018_2025_ew,26,Millennial,Decreased by 20%,28,image
+police_officers_change_2018_2025_ew,26,Millennial,Decreased by more than 20%,10,image
+police_officers_change_2018_2025_ew,26,Gen X,Increased by 20%,2,image
+police_officers_change_2018_2025_ew,26,Gen X,Increased by 5%,10,image
+police_officers_change_2018_2025_ew,26,Gen X,Stayed the same,7,image
+police_officers_change_2018_2025_ew,26,Gen X,Decreased by 5%,22,image
+police_officers_change_2018_2025_ew,26,Gen X,Decreased by 20%,31,image
+police_officers_change_2018_2025_ew,26,Gen X,Decreased by more than 20%,15,image
+police_officers_change_2018_2025_ew,26,Baby Boomer,Increased by more than 20%,1,image
+police_officers_change_2018_2025_ew,26,Baby Boomer,Increased by 20%,1,image
+police_officers_change_2018_2025_ew,26,Baby Boomer,Increased by 5%,12,image
+police_officers_change_2018_2025_ew,26,Baby Boomer,Stayed the same,5,image
+police_officers_change_2018_2025_ew,26,Baby Boomer,Decreased by 5%,22,image
+police_officers_change_2018_2025_ew,26,Baby Boomer,Decreased by 20%,35,image
+police_officers_change_2018_2025_ew,26,Baby Boomer,Decreased by more than 20%,17,image
+uk_ethnic_white_share,8,Ethnic minority respondents,h,56.4,image
+uk_ethnic_white_share,8,White respondents,h,55.5,image
+uk_ethnic_white_share,8,Lib Dem,h,59.8,image
+uk_ethnic_white_share,8,Labour,h,59.7,image
+uk_ethnic_white_share,8,Green,h,60.7,image
+uk_ethnic_white_share,8,Reform UK,h,52.7,image
+uk_ethnic_white_share,8,Conservative,h,53.4,image
+uk_ethnic_white_share,8,truth,t,83,image
+uk_ethnic_asian_share,8,Ethnic minority respondents,h,15.8,image
+uk_ethnic_asian_share,8,White respondents,h,14.6,image
+uk_ethnic_asian_share,8,Lib Dem,h,13.2,image
+uk_ethnic_asian_share,8,Labour,h,13.4,image
+uk_ethnic_asian_share,8,Green,h,12.2,image
+uk_ethnic_asian_share,8,Reform UK,h,17.1,image
+uk_ethnic_asian_share,8,Conservative,h,16.9,image
+uk_ethnic_asian_share,8,truth,t,8.6,image
+uk_ethnic_black_share,8,Ethnic minority respondents,h,12.4,image
+uk_ethnic_black_share,8,White respondents,h,14.2,image
+uk_ethnic_black_share,8,Lib Dem,h,12.4,image
+uk_ethnic_black_share,8,Labour,h,11.9,image
+uk_ethnic_black_share,8,Green,h,12.2,image
+uk_ethnic_black_share,8,Reform UK,h,15.2,image
+uk_ethnic_black_share,8,Conservative,h,14.9,image
+uk_ethnic_black_share,8,truth,t,3.7,image
+uk_ethnic_mixed_share,8,Ethnic minority respondents,h,9.8,image
+uk_ethnic_mixed_share,8,White respondents,h,10.4,image
+uk_ethnic_mixed_share,8,Lib Dem,h,9.5,image
+uk_ethnic_mixed_share,8,Labour,h,10.6,image
+uk_ethnic_mixed_share,8,Green,h,9.7,image
+uk_ethnic_mixed_share,8,Reform UK,h,9.9,image
+uk_ethnic_mixed_share,8,Conservative,h,9.6,image
+uk_ethnic_mixed_share,8,truth,t,2.7,image
+uk_ethnic_other_share,8,Ethnic minority respondents,h,5.6,image
+uk_ethnic_other_share,8,White respondents,h,5.3,image
+uk_ethnic_other_share,8,Lib Dem,h,5.1,image
+uk_ethnic_other_share,8,Labour,h,4.4,image
+uk_ethnic_other_share,8,Green,h,5.2,image
+uk_ethnic_other_share,8,Reform UK,h,5.1,image
+uk_ethnic_other_share,8,Conservative,h,5.2,image
+uk_ethnic_other_share,8,truth,t,2,image
+mps_ethnic_minority_share,11,GBR,h,15,image
+mps_ethnic_minority_share,11,truth,t,14,image
+muslim_share_ew,13,GBR,h,20,image
+muslim_share_ew,13,truth,t,6.5,image
+muslim_share_ew,14,Conservative,h,30,image
+muslim_share_ew,14,Labour,h,15,image
+muslim_share_ew,14,Lib Dem,h,20,image
+muslim_share_ew,14,Reform UK,h,20,image
+muslim_share_ew,14,Green,h,15,image
+negative_towards_muslims_gb,17,GBR,h,37,image
+negative_towards_muslims_gb,17,truth,t,32,image
+negative_towards_muslims_gb,18,Conservative,h,40,image
+negative_towards_muslims_gb,18,Labour,h,30,image
+negative_towards_muslims_gb,18,Lib Dem,h,30,image
+negative_towards_muslims_gb,18,Reform UK,h,50,image
+negative_towards_muslims_gb,18,Green,h,30,image
+negative_towards_muslims_gb,2,GBR,h,37,executive summary
+negative_towards_muslims_gb,2,truth,t,32,executive summary
+negative_towards_muslims_gb,2,Conservative,h,40,executive summary
+negative_towards_muslims_gb,2,Labour,h,30,executive summary
+negative_towards_muslims_gb,2,Lib Dem,h,30,executive summary
+negative_towards_muslims_gb,2,Reform UK,h,50,executive summary
+negative_towards_muslims_gb,2,Green,h,30,executive summary
+christian_share_ew,19,GBR,h,40,image
+christian_share_ew,19,truth,t,46,image
+christian_share_ew,19,Conservative,h,45,image
+christian_share_ew,19,Labour,h,43,image
+christian_share_ew,19,Lib Dem,h,40,image
+christian_share_ew,19,Reform UK,h,40,image
+christian_share_ew,19,Green,h,40,image
+muslim_share_ew,2,GBR,h,20,executive summary
+muslim_share_ew,2,truth,t,6.5,executive summary
+net_migration_change_ye_june_2025,7,GBR,Increased significantly,29,image
+net_migration_change_ye_june_2025,7,GBR,Increased slightly,34,image
+net_migration_change_ye_june_2025,7,GBR,Neither increased nor decreased,12,image
+net_migration_change_ye_june_2025,7,GBR,Decreased slightly,15,image
+net_migration_change_ye_june_2025,7,GBR,Decreased significantly,4,image
+uk_immigrant_share,13,GBR,h,18,image
+uk_immigrant_share,13,truth,t,18.9,image
+births_foreign_born_parent_ew_bands_30_70,14,GBR,h,30,image
+births_foreign_born_parent_ew_bands_30_70,14,truth,t,39.5,image
+births_foreign_born_parent_ew_bands_10_50,14,GBR,h,20,image
+births_foreign_born_parent_ew_bands_10_50,14,truth,t,39.5,image
+want_immigration_reduced_a_lot_gb,20,GBR,h,60,image
+want_immigration_reduced_a_lot_gb,20,truth,t,43,image
+want_immigration_reduced_a_lot_gb,20,Conservative,h,67,image
+want_immigration_reduced_a_lot_gb,20,Labour,h,50,image
+want_immigration_reduced_a_lot_gb,20,Lib Dem,h,50,image
+want_immigration_reduced_a_lot_gb,20,Reform UK,h,80,image
+want_immigration_reduced_a_lot_gb,20,Green,h,50,image
+want_immigration_reduced_a_lot_gb,21,Conservative,h,67,image
+want_immigration_reduced_a_lot_gb,21,Labour,h,50,image
+want_immigration_reduced_a_lot_gb,21,Lib Dem,h,50,image
+want_immigration_reduced_a_lot_gb,21,Reform UK,h,80,image
+want_immigration_reduced_a_lot_gb,21,Green,h,50,image
+social_housing_lettings_non_uk_lead_eng,27,GBR,h,30,image
+social_housing_lettings_non_uk_lead_eng,27,truth,t,13,image
+social_housing_lettings_non_uk_lead_eng,28,Conservative,h,30,image
+social_housing_lettings_non_uk_lead_eng,28,Labour,h,20,image
+social_housing_lettings_non_uk_lead_eng,28,Lib Dem,h,20,image
+social_housing_lettings_non_uk_lead_eng,28,Reform UK,h,45,image
+social_housing_lettings_non_uk_lead_eng,28,Green,h,16,image
+social_housing_lettings_refugee_lead_eng,27,GBR,h,20,image
+social_housing_lettings_refugee_lead_eng,27,truth,t,2,image
+social_housing_lettings_refugee_lead_eng,28,Conservative,h,25,image
+social_housing_lettings_refugee_lead_eng,28,Labour,h,10,image
+social_housing_lettings_refugee_lead_eng,28,Lib Dem,h,10,image
+social_housing_lettings_refugee_lead_eng,28,Reform UK,h,35,image
+social_housing_lettings_refugee_lead_eng,28,Green,h,10,image
+immigrants_by_reason_asylum,32,GBR,h,31,image
+immigrants_by_reason_asylum,32,truth,t,20,image
+immigrants_by_reason_family,32,GBR,h,21,image
+immigrants_by_reason_family,32,truth,t,9,image
+immigrants_by_reason_students,32,GBR,h,21,image
+immigrants_by_reason_students,32,truth,t,43,image
+immigrants_by_reason_workers,32,GBR,h,26,image
+immigrants_by_reason_workers,32,truth,t,27,image
+london_crime_victim_share,7,GB-LND,h,30,image
+london_crime_victim_share,7,Londoners,h,25,image
+london_crime_victim_share,7,truth,t,12.2,image
+london_crime_victim_share,8,Conservative,h,30,image
+london_crime_victim_share,8,Labour,h,22,image
+london_crime_victim_share,8,Lib Dem,h,25,image
+london_crime_victim_share,8,Reform UK,h,40,image
+london_crime_victim_share,8,Green,h,25,image
+london_crime_victim_share,2,GB-LND,h,30,executive summary
+london_crime_victim_share,2,Londoners,h,25,executive summary
+london_crime_victim_share,2,truth,t,12.2,executive summary
+london_crime_trend_2019_2025_shoplifting,12,GB-LND,Increased,79,image
+london_crime_trend_2019_2025_shoplifting,12,GB-LND,Stayed the same,11,image
+london_crime_trend_2019_2025_shoplifting,12,GB-LND,Don't know,7,image
+london_crime_trend_2019_2025_shoplifting,12,GB-LND,Decreased,3,image
+london_crime_trend_2019_2025_theft_from_person,12,GB-LND,Increased,71,image
+london_crime_trend_2019_2025_theft_from_person,12,GB-LND,Stayed the same,17,image
+london_crime_trend_2019_2025_theft_from_person,12,GB-LND,Don't know,8,image
+london_crime_trend_2019_2025_theft_from_person,12,GB-LND,Decreased,4,image
+london_crime_trend_2019_2025_total_crime,12,GB-LND,Increased,62,image
+london_crime_trend_2019_2025_total_crime,12,GB-LND,Stayed the same,19,image
+london_crime_trend_2019_2025_total_crime,12,GB-LND,Don't know,7,image
+london_crime_trend_2019_2025_total_crime,12,GB-LND,Decreased,12,image
+london_crime_trend_2019_2025_sexual_offences,12,GB-LND,Increased,58,image
+london_crime_trend_2019_2025_sexual_offences,12,GB-LND,Stayed the same,26,image
+london_crime_trend_2019_2025_sexual_offences,12,GB-LND,Don't know,10,image
+london_crime_trend_2019_2025_sexual_offences,12,GB-LND,Decreased,5,image
+london_crime_trend_2019_2025_violence_against_person,12,GB-LND,Increased,58,image
+london_crime_trend_2019_2025_violence_against_person,12,GB-LND,Stayed the same,25,image
+london_crime_trend_2019_2025_violence_against_person,12,GB-LND,Don't know,8,image
+london_crime_trend_2019_2025_violence_against_person,12,GB-LND,Decreased,9,image
+london_crime_trend_2019_2025_murder,12,GB-LND,Increased,40,image
+london_crime_trend_2019_2025_murder,12,GB-LND,Stayed the same,32,image
+london_crime_trend_2019_2025_murder,12,GB-LND,Don't know,11,image
+london_crime_trend_2019_2025_murder,12,GB-LND,Decreased,18,image
+london_unsafe_after_dark,19,GB-LND,h,60,image
+london_unsafe_after_dark,19,Londoners,h,50,image
+london_unsafe_after_dark,19,truth,t,37,image
+london_unsafe_after_dark,20,Conservative,h,60,image
+london_unsafe_after_dark,20,Labour,h,45,image
+london_unsafe_after_dark,20,Lib Dem,h,50,image
+london_unsafe_after_dark,20,Reform UK,h,70,image
+london_unsafe_after_dark,20,Green,h,50,image
+london_unsafe_after_dark,2,GB-LND,h,60,executive summary
+london_unsafe_after_dark,2,Londoners,h,50,executive summary
+london_unsafe_after_dark,2,truth,t,37,executive summary
+london_christian_share,23,GB-LND,h,40,image
+london_christian_share,23,Londoners,h,40,image
+london_christian_share,23,truth,t,41,image
+london_christian_share,24,Conservative,h,40,image
+london_christian_share,24,Labour,h,40,image
+london_christian_share,24,Lib Dem,h,40,image
+london_christian_share,24,Reform UK,h,35,image
+london_christian_share,24,Green,h,35,image
+london_muslim_share,23,GB-LND,h,35,image
+london_muslim_share,23,Londoners,h,30,image
+london_muslim_share,23,truth,t,15,image
+london_muslim_share,24,Conservative,h,40,image
+london_muslim_share,24,Labour,h,25,image
+london_muslim_share,24,Lib Dem,h,30,image
+london_muslim_share,24,Reform UK,h,50,image
+london_muslim_share,24,Green,h,25,image
+london_born_abroad_share,26,GB-LND,h,40,image
+london_born_abroad_share,26,Londoners,h,35,image
+london_born_abroad_share,26,truth,t,41,image
+london_born_abroad_share,27,Conservative,h,40,image
+london_born_abroad_share,27,Labour,h,30,image
+london_born_abroad_share,27,Lib Dem,h,30,image
+london_born_abroad_share,27,Reform UK,h,50,image
+london_born_abroad_share,27,Green,h,30,image
+london_born_abroad_share_anchored,26,GB-LND,h,35,image
+london_born_abroad_share_anchored,26,Londoners,h,30,image
+london_born_abroad_share_anchored,26,truth,t,41,image
+london_born_abroad_share_anchored,27,Conservative,h,35,image
+london_born_abroad_share_anchored,27,Labour,h,30,image
+london_born_abroad_share_anchored,27,Lib Dem,h,33,image
+london_born_abroad_share_anchored,27,Reform UK,h,45,image
+london_born_abroad_share_anchored,27,Green,h,25,image
+london_white_british_share,28,GB-LND,h,40,image
+london_white_british_share,28,Londoners,h,45,image
+london_white_british_share,28,truth,t,37,image
+london_white_british_share,29,Conservative,h,40,image
+london_white_british_share,29,Labour,h,50,image
+london_white_british_share,29,Lib Dem,h,43,image
+london_white_british_share,29,Reform UK,h,33,image
+london_white_british_share,29,Green,h,50,image
+london_white_other_share,28,GB-LND,h,15,image
+london_white_other_share,28,Londoners,h,15,image
+london_white_other_share,28,truth,t,17,image
+london_white_other_share,29,Conservative,h,15,image
+london_white_other_share,29,Labour,h,11,image
+london_white_other_share,29,Lib Dem,h,15,image
+london_white_other_share,29,Reform UK,h,10,image
+london_white_other_share,29,Green,h,15,image
+london_black_share,28,GB-LND,h,25,image
+london_black_share,28,Londoners,h,20,image
+london_black_share,28,truth,t,14,image
+london_black_share,29,Conservative,h,20,image
+london_black_share,29,Labour,h,20,image
+london_black_share,29,Lib Dem,h,20,image
+london_black_share,29,Reform UK,h,30,image
+london_black_share,29,Green,h,20,image
+london_asian_share,28,GB-LND,h,20,image
+london_asian_share,28,Londoners,h,20,image
+london_asian_share,28,truth,t,21,image
+london_asian_share,29,Conservative,h,20,image
+london_asian_share,29,Labour,h,20,image
+london_asian_share,29,Lib Dem,h,20,image
+london_asian_share,29,Reform UK,h,30,image
+london_asian_share,29,Green,h,20,image
+london_leave_within_5_years,39,GB-LND,h,30,image
+london_leave_within_5_years,39,truth,t,24,image
+london_receives_more_public_spending_tf,41,GB-LND,True,69,image
+london_receives_more_public_spending_tf,41,GB-LND,False,7,image
+london_receives_more_public_spending_tf,41,GB-LND,Don't know,25,image
+london_receives_more_public_spending_tf,41,Londoners,True,58,image
+london_receives_more_public_spending_tf,41,Londoners,False,17,image
+london_receives_more_public_spending_tf,41,Londoners,Don't know,25,image
+london_pays_more_tax_than_receives_tf,41,GB-LND,True,30,image
+london_pays_more_tax_than_receives_tf,41,GB-LND,False,23,image
+london_pays_more_tax_than_receives_tf,41,GB-LND,Don't know,47,image
+london_pays_more_tax_than_receives_tf,41,Londoners,True,54,image
+london_pays_more_tax_than_receives_tf,41,Londoners,False,8,image
+london_pays_more_tax_than_receives_tf,41,Londoners,Don't know,38,image

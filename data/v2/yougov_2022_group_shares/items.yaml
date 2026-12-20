@@ -1,0 +1,635 @@
+# Item dictionary for yougov_2022_group_shares (YouGov / U.S. News, 14-20 Jan 2022, two samples of 1,000 US adult citizens).
+# Wording: the stem is verbatim from YouGov's Datawrapper chart description ("If you had to guess, what percentage of American adults...");
+# the group label is the chart row label as printed (typos kept: "athiests", "advaned"). The per-item topline was not located, so
+# wording_status is stem_plus_chart_label for every item. H = weighted mean (gwI93) and weighted median (ePQos), 0-100.
+items:
+  - item_id: income_over_1m
+    wording: "If you had to guess, what percentage of American adults... have a household income over $1 million?"
+    chart_label: "Have a household income over $1 million"
+    wording_status: stem_plus_chart_label
+    survey: 1
+    response_format: numeric 0-100 percent (no don't-know option reported)
+    item_type: share
+    scale: percent
+    transform: logit
+    truth_type: official
+    t_flag: unverified
+    truth_source: ""
+    t_value_yougov: 0
+    notes: "YouGov prints a true value of 0; no official share of adults in households with income over $1 million was found (ACS/CPS top-code at $200,000); a zero truth is also undefined on the logit scale, so the item is held in unverified.csv"
+  - item_id: transgender
+    wording: "If you had to guess, what percentage of American adults... are transgender?"
+    chart_label: "Are transgender"
+    wording_status: stem_plus_chart_label
+    survey: 1
+    response_format: numeric 0-100 percent (no don't-know option reported)
+    item_type: share
+    scale: percent
+    transform: logit
+    truth_type: official
+    t_flag: gallup_2021
+    truth_source: "Gallup, LGBT Identification in U.S. Ticks Up to 7.1% (17 Feb 2022): 0.7% of U.S. adults identify as transgender, 13 telephone polls Jan-Dec 2021, n=12,416"
+    t_value_yougov: 0.6
+    notes: "self-identification among adults 18+"
+  - item_id: income_over_500k
+    wording: "If you had to guess, what percentage of American adults... have a household income over $500,000?"
+    chart_label: "Have a household income over $500,000"
+    wording_status: stem_plus_chart_label
+    survey: 1
+    response_format: numeric 0-100 percent (no don't-know option reported)
+    item_type: share
+    scale: percent
+    transform: logit
+    truth_type: official
+    t_flag: yougov_stated
+    truth_source: "YouGov chart value (source not itemised; ACS/CPS tables top-code at $200,000)"
+    t_value_yougov: 0.74
+    notes: "follow-up: IRS SOI or CPS ASEC microdata share of adults in households with income over $500,000"
+  - item_id: muslim
+    wording: "If you had to guess, what percentage of American adults... are Muslim?"
+    chart_label: "Are Muslim"
+    wording_status: stem_plus_chart_label
+    survey: 2
+    response_format: numeric 0-100 percent (no don't-know option reported)
+    item_type: share
+    scale: percent
+    transform: logit
+    truth_type: official
+    t_flag: pew_2017
+    truth_source: "Pew Research Center, New estimates show U.S. Muslim population continues to grow (3 Jan 2018): about 3.45 million Muslims of all ages, 1.1% of the total U.S. population in 2017"
+    t_value_yougov: 1
+    notes: "share of the total population (all ages), not of adults; no later Pew point estimate before the fieldwork"
+  - item_id: native_american
+    wording: "If you had to guess, what percentage of American adults... are Native American?"
+    chart_label: "Are Native American"
+    wording_status: stem_plus_chart_label
+    survey: 1
+    response_format: numeric 0-100 percent (no don't-know option reported)
+    item_type: share
+    scale: percent
+    transform: logit
+    truth_type: official
+    t_flag: census_vintage2021_18plus
+    truth_source: "U.S. Census Bureau, Vintage 2021 population estimates (sc-est2021-alldata6.csv), American Indian and Alaska Native alone, any Hispanic origin, resident population 18+, 1 July 2021"
+    t_value_yougov: 1.1
+    notes: "AIAN alone (not in combination) among residents 18+"
+  - item_id: bisexual
+    wording: "If you had to guess, what percentage of American adults... are bisexual?"
+    chart_label: "Are bisexual"
+    wording_status: stem_plus_chart_label
+    survey: 1
+    response_format: numeric 0-100 percent (no don't-know option reported)
+    item_type: share
+    scale: percent
+    transform: logit
+    truth_type: official
+    t_flag: gallup_2021
+    truth_source: "Gallup, LGBT Identification in U.S. Ticks Up to 7.1% (17 Feb 2022): 4.0% of U.S. adults identify as bisexual, 2021 data, n=12,416"
+    t_value_yougov: 3.1
+    notes: "self-identification among adults 18+"
+  - item_id: asian
+    wording: "If you had to guess, what percentage of American adults... are Asian?"
+    chart_label: "Are Asian"
+    wording_status: stem_plus_chart_label
+    survey: 1
+    response_format: numeric 0-100 percent (no don't-know option reported)
+    item_type: share
+    scale: percent
+    transform: logit
+    truth_type: official
+    t_flag: census_vintage2021_18plus
+    truth_source: "U.S. Census Bureau, Vintage 2021 population estimates (sc-est2021-alldata6.csv), Asian alone, any Hispanic origin, resident population 18+, 1 July 2021"
+    t_value_yougov: 6.1
+    notes: "Asian alone among residents 18+"
+  - item_id: gay_or_lesbian
+    wording: "If you had to guess, what percentage of American adults... are gay or lesbian?"
+    chart_label: "Are gay or lesbian"
+    wording_status: stem_plus_chart_label
+    survey: 1
+    response_format: numeric 0-100 percent (no don't-know option reported)
+    item_type: share
+    scale: percent
+    transform: logit
+    truth_type: official
+    t_flag: gallup_2021
+    truth_source: "Gallup, LGBT Identification in U.S. Ticks Up to 7.1% (17 Feb 2022): gay 1.5% plus lesbian 1.0% of U.S. adults, 2021 data, n=12,416"
+    t_value_yougov: 2.1
+    notes: "sum of the gay and lesbian self-identification shares"
+  - item_id: vegan_or_vegetarian
+    wording: "If you had to guess, what percentage of American adults... are vegan or vegetarian?"
+    chart_label: "Are vegan or vegetarian"
+    wording_status: stem_plus_chart_label
+    survey: 2
+    response_format: numeric 0-100 percent (no don't-know option reported)
+    item_type: share
+    scale: percent
+    transform: logit
+    truth_type: official
+    t_flag: gallup_2018
+    truth_source: "Gallup, Snapshot: Few Americans Vegetarian or Vegan (1 Aug 2018): 5% of U.S. adults say they are vegetarian and 3% vegan, 1-11 Jul 2018, n=1,033"
+    t_value_yougov: 5
+    notes: "Gallup asks vegetarian and vegan separately and does not print the union; the vegetarian share is used (vegans largely a subset); last Gallup measurement before the fieldwork"
+  - item_id: live_in_texas
+    wording: "If you had to guess, what percentage of American adults... live in Texas?"
+    chart_label: "Live in Texas"
+    wording_status: stem_plus_chart_label
+    survey: 2
+    response_format: numeric 0-100 percent (no don't-know option reported)
+    item_type: share
+    scale: percent
+    transform: logit
+    truth_type: official
+    t_flag: census_vintage2021_18plus
+    truth_source: "U.S. Census Bureau, Vintage 2021 population estimates (sc-est2021-alldata6.csv), Texas resident population 18+ over U.S. resident population 18+, 1 July 2021"
+    t_value_yougov: 8.51
+    notes: "residents 18+"
+  - item_id: live_in_nyc
+    wording: "If you had to guess, what percentage of American adults... live in New York City?"
+    chart_label: "Live in New York City"
+    wording_status: stem_plus_chart_label
+    survey: 2
+    response_format: numeric 0-100 percent (no don't-know option reported)
+    item_type: share
+    scale: percent
+    transform: logit
+    truth_type: official
+    t_flag: census_vintage2021_city
+    truth_source: "U.S. Census Bureau, Vintage 2021 city population estimates (sub-est2021_36.csv): New York city 8,467,513 over U.S. resident population 331,893,745, 1 July 2021"
+    t_value_yougov: 2.72
+    notes: "all ages (city estimates are not published by age); adult share not available"
+  - item_id: jewish
+    wording: "If you had to guess, what percentage of American adults... are Jewish?"
+    chart_label: "Are Jewish"
+    wording_status: stem_plus_chart_label
+    survey: 2
+    response_format: numeric 0-100 percent (no don't-know option reported)
+    item_type: share
+    scale: percent
+    transform: logit
+    truth_type: official
+    t_flag: pew_2020
+    truth_source: "Pew Research Center, Jewish Americans in 2020 (11 May 2021): 5.8 million adults, 2.4% of all U.S. adults, are Jewish (1.7% by religion, 0.6% Jews of no religion)"
+    t_value_yougov: 2
+    notes: "adults 18+, Jews by religion plus Jews of no religion"
+  - item_id: live_in_california
+    wording: "If you had to guess, what percentage of American adults... live in California?"
+    chart_label: "Live in California"
+    wording_status: stem_plus_chart_label
+    survey: 2
+    response_format: numeric 0-100 percent (no don't-know option reported)
+    item_type: share
+    scale: percent
+    transform: logit
+    truth_type: official
+    t_flag: census_vintage2021_18plus
+    truth_source: "U.S. Census Bureau, Vintage 2021 population estimates (sc-est2021-alldata6.csv), California resident population 18+ over U.S. resident population 18+, 1 July 2021"
+    t_value_yougov: 11.77
+    notes: "residents 18+"
+  - item_id: atheist
+    wording: "If you had to guess, what percentage of American adults... are athiests?"
+    chart_label: "Are athiests"
+    wording_status: stem_plus_chart_label
+    survey: 2
+    response_format: numeric 0-100 percent (no don't-know option reported)
+    item_type: share
+    scale: percent
+    transform: logit
+    truth_type: official
+    t_flag: pew_2021
+    truth_source: "Pew Research Center, About Three-in-Ten U.S. Adults Are Now Religiously Unaffiliated (14 Dec 2021), NPORS 29 May-25 Aug 2021: 4% of U.S. adults describe themselves as atheists"
+    t_value_yougov: 3.1
+    notes: "self-description among adults"
+  - item_id: first_gen_immigrants
+    wording: "If you had to guess, what percentage of American adults... are first-generation immigrants?"
+    chart_label: "Are first-generation immigrants"
+    wording_status: stem_plus_chart_label
+    survey: 1
+    response_format: numeric 0-100 percent (no don't-know option reported)
+    item_type: share
+    scale: percent
+    transform: logit
+    truth_type: official
+    t_flag: yougov_stated
+    truth_source: "YouGov chart value (source not itemised; ACS foreign-born share)"
+    t_value_yougov: 13.7
+    notes: "follow-up: ACS 2021 1-year B05003 foreign-born share of the population 18+ (Census API now requires a key; www2 CPS foreign-born table URL not found)"
+  - item_id: left_handed
+    wording: "If you had to guess, what percentage of American adults... are left-handed?"
+    chart_label: "Are left-handed"
+    wording_status: stem_plus_chart_label
+    survey: 2
+    response_format: numeric 0-100 percent (no don't-know option reported)
+    item_type: share
+    scale: percent
+    transform: logit
+    truth_type: official
+    t_flag: yougov_stated
+    truth_source: "YouGov chart value (no official statistic exists)"
+    t_value_yougov: 11
+    notes: "follow-up: Papadatou-Pastou et al. 2020 meta-analysis gives 10.6% left-handedness; not an official source"
+  - item_id: union_members
+    wording: "If you had to guess, what percentage of American adults... are members of a union?"
+    chart_label: "Are members of a union"
+    wording_status: stem_plus_chart_label
+    survey: 2
+    response_format: numeric 0-100 percent (no don't-know option reported)
+    item_type: share
+    scale: percent
+    transform: logit
+    truth_type: official
+    t_flag: bls_2021_derived
+    truth_source: "BLS, Union Members 2021 (20 Jan 2022): 14,012 thousand union members among wage and salary workers 16+; divided by the Census Vintage 2021 resident population 18+ (258,327,312)"
+    t_value_yougov: 4.2
+    notes: "BLS counts employed wage and salary workers who are union members (16+); denominator is all residents 18+, so the share is a derived figure"
+  - item_id: advanced_degree
+    wording: "If you had to guess, what percentage of American adults... have an advanced degree?"
+    chart_label: "Have an advanced degree"
+    wording_status: stem_plus_chart_label
+    survey: 1
+    response_format: numeric 0-100 percent (no don't-know option reported)
+    item_type: share
+    scale: percent
+    transform: logit
+    truth_type: official
+    t_flag: census_cps2021_18plus
+    truth_source: "U.S. Census Bureau, CPS ASEC 2021, Educational Attainment Table 1 (civilian noninstitutionalized population 18+): master's 24,292 + professional 3,453 + doctoral 4,740 thousand over 253,418 thousand"
+    t_value_yougov: 12.04
+    notes: "master's, professional or doctoral degree among adults 18+"
+  - item_id: income_over_100k
+    wording: "If you had to guess, what percentage of American adults... have a household income over $100,000?"
+    chart_label: "Have a household income over $100,000"
+    wording_status: stem_plus_chart_label
+    survey: 1
+    response_format: numeric 0-100 percent (no don't-know option reported)
+    item_type: share
+    scale: percent
+    transform: logit
+    truth_type: official
+    t_flag: census_cps_hinc01_2021
+    truth_source: "U.S. Census Bureau, CPS ASEC 2022 table HINC-01, households by total money income in 2021: households with income $100,000 and over divided by all households (131,202 thousand)"
+    t_value_yougov: 33.6
+    notes: "share of households, not of adults; computed in build.py from the $2,500-interval columns"
+  - item_id: hispanic
+    wording: "If you had to guess, what percentage of American adults... are Hispanic?"
+    chart_label: "Are Hispanic"
+    wording_status: stem_plus_chart_label
+    survey: 1
+    response_format: numeric 0-100 percent (no don't-know option reported)
+    item_type: share
+    scale: percent
+    transform: logit
+    truth_type: official
+    t_flag: census_vintage2021_18plus
+    truth_source: "U.S. Census Bureau, Vintage 2021 population estimates (sc-est2021-alldata6.csv), Hispanic origin (any race), resident population 18+, 1 July 2021"
+    t_value_yougov: 16.8
+    notes: "residents 18+"
+  - item_id: veteran
+    wording: "If you had to guess, what percentage of American adults... are a military veteran?"
+    chart_label: "Are a military veteran"
+    wording_status: stem_plus_chart_label
+    survey: 2
+    response_format: numeric 0-100 percent (no don't-know option reported)
+    item_type: share
+    scale: percent
+    transform: logit
+    truth_type: official
+    t_flag: census_acs2021_derived
+    truth_source: "U.S. Census Bureau, Facts for Features: Veterans Day 2022: 16.5 million military veterans in 2021 (ACS 2021 1-year); divided by the Vintage 2021 resident population 18+ (258,327,312)"
+    t_value_yougov: 6.2
+    notes: "ACS civilian veterans over the resident population 18+ (ACS denominator is the civilian population 18+); derived figure"
+  - item_id: black
+    wording: "If you had to guess, what percentage of American adults... are Black?"
+    chart_label: "Are Black"
+    wording_status: stem_plus_chart_label
+    survey: 1
+    response_format: numeric 0-100 percent (no don't-know option reported)
+    item_type: share
+    scale: percent
+    transform: logit
+    truth_type: official
+    t_flag: census_vintage2021_18plus
+    truth_source: "U.S. Census Bureau, Vintage 2021 population estimates (sc-est2021-alldata6.csv), Black alone, any Hispanic origin, resident population 18+, 1 July 2021"
+    t_value_yougov: 12
+    notes: "Black alone among residents 18+ (Black alone non-Hispanic would be lower)"
+  - item_id: catholic
+    wording: "If you had to guess, what percentage of American adults... are Catholic?"
+    chart_label: "Are Catholic"
+    wording_status: stem_plus_chart_label
+    survey: 2
+    response_format: numeric 0-100 percent (no don't-know option reported)
+    item_type: share
+    scale: percent
+    transform: logit
+    truth_type: official
+    t_flag: pew_2021
+    truth_source: "Pew Research Center, About Three-in-Ten U.S. Adults Are Now Religiously Unaffiliated (14 Dec 2021), NPORS 2021: 21% of U.S. adults describe themselves as Catholic"
+    t_value_yougov: 22
+    notes: "self-description among adults"
+  - item_id: passport
+    wording: "If you had to guess, what percentage of American adults... have a passport?"
+    chart_label: "Have a passport"
+    wording_status: stem_plus_chart_label
+    survey: 2
+    response_format: numeric 0-100 percent (no don't-know option reported)
+    item_type: share
+    scale: percent
+    transform: logit
+    truth_type: official
+    t_flag: yougov_stated
+    truth_source: "YouGov chart value (source not itemised)"
+    t_value_yougov: 37
+    notes: "follow-up: State Department passports-in-circulation count over adults (travel.state.gov passport statistics)"
+  - item_id: college_degree
+    wording: "If you had to guess, what percentage of American adults... have at least a college degree?"
+    chart_label: "Have at least a college degree"
+    wording_status: stem_plus_chart_label
+    survey: 1
+    response_format: numeric 0-100 percent (no don't-know option reported)
+    item_type: share
+    scale: percent
+    transform: logit
+    truth_type: official
+    t_flag: census_cps2021_18plus
+    truth_source: "U.S. Census Bureau, CPS ASEC 2021, Educational Attainment Table 1 (population 18+): bachelor's 56,258 + master's 24,292 + professional 3,453 + doctoral 4,740 thousand over 253,418 thousand"
+    t_value_yougov: 33.3
+    notes: "bachelor's degree or higher among adults 18+"
+  - item_id: own_house
+    wording: "If you had to guess, what percentage of American adults... own a house?"
+    chart_label: "Own a house"
+    wording_status: stem_plus_chart_label
+    survey: 1
+    response_format: numeric 0-100 percent (no don't-know option reported)
+    item_type: share
+    scale: percent
+    transform: logit
+    truth_type: official
+    t_flag: census_hvs_2021q4
+    truth_source: "U.S. Census Bureau, Housing Vacancies and Homeownership, Historical Table 14: U.S. homeownership rate, fourth quarter 2021"
+    t_value_yougov: 65.4
+    notes: "share of occupied housing units that are owner-occupied, not share of adults who own a house"
+  - item_id: read_book
+    wording: "If you had to guess, what percentage of American adults... have read a book in the past year?"
+    chart_label: "Have read a book in the past year"
+    wording_status: stem_plus_chart_label
+    survey: 2
+    response_format: numeric 0-100 percent (no don't-know option reported)
+    item_type: share
+    scale: percent
+    transform: logit
+    truth_type: official
+    t_flag: pew_2021
+    truth_source: "Pew Research Center, Three-in-ten Americans now read e-books (6 Jan 2022): 75% of U.S. adults read a book in any format in the past 12 months, 25 Jan-8 Feb 2021, n=1,502"
+    t_value_yougov: 77
+    notes: "any format, past 12 months"
+  - item_id: republicans
+    wording: "If you had to guess, what percentage of American adults... are Republicans?"
+    chart_label: "Are Republicans"
+    wording_status: stem_plus_chart_label
+    survey: 2
+    response_format: numeric 0-100 percent (no don't-know option reported)
+    item_type: share
+    scale: percent
+    transform: logit
+    truth_type: official
+    t_flag: gallup_2021q4
+    truth_source: "Gallup, U.S. Political Party Preferences Shifted Greatly During 2021 (17 Jan 2022): Republican or Republican-leaning 47% of U.S. adults, Oct-Dec 2021 quarterly average"
+    t_value_yougov: 47
+    notes: "identifiers plus leaners; identifiers alone were 28%"
+  - item_id: income_over_50k
+    wording: "If you had to guess, what percentage of American adults... have a household income over $50,000?"
+    chart_label: "Have a household income over $50,000"
+    wording_status: stem_plus_chart_label
+    survey: 1
+    response_format: numeric 0-100 percent (no don't-know option reported)
+    item_type: share
+    scale: percent
+    transform: logit
+    truth_type: official
+    t_flag: census_cps_hinc01_2021
+    truth_source: "U.S. Census Bureau, CPS ASEC 2022 table HINC-01, households by total money income in 2021: households with income $50,000 and over divided by all households"
+    t_value_yougov: 62.21
+    notes: "share of households, not of adults; computed in build.py"
+  - item_id: democrats
+    wording: "If you had to guess, what percentage of American adults... are Democrats?"
+    chart_label: "Are Democrats"
+    wording_status: stem_plus_chart_label
+    survey: 2
+    response_format: numeric 0-100 percent (no don't-know option reported)
+    item_type: share
+    scale: percent
+    transform: logit
+    truth_type: official
+    t_flag: gallup_2021q4
+    truth_source: "Gallup, U.S. Political Party Preferences Shifted Greatly During 2021 (17 Jan 2022): Democrat or Democratic-leaning 42% of U.S. adults, Oct-Dec 2021 quarterly average"
+    t_value_yougov: 42
+    notes: "identifiers plus leaners; identifiers alone were 28%"
+  - item_id: own_gun
+    wording: "If you had to guess, what percentage of American adults... own gun?"
+    chart_label: "Own gun"
+    wording_status: stem_plus_chart_label
+    survey: 2
+    response_format: numeric 0-100 percent (no don't-know option reported)
+    item_type: share
+    scale: percent
+    transform: logit
+    truth_type: official
+    t_flag: gallup_2021
+    truth_source: "Gallup, Gun Owners Increasingly Cite Crime as Reason for Ownership (17 Nov 2021): 31% of U.S. adults personally own a gun, 1-19 Oct 2021, n=823"
+    t_value_yougov: 32
+    notes: "personal ownership (household ownership is higher)"
+  - item_id: married
+    wording: "If you had to guess, what percentage of American adults... are married?"
+    chart_label: "Are married"
+    wording_status: stem_plus_chart_label
+    survey: 1
+    response_format: numeric 0-100 percent (no don't-know option reported)
+    item_type: share
+    scale: percent
+    transform: logit
+    truth_type: official
+    t_flag: yougov_stated
+    truth_source: "YouGov chart value (source not itemised; Census CPS marital status)"
+    t_value_yougov: 51.1
+    notes: "follow-up: CPS 2021 Table A1 married share of adults 18+ (www2 URL returned 404 on 2026-11-25)"
+  - item_id: obese
+    wording: "If you had to guess, what percentage of American adults... are obese?"
+    chart_label: "Are obese"
+    wording_status: stem_plus_chart_label
+    survey: 1
+    response_format: numeric 0-100 percent (no don't-know option reported)
+    item_type: share
+    scale: percent
+    transform: logit
+    truth_type: official
+    t_flag: cdc_nhanes_2017_mar2020
+    truth_source: "CDC, Adult Obesity Facts: prevalence of obesity among U.S. adults 20 and over was 41.9% during 2017-March 2020 (NHANES prepandemic files, Stierman et al. 2021, NHSR 158)"
+    t_value_yougov: 42.4
+    notes: "adults 20+ measured BMI >= 30; question says adults (18+)"
+  - item_id: christian
+    wording: "If you had to guess, what percentage of American adults... are Christian?"
+    chart_label: "Are Christian"
+    wording_status: stem_plus_chart_label
+    survey: 2
+    response_format: numeric 0-100 percent (no don't-know option reported)
+    item_type: share
+    scale: percent
+    transform: logit
+    truth_type: official
+    t_flag: pew_2021
+    truth_source: "Pew Research Center, About Three-in-Ten U.S. Adults Are Now Religiously Unaffiliated (14 Dec 2021), NPORS 2021: 63% of U.S. adults are Christian"
+    t_value_yougov: 70
+    notes: "self-identified Christians of all varieties"
+  - item_id: at_least_one_child
+    wording: "If you had to guess, what percentage of American adults... have at least one child?"
+    chart_label: "Have at least one child"
+    wording_status: stem_plus_chart_label
+    survey: 1
+    response_format: numeric 0-100 percent (no don't-know option reported)
+    item_type: share
+    scale: percent
+    transform: logit
+    truth_type: official
+    t_flag: yougov_stated
+    truth_source: "YouGov chart value (source not itemised)"
+    t_value_yougov: 57.26
+    notes: "follow-up: no official adult-level share located (CPS fertility tables cover women 15-50)"
+  - item_id: flown_on_plane
+    wording: "If you had to guess, what percentage of American adults... have flown on a plane?"
+    chart_label: "Have flown on a plane"
+    wording_status: stem_plus_chart_label
+    survey: 2
+    response_format: numeric 0-100 percent (no don't-know option reported)
+    item_type: share
+    scale: percent
+    transform: logit
+    truth_type: official
+    t_flag: yougov_stated
+    truth_source: "YouGov chart value (YouGov internal poll)"
+    t_value_yougov: 88
+    notes: "no official statistic exists"
+  - item_id: fully_vaccinated
+    wording: "If you had to guess, what percentage of American adults... are fully vaccinated against COVID-19?"
+    chart_label: "Are fully vaccinated against COVID-19"
+    wording_status: stem_plus_chart_label
+    survey: 1
+    response_format: numeric 0-100 percent (no don't-know option reported)
+    item_type: share
+    scale: percent
+    transform: logit
+    truth_type: official
+    t_flag: cdc_data_tracker_2022_01_20
+    truth_source: "CDC COVID Data Tracker, COVID-19 Vaccinations in the United States, Jurisdiction (data.cdc.gov unsk-b7fc), location US, 20 Jan 2022: Series_Complete_18PlusPop_Pct = 73.7"
+    t_value_yougov: 66
+    notes: "share of the population 18+ with a completed primary series on the last fieldwork day; YouGov's 66 is close to the all-ages share (63.2 on 20 Jan 2022)"
+  - item_id: white
+    wording: "If you had to guess, what percentage of American adults... are white?"
+    chart_label: "Are white"
+    wording_status: stem_plus_chart_label
+    survey: 1
+    response_format: numeric 0-100 percent (no don't-know option reported)
+    item_type: share
+    scale: percent
+    transform: logit
+    truth_type: official
+    t_flag: census_vintage2021_18plus
+    truth_source: "U.S. Census Bureau, Vintage 2021 population estimates (sc-est2021-alldata6.csv), White alone, not Hispanic, resident population 18+, 1 July 2021"
+    t_value_yougov: 64.1
+    notes: "white alone non-Hispanic (YouGov's 64.1 is close to this definition); white alone of any origin is 77.1"
+  - item_id: voted_2020
+    wording: "If you had to guess, what percentage of American adults... voted in the 2020 election?"
+    chart_label: "Voted in the 2020 election"
+    wording_status: stem_plus_chart_label
+    survey: 2
+    response_format: numeric 0-100 percent (no don't-know option reported)
+    item_type: share
+    scale: percent
+    transform: logit
+    truth_type: official
+    t_flag: census_cps_nov2020
+    truth_source: "U.S. Census Bureau, 2020 Presidential Election Voting and Registration Tables (press release 29 Apr 2021): 66.8% of citizens 18 and older reported voting"
+    t_value_yougov: 61.7
+    notes: "self-reported turnout among citizens 18+ (the survey samples adult citizens); YouGov's 61.7 is close to the share of all residents 18+"
+  - item_id: income_over_25k
+    wording: "If you had to guess, what percentage of American adults... have a household income over $25,000?"
+    chart_label: "Have a household income over $25,000"
+    wording_status: stem_plus_chart_label
+    survey: 1
+    response_format: numeric 0-100 percent (no don't-know option reported)
+    item_type: share
+    scale: percent
+    transform: logit
+    truth_type: official
+    t_flag: census_cps_hinc01_2021
+    truth_source: "U.S. Census Bureau, CPS ASEC 2022 table HINC-01, households by total money income in 2021: households with income $25,000 and over divided by all households"
+    t_value_yougov: 81.9
+    notes: "share of households, not of adults; computed in build.py"
+  - item_id: pet
+    wording: "If you had to guess, what percentage of American adults... have a pet?"
+    chart_label: "Have a pet"
+    wording_status: stem_plus_chart_label
+    survey: 2
+    response_format: numeric 0-100 percent (no don't-know option reported)
+    item_type: share
+    scale: percent
+    transform: logit
+    truth_type: official
+    t_flag: yougov_stated
+    truth_source: "YouGov chart value (source not itemised; industry surveys only)"
+    t_value_yougov: 66.5
+    notes: "no official statistic exists"
+  - item_id: high_school_degree
+    wording: "If you had to guess, what percentage of American adults... have at least a high school degree?"
+    chart_label: "Have at least a high school degree"
+    wording_status: stem_plus_chart_label
+    survey: 1
+    response_format: numeric 0-100 percent (no don't-know option reported)
+    item_type: share
+    scale: percent
+    transform: logit
+    truth_type: official
+    t_flag: census_cps2021_18plus
+    truth_source: "U.S. Census Bureau, CPS ASEC 2021, Educational Attainment Table 1 (population 18+): high school graduate or higher over 253,418 thousand"
+    t_value_yougov: 89.4
+    notes: "high school graduate (incl. equivalency) or higher among adults 18+"
+  - item_id: own_car
+    wording: "If you had to guess, what percentage of American adults... own a car?"
+    chart_label: "Own a car"
+    wording_status: stem_plus_chart_label
+    survey: 2
+    response_format: numeric 0-100 percent (no don't-know option reported)
+    item_type: share
+    scale: percent
+    transform: logit
+    truth_type: official
+    t_flag: yougov_stated
+    truth_source: "YouGov chart value (source not itemised)"
+    t_value_yougov: 88
+    notes: "follow-up: ACS 2021 DP04 households with a vehicle available is a household, not personal, measure"
+  - item_id: drivers_license
+    wording: "If you had to guess, what percentage of American adults... have a driver's license?"
+    chart_label: "Have a driver's license"
+    wording_status: stem_plus_chart_label
+    survey: 2
+    response_format: numeric 0-100 percent (no don't-know option reported)
+    item_type: share
+    scale: percent
+    transform: logit
+    truth_type: official
+    t_flag: yougov_stated
+    truth_source: "YouGov chart value (FHWA licensed drivers, year not stated)"
+    t_value_yougov: 83.38
+    notes: "follow-up: FHWA Highway Statistics 2020 table DL-1C licensed drivers over the population 18+"
+  - item_id: smartphone
+    wording: "If you had to guess, what percentage of American adults... own a smartphone?"
+    chart_label: "Own a smartphone"
+    wording_status: stem_plus_chart_label
+    survey: 2
+    response_format: numeric 0-100 percent (no don't-know option reported)
+    item_type: share
+    scale: percent
+    transform: logit
+    truth_type: official
+    t_flag: pew_2021
+    truth_source: "Pew Research Center, Mobile Fact Sheet: 85% of U.S. adults own a smartphone, survey of 8 Feb 2021"
+    t_value_yougov: 85
+    notes: "adults 18+"

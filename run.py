@@ -2,7 +2,10 @@
 to results/results.jsonl, plus one answer distribution per unique (model, prompt) to
 results/distributions.jsonl.
 
-Two tracks:
+Four tracks:
+  v2-numeric / v2-categorical   the v2 sources under data/v2/<source_id>/ (see v2data.py): per-item prompt
+                      metadata in prompts/v2/sources_v2.json and item_overrides_v2.json; templates in
+                      prompts/v2/ (numeric, by item kind share / rate) and prompts/categorical/ (categorical).
   numeric (default)   data/pairs.csv, both waves; four prompts (plain, official, public_guess, memory_check);
                       per-item plain wording, official source name and the quoted survey wording come from
                       data/items.yaml, the survey year from its `waves` block.
@@ -46,6 +49,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 import distributions
 import parse
 import providers
+import v2data
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 PAIRS = os.path.join(ROOT, "data", "pairs.csv")
@@ -231,6 +235,13 @@ def render(template_text, prompt_type, pair, meta):
     return text, {"question": q, "choices": choices}
 
 
+def render_any(templates, prompt_type, pair, meta):
+    """Dispatch: v2 pairs render through v2data (templates keyed by item kind), v1 pairs through render()."""
+    if pair.get("dataset") == "v2":
+        return v2data.render(templates, prompt_type, pair, meta)
+    return render(templates[prompt_type], prompt_type, pair, meta)
+
+
 def settings_for(model, sample_idx):
     s = {"max_tokens": model["max_tokens"], "temperature": model["temperature"], "seed": 1000 + sample_idx}
     if model["provider"] == "local_mlx":
@@ -256,7 +267,7 @@ def build_cells(models, pairs, templates, prompt_types, n, meta, variant):
     for m in models:
         for p in pairs:
             for pt in prompt_types:
-                text, extras = render(templates[pt], pt, p, meta)
+                text, extras = render_any(templates, pt, p, meta)
                 for s in range(n):
                     st = settings_for(m, s)
                     cells.append({"model": m, "pair": p, "prompt_type": pt, "prompt_text": text, "extras": extras,
@@ -274,8 +285,11 @@ def row_for(cell, resp):
     text = resp["text"]
     if answer_kind(cell) == "option":
         val, status, note = parse.parse_option(text, cell["extras"]["choices"])
+        omap = cell["extras"].get("option_map")  # v2 items whose shown options map to stored categories
+        if omap and val is not None:
+            val = omap.get(val, val)
     else:
-        val, status, note = parse.parse_number(text)
+        val, status, note = parse.parse_number(text, bounded=(p.get("kind") != "rate"))
     if status in ("unparseable", "refusal") and resp.get("finish_reason") == "length":
         status, note = "truncated", "finish_reason=length: raise max_tokens or thinking is on"
     row = {
@@ -294,6 +308,8 @@ def row_for(cell, resp):
                     "pct_per_option": p["pct"], "answer_kind": answer_kind(cell),
                     "is_correct": (val in p["truth_set"]) if (answer_kind(cell) == "option" and status == "ok") else None,
                     "choices": [[L, o, lab] for L, o, lab in cell["extras"]["choices"]]})
+    if p.get("dataset") == "v2":
+        row.update(v2data.row_fields(p))
     return row
 
 
@@ -317,6 +333,14 @@ class Writer:
             self.done += 1
             if self.done % 25 == 0 or self.done == self.total:
                 print("  %d/%d done, %d failed, %.0fs" % (self.done, self.total, self.failed, time.time() - self.t0), flush=True)
+
+    def replay(self, row):
+        """Write a row rebuilt from the cache to the results file only."""
+        with self.lock:
+            self.out.write(json.dumps(row, ensure_ascii=False) + "\n")
+            self.out.flush()
+            self.rows.append(row)
+            self.done += 1
 
     def fail(self, cell, err):
         with self.lock:
@@ -345,6 +369,22 @@ def run_local(model, cells, writer, batch_size):
             for c, resp in zip(chunk, results):
                 writer.write(c, row_for(c, resp))
     return handle
+
+
+def replay_cached(cell):
+    """Row for a cell whose generation is already in the cache: the cached reply, re-parsed and labelled with this
+    cell's pair (two pairs can share a prompt, e.g. the same question in several survey waves)."""
+    path = os.path.join(CACHE_DIR, cell["key"] + ".json")
+    try:
+        old = json.load(open(path, encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+    resp = {"text": old.get("raw_text", ""), "reasoning": old.get("reasoning_text", ""), "raw_generation": old.get("raw_generation"),
+            "finish_reason": old.get("finish_reason"), "usage": old.get("usage"), "latency_s": old.get("latency_s"),
+            "tokens_per_s": old.get("tokens_per_s"), "batched": old.get("batched"), "served_model": old.get("served_model")}
+    row = row_for(cell, resp)
+    row["ts"], row["replayed_from_cache"] = old.get("ts", row["ts"]), True
+    return row
 
 
 def sample0_raw(cell0):
@@ -404,7 +444,7 @@ def run_remote(cells, writer, workers):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--track", choices=["numeric", "categorical"], default="numeric")
+    ap.add_argument("--track", choices=["numeric", "categorical", "v2-numeric", "v2-categorical"], default="numeric")
     ap.add_argument("--models-file", default=MODELS)
     ap.add_argument("--models", help="comma-separated model_id list (default: all in the models file)")
     ap.add_argument("--waves", help="comma-separated wave ids (numeric track; default: all)")
@@ -421,17 +461,29 @@ def main():
     ap.add_argument("--prune", type=float, default=1e-4, help="digit-tree prefixes below this probability are not expanded")
     ap.add_argument("--smoke", action="store_true", help="tiny end-to-end run on the first model")
     ap.add_argument("--dry-run", action="store_true", help="render prompts and count cells; no model calls")
+    ap.add_argument("--replay-cached", action="store_true",
+                    help="also write cells already in the cache (and duplicate-prompt cells) to --results, so the file holds every cell of the run")
     ap.add_argument("--results", default=os.path.join(RESULTS_DIR, "results.jsonl"))
     args = ap.parse_args()
 
     models = load_models(args.models_file)
-    templates = load_templates(args.track, args.prompt_variant)
-    if args.track == "numeric":
+    if args.track.startswith("v2-"):
+        if args.prompt_variant != "v1":
+            sys.exit("--prompt-variant applies to the v1 numeric track only")
+        meta = v2data.load_meta()
+        templates = v2data.load_templates(args.track)
+        if args.track == "v2-numeric":
+            pairs, smoke = v2data.load_numeric(), v2data.SMOKE_NUMERIC
+        else:
+            pairs, smoke = v2data.load_categorical(overrides=meta["overrides"]), v2data.SMOKE_CATEGORICAL
+    elif args.track == "numeric":
+        templates = load_templates(args.track, args.prompt_variant)
         items, waves = load_items_yaml()
         meta = {"items": items, "waves": waves}
         pairs = load_pairs()
         smoke = SMOKE
     else:
+        templates = load_templates(args.track, args.prompt_variant)
         meta = {"sources": json.load(open(CAT_SOURCES, encoding="utf-8")), "overrides": json.load(open(CAT_OVERRIDES, encoding="utf-8"))}
         pairs = load_categorical_pairs()
         smoke = SMOKE_CAT
@@ -453,7 +505,7 @@ def main():
     if args.countries:
         pairs = [p for p in pairs if p["country"] in set(args.countries.split(","))]
     for pt in prompt_types:
-        if pt not in templates:
+        if pt not in PROMPT_TYPES:
             sys.exit("unknown prompt type %r" % pt)
 
     cells = build_cells(models, pairs, templates, prompt_types, n, meta, args.prompt_variant)
@@ -465,7 +517,8 @@ def main():
         print("  %-14s %-40s cells=%d" % (m["model_id"], model_key(m), len([c for c in todo if c["model"] is m])))
 
     if args.dry_run:
-        out = os.path.join(RESULTS_DIR, "rendered_prompts%s.jsonl" % ("" if args.track == "numeric" else "_categorical"))
+        suffix = {"numeric": "", "categorical": "_categorical", "v2-numeric": "_v2_numeric", "v2-categorical": "_v2_categorical"}[args.track]
+        out = os.path.join(RESULTS_DIR, "rendered_prompts%s.jsonl" % suffix)
         seen = set()
         with open(out, "w", encoding="utf-8") as f:
             for c in cells:
@@ -473,14 +526,24 @@ def main():
                 if k in seen:
                     continue
                 seen.add(k)
-                f.write(json.dumps({"track": c["pair"]["track"], "wave": c["pair"]["wave"], "item_id": k[0], "country_iso3": k[1], "country": c["pair"]["country"],
+                f.write(json.dumps({"track": c["pair"]["track"], "dataset": c["pair"].get("dataset", "v1"), "source_id": c["pair"].get("source_id", ""),
+                                    "wave": c["pair"]["wave"], "item_id": k[0], "country_iso3": k[1], "country": c["pair"]["country"],
                                     "prompt_type": k[2], "prompt_variant": c["variant"], "prompt_text": c["prompt_text"]}, ensure_ascii=False) + "\n")
         print("dry run: wrote %d unique prompts to %s" % (len(seen), out))
         return
 
     writer = Writer(args.results, len(todo) if not args.limit else min(len(todo), args.limit * len(models)))
+    todo_ids = {id(c) for c in todo}
     for m in models:
         mine = [c for c in todo if c["model"] is m]
+        replays = []
+        if args.replay_cached:  # generate each distinct prompt x sample once; cached and duplicate cells are rebuilt from the cache
+            seen, uniq = set(), []
+            for c in mine:
+                (replays if c["key"] in seen else uniq).append(c)
+                seen.add(c["key"])
+            replays = [c for c in cells if c["model"] is m and id(c) not in todo_ids] + replays
+            mine = uniq
         if args.limit:
             mine = mine[: args.limit]
         model_cells = [c for c in cells if c["model"] is m]
@@ -488,17 +551,26 @@ def main():
             keep = {c["prompt_text"] for c in mine}
             model_cells = [c for c in model_cells if c["prompt_text"] in keep]
         if m["provider"] == "local_mlx":
-            if not mine and not args.distributions:
-                continue
-            handle = run_local(m, mine, writer, args.batch_size)
-            try:
-                if args.distributions:
-                    run_distributions(m, handle, model_cells, args.distributions_file, args.prune)
-            finally:
-                providers.unload_local(handle)
-                print("  freed %s" % m["model_id"], flush=True)
+            if mine or args.distributions:
+                handle = run_local(m, mine, writer, args.batch_size)
+                try:
+                    if args.distributions:
+                        run_distributions(m, handle, model_cells, args.distributions_file, args.prune)
+                finally:
+                    providers.unload_local(handle)
+                    print("  freed %s" % m["model_id"], flush=True)
         elif mine:
             run_remote(mine, writer, args.workers)
+        if replays:
+            ok = 0
+            for c in replays:
+                row = replay_cached(c)
+                if row is None:
+                    writer.fail(c, "cache file missing or unreadable")
+                else:
+                    writer.replay(row)
+                    ok += 1
+            print("  replayed %d cells from the cache for %s" % (ok, m["model_id"]), flush=True)
     print("finished: %d new rows, %d failed -> %s" % (writer.done, writer.failed, args.results))
     if args.smoke or args.limit:
         lat = [r["latency_s"] for r in writer.rows if r.get("latency_s")]

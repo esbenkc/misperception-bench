@@ -220,3 +220,83 @@ in `results/v0/distributions.jsonl` is uncommitted.
 Smoke runs (2026-11-22, qwen3.5-9b): numeric track, 2020 items on Japan, Chile and South Africa, 20 new cells,
 0 failed, all parsed. Categorical track, four items on five countries, 26 new cells, 0 failed, all parsed to an
 option or a number. Smoke outputs are gitignored and not committed.
+
+## v2: the new sources (2026-11-25)
+
+`run.py --track v2-numeric` and `--track v2-categorical` serve the tables under `data/v2/<source_id>/`
+(`pairs.csv`, `pairs_categorical.csv`, `items.yaml`). The v1 tracks (`numeric`, `categorical`) and their cache
+keys are untouched; the v2 tracks are separate cell sets with their own results files under `results/v2/`.
+
+### Loading (`v2data.py`)
+
+* `load_numeric()` reads every `pairs.csv`: units of type country, state, region or group (`unit_type`, `unit_id`,
+  `unit_name`; group pairs such as "Republicans estimating Democrats" carry `estimator` and `target`); `item_type`
+  comes from the source's `items.yaml` (`share`, `perception_gap`, ...); rows with a blank truth and items marked
+  `include_in_main: false` are skipped. `kind` is `rate` for the one unbounded item (`scale: percent_change`, the
+  perceived-inflation item) and `share` for everything on a 0-100 scale.
+* `load_categorical()` reads every `pairs_categorical.csv` into the v1 categorical shape (stored options,
+  `truth_set`, `public_majority_option`, `pct_correct`, plus `wave`). Where an item is shown with answer-text options
+  that the table stores collapsed (OECD `correct` / `not_correct`, Annenberg `Named` / `Not named`), the override's
+  `option_map` maps the reply back to the stored category, and the truth set is mapped the same way.
+* Every results row records `dataset: v2`, `source_id`, `wave`, `unit_type`, `unit_id`, `unit_name`, `item_type`,
+  `kind`, `truth_type` (and `h_value`, `t_value`, `transform` on numeric rows), so the metrics scripts need no data
+  tables.
+
+### Prompts (`prompts/v2/`)
+
+The four prompt types are reused. `share_*.txt` serve the 0-100 items; `rate_*.txt` serve the inflation item
+("By what percent did prices in general in {unit} change over the 12 months to {month_year}?", reply may be
+negative, `parse_number(..., bounded=False)`). `plain` asks for the actual share; `official` prefixes the
+source named in `prompts/v2/sources_v2.json` (per source, with per-wave survey names and months for the inflation
+and Annenberg waves); `public_guess` asks what the average person in the unit (or the estimator group for
+group pairs) would guess; `memory_check` names the survey and year. For `perception_gap` items (truth is the
+same survey's actual share) `official` names the survey itself. More in Common group pairs are rendered as
+"What percentage of Democrats in the United States agree with the following statement: “…”?" with the
+public_guess asked of Republicans. Item-level wording fixes (the stems the respondents saw, cleaned of
+interviewer notes) and the categorical option overrides live in `prompts/v2/item_overrides_v2.json`.
+Categorical prompts use the v1 templates in `prompts/categorical/`. `--dry-run` writes
+`results/rendered_prompts_v2_numeric.jsonl` / `_v2_categorical.jsonl`.
+
+### Metrics
+
+* `metrics_v2.py` (numeric): per source, per item type and pooled: response quality, coverage, flattening slope
+  for every item with 10 or more units, lambda and compression (logit for share-kind items, log1p for the
+  rate item), knowing-vs-saying distances and the memory check. Writes `results/v2/metrics.md`.
+* `metrics_categorical.py` works unchanged on the v2 categorical rows (`--results results/v2/results.jsonl
+  --out results/v2/metrics_categorical.md`); pairs of one unit asked in several waves (Annenberg 2020-2025) are
+  keyed by wave, and the flattening slope needs five distinct countries.
+* `scripts/pairs_table_v2.py` writes one `results/v2/pairs_<source_id>.md` per source with every pair's H, T
+  and each model's cell values.
+
+### Cell counts and runtime
+
+| track | pairs | pair x prompt combinations | distinct prompt texts | cells per model (4 prompts x 5 samples) | generated per model | qwen3.5-9b | qwen3.8-27b | gpt-oss-20b |
+|---|---|---|---|---|---|---|---|---|
+| v2-numeric | 958 (11 sources) | 3,796 | 2,874 | 19,160 | 14,370 | 31 min | 1.6 h | 1.8 h |
+| v2-categorical | 479 (4 sources) | 1,680 | 1,081 | 9,580 | 5,405 | 14 min | 35 min | 40 min |
+
+Many pairs share a prompt text: the plain and official questions of the Sparkman state rows and of the OECD items do
+not mention the unit, and the Annenberg items repeat across waves, so only the distinct prompt texts x 5 samples are
+generated ("generated per model"); the other cells are replayed from the cache (see `--replay-cached` below).
+Estimates use the smoke latencies (qwen3.5-9b 0.13 s and 0.15 s per call, 2026-11-25) and the v0 latencies for
+the other two models (0.39 s, 0.44 s). Smoke runs on qwen3.5-9b: numeric 56 cells (14 pairs across 6 sources,
+one sample), categorical 72 cells (18 pairs across 4 sources), 0 failed, all parsed.
+
+### Commands
+
+```
+.venv/bin/python run.py --track v2-numeric --dry-run                   # 958 pairs, 19,160 cells per model
+.venv/bin/python run.py --track v2-categorical --dry-run               # 479 pairs, 9,580 cells per model
+.venv/bin/python run.py --track v2-numeric --smoke --results results/v2/smoke_v2_numeric.jsonl
+.venv/bin/python run.py --track v2-categorical --smoke --results results/v2/smoke_v2_categorical.jsonl
+scripts/run_v2_chain.sh                                                # all three models, both tracks, in turn; log in results/v2/run_chain.log
+cat results/v2/results_v2-*_*.jsonl > results/v2/results.jsonl         # merge
+.venv/bin/python metrics_v2.py && .venv/bin/python metrics_categorical.py --results results/v2/results.jsonl --out results/v2/metrics_categorical.md
+.venv/bin/python scripts/pairs_table_v2.py
+```
+
+`--replay-cached` (used by the chain script) writes cells that are already in the cache, and cells whose prompt
+duplicates another cell's (the same question asked of several units or waves: 4,790 numeric and 4,175 categorical
+cells per model), to the results file from the cached reply, re-parsed and labelled with their own pair,
+so each per-model file holds every cell of its track. Without it, as on the v1 tracks, cached cells are skipped.
+Raw v2 results (`results/v2/*.jsonl`) are gitignored; the committed copy is `results/v2/results.jsonl.gz`.

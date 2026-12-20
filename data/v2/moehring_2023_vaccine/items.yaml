@@ -1,0 +1,27 @@
+# moehring_2023_vaccine: Moehring, Collis, Garimella, Rahimian, Aral and Eckles (2023), "Providing normative
+# information increases intentions to accept a COVID-19 vaccine", Nature Communications 14:126,
+# doi 10.1038/s41467-022-35052-4 (CC BY 4.0). MIT/Facebook "COVID-19 Beliefs, Behaviors and Norms" survey;
+# the 23 countries with continuous collection, Jul 2020-Mar 2021 (19 biweekly waves); Facebook-recruited,
+# weighted by Facebook to each country's adult population. Wording verbatim from the SI (Supplementary
+# Note 2, pre-registration variables) and the paper's Fig. 2 caption.
+items:
+  - item_id: covid_vaccine_community_acceptance_perceived
+    name: Perceived number out of 100 people in the respondent's community who would take a COVID-19 vaccine
+    item_type: perception_gap
+    scale: percent
+    transform: logit
+    truth_type: same_survey
+    response_format: "open numeric 0-100 (no don't-know option)"
+    public_question_wording: "Out of 100 people in your community, how many do you think would take a COVID-19 vaccine if it were made available?"
+    truth_question_wording: "If a vaccine for COVID-19 becomes available, would you choose to get vaccinated?"
+    truth_question_responses: "Yes / No / Don't know (missing grouped with Don't know)"
+    truth_source: "Same survey: the weighted country share answering Yes, as shown to respondents in the experiment's last information version (FigureS3a.csv, version 11, narrow definition)"
+    truth_alternatives: "t_value_broad_yes_plus_dk = the broad definition (Yes plus Don't know) from the same file; t_value_fig1_wave19_yes = the final-wave (March 2021) Yes share from the Figure 1 source data; t_value_fig1_waves7_19_mean_yes = the mean Yes share over the belief-collection period (waves 7-19, Oct 2020-Mar 2021)"
+    h_definition: "Mean of the Figure 2 belief histograms (5-point bins, bin midpoints), weighted responses Oct 2020-Mar 2021; h_median is bin-interpolated; h_n is the weighted count behind the histogram"
+    notes: >
+      Caveats recorded per row: (1) Facebook-user sample, reweighted to the adult population, not a
+      probability sample; (2) the belief item asks about "your community", the truth is the country-wide
+      share (definition_match = approximate); (3) h_mean is computed from binned source data, so it carries
+      up to +-2.5 points of binning error and is probably slightly high because answers heap on round
+      numbers; (4) the shown shares were computed from "the previous month" at each version update, so
+      version 11 reflects early 2021, not the whole belief-collection window.

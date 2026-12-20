@@ -1,0 +1,49 @@
+# Item dictionary for douenne_2023_netherlands (Douenne, Sund and van der Weele, WIL WP 2024/15; LISS panel,
+# June-July 2023, N = 4,501). Wording is the paper's own English translation of the questionnaire (online
+# appendix C, "Survey (English translation)", appendix p.16 / pdf p.37); the Dutch on-screen text is not
+# published in the working paper. Both items were preceded by a video defining income and wealth and the
+# 10-people / pie inequality measure (appendix D), and answered on a 0-100 slider with no don't-know option.
+items:
+  - item_id: income_top10_share
+    name: Share of total yearly income earned by the 10% biggest earners in the Netherlands
+    wording: "What percentage of the total yearly income in The Netherlands do you think is earned by the 10% biggest earners in The Netherlands? Give your best guess between 0% and 100%."
+    wording_status: verbatim_english_translation_from_paper_appendix
+    questionnaire_label: Q1a
+    response_format: "Slider from 0% to 100% (appendix C); no don't-know option; asked only in the Income and Both treatment arms"
+    item_type: share
+    scale: percent
+    transform: logit
+    truth_type: official
+    truth_source: "Post-tax-and-transfer top-10% income share, Bruil et al. 2022 (CPB DP 436, distributional national accounts for 2016), as stated by the paper (p.2, fn 7): 26%"
+    t_value: 26
+    t_reference_year: 2016
+    h_stat: mean
+    notes: >
+      H = 46.4 is the mean in the Income treatment arm (N = 1,119; Table A.4 col 1), the figure the paper's text
+      reports (Section 3.1). Median 44, SD 21.5, IQR 30-64. The Both arm (N = 1,099) gives mean 46.3, median 42.
+      Respondents were shown a definition of income as total after-tax income including labour income,
+      government transfers and asset income (appendix D), consistent with the post-tax truth. Cross-check:
+      WID pre-tax national income top-10% share for the Netherlands is 29.4 (2019) to 30.0 (2022) on the Our
+      World in Data mirror; CPB's pre-tax figure is 31.
+  - item_id: wealth_top10_share
+    name: Share of total wealth owned by the 10% richest people in the Netherlands
+    wording: "What percentage of the total wealth in The Netherlands do you think is owned by the 10% richest people in The Netherlands? Give your best guess between 0% and 100%."
+    wording_status: verbatim_english_translation_from_paper_appendix
+    questionnaire_label: Q1b
+    response_format: "Slider from 0% to 100% (appendix C); no don't-know option; asked only in the Wealth and Both treatment arms"
+    item_type: share
+    scale: percent
+    transform: logit
+    truth_type: official
+    truth_source: "Top-10% share of total wealth excluding pension wealth, CBS Statistische Trends 2020 'Pensioenvermogen en vermogensongelijkheid' (households, 2018), as stated by the paper (p.2, fn 9): 62%; 48% including pension wealth"
+    t_value: 62
+    t_reference_year: 2018
+    h_stat: mean
+    notes: >
+      H = 49.8 is the mean in the Wealth treatment arm (N = 1,108; Table A.4 col 2). Median 50, SD 22.6, IQR 30-70.
+      The Both arm (N = 1,099) gives mean 53.9, median 55. One third of the Wealth arm (378) saw a wealth
+      definition that includes pensions; the paper reports no difference in perceptions between the two
+      definitions (Figure A.3; 52.1 vs 51.4 in the Wealth + Both pool), and compares 49.8 with the
+      no-pension truth of 62. definition_match = approximate: the question and video are individual-level
+      ("10% richest people", joint assets split in half) while the CBS figure is per household; the
+      pension-inclusive alternative truth is 48.

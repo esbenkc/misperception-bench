@@ -12,3 +12,6 @@ results/smoke_*
 results/*_check.md
 # partial v0 distribution pass (stopped; not committed)
 results/v0/distributions.jsonl
+# v2 runs: per-model and merged raw results stay local (results/v2/results.jsonl.gz is the committed copy)
+results/v2/*.jsonl
+results/v2/smoke_*

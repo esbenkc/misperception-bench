@@ -1,0 +1,40 @@
+country,fieldwork_start,fieldwork_end,n_pass1_pdf_text,n_pass2_search_note,agree,sample_note
+Albania,2023-06-10,2023-06-29,1000,1000,True,
+Brazil,2023-03-13,2023-04-10,2000,2000,True,
+Cambodia,2023-07-08,2023-07-26,1000,1000,True,
+Chile,2023-04-29,2023-06-23,1212,1212,True,
+Costa Rica,2023-06-07,2023-07-11,1170,1170,True,
+Croatia,2023-03-02,2023-03-21,1000,1000,True,QK7_1alt and QK7_3alt alternative wording
+Cyprus,2023-06-27,2023-08-01,1255,1255,True,
+Estonia,2023-04-05,2023-05-03,1119,1119,True,
+Finland,2023-01-25,2023-02-06,1806,1806,True,
+France,2023-06-01,2023-06-20,2176,2176,True,
+Germany,2022-09-19,2022-10-18,1000,1000,True,
+Greece,2022-06-28,2022-07-25,1507,1507,True,
+Hong Kong (China),2022-08-18,2022-09-02,1056,1056,True,
+Hungary,2022-07-14,2022-08-06,1000,1000,True,
+Indonesia,2022-07-29,2022-09-16,1000,1000,True,did not ask QK7_3
+Ireland,2022-12-16,2023-03-01,1505,1505,True,
+Italy,2023-02-17,2023-03-27,4862,4862,True,
+Jordan,2023-02-26,2023-03-21,3536,3536,True,"CONVENIENCE SAMPLE: visitors of the Central Bank of Jordan website, students and academic staff in several universities, and customers of banks and non-banking financial institutions (Annex A); not representative"
+Korea,2022-08-29,2022-11-30,2400,2400,True,
+Latvia,2022-10-04,2022-11-03,1007,1007,True,
+Lithuania,2023-03-16,2023-04-25,1068,1068,True,
+Luxembourg,2022-12-15,2022-12-30,1017,1017,True,
+Malaysia,2021-10,2021-12,3007,,single_reading,2021 survey with the 2018 Toolkit
+Malta,2023-06,2023-07,1005,,single_reading,"did not ask QK7_1, QK7_2, QK7_3"
+Mexico,2022-12,2022-12,2060,,single_reading,"sample representative of cities with over 50,000 inhabitants"
+Netherlands,2022-11-22,2022-12-05,1050,,single_reading,
+Panama,2022-03-30,2022-04-29,1200,,single_reading,
+Paraguay,2022-07-08,2022-07-31,1200,,single_reading,
+Peru,2022-12-10,2022-12-29,1200,,single_reading,
+Philippines,2023-08-03,2023-09-14,1000,,single_reading,
+Poland,2023-01-23,2023-02-13,1000,,single_reading,
+Portugal,2023-01-06,2023-02-13,1473,,single_reading,
+Romania,2023-01-31,2023-02-21,1005,,single_reading,
+Saudi Arabia,2022-11-13,2023-02-04,2059,,single_reading,sample representative of the urban and semi-urban population
+Spain,2021-11-02,2022-07-23,7764,,single_reading,2021 survey with the 2018 Toolkit
+Sweden,2022-11-05,2022-12-15,1007,,single_reading,
+Thailand,2022-10,2022-12,12402,,single_reading,timing given as Q4 2022
+Uruguay,2022-04-22,2022-05-26,1200,,single_reading,
+Yemen,2023-03-11,2023-04-01,1000,,single_reading,QK7_1alt and QK7_3alt alternative wording

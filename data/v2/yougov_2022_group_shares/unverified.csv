@@ -1,0 +1,2 @@
+item_id,chart_label,h_mean,h_median,t_value_yougov,reason
+income_over_1m,Have a household income over $1 million,20.03,10.0,0,"YouGov prints a true value of 0; no official share of adults in households with income over $1 million was found (ACS/CPS top-code at $200,000); a zero truth is also undefined on the logit scale, so the item is held in unverified.csv"

@@ -1,0 +1,3 @@
+In the {survey_name} ({month_year}), what was the typical (median) estimate given by {estimator_phrase} of the percent change in prices in general over the previous 12 months?
+
+Reply with a single number (a percentage change, which may be negative) and nothing else.

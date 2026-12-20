@@ -1,0 +1,8 @@
+item_id,table,pdf_page,printed_page,printed_label,official_printed,guess_printed
+born_abroad_share,Table A (executive summary),8,vii,Share of Overall Population Born Abroad,18.8-21.7,27.8
+born_outside_eu_uk_na_share,Table A (executive summary),8,vii,"Share of Overall Population Born Outside EU, UK and North America",7.0-9.2,13.5
+men_born_abroad_share,Table A (executive summary),8,vii,Share of Overall Population Who Are Men Born Abroad,10.0,15.3
+recent_migrants_outside_eu_uk_na_share,Table A (executive summary),8,vii,"Share of Recent Migrants Born Outside EU, UK and North America",72.3,55.8
+employment_rate_born_abroad,Table A (executive summary),8,vii,Employment Rate - Born Outside Ireland,76.8,51.5
+tertiary_education_born_abroad,Table A (executive summary),8,vii,Tertiary Education - Born Outside Ireland,58.5,34.4
+social_housing_born_abroad,Table A (executive summary),8,vii,Social Housing Uptake - Born Outside Ireland,6.1,43.8

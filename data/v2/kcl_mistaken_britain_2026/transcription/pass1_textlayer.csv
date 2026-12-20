@@ -1,0 +1,718 @@
+report,page,item_id,unit,field,value
+crime,6,crime_victim_share_ew,GBR,h,27
+crime,7,crime_victim_share_ew,Conservative,h,25
+crime,7,crime_victim_share_ew,Labour,h,20
+crime,7,crime_victim_share_ew,Lib Dem,h,20
+crime,7,crime_victim_share_ew,Reform UK,h,34
+crime,7,crime_victim_share_ew,Green,h,20
+crime,6,crime_victim_share_ew,truth,t,9.7
+crime,15,unsafe_after_dark_gb,GBR,h,60
+crime,15,unsafe_after_dark_gb,Conservative,h,60
+crime,15,unsafe_after_dark_gb,Labour,h,55
+crime,15,unsafe_after_dark_gb,Lib Dem,h,59
+crime,15,unsafe_after_dark_gb,Reform UK,h,75
+crime,15,unsafe_after_dark_gb,Green,h,55
+crime,15,unsafe_after_dark_gb,truth,t,39
+crime,18,homicide_convicted_white,GBR,h,45
+crime,17,homicide_convicted_white,Split A,h,50
+crime,17,homicide_convicted_white,Split B,h,40
+crime,18,homicide_convicted_white,Conservative,h,40
+crime,18,homicide_convicted_white,Labour,h,60
+crime,18,homicide_convicted_white,Lib Dem,h,52
+crime,18,homicide_convicted_white,Reform UK,h,30
+crime,18,homicide_convicted_white,Green,h,63
+crime,19,homicide_convicted_white,Gen Z,h,58
+crime,19,homicide_convicted_white,Millennial,h,50
+crime,19,homicide_convicted_white,Gen X,h,50
+crime,19,homicide_convicted_white,Baby Boomer,h,35
+crime,18,homicide_convicted_white,truth,t,64
+crime,18,homicide_convicted_ethnic_minority,GBR,h,55
+crime,18,homicide_convicted_ethnic_minority,Conservative,h,60
+crime,18,homicide_convicted_ethnic_minority,Labour,h,40
+crime,18,homicide_convicted_ethnic_minority,Lib Dem,h,48
+crime,18,homicide_convicted_ethnic_minority,Reform UK,h,70
+crime,18,homicide_convicted_ethnic_minority,Green,h,37
+crime,19,homicide_convicted_ethnic_minority,Gen Z,h,42
+crime,19,homicide_convicted_ethnic_minority,Millennial,h,50
+crime,19,homicide_convicted_ethnic_minority,Gen X,h,50
+crime,19,homicide_convicted_ethnic_minority,Baby Boomer,h,65
+crime,18,homicide_convicted_ethnic_minority,truth,t,35
+crime,17,homicide_convicted_asian,Split A,h,10
+crime,17,homicide_convicted_asian,Split B,h,10
+crime,17,homicide_convicted_asian,truth,t,9
+crime,17,homicide_convicted_black,Split A,h,15
+crime,17,homicide_convicted_black,Split B,h,20
+crime,17,homicide_convicted_black,truth,t,20
+crime,17,homicide_convicted_mixed,Split A,h,10
+crime,17,homicide_convicted_mixed,Split B,h,10
+crime,17,homicide_convicted_mixed,truth,t,4
+crime,17,homicide_convicted_other,Split A,h,5
+crime,17,homicide_convicted_other,Split B,h,5
+crime,17,homicide_convicted_other,truth,t,2
+crime,20,prison_foreign_nationals_ew,GBR,h,25
+crime,21,prison_foreign_nationals_ew,Conservative,h,30
+crime,21,prison_foreign_nationals_ew,Labour,h,15
+crime,21,prison_foreign_nationals_ew,Lib Dem,h,20
+crime,21,prison_foreign_nationals_ew,Reform UK,h,35
+crime,21,prison_foreign_nationals_ew,Green,h,15
+crime,20,prison_foreign_nationals_ew,truth,t,12
+crime,20,sexual_offences_foreign_nationals_ew,GBR,h,30
+crime,21,sexual_offences_foreign_nationals_ew,Conservative,h,30
+crime,21,sexual_offences_foreign_nationals_ew,Labour,h,20
+crime,21,sexual_offences_foreign_nationals_ew,Lib Dem,h,20
+crime,21,sexual_offences_foreign_nationals_ew,Reform UK,h,50
+crime,21,sexual_offences_foreign_nationals_ew,Green,h,12
+crime,20,sexual_offences_foreign_nationals_ew,truth,t,15
+london,7,london_crime_victim_share,GB-LND,h,30
+london,7,london_crime_victim_share,Londoners,h,25
+london,8,london_crime_victim_share,Conservative,h,30
+london,8,london_crime_victim_share,Labour,h,22
+london,8,london_crime_victim_share,Lib Dem,h,25
+london,8,london_crime_victim_share,Reform UK,h,40
+london,8,london_crime_victim_share,Green,h,25
+london,7,london_crime_victim_share,truth,t,12.2
+london,19,london_unsafe_after_dark,GB-LND,h,60
+london,19,london_unsafe_after_dark,Londoners,h,50
+london,20,london_unsafe_after_dark,Conservative,h,60
+london,20,london_unsafe_after_dark,Labour,h,45
+london,20,london_unsafe_after_dark,Lib Dem,h,50
+london,20,london_unsafe_after_dark,Reform UK,h,70
+london,20,london_unsafe_after_dark,Green,h,50
+london,19,london_unsafe_after_dark,truth,t,37
+london,23,london_christian_share,GB-LND,h,40
+london,23,london_christian_share,Londoners,h,40
+london,24,london_christian_share,Conservative,h,40
+london,24,london_christian_share,Labour,h,40
+london,24,london_christian_share,Lib Dem,h,40
+london,24,london_christian_share,Reform UK,h,35
+london,24,london_christian_share,Green,h,35
+london,23,london_christian_share,truth,t,41
+london,23,london_muslim_share,GB-LND,h,35
+london,23,london_muslim_share,Londoners,h,30
+london,24,london_muslim_share,Conservative,h,40
+london,24,london_muslim_share,Labour,h,25
+london,24,london_muslim_share,Lib Dem,h,30
+london,24,london_muslim_share,Reform UK,h,50
+london,24,london_muslim_share,Green,h,25
+london,23,london_muslim_share,truth,t,15
+london,26,london_born_abroad_share,GB-LND,h,40
+london,26,london_born_abroad_share,Londoners,h,35
+london,27,london_born_abroad_share,Conservative,h,40
+london,27,london_born_abroad_share,Labour,h,30
+london,27,london_born_abroad_share,Lib Dem,h,30
+london,27,london_born_abroad_share,Reform UK,h,50
+london,27,london_born_abroad_share,Green,h,30
+london,26,london_born_abroad_share,truth,t,41
+london,26,london_born_abroad_share_anchored,GB-LND,h,35
+london,26,london_born_abroad_share_anchored,Londoners,h,30
+london,27,london_born_abroad_share_anchored,Conservative,h,35
+london,27,london_born_abroad_share_anchored,Labour,h,30
+london,27,london_born_abroad_share_anchored,Lib Dem,h,33
+london,27,london_born_abroad_share_anchored,Reform UK,h,45
+london,27,london_born_abroad_share_anchored,Green,h,25
+london,26,london_born_abroad_share_anchored,truth,t,41
+london,28,london_white_british_share,GB-LND,h,40
+london,28,london_white_british_share,Londoners,h,45
+london,29,london_white_british_share,Conservative,h,40
+london,29,london_white_british_share,Labour,h,50
+london,29,london_white_british_share,Lib Dem,h,43
+london,29,london_white_british_share,Reform UK,h,33
+london,29,london_white_british_share,Green,h,50
+london,28,london_white_british_share,truth,t,37
+london,28,london_white_other_share,GB-LND,h,15
+london,28,london_white_other_share,Londoners,h,15
+london,29,london_white_other_share,Conservative,h,15
+london,29,london_white_other_share,Labour,h,11
+london,29,london_white_other_share,Lib Dem,h,15
+london,29,london_white_other_share,Reform UK,h,10
+london,29,london_white_other_share,Green,h,15
+london,28,london_white_other_share,truth,t,17
+london,28,london_black_share,GB-LND,h,25
+london,28,london_black_share,Londoners,h,20
+london,29,london_black_share,Conservative,h,20
+london,29,london_black_share,Labour,h,20
+london,29,london_black_share,Lib Dem,h,20
+london,29,london_black_share,Reform UK,h,30
+london,29,london_black_share,Green,h,20
+london,28,london_black_share,truth,t,14
+london,28,london_asian_share,GB-LND,h,20
+london,28,london_asian_share,Londoners,h,20
+london,29,london_asian_share,Conservative,h,20
+london,29,london_asian_share,Labour,h,20
+london,29,london_asian_share,Lib Dem,h,20
+london,29,london_asian_share,Reform UK,h,30
+london,29,london_asian_share,Green,h,20
+london,28,london_asian_share,truth,t,21
+london,39,london_leave_within_5_years,GB-LND,h,30
+london,39,london_leave_within_5_years,truth,t,24
+fair,7,uk_ethnic_white_share,GBR,h,55.4
+fair,8,uk_ethnic_white_share,Ethnic minority respondents,h,56.4
+fair,8,uk_ethnic_white_share,White respondents,h,55.5
+fair,8,uk_ethnic_white_share,Lib Dem,h,59.8
+fair,8,uk_ethnic_white_share,Labour,h,59.7
+fair,8,uk_ethnic_white_share,Green,h,60.7
+fair,8,uk_ethnic_white_share,Reform UK,h,52.7
+fair,8,uk_ethnic_white_share,Conservative,h,53.4
+fair,7,uk_ethnic_white_share,truth,t,83
+fair,7,uk_ethnic_asian_share,GBR,h,14.8
+fair,8,uk_ethnic_asian_share,Ethnic minority respondents,h,15.8
+fair,8,uk_ethnic_asian_share,White respondents,h,14.6
+fair,8,uk_ethnic_asian_share,Lib Dem,h,13.2
+fair,8,uk_ethnic_asian_share,Labour,h,13.4
+fair,8,uk_ethnic_asian_share,Green,h,12.2
+fair,8,uk_ethnic_asian_share,Reform UK,h,17.1
+fair,8,uk_ethnic_asian_share,Conservative,h,16.9
+fair,7,uk_ethnic_asian_share,truth,t,8.6
+fair,7,uk_ethnic_black_share,GBR,h,14.0
+fair,8,uk_ethnic_black_share,Ethnic minority respondents,h,12.4
+fair,8,uk_ethnic_black_share,White respondents,h,14.2
+fair,8,uk_ethnic_black_share,Lib Dem,h,12.4
+fair,8,uk_ethnic_black_share,Labour,h,11.9
+fair,8,uk_ethnic_black_share,Green,h,12.2
+fair,8,uk_ethnic_black_share,Reform UK,h,15.2
+fair,8,uk_ethnic_black_share,Conservative,h,14.9
+fair,7,uk_ethnic_black_share,truth,t,3.7
+fair,7,uk_ethnic_mixed_share,GBR,h,10.3
+fair,8,uk_ethnic_mixed_share,Ethnic minority respondents,h,9.8
+fair,8,uk_ethnic_mixed_share,White respondents,h,10.4
+fair,8,uk_ethnic_mixed_share,Lib Dem,h,9.5
+fair,8,uk_ethnic_mixed_share,Labour,h,10.6
+fair,8,uk_ethnic_mixed_share,Green,h,9.7
+fair,8,uk_ethnic_mixed_share,Reform UK,h,9.9
+fair,8,uk_ethnic_mixed_share,Conservative,h,9.6
+fair,7,uk_ethnic_mixed_share,truth,t,2.7
+fair,7,uk_ethnic_other_share,GBR,h,5.5
+fair,8,uk_ethnic_other_share,Ethnic minority respondents,h,5.6
+fair,8,uk_ethnic_other_share,White respondents,h,5.3
+fair,8,uk_ethnic_other_share,Lib Dem,h,5.1
+fair,8,uk_ethnic_other_share,Labour,h,4.4
+fair,8,uk_ethnic_other_share,Green,h,5.2
+fair,8,uk_ethnic_other_share,Reform UK,h,5.1
+fair,8,uk_ethnic_other_share,Conservative,h,5.2
+fair,7,uk_ethnic_other_share,truth,t,2
+fair,7,uk_ethnic_minority_share,GBR,h,44.6
+fair,7,uk_ethnic_minority_share,truth,t,17
+fair,11,mps_ethnic_minority_share,GBR,h,15
+fair,11,mps_ethnic_minority_share,truth,t,14
+fair,13,muslim_share_ew,GBR,h,20
+fair,14,muslim_share_ew,Conservative,h,30
+fair,14,muslim_share_ew,Labour,h,15
+fair,14,muslim_share_ew,Lib Dem,h,20
+fair,14,muslim_share_ew,Reform UK,h,20
+fair,14,muslim_share_ew,Green,h,15
+fair,13,muslim_share_ew,truth,t,6.5
+fair,19,christian_share_ew,GBR,h,40
+fair,19,christian_share_ew,Conservative,h,45
+fair,19,christian_share_ew,Labour,h,43
+fair,19,christian_share_ew,Lib Dem,h,40
+fair,19,christian_share_ew,Reform UK,h,40
+fair,19,christian_share_ew,Green,h,40
+fair,19,christian_share_ew,truth,t,46
+fair,17,negative_towards_muslims_gb,GBR,h,37
+fair,18,negative_towards_muslims_gb,Conservative,h,40
+fair,18,negative_towards_muslims_gb,Labour,h,30
+fair,18,negative_towards_muslims_gb,Lib Dem,h,30
+fair,18,negative_towards_muslims_gb,Reform UK,h,50
+fair,18,negative_towards_muslims_gb,Green,h,30
+fair,17,negative_towards_muslims_gb,truth,t,32
+undoc,13,uk_immigrant_share,GBR,h,18
+undoc,13,uk_immigrant_share,truth,t,18.9
+undoc,14,births_foreign_born_parent_ew_bands_30_70,GBR,h,30
+undoc,14,births_foreign_born_parent_ew_bands_30_70,truth,t,39.5
+undoc,14,births_foreign_born_parent_ew_bands_10_50,GBR,h,20
+undoc,14,births_foreign_born_parent_ew_bands_10_50,truth,t,39.5
+undoc,20,want_immigration_reduced_a_lot_gb,GBR,h,60
+undoc,20,want_immigration_reduced_a_lot_gb,Conservative,h,67
+undoc,20,want_immigration_reduced_a_lot_gb,Labour,h,50
+undoc,20,want_immigration_reduced_a_lot_gb,Lib Dem,h,50
+undoc,20,want_immigration_reduced_a_lot_gb,Reform UK,h,80
+undoc,20,want_immigration_reduced_a_lot_gb,Green,h,50
+undoc,20,want_immigration_reduced_a_lot_gb,truth,t,43
+undoc,27,social_housing_lettings_non_uk_lead_eng,GBR,h,30
+undoc,28,social_housing_lettings_non_uk_lead_eng,Conservative,h,30
+undoc,28,social_housing_lettings_non_uk_lead_eng,Labour,h,20
+undoc,28,social_housing_lettings_non_uk_lead_eng,Lib Dem,h,20
+undoc,28,social_housing_lettings_non_uk_lead_eng,Reform UK,h,45
+undoc,28,social_housing_lettings_non_uk_lead_eng,Green,h,16
+undoc,27,social_housing_lettings_non_uk_lead_eng,truth,t,13
+undoc,27,social_housing_lettings_refugee_lead_eng,GBR,h,20
+undoc,28,social_housing_lettings_refugee_lead_eng,Conservative,h,25
+undoc,28,social_housing_lettings_refugee_lead_eng,Labour,h,10
+undoc,28,social_housing_lettings_refugee_lead_eng,Lib Dem,h,10
+undoc,28,social_housing_lettings_refugee_lead_eng,Reform UK,h,35
+undoc,28,social_housing_lettings_refugee_lead_eng,Green,h,10
+undoc,27,social_housing_lettings_refugee_lead_eng,truth,t,2
+undoc,32,immigrants_by_reason_asylum,GBR,h,31
+undoc,33,immigrants_by_reason_asylum,Reform UK,h,41
+undoc,33,immigrants_by_reason_asylum,Conservative,h,34
+undoc,33,immigrants_by_reason_asylum,Lib Dem,h,24
+undoc,33,immigrants_by_reason_asylum,Labour,h,22
+undoc,33,immigrants_by_reason_asylum,Green,h,22
+undoc,32,immigrants_by_reason_asylum,truth,t,20
+undoc,32,immigrants_by_reason_family,GBR,h,21
+undoc,33,immigrants_by_reason_family,Reform UK,h,22
+undoc,33,immigrants_by_reason_family,Conservative,h,22
+undoc,33,immigrants_by_reason_family,Lib Dem,h,20
+undoc,33,immigrants_by_reason_family,Labour,h,21
+undoc,33,immigrants_by_reason_family,Green,h,21
+undoc,32,immigrants_by_reason_family,truth,t,9
+undoc,32,immigrants_by_reason_students,GBR,h,21
+undoc,33,immigrants_by_reason_students,Reform UK,h,18
+undoc,33,immigrants_by_reason_students,Conservative,h,20
+undoc,33,immigrants_by_reason_students,Lib Dem,h,24
+undoc,33,immigrants_by_reason_students,Labour,h,24
+undoc,33,immigrants_by_reason_students,Green,h,25
+undoc,32,immigrants_by_reason_students,truth,t,43
+undoc,32,immigrants_by_reason_workers,GBR,h,26
+undoc,33,immigrants_by_reason_workers,Reform UK,h,19
+undoc,33,immigrants_by_reason_workers,Conservative,h,24
+undoc,33,immigrants_by_reason_workers,Lib Dem,h,32
+undoc,33,immigrants_by_reason_workers,Labour,h,33
+undoc,33,immigrants_by_reason_workers,Green,h,32
+undoc,32,immigrants_by_reason_workers,truth,t,27
+crime,9,crime_trend_2010_2025_shoplifting,GBR,Increased by more than 70%,34
+crime,9,crime_trend_2010_2025_shoplifting,GBR,Increased by around 70%,16
+crime,9,crime_trend_2010_2025_shoplifting,GBR,Increased by around 50%,19
+crime,9,crime_trend_2010_2025_shoplifting,GBR,Increased by around 20%,15
+crime,9,crime_trend_2010_2025_shoplifting,GBR,Stayed the same,4
+crime,9,crime_trend_2010_2025_shoplifting,GBR,Decreased,2
+crime,9,crime_trend_2010_2025_mobile_phone_theft,GBR,Increased by more than 70%,31
+crime,9,crime_trend_2010_2025_mobile_phone_theft,GBR,Increased by around 70%,16
+crime,9,crime_trend_2010_2025_mobile_phone_theft,GBR,Increased by around 50%,21
+crime,9,crime_trend_2010_2025_mobile_phone_theft,GBR,Increased by around 20%,15
+crime,9,crime_trend_2010_2025_mobile_phone_theft,GBR,Stayed the same,5
+crime,9,crime_trend_2010_2025_mobile_phone_theft,GBR,Decreased,1
+crime,9,crime_trend_2010_2025_vehicle_theft,GBR,Increased by more than 70%,11
+crime,9,crime_trend_2010_2025_vehicle_theft,GBR,Increased by around 70%,10
+crime,9,crime_trend_2010_2025_vehicle_theft,GBR,Increased by around 50%,17
+crime,9,crime_trend_2010_2025_vehicle_theft,GBR,Increased by around 20%,24
+crime,9,crime_trend_2010_2025_vehicle_theft,GBR,Stayed the same,19
+crime,9,crime_trend_2010_2025_vehicle_theft,GBR,Decreased,7
+crime,9,crime_trend_2010_2025_burglary,GBR,Increased by more than 70%,8
+crime,9,crime_trend_2010_2025_burglary,GBR,Increased by around 70%,7
+crime,9,crime_trend_2010_2025_burglary,GBR,Increased by around 50%,16
+crime,9,crime_trend_2010_2025_burglary,GBR,Increased by around 20%,25
+crime,9,crime_trend_2010_2025_burglary,GBR,Stayed the same,21
+crime,9,crime_trend_2010_2025_burglary,GBR,Decreased,11
+crime,9,crime_trend_2010_2025_murder,GBR,Increased by more than 70%,5
+crime,9,crime_trend_2010_2025_murder,GBR,Increased by around 70%,3
+crime,9,crime_trend_2010_2025_murder,GBR,Increased by around 50%,8
+crime,9,crime_trend_2010_2025_murder,GBR,Increased by around 20%,21
+crime,9,crime_trend_2010_2025_murder,GBR,Stayed the same,32
+crime,9,crime_trend_2010_2025_murder,GBR,Decreased,18
+crime,24,police_officers_change_2018_2025_ew,GBR,Increased by more than 20%,2
+crime,24,police_officers_change_2018_2025_ew,GBR,Increased by 20%,4
+crime,24,police_officers_change_2018_2025_ew,GBR,Increased by 5%,12
+crime,24,police_officers_change_2018_2025_ew,GBR,Stayed the same,7
+crime,24,police_officers_change_2018_2025_ew,GBR,Decreased by 5%,22
+crime,24,police_officers_change_2018_2025_ew,GBR,Decreased by 20%,29
+crime,24,police_officers_change_2018_2025_ew,GBR,Decreased by more than 20%,12
+crime,25,police_officers_change_2018_2025_ew,Green,Increased by more than 20%,1
+crime,25,police_officers_change_2018_2025_ew,Green,Increased by 20%,8
+crime,25,police_officers_change_2018_2025_ew,Green,Increased by 5%,14
+crime,25,police_officers_change_2018_2025_ew,Green,Stayed the same,7
+crime,25,police_officers_change_2018_2025_ew,Green,Decreased by 5%,23
+crime,25,police_officers_change_2018_2025_ew,Green,Decreased by 20%,27
+crime,25,police_officers_change_2018_2025_ew,Green,Decreased by more than 20%,8
+crime,25,police_officers_change_2018_2025_ew,Labour,Increased by more than 20%,1
+crime,25,police_officers_change_2018_2025_ew,Labour,Increased by 20%,5
+crime,25,police_officers_change_2018_2025_ew,Labour,Increased by 5%,14
+crime,25,police_officers_change_2018_2025_ew,Labour,Stayed the same,6
+crime,25,police_officers_change_2018_2025_ew,Labour,Decreased by 5%,22
+crime,25,police_officers_change_2018_2025_ew,Labour,Decreased by 20%,29
+crime,25,police_officers_change_2018_2025_ew,Labour,Decreased by more than 20%,12
+crime,25,police_officers_change_2018_2025_ew,Lib Dem,Increased by more than 20%,2
+crime,25,police_officers_change_2018_2025_ew,Lib Dem,Increased by 20%,3
+crime,25,police_officers_change_2018_2025_ew,Lib Dem,Increased by 5%,14
+crime,25,police_officers_change_2018_2025_ew,Lib Dem,Stayed the same,10
+crime,25,police_officers_change_2018_2025_ew,Lib Dem,Decreased by 5%,21
+crime,25,police_officers_change_2018_2025_ew,Lib Dem,Decreased by 20%,29
+crime,25,police_officers_change_2018_2025_ew,Lib Dem,Decreased by more than 20%,10
+crime,25,police_officers_change_2018_2025_ew,Conservative,Increased by 20%,3
+crime,25,police_officers_change_2018_2025_ew,Conservative,Increased by 5%,14
+crime,25,police_officers_change_2018_2025_ew,Conservative,Stayed the same,8
+crime,25,police_officers_change_2018_2025_ew,Conservative,Decreased by 5%,23
+crime,25,police_officers_change_2018_2025_ew,Conservative,Decreased by 20%,34
+crime,25,police_officers_change_2018_2025_ew,Conservative,Decreased by more than 20%,9
+crime,25,police_officers_change_2018_2025_ew,Reform UK,Increased by more than 20%,1
+crime,25,police_officers_change_2018_2025_ew,Reform UK,Increased by 5%,10
+crime,25,police_officers_change_2018_2025_ew,Reform UK,Stayed the same,6
+crime,25,police_officers_change_2018_2025_ew,Reform UK,Decreased by 5%,23
+crime,25,police_officers_change_2018_2025_ew,Reform UK,Decreased by 20%,33
+crime,25,police_officers_change_2018_2025_ew,Reform UK,Decreased by more than 20%,18
+crime,26,police_officers_change_2018_2025_ew,Gen Z,Increased by more than 20%,2
+crime,26,police_officers_change_2018_2025_ew,Gen Z,Increased by 20%,9
+crime,26,police_officers_change_2018_2025_ew,Gen Z,Increased by 5%,17
+crime,26,police_officers_change_2018_2025_ew,Gen Z,Stayed the same,10
+crime,26,police_officers_change_2018_2025_ew,Gen Z,Decreased by 5%,21
+crime,26,police_officers_change_2018_2025_ew,Gen Z,Decreased by 20%,17
+crime,26,police_officers_change_2018_2025_ew,Gen Z,Decreased by more than 20%,4
+crime,26,police_officers_change_2018_2025_ew,Millennial,Increased by more than 20%,3
+crime,26,police_officers_change_2018_2025_ew,Millennial,Increased by 20%,5
+crime,26,police_officers_change_2018_2025_ew,Millennial,Increased by 5%,10
+crime,26,police_officers_change_2018_2025_ew,Millennial,Stayed the same,7
+crime,26,police_officers_change_2018_2025_ew,Millennial,Decreased by 5%,22
+crime,26,police_officers_change_2018_2025_ew,Millennial,Decreased by 20%,28
+crime,26,police_officers_change_2018_2025_ew,Millennial,Decreased by more than 20%,10
+crime,26,police_officers_change_2018_2025_ew,Gen X,Increased by 20%,2
+crime,26,police_officers_change_2018_2025_ew,Gen X,Increased by 5%,10
+crime,26,police_officers_change_2018_2025_ew,Gen X,Stayed the same,7
+crime,26,police_officers_change_2018_2025_ew,Gen X,Decreased by 5%,22
+crime,26,police_officers_change_2018_2025_ew,Gen X,Decreased by 20%,31
+crime,26,police_officers_change_2018_2025_ew,Gen X,Decreased by more than 20%,15
+crime,26,police_officers_change_2018_2025_ew,Baby Boomer,Increased by more than 20%,1
+crime,26,police_officers_change_2018_2025_ew,Baby Boomer,Increased by 20%,1
+crime,26,police_officers_change_2018_2025_ew,Baby Boomer,Increased by 5%,12
+crime,26,police_officers_change_2018_2025_ew,Baby Boomer,Stayed the same,5
+crime,26,police_officers_change_2018_2025_ew,Baby Boomer,Decreased by 5%,22
+crime,26,police_officers_change_2018_2025_ew,Baby Boomer,Decreased by 20%,35
+crime,26,police_officers_change_2018_2025_ew,Baby Boomer,Decreased by more than 20%,17
+crime,28,terrorism_deadliest_decade_uk_rank_first,GBR,1971–1980,27
+crime,28,terrorism_deadliest_decade_uk_rank_first,GBR,1981–1990,13
+crime,28,terrorism_deadliest_decade_uk_rank_first,GBR,1991–2000,5
+crime,28,terrorism_deadliest_decade_uk_rank_first,GBR,2001–2010,20
+crime,28,terrorism_deadliest_decade_uk_rank_first,GBR,2011–2020,18
+fair,9,he_qualification_highest_ethnic_group_rank_first,GBR,White British,39
+fair,9,he_qualification_highest_ethnic_group_rank_first,GBR,Chinese,26
+fair,9,he_qualification_highest_ethnic_group_rank_first,GBR,Indian,18
+fair,9,he_qualification_highest_ethnic_group_rank_first,GBR,Pakistani,3
+fair,9,he_qualification_highest_ethnic_group_rank_first,GBR,Black African,1
+fair,9,he_qualification_highest_ethnic_group_rank_first,GBR,Bangladeshi,1
+fair,9,he_qualification_highest_ethnic_group_rank_first,GBR,Black Caribbean,0
+fair,21,tv_representation_disabilities,GBR,Are overrepresented relative to their share of the UK population,13
+fair,21,tv_representation_disabilities,GBR,Neither,25
+fair,21,tv_representation_disabilities,GBR,Are underrepresented relative to their share of the UK population,52
+fair,21,tv_representation_lgb,GBR,Are overrepresented relative to their share of the UK population,41
+fair,21,tv_representation_lgb,GBR,Neither,24
+fair,21,tv_representation_lgb,GBR,Are underrepresented relative to their share of the UK population,23
+fair,22,tv_representation_over_50,GBR,Are overrepresented relative to their share of the UK population,9
+fair,22,tv_representation_over_50,GBR,Neither,35
+fair,22,tv_representation_over_50,GBR,Are underrepresented relative to their share of the UK population,44
+fair,22,tv_representation_in_20s,GBR,Are overrepresented relative to their share of the UK population,26
+fair,22,tv_representation_in_20s,GBR,Neither,41
+fair,22,tv_representation_in_20s,GBR,Are underrepresented relative to their share of the UK population,19
+fair,23,tv_representation_ethnic_minorities,GBR,Are overrepresented relative to their share of the UK population,37
+fair,23,tv_representation_ethnic_minorities,GBR,Neither,26
+fair,23,tv_representation_ethnic_minorities,GBR,Are underrepresented relative to their share of the UK population,28
+fair,23,tv_representation_white,GBR,Are overrepresented relative to their share of the UK population,23
+fair,23,tv_representation_white,GBR,Neither,39
+fair,23,tv_representation_white,GBR,Are underrepresented relative to their share of the UK population,29
+fair,24,tv_representation_men,GBR,Are overrepresented relative to their share of the UK population,32
+fair,24,tv_representation_men,GBR,Neither,46
+fair,24,tv_representation_men,GBR,Are underrepresented relative to their share of the UK population,12
+fair,24,tv_representation_women,GBR,Are overrepresented relative to their share of the UK population,11
+fair,24,tv_representation_women,GBR,Neither,48
+fair,24,tv_representation_women,GBR,Are underrepresented relative to their share of the UK population,30
+london,12,london_crime_trend_2019_2025_shoplifting,GB-LND,Increased,79
+london,12,london_crime_trend_2019_2025_shoplifting,GB-LND,Stayed the same,11
+london,12,london_crime_trend_2019_2025_shoplifting,GB-LND,Decreased,3
+london,12,london_crime_trend_2019_2025_shoplifting,GB-LND,Don't know,7
+london,13,london_crime_trend_2019_2025_shoplifting,Londoners,Increased,77
+london,13,london_crime_trend_2019_2025_shoplifting,Londoners,Stayed the same,13
+london,13,london_crime_trend_2019_2025_shoplifting,Londoners,Decreased,4
+london,13,london_crime_trend_2019_2025_shoplifting,Londoners,Don't know,5
+london,12,london_crime_trend_2019_2025_theft_from_person,GB-LND,Increased,71
+london,12,london_crime_trend_2019_2025_theft_from_person,GB-LND,Stayed the same,17
+london,12,london_crime_trend_2019_2025_theft_from_person,GB-LND,Decreased,4
+london,12,london_crime_trend_2019_2025_theft_from_person,GB-LND,Don't know,8
+london,13,london_crime_trend_2019_2025_theft_from_person,Londoners,Increased,68
+london,13,london_crime_trend_2019_2025_theft_from_person,Londoners,Stayed the same,20
+london,13,london_crime_trend_2019_2025_theft_from_person,Londoners,Decreased,7
+london,13,london_crime_trend_2019_2025_theft_from_person,Londoners,Don't know,6
+london,12,london_crime_trend_2019_2025_total_crime,GB-LND,Increased,62
+london,12,london_crime_trend_2019_2025_total_crime,GB-LND,Stayed the same,19
+london,12,london_crime_trend_2019_2025_total_crime,GB-LND,Decreased,12
+london,12,london_crime_trend_2019_2025_total_crime,GB-LND,Don't know,7
+london,13,london_crime_trend_2019_2025_total_crime,Londoners,Increased,46
+london,13,london_crime_trend_2019_2025_total_crime,Londoners,Stayed the same,24
+london,13,london_crime_trend_2019_2025_total_crime,Londoners,Decreased,25
+london,13,london_crime_trend_2019_2025_total_crime,Londoners,Don't know,5
+london,12,london_crime_trend_2019_2025_sexual_offences,GB-LND,Increased,58
+london,12,london_crime_trend_2019_2025_sexual_offences,GB-LND,Stayed the same,26
+london,12,london_crime_trend_2019_2025_sexual_offences,GB-LND,Decreased,5
+london,12,london_crime_trend_2019_2025_sexual_offences,GB-LND,Don't know,10
+london,13,london_crime_trend_2019_2025_sexual_offences,Londoners,Increased,45
+london,13,london_crime_trend_2019_2025_sexual_offences,Londoners,Stayed the same,35
+london,13,london_crime_trend_2019_2025_sexual_offences,Londoners,Decreased,8
+london,13,london_crime_trend_2019_2025_sexual_offences,Londoners,Don't know,12
+london,12,london_crime_trend_2019_2025_violence_against_person,GB-LND,Increased,58
+london,12,london_crime_trend_2019_2025_violence_against_person,GB-LND,Stayed the same,25
+london,12,london_crime_trend_2019_2025_violence_against_person,GB-LND,Decreased,9
+london,12,london_crime_trend_2019_2025_violence_against_person,GB-LND,Don't know,8
+london,13,london_crime_trend_2019_2025_violence_against_person,Londoners,Increased,40
+london,13,london_crime_trend_2019_2025_violence_against_person,Londoners,Stayed the same,33
+london,13,london_crime_trend_2019_2025_violence_against_person,Londoners,Decreased,19
+london,13,london_crime_trend_2019_2025_violence_against_person,Londoners,Don't know,8
+london,12,london_crime_trend_2019_2025_murder,GB-LND,Increased,40
+london,12,london_crime_trend_2019_2025_murder,GB-LND,Stayed the same,32
+london,12,london_crime_trend_2019_2025_murder,GB-LND,Decreased,18
+london,12,london_crime_trend_2019_2025_murder,GB-LND,Don't know,11
+london,13,london_crime_trend_2019_2025_murder,Londoners,Increased,24
+london,13,london_crime_trend_2019_2025_murder,Londoners,Stayed the same,32
+london,13,london_crime_trend_2019_2025_murder,Londoners,Decreased,35
+london,13,london_crime_trend_2019_2025_murder,Londoners,Don't know,9
+london,14,london_crime_trend_2019_2025_murder,Reform UK,Increased,60
+london,14,london_crime_trend_2019_2025_murder,Reform UK,Stayed the same,26
+london,14,london_crime_trend_2019_2025_murder,Reform UK,Decreased,4
+london,14,london_crime_trend_2019_2025_murder,Reform UK,Don't know,9
+london,14,london_crime_trend_2019_2025_murder,Conservative,Increased,47
+london,14,london_crime_trend_2019_2025_murder,Conservative,Stayed the same,32
+london,14,london_crime_trend_2019_2025_murder,Conservative,Decreased,8
+london,14,london_crime_trend_2019_2025_murder,Conservative,Don't know,14
+london,14,london_crime_trend_2019_2025_murder,Lib Dem,Increased,29
+london,14,london_crime_trend_2019_2025_murder,Lib Dem,Stayed the same,40
+london,14,london_crime_trend_2019_2025_murder,Lib Dem,Decreased,7
+london,14,london_crime_trend_2019_2025_murder,Lib Dem,Don't know,24
+london,14,london_crime_trend_2019_2025_murder,Green,Increased,27
+london,14,london_crime_trend_2019_2025_murder,Green,Stayed the same,32
+london,14,london_crime_trend_2019_2025_murder,Green,Decreased,10
+london,14,london_crime_trend_2019_2025_murder,Green,Don't know,30
+london,14,london_crime_trend_2019_2025_murder,Labour,Increased,24
+london,14,london_crime_trend_2019_2025_murder,Labour,Stayed the same,34
+london,14,london_crime_trend_2019_2025_murder,Labour,Decreased,9
+london,14,london_crime_trend_2019_2025_murder,Labour,Don't know,33
+london,41,london_receives_more_public_spending_tf,GB-LND,True,69
+london,41,london_receives_more_public_spending_tf,GB-LND,False,7
+london,41,london_receives_more_public_spending_tf,GB-LND,Don't know,25
+london,41,london_receives_more_public_spending_tf,Londoners,True,58
+london,41,london_receives_more_public_spending_tf,Londoners,False,17
+london,41,london_receives_more_public_spending_tf,Londoners,Don't know,25
+london,41,london_pays_more_tax_than_receives_tf,GB-LND,True,30
+london,41,london_pays_more_tax_than_receives_tf,GB-LND,False,23
+london,41,london_pays_more_tax_than_receives_tf,GB-LND,Don't know,47
+london,41,london_pays_more_tax_than_receives_tf,Londoners,True,54
+london,41,london_pays_more_tax_than_receives_tf,Londoners,False,8
+london,41,london_pays_more_tax_than_receives_tf,Londoners,Don't know,38
+london,36,london_air_quality_no2_since_2016,GB-LND,Got better,32
+london,36,london_air_quality_no2_since_2016,GB-LND,Stayed about the same,27
+london,36,london_air_quality_no2_since_2016,GB-LND,Got worse,28
+london,36,london_air_quality_no2_since_2016,GB-LND,Don't know,13
+london,36,london_air_quality_no2_since_2016,Londoners,Got better,42
+london,36,london_air_quality_no2_since_2016,Londoners,Stayed about the same,26
+london,36,london_air_quality_no2_since_2016,Londoners,Got worse,20
+london,36,london_air_quality_no2_since_2016,Londoners,Don't know,12
+london,10,london_region_highest_violent_crime,GBR,London,50
+london,10,london_region_highest_violent_crime,GBR,West Midlands,7
+london,10,london_region_highest_violent_crime,GBR,North West,4
+london,10,london_region_highest_violent_crime,GBR,North East,3
+london,10,london_region_highest_violent_crime,GBR,South East,3
+london,10,london_region_highest_violent_crime,GBR,Yorkshire and the Humber,2
+london,10,london_region_highest_violent_crime,GBR,East Midlands,2
+london,10,london_region_highest_violent_crime,GBR,East of England,1
+london,10,london_region_highest_violent_crime,GBR,South West,1
+london,10,london_region_highest_violent_crime,GBR,Wales,1
+london,10,london_region_highest_sexual_offences,GBR,London,37
+london,10,london_region_highest_sexual_offences,GBR,West Midlands,9
+london,10,london_region_highest_sexual_offences,GBR,North West,5
+london,10,london_region_highest_sexual_offences,GBR,Yorkshire and the Humber,5
+london,10,london_region_highest_sexual_offences,GBR,North East,4
+london,10,london_region_highest_sexual_offences,GBR,East Midlands,4
+london,10,london_region_highest_sexual_offences,GBR,South East,3
+london,10,london_region_highest_sexual_offences,GBR,East of England,2
+london,10,london_region_highest_sexual_offences,GBR,South West,1
+london,10,london_region_highest_sexual_offences,GBR,Wales,1
+london,11,london_region_highest_shoplifting,GBR,London,41
+london,11,london_region_highest_shoplifting,GBR,North East,6
+london,11,london_region_highest_shoplifting,GBR,North West,6
+london,11,london_region_highest_shoplifting,GBR,West Midlands,5
+london,11,london_region_highest_shoplifting,GBR,East Midlands,4
+london,11,london_region_highest_shoplifting,GBR,South East,4
+london,11,london_region_highest_shoplifting,GBR,Yorkshire and the Humber,3
+london,11,london_region_highest_shoplifting,GBR,East of England,3
+london,11,london_region_highest_shoplifting,GBR,Wales,2
+london,11,london_region_highest_shoplifting,GBR,South West,1
+london,11,london_region_highest_theft_from_person,GBR,London,55
+london,11,london_region_highest_theft_from_person,GBR,West Midlands,4
+london,11,london_region_highest_theft_from_person,GBR,North East,3
+london,11,london_region_highest_theft_from_person,GBR,North West,3
+london,11,london_region_highest_theft_from_person,GBR,South East,3
+london,11,london_region_highest_theft_from_person,GBR,Yorkshire and the Humber,2
+london,11,london_region_highest_theft_from_person,GBR,East Midlands,2
+london,11,london_region_highest_theft_from_person,GBR,East of England,2
+london,11,london_region_highest_theft_from_person,GBR,South West,1
+london,11,london_region_highest_theft_from_person,GBR,Wales,1
+london,32,refugees_per_10000_highest_uk_region_first_choice,GBR,London,43
+london,32,refugees_per_10000_highest_uk_region_first_choice,GBR,South East,16
+london,32,refugees_per_10000_highest_uk_region_first_choice,GBR,West Midlands,9
+london,32,refugees_per_10000_highest_uk_region_first_choice,GBR,East Midlands,5
+london,32,refugees_per_10000_highest_uk_region_first_choice,GBR,North East,3
+london,32,refugees_per_10000_highest_uk_region_first_choice,GBR,North West,3
+london,32,refugees_per_10000_highest_uk_region_first_choice,GBR,Yorkshire and the Humber,3
+london,32,refugees_per_10000_highest_uk_region_first_choice,GBR,East of England,3
+london,32,refugees_per_10000_highest_uk_region_first_choice,GBR,Scotland,2
+london,32,refugees_per_10000_highest_uk_region_first_choice,GBR,South West,2
+london,32,refugees_per_10000_highest_uk_region_first_choice,GBR,Wales,1
+london,32,refugees_per_10000_highest_uk_region_first_choice,GBR,Northern Ireland,1
+london,34,worlds_best_cities_2025_rank_first,GB-LND,Singapore,21
+london,34,worlds_best_cities_2025_rank_first,GB-LND,Sydney,18
+london,34,worlds_best_cities_2025_rank_first,GB-LND,Dubai,16
+london,34,worlds_best_cities_2025_rank_first,GB-LND,Tokyo,15
+london,34,worlds_best_cities_2025_rank_first,GB-LND,London,6
+london,34,worlds_best_cities_2025_rank_first,GB-LND,Paris,5
+london,34,worlds_best_cities_2025_rank_first,GB-LND,Berlin,3
+london,34,worlds_best_cities_2025_rank_first,GB-LND,New York,3
+london,35,worlds_best_cities_2025_rank_first,Londoners,Singapore,25
+london,35,worlds_best_cities_2025_rank_first,Londoners,Sydney,21
+london,35,worlds_best_cities_2025_rank_first,Londoners,London,12
+london,35,worlds_best_cities_2025_rank_first,Londoners,Dubai,11
+london,35,worlds_best_cities_2025_rank_first,Londoners,Tokyo,11
+london,35,worlds_best_cities_2025_rank_first,Londoners,Paris,5
+london,35,worlds_best_cities_2025_rank_first,Londoners,Berlin,3
+london,35,worlds_best_cities_2025_rank_first,Londoners,New York,2
+london,37,no2_most_polluted_city_2021_rank_first,GB-LND,London,46
+london,37,no2_most_polluted_city_2021_rank_first,GB-LND,Budapest (Hungary),21
+london,37,no2_most_polluted_city_2021_rank_first,GB-LND,Newcastle,10
+london,37,no2_most_polluted_city_2021_rank_first,GB-LND,Berlin (Germany),7
+london,37,no2_most_polluted_city_2021_rank_first,GB-LND,Edinburgh,2
+london,37,no2_most_polluted_city_2021_rank_first,GB-LND,Stockholm (Sweden),2
+london,37,no2_most_polluted_city_2021_rank_first,Londoners,London,39
+london,37,no2_most_polluted_city_2021_rank_first,Londoners,Budapest (Hungary),28
+london,37,no2_most_polluted_city_2021_rank_first,Londoners,Newcastle,10
+london,37,no2_most_polluted_city_2021_rank_first,Londoners,Berlin (Germany),7
+london,37,no2_most_polluted_city_2021_rank_first,Londoners,Edinburgh,2
+london,37,no2_most_polluted_city_2021_rank_first,Londoners,Stockholm (Sweden),2
+london,18,london_mobile_phone_thefts_2024_closest,GB-LND,"Less than 60,000",3
+london,18,london_mobile_phone_thefts_2024_closest,GB-LND,"60,000",6
+london,18,london_mobile_phone_thefts_2024_closest,GB-LND,"80,000",7
+london,18,london_mobile_phone_thefts_2024_closest,GB-LND,"90,000",6
+london,18,london_mobile_phone_thefts_2024_closest,GB-LND,"120,000",32
+london,18,london_mobile_phone_thefts_2024_closest,GB-LND,"150,000",17
+london,18,london_mobile_phone_thefts_2024_closest,GB-LND,"More than 150,000",21
+london,18,london_mobile_phone_thefts_2024_closest,Londoners,"Less than 60,000",4
+london,18,london_mobile_phone_thefts_2024_closest,Londoners,"60,000",6
+london,18,london_mobile_phone_thefts_2024_closest,Londoners,"80,000",8
+london,18,london_mobile_phone_thefts_2024_closest,Londoners,"90,000",8
+london,18,london_mobile_phone_thefts_2024_closest,Londoners,"120,000",34
+london,18,london_mobile_phone_thefts_2024_closest,Londoners,"150,000",13
+london,18,london_mobile_phone_thefts_2024_closest,Londoners,"More than 150,000",20
+london,38,london_pint_price_may_2025_closest,GB-LND,Less than £4.80,1
+london,38,london_pint_price_may_2025_closest,GB-LND,£4.80,3
+london,38,london_pint_price_may_2025_closest,GB-LND,£5.10,9
+london,38,london_pint_price_may_2025_closest,GB-LND,£6.10,15
+london,38,london_pint_price_may_2025_closest,GB-LND,£6.80,18
+london,38,london_pint_price_may_2025_closest,GB-LND,£7.10,15
+london,38,london_pint_price_may_2025_closest,GB-LND,£7.80,13
+london,38,london_pint_price_may_2025_closest,GB-LND,£8.10,8
+london,38,london_pint_price_may_2025_closest,GB-LND,More than £8.10,7
+london,38,london_pint_price_may_2025_closest,Londoners,Less than £4.80,1
+london,38,london_pint_price_may_2025_closest,Londoners,£4.80,5
+london,38,london_pint_price_may_2025_closest,Londoners,£5.10,18
+london,38,london_pint_price_may_2025_closest,Londoners,£6.10,20
+london,38,london_pint_price_may_2025_closest,Londoners,£6.80,18
+london,38,london_pint_price_may_2025_closest,Londoners,£7.10,12
+london,38,london_pint_price_may_2025_closest,Londoners,£7.80,7
+london,38,london_pint_price_may_2025_closest,Londoners,£8.10,3
+london,38,london_pint_price_may_2025_closest,Londoners,More than £8.10,2
+london,30,london_social_housing_lead_tenant_born_abroad_closest,GB-LND,Less than 8%,4
+london,30,london_social_housing_lead_tenant_born_abroad_closest,GB-LND,8%,10
+london,30,london_social_housing_lead_tenant_born_abroad_closest,GB-LND,28%,23
+london,30,london_social_housing_lead_tenant_born_abroad_closest,GB-LND,48%,24
+london,30,london_social_housing_lead_tenant_born_abroad_closest,GB-LND,68%,20
+london,30,london_social_housing_lead_tenant_born_abroad_closest,GB-LND,88%,4
+london,30,london_social_housing_lead_tenant_born_abroad_closest,GB-LND,More than 88%,5
+undoc,7,net_migration_change_ye_june_2025,GBR,Increased significantly,29
+undoc,7,net_migration_change_ye_june_2025,GBR,Increased slightly,34
+undoc,7,net_migration_change_ye_june_2025,GBR,Neither increased nor decreased,12
+undoc,7,net_migration_change_ye_june_2025,GBR,Decreased slightly,15
+undoc,7,net_migration_change_ye_june_2025,GBR,Decreased significantly,4
+undoc,8,net_migration_change_ye_june_2025,Reform UK,Increased significantly,57
+undoc,8,net_migration_change_ye_june_2025,Reform UK,Increased slightly,24
+undoc,8,net_migration_change_ye_june_2025,Reform UK,Neither increased nor decreased,4
+undoc,8,net_migration_change_ye_june_2025,Reform UK,Decreased slightly,11
+undoc,8,net_migration_change_ye_june_2025,Reform UK,Decreased significantly,3
+undoc,8,net_migration_change_ye_june_2025,Conservative,Increased significantly,32
+undoc,8,net_migration_change_ye_june_2025,Conservative,Increased slightly,39
+undoc,8,net_migration_change_ye_june_2025,Conservative,Neither increased nor decreased,11
+undoc,8,net_migration_change_ye_june_2025,Conservative,Decreased slightly,12
+undoc,8,net_migration_change_ye_june_2025,Conservative,Decreased significantly,1
+undoc,8,net_migration_change_ye_june_2025,Lib Dem,Increased significantly,16
+undoc,8,net_migration_change_ye_june_2025,Lib Dem,Increased slightly,36
+undoc,8,net_migration_change_ye_june_2025,Lib Dem,Neither increased nor decreased,16
+undoc,8,net_migration_change_ye_june_2025,Lib Dem,Decreased slightly,22
+undoc,8,net_migration_change_ye_june_2025,Lib Dem,Decreased significantly,6
+undoc,8,net_migration_change_ye_june_2025,Labour,Increased significantly,11
+undoc,8,net_migration_change_ye_june_2025,Labour,Increased slightly,38
+undoc,8,net_migration_change_ye_june_2025,Labour,Neither increased nor decreased,16
+undoc,8,net_migration_change_ye_june_2025,Labour,Decreased slightly,21
+undoc,8,net_migration_change_ye_june_2025,Labour,Decreased significantly,11
+undoc,8,net_migration_change_ye_june_2025,Green,Increased significantly,8
+undoc,8,net_migration_change_ye_june_2025,Green,Increased slightly,36
+undoc,8,net_migration_change_ye_june_2025,Green,Neither increased nor decreased,18
+undoc,8,net_migration_change_ye_june_2025,Green,Decreased slightly,23
+undoc,8,net_migration_change_ye_june_2025,Green,Decreased significantly,7
+undoc,8,net_migration_change_ye_june_2025,Gen Z,Increased significantly,18
+undoc,8,net_migration_change_ye_june_2025,Gen Z,Increased slightly,39
+undoc,8,net_migration_change_ye_june_2025,Gen Z,Neither increased nor decreased,15
+undoc,8,net_migration_change_ye_june_2025,Gen Z,Decreased slightly,12
+undoc,8,net_migration_change_ye_june_2025,Gen Z,Decreased significantly,5
+undoc,8,net_migration_change_ye_june_2025,Millennial,Increased significantly,21
+undoc,8,net_migration_change_ye_june_2025,Millennial,Increased slightly,36
+undoc,8,net_migration_change_ye_june_2025,Millennial,Neither increased nor decreased,12
+undoc,8,net_migration_change_ye_june_2025,Millennial,Decreased slightly,17
+undoc,8,net_migration_change_ye_june_2025,Millennial,Decreased significantly,6
+undoc,8,net_migration_change_ye_june_2025,Gen X,Increased significantly,34
+undoc,8,net_migration_change_ye_june_2025,Gen X,Increased slightly,31
+undoc,8,net_migration_change_ye_june_2025,Gen X,Neither increased nor decreased,11
+undoc,8,net_migration_change_ye_june_2025,Gen X,Decreased slightly,16
+undoc,8,net_migration_change_ye_june_2025,Gen X,Decreased significantly,3
+undoc,8,net_migration_change_ye_june_2025,Baby Boomer,Increased significantly,37
+undoc,8,net_migration_change_ye_june_2025,Baby Boomer,Increased slightly,31
+undoc,8,net_migration_change_ye_june_2025,Baby Boomer,Neither increased nor decreased,10
+undoc,8,net_migration_change_ye_june_2025,Baby Boomer,Decreased slightly,13
+undoc,8,net_migration_change_ye_june_2025,Baby Boomer,Decreased significantly,4
+undoc,9,small_boat_crossings_change_2025_vs_2024,GBR,Increased by more than 50%,19
+undoc,9,small_boat_crossings_change_2025_vs_2024,GBR,Increased by around 50%,8
+undoc,9,small_boat_crossings_change_2025_vs_2024,GBR,Increased by around 30%,19
+undoc,9,small_boat_crossings_change_2025_vs_2024,GBR,Increased by around 15%,20
+undoc,9,small_boat_crossings_change_2025_vs_2024,GBR,Stayed around the same,16
+undoc,9,small_boat_crossings_change_2025_vs_2024,GBR,Decreased by around 15%,6
+undoc,9,small_boat_crossings_change_2025_vs_2024,GBR,Decreased by around 30%,1
+undoc,9,small_boat_crossings_change_2025_vs_2024,GBR,Decreased by around 50%,1
+undoc,9,small_boat_crossings_change_2025_vs_2024,GBR,Decreased by more than 50%,0
+undoc,9,small_boat_crossings_change_2025_vs_2024,GBR,Don't know,11
+undoc,11,foreign_born_share_highest_country_first_choice,GBR,UK,33
+undoc,11,foreign_born_share_highest_country_first_choice,GBR,France,17
+undoc,11,foreign_born_share_highest_country_first_choice,GBR,Germany,22
+undoc,11,foreign_born_share_highest_country_first_choice,GBR,Australia,7
+undoc,11,foreign_born_share_highest_country_first_choice,GBR,Belgium,3
+undoc,11,foreign_born_share_highest_country_first_choice,GBR,Switzerland,2
+undoc,11,foreign_born_share_highest_country_first_choice,GBR,Austria,1
+undoc,12,refugees_hosted_highest_country_first_choice,GBR,UK,28
+undoc,12,refugees_hosted_highest_country_first_choice,GBR,Germany,22
+undoc,12,refugees_hosted_highest_country_first_choice,GBR,France,12
+undoc,12,refugees_hosted_highest_country_first_choice,GBR,Turkey,16
+undoc,12,refugees_hosted_highest_country_first_choice,GBR,Poland,5
+undoc,23,asylum_seekers_tf_accommodation_while_waiting,GBR,True,86
+undoc,23,asylum_seekers_tf_accommodation_while_waiting,GBR,False,4
+undoc,23,asylum_seekers_tf_accommodation_while_waiting,GBR,Don't know,9
+undoc,23,asylum_seekers_tf_free_housing_if_approved,GBR,True,50
+undoc,23,asylum_seekers_tf_free_housing_if_approved,GBR,False,25
+undoc,23,asylum_seekers_tf_free_housing_if_approved,GBR,Don't know,26
+undoc,23,asylum_seekers_tf_priority_social_housing,GBR,True,46
+undoc,23,asylum_seekers_tf_priority_social_housing,GBR,False,29
+undoc,23,asylum_seekers_tf_priority_social_housing,GBR,Don't know,25
+undoc,24,asylum_seekers_tf_money_for_essentials,GBR,True,84
+undoc,24,asylum_seekers_tf_money_for_essentials,GBR,False,5
+undoc,24,asylum_seekers_tf_money_for_essentials,GBR,Don't know,11
+undoc,24,asylum_seekers_tf_free_nhs_healthcare,GBR,True,73
+undoc,24,asylum_seekers_tf_free_nhs_healthcare,GBR,False,11
+undoc,24,asylum_seekers_tf_free_nhs_healthcare,GBR,Don't know,16
+undoc,24,asylum_seekers_tf_free_dental_care,GBR,True,57
+undoc,24,asylum_seekers_tf_free_dental_care,GBR,False,18
+undoc,24,asylum_seekers_tf_free_dental_care,GBR,Don't know,25
+undoc,24,asylum_seekers_tf_same_money_as_jsa,GBR,True,37
+undoc,24,asylum_seekers_tf_same_money_as_jsa,GBR,False,35
+undoc,24,asylum_seekers_tf_same_money_as_jsa,GBR,Don't know,28
+undoc,24,asylum_seekers_tf_allowed_to_work_on_arrival,GBR,True,11
+undoc,24,asylum_seekers_tf_allowed_to_work_on_arrival,GBR,False,71
+undoc,24,asylum_seekers_tf_allowed_to_work_on_arrival,GBR,Don't know,18
+undoc,34,immigrants_staying_legally_vs_illegally,GBR,Many more staying legally than illegally,23
+undoc,34,immigrants_staying_legally_vs_illegally,GBR,Somewhat more staying legally than illegally,15
+undoc,34,immigrants_staying_legally_vs_illegally,GBR,About the same,9
+undoc,34,immigrants_staying_legally_vs_illegally,GBR,Somewhat more staying illegally than legally,13
+undoc,34,immigrants_staying_legally_vs_illegally,GBR,Many more staying illegally than legally,29
+undoc,35,asylum_entrants_legal_vs_illegal_ye_june_2025,GBR,Many more entered legally than illegally,16
+undoc,35,asylum_entrants_legal_vs_illegal_ye_june_2025,GBR,Somewhat more entered legally than illegally,13
+undoc,35,asylum_entrants_legal_vs_illegal_ye_june_2025,GBR,About the same,9
+undoc,35,asylum_entrants_legal_vs_illegal_ye_june_2025,GBR,Somewhat more entered illegally than legally,14
+undoc,35,asylum_entrants_legal_vs_illegal_ye_june_2025,GBR,Many more entered illegally than legally,34

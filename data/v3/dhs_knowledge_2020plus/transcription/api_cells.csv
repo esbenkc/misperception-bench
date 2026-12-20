@@ -1,0 +1,1027 @@
+wave,unit_id,item_id,dhs_indicator_id,option,value,dhs_data_id
+AO2023DHS,AGO,dhs_fertile_period,FP_KFTP_W_AFT,Right after her period has ended,35.7,463212
+AO2023DHS,AGO,dhs_fertile_period,FP_KFTP_W_BEF,Just before her period begins,4.1,463211
+AO2023DHS,AGO,dhs_fertile_period,FP_KFTP_W_DKN,Don't know,28.7,463225
+AO2023DHS,AGO,dhs_fertile_period,FP_KFTP_W_DUR,During her period,2.3,463213
+AO2023DHS,AGO,dhs_fertile_period,FP_KFTP_W_HLF,Halfway between two periods,18.6,463210
+AO2023DHS,AGO,dhs_fertile_period,FP_KFTP_W_NON,No specific time,10.6,463224
+AO2023DHS,AGO,dhs_fertile_period,FP_KFTP_W_OTH,Other,0.1,463215
+BF2021DHS,BFA,dhs_fertile_period,FP_KFTP_W_AFT,Right after her period has ended,31.9,195827
+BF2021DHS,BFA,dhs_fertile_period,FP_KFTP_W_BEF,Just before her period begins,8.7,195826
+BF2021DHS,BFA,dhs_fertile_period,FP_KFTP_W_DKN,Don't know,13.0,195819
+BF2021DHS,BFA,dhs_fertile_period,FP_KFTP_W_DUR,During her period,0.8,195829
+BF2021DHS,BFA,dhs_fertile_period,FP_KFTP_W_HLF,Halfway between two periods,37.4,195816
+BF2021DHS,BFA,dhs_fertile_period,FP_KFTP_W_NON,No specific time,8.2,195818
+BF2021DHS,BFA,dhs_fertile_period,FP_KFTP_W_OTH,Other,0.1,195817
+CD2023DHS,COD,dhs_fertile_period,FP_KFTP_W_AFT,Right after her period has ended,22.4,782622
+CD2023DHS,COD,dhs_fertile_period,FP_KFTP_W_BEF,Just before her period begins,5.4,782621
+CD2023DHS,COD,dhs_fertile_period,FP_KFTP_W_DKN,Don't know,12.9,782620
+CD2023DHS,COD,dhs_fertile_period,FP_KFTP_W_DUR,During her period,1.1,782614
+CD2023DHS,COD,dhs_fertile_period,FP_KFTP_W_HLF,Halfway between two periods,42.7,782616
+CD2023DHS,COD,dhs_fertile_period,FP_KFTP_W_NON,No specific time,15.4,782617
+CI2021DHS,CIV,dhs_fertile_period,FP_KFTP_W_AFT,Right after her period has ended,27.2,472132
+CI2021DHS,CIV,dhs_fertile_period,FP_KFTP_W_BEF,Just before her period begins,7.2,472131
+CI2021DHS,CIV,dhs_fertile_period,FP_KFTP_W_DKN,Don't know,8.4,472130
+CI2021DHS,CIV,dhs_fertile_period,FP_KFTP_W_DUR,During her period,1.7,472126
+CI2021DHS,CIV,dhs_fertile_period,FP_KFTP_W_HLF,Halfway between two periods,42.8,472127
+CI2021DHS,CIV,dhs_fertile_period,FP_KFTP_W_NON,No specific time,12.6,472129
+CI2021DHS,CIV,dhs_fertile_period,FP_KFTP_W_OTH,Other,0.0,472128
+ET2024DHS,ETH,dhs_fertile_period,FP_KFTP_W_AFT,Right after her period has ended,19.9,470455
+ET2024DHS,ETH,dhs_fertile_period,FP_KFTP_W_BEF,Just before her period begins,7.5,470454
+ET2024DHS,ETH,dhs_fertile_period,FP_KFTP_W_DKN,Don't know,15.2,470460
+ET2024DHS,ETH,dhs_fertile_period,FP_KFTP_W_DUR,During her period,3.1,470461
+ET2024DHS,ETH,dhs_fertile_period,FP_KFTP_W_HLF,Halfway between two periods,34.7,470457
+ET2024DHS,ETH,dhs_fertile_period,FP_KFTP_W_NON,No specific time,19.5,470459
+ET2024DHS,ETH,dhs_fertile_period,FP_KFTP_W_OTH,Other,0.0,470458
+GH2022DHS,GHA,dhs_fertile_period,FP_KFTP_W_AFT,Right after her period has ended,30.7,195870
+GH2022DHS,GHA,dhs_fertile_period,FP_KFTP_W_BEF,Just before her period begins,9.6,195869
+GH2022DHS,GHA,dhs_fertile_period,FP_KFTP_W_DKN,Don't know,6.4,195875
+GH2022DHS,GHA,dhs_fertile_period,FP_KFTP_W_DUR,During her period,3.3,195867
+GH2022DHS,GHA,dhs_fertile_period,FP_KFTP_W_HLF,Halfway between two periods,43.7,195871
+GH2022DHS,GHA,dhs_fertile_period,FP_KFTP_W_NON,No specific time,6.0,195873
+GH2022DHS,GHA,dhs_fertile_period,FP_KFTP_W_OTH,Other,0.2,195872
+GN2024DHS,GIN,dhs_fertile_period,FP_KFTP_W_AFT,Right after her period has ended,36.0,532800
+GN2024DHS,GIN,dhs_fertile_period,FP_KFTP_W_BEF,Just before her period begins,4.9,532925
+GN2024DHS,GIN,dhs_fertile_period,FP_KFTP_W_DKN,Don't know,20.1,532804
+GN2024DHS,GIN,dhs_fertile_period,FP_KFTP_W_DUR,During her period,1.9,532924
+GN2024DHS,GIN,dhs_fertile_period,FP_KFTP_W_HLF,Halfway between two periods,22.7,532801
+GN2024DHS,GIN,dhs_fertile_period,FP_KFTP_W_NON,No specific time,14.3,532803
+GN2024DHS,GIN,dhs_fertile_period,FP_KFTP_W_OTH,Other,0.1,532802
+IA2020DHS,IND,dhs_fertile_period,FP_KFTP_W_AFT,Right after her period has ended,34.4,275815
+IA2020DHS,IND,dhs_fertile_period,FP_KFTP_W_BEF,Just before her period begins,7.9,275814
+IA2020DHS,IND,dhs_fertile_period,FP_KFTP_W_DKN,Don't know,11.6,275819
+IA2020DHS,IND,dhs_fertile_period,FP_KFTP_W_DUR,During her period,7.5,275789
+IA2020DHS,IND,dhs_fertile_period,FP_KFTP_W_HLF,Halfway between two periods,22.6,275816
+IA2020DHS,IND,dhs_fertile_period,FP_KFTP_W_NON,No specific time,16.0,275818
+IA2020DHS,IND,dhs_fertile_period,FP_KFTP_W_OTH,Other,0.0,275817
+JO2023DHS,JOR,dhs_fertile_period,FP_KFTP_W_AFT,Right after her period has ended,47.8,613948
+JO2023DHS,JOR,dhs_fertile_period,FP_KFTP_W_BEF,Just before her period begins,2.8,613947
+JO2023DHS,JOR,dhs_fertile_period,FP_KFTP_W_DKN,Don't know,4.2,613946
+JO2023DHS,JOR,dhs_fertile_period,FP_KFTP_W_DUR,During her period,0.2,613943
+JO2023DHS,JOR,dhs_fertile_period,FP_KFTP_W_HLF,Halfway between two periods,39.8,613941
+JO2023DHS,JOR,dhs_fertile_period,FP_KFTP_W_NON,No specific time,5.1,613945
+JO2023DHS,JOR,dhs_fertile_period,FP_KFTP_W_OTH,Other,0.1,613942
+KE2022DHS,KEN,dhs_fertile_period,FP_KFTP_W_AFT,Right after her period has ended,29.8,481750
+KE2022DHS,KEN,dhs_fertile_period,FP_KFTP_W_BEF,Just before her period begins,12.4,481749
+KE2022DHS,KEN,dhs_fertile_period,FP_KFTP_W_DKN,Don't know,9.6,481754
+KE2022DHS,KEN,dhs_fertile_period,FP_KFTP_W_DUR,During her period,1.5,481756
+KE2022DHS,KEN,dhs_fertile_period,FP_KFTP_W_HLF,Halfway between two periods,38.3,481751
+KE2022DHS,KEN,dhs_fertile_period,FP_KFTP_W_NON,No specific time,8.2,481753
+KE2022DHS,KEN,dhs_fertile_period,FP_KFTP_W_OTH,Other,0.2,481752
+KE2025DHS,KEN,dhs_fertile_period,FP_KFTP_W_AFT,Right after her period has ended,30.2,268675
+KE2025DHS,KEN,dhs_fertile_period,FP_KFTP_W_BEF,Just before her period begins,14.4,268674
+KE2025DHS,KEN,dhs_fertile_period,FP_KFTP_W_DKN,Don't know,11.5,268673
+KE2025DHS,KEN,dhs_fertile_period,FP_KFTP_W_DUR,During her period,1.3,268662
+KE2025DHS,KEN,dhs_fertile_period,FP_KFTP_W_HLF,Halfway between two periods,34.6,268665
+KE2025DHS,KEN,dhs_fertile_period,FP_KFTP_W_NON,No specific time,7.8,268667
+KE2025DHS,KEN,dhs_fertile_period,FP_KFTP_W_OTH,Other,0.1,268666
+KH2021DHS,KHM,dhs_fertile_period,FP_KFTP_W_AFT,Right after her period has ended,8.8,489347
+KH2021DHS,KHM,dhs_fertile_period,FP_KFTP_W_BEF,Just before her period begins,2.2,489346
+KH2021DHS,KHM,dhs_fertile_period,FP_KFTP_W_DKN,Don't know,42.2,489351
+KH2021DHS,KHM,dhs_fertile_period,FP_KFTP_W_DUR,During her period,0.5,489352
+KH2021DHS,KHM,dhs_fertile_period,FP_KFTP_W_HLF,Halfway between two periods,20.0,489348
+KH2021DHS,KHM,dhs_fertile_period,FP_KFTP_W_NON,No specific time,26.2,489350
+KH2021DHS,KHM,dhs_fertile_period,FP_KFTP_W_OTH,Other,0.0,489349
+LS2023DHS,LSO,dhs_fertile_period,FP_KFTP_W_AFT,Right after her period has ended,19.0,695847
+LS2023DHS,LSO,dhs_fertile_period,FP_KFTP_W_BEF,Just before her period begins,14.9,695846
+LS2023DHS,LSO,dhs_fertile_period,FP_KFTP_W_DKN,Don't know,18.1,695851
+LS2023DHS,LSO,dhs_fertile_period,FP_KFTP_W_DUR,During her period,2.6,695852
+LS2023DHS,LSO,dhs_fertile_period,FP_KFTP_W_HLF,Halfway between two periods,26.9,695848
+LS2023DHS,LSO,dhs_fertile_period,FP_KFTP_W_NON,No specific time,17.6,695850
+LS2023DHS,LSO,dhs_fertile_period,FP_KFTP_W_OTH,Other,0.9,695849
+MD2021DHS,MDG,dhs_fertile_period,FP_KFTP_W_AFT,Right after her period has ended,23.8,436747
+MD2021DHS,MDG,dhs_fertile_period,FP_KFTP_W_BEF,Just before her period begins,6.5,436746
+MD2021DHS,MDG,dhs_fertile_period,FP_KFTP_W_DKN,Don't know,15.3,436761
+MD2021DHS,MDG,dhs_fertile_period,FP_KFTP_W_DUR,During her period,1.1,436748
+MD2021DHS,MDG,dhs_fertile_period,FP_KFTP_W_HLF,Halfway between two periods,47.5,436745
+MD2021DHS,MDG,dhs_fertile_period,FP_KFTP_W_NON,No specific time,5.7,436760
+MD2021DHS,MDG,dhs_fertile_period,FP_KFTP_W_OTH,Other,0.1,436759
+ML2023DHS,MLI,dhs_fertile_period,FP_KFTP_W_AFT,Right after her period has ended,44.5,800151
+ML2023DHS,MLI,dhs_fertile_period,FP_KFTP_W_BEF,Just before her period begins,4.2,800150
+ML2023DHS,MLI,dhs_fertile_period,FP_KFTP_W_DKN,Don't know,11.0,800154
+ML2023DHS,MLI,dhs_fertile_period,FP_KFTP_W_DUR,During her period,1.4,800148
+ML2023DHS,MLI,dhs_fertile_period,FP_KFTP_W_HLF,Halfway between two periods,27.2,800152
+ML2023DHS,MLI,dhs_fertile_period,FP_KFTP_W_NON,No specific time,11.7,800153
+MR2020DHS,MRT,dhs_fertile_period,FP_KFTP_W_AFT,Right after her period has ended,33.4,133644
+MR2020DHS,MRT,dhs_fertile_period,FP_KFTP_W_BEF,Just before her period begins,3.5,133643
+MR2020DHS,MRT,dhs_fertile_period,FP_KFTP_W_DKN,Don't know,31.3,133652
+MR2020DHS,MRT,dhs_fertile_period,FP_KFTP_W_DUR,During her period,0.4,133645
+MR2020DHS,MRT,dhs_fertile_period,FP_KFTP_W_HLF,Halfway between two periods,19.3,133647
+MR2020DHS,MRT,dhs_fertile_period,FP_KFTP_W_NON,No specific time,12.0,133651
+MR2020DHS,MRT,dhs_fertile_period,FP_KFTP_W_OTH,Other,0.0,133650
+MW2024DHS,MWI,dhs_fertile_period,FP_KFTP_W_AFT,Right after her period has ended,27.0,658309
+MW2024DHS,MWI,dhs_fertile_period,FP_KFTP_W_BEF,Just before her period begins,18.4,658308
+MW2024DHS,MWI,dhs_fertile_period,FP_KFTP_W_DKN,Don't know,19.4,658312
+MW2024DHS,MWI,dhs_fertile_period,FP_KFTP_W_DUR,During her period,0.9,658306
+MW2024DHS,MWI,dhs_fertile_period,FP_KFTP_W_HLF,Halfway between two periods,21.2,658307
+MW2024DHS,MWI,dhs_fertile_period,FP_KFTP_W_NON,No specific time,12.9,658311
+MW2024DHS,MWI,dhs_fertile_period,FP_KFTP_W_OTH,Other,0.2,658310
+MZ2022DHS,MOZ,dhs_fertile_period,FP_KFTP_W_AFT,Right after her period has ended,21.3,581455
+MZ2022DHS,MOZ,dhs_fertile_period,FP_KFTP_W_BEF,Just before her period begins,9.4,581454
+MZ2022DHS,MOZ,dhs_fertile_period,FP_KFTP_W_DKN,Don't know,31.4,581453
+MZ2022DHS,MOZ,dhs_fertile_period,FP_KFTP_W_DUR,During her period,2.7,581449
+MZ2022DHS,MOZ,dhs_fertile_period,FP_KFTP_W_HLF,Halfway between two periods,5.8,581451
+MZ2022DHS,MOZ,dhs_fertile_period,FP_KFTP_W_NON,No specific time,29.3,581452
+NG2024DHS,NGA,dhs_fertile_period,FP_KFTP_W_AFT,Right after her period has ended,47.1,236215
+NG2024DHS,NGA,dhs_fertile_period,FP_KFTP_W_BEF,Just before her period begins,10.1,236214
+NG2024DHS,NGA,dhs_fertile_period,FP_KFTP_W_DKN,Don't know,9.9,236220
+NG2024DHS,NGA,dhs_fertile_period,FP_KFTP_W_DUR,During her period,0.9,236213
+NG2024DHS,NGA,dhs_fertile_period,FP_KFTP_W_HLF,Halfway between two periods,22.9,236216
+NG2024DHS,NGA,dhs_fertile_period,FP_KFTP_W_NON,No specific time,9.0,236218
+NG2024DHS,NGA,dhs_fertile_period,FP_KFTP_W_OTH,Other,0.1,236217
+NP2022DHS,NPL,dhs_fertile_period,FP_KFTP_W_AFT,Right after her period has ended,37.2,196374
+NP2022DHS,NPL,dhs_fertile_period,FP_KFTP_W_BEF,Just before her period begins,1.5,196373
+NP2022DHS,NPL,dhs_fertile_period,FP_KFTP_W_DKN,Don't know,22.6,196368
+NP2022DHS,NPL,dhs_fertile_period,FP_KFTP_W_DUR,During her period,1.9,196369
+NP2022DHS,NPL,dhs_fertile_period,FP_KFTP_W_HLF,Halfway between two periods,28.4,196365
+NP2022DHS,NPL,dhs_fertile_period,FP_KFTP_W_NON,No specific time,8.4,196367
+NP2022DHS,NPL,dhs_fertile_period,FP_KFTP_W_OTH,Other,0.0,196366
+PH2022DHS,PHL,dhs_fertile_period,FP_KFTP_W_AFT,Right after her period has ended,39.5,248689
+PH2022DHS,PHL,dhs_fertile_period,FP_KFTP_W_BEF,Just before her period begins,8.6,248730
+PH2022DHS,PHL,dhs_fertile_period,FP_KFTP_W_DKN,Don't know,11.9,248729
+PH2022DHS,PHL,dhs_fertile_period,FP_KFTP_W_DUR,During her period,1.0,248691
+PH2022DHS,PHL,dhs_fertile_period,FP_KFTP_W_HLF,Halfway between two periods,24.8,248726
+PH2022DHS,PHL,dhs_fertile_period,FP_KFTP_W_NON,No specific time,14.2,248728
+PH2022DHS,PHL,dhs_fertile_period,FP_KFTP_W_OTH,Other,0.0,248727
+RW2025DHS,RWA,dhs_fertile_period,FP_KFTP_W_AFT,Right after her period has ended,37.3,40855
+RW2025DHS,RWA,dhs_fertile_period,FP_KFTP_W_BEF,Just before her period begins,16.2,40854
+RW2025DHS,RWA,dhs_fertile_period,FP_KFTP_W_DKN,Don't know,13.0,40853
+RW2025DHS,RWA,dhs_fertile_period,FP_KFTP_W_DUR,During her period,1.6,40848
+RW2025DHS,RWA,dhs_fertile_period,FP_KFTP_W_HLF,Halfway between two periods,24.3,40850
+RW2025DHS,RWA,dhs_fertile_period,FP_KFTP_W_NON,No specific time,7.5,40852
+RW2025DHS,RWA,dhs_fertile_period,FP_KFTP_W_OTH,Other,0.2,40851
+SN2023DHS,SEN,dhs_fertile_period,FP_KFTP_W_AFT,Right after her period has ended,33.3,817194
+SN2023DHS,SEN,dhs_fertile_period,FP_KFTP_W_BEF,Just before her period begins,6.8,817193
+SN2023DHS,SEN,dhs_fertile_period,FP_KFTP_W_DKN,Don't know,26.0,817192
+SN2023DHS,SEN,dhs_fertile_period,FP_KFTP_W_DUR,During her period,1.1,817195
+SN2023DHS,SEN,dhs_fertile_period,FP_KFTP_W_HLF,Halfway between two periods,25.1,817189
+SN2023DHS,SEN,dhs_fertile_period,FP_KFTP_W_NON,No specific time,7.5,817191
+SN2023DHS,SEN,dhs_fertile_period,FP_KFTP_W_OTH,Other,0.2,817190
+TJ2023DHS,TJK,dhs_fertile_period,FP_KFTP_W_AFT,Right after her period has ended,39.5,283400
+TJ2023DHS,TJK,dhs_fertile_period,FP_KFTP_W_BEF,Just before her period begins,4.6,283399
+TJ2023DHS,TJK,dhs_fertile_period,FP_KFTP_W_DKN,Don't know,23.2,283410
+TJ2023DHS,TJK,dhs_fertile_period,FP_KFTP_W_DUR,During her period,0.5,283397
+TJ2023DHS,TJK,dhs_fertile_period,FP_KFTP_W_HLF,Halfway between two periods,25.3,283401
+TJ2023DHS,TJK,dhs_fertile_period,FP_KFTP_W_NON,No specific time,6.9,283403
+TJ2023DHS,TJK,dhs_fertile_period,FP_KFTP_W_OTH,Other,0.0,283402
+TL2025DHS,TLS,dhs_fertile_period,FP_KFTP_W_AFT,Right after her period has ended,29.9,676518
+TL2025DHS,TLS,dhs_fertile_period,FP_KFTP_W_BEF,Just before her period begins,5.6,676517
+TL2025DHS,TLS,dhs_fertile_period,FP_KFTP_W_DKN,Don't know,22.4,675995
+TL2025DHS,TLS,dhs_fertile_period,FP_KFTP_W_DUR,During her period,3.1,676515
+TL2025DHS,TLS,dhs_fertile_period,FP_KFTP_W_HLF,Halfway between two periods,14.9,676519
+TL2025DHS,TLS,dhs_fertile_period,FP_KFTP_W_NON,No specific time,24.2,676520
+TZ2022DHS,TZA,dhs_fertile_period,FP_KFTP_W_AFT,Right after her period has ended,30.3,591636
+TZ2022DHS,TZA,dhs_fertile_period,FP_KFTP_W_BEF,Just before her period begins,9.8,591635
+TZ2022DHS,TZA,dhs_fertile_period,FP_KFTP_W_DKN,Don't know,19.4,591641
+TZ2022DHS,TZA,dhs_fertile_period,FP_KFTP_W_DUR,During her period,1.2,591637
+TZ2022DHS,TZA,dhs_fertile_period,FP_KFTP_W_HLF,Halfway between two periods,22.5,591634
+TZ2022DHS,TZA,dhs_fertile_period,FP_KFTP_W_NON,No specific time,16.3,591640
+TZ2022DHS,TZA,dhs_fertile_period,FP_KFTP_W_OTH,Other,0.4,591639
+ZM2024DHS,ZMB,dhs_fertile_period,FP_KFTP_W_AFT,Right after her period has ended,30.2,842697
+ZM2024DHS,ZMB,dhs_fertile_period,FP_KFTP_W_BEF,Just before her period begins,17.7,842696
+ZM2024DHS,ZMB,dhs_fertile_period,FP_KFTP_W_DKN,Don't know,15.9,842701
+ZM2024DHS,ZMB,dhs_fertile_period,FP_KFTP_W_DUR,During her period,1.1,842698
+ZM2024DHS,ZMB,dhs_fertile_period,FP_KFTP_W_HLF,Halfway between two periods,25.9,842693
+ZM2024DHS,ZMB,dhs_fertile_period,FP_KFTP_W_NON,No specific time,8.5,842695
+ZM2024DHS,ZMB,dhs_fertile_period,FP_KFTP_W_OTH,Other,0.6,842694
+IA2020DHS,IND,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,68.4,626687
+IA2020DHS,IND:413000,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,82.3,5620261
+IA2020DHS,IND:413001,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,70.9,809454
+IA2020DHS,IND:413002,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,76.6,6452331
+IA2020DHS,IND:413003,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,65.4,561793
+IA2020DHS,IND:413005,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,68.1,7334648
+IA2020DHS,IND:413006,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,74.9,138902
+IA2020DHS,IND:413007,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,68.3,5351496
+IA2020DHS,IND:413008,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,65.1,7730904
+IA2020DHS,IND:413009,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,75.6,6558758
+IA2020DHS,IND:413010,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,65.0,394366
+IA2020DHS,IND:413011,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,64.6,4294013
+IA2020DHS,IND:413012,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,73.8,6950137
+IA2020DHS,IND:413013,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,59.4,4994736
+IA2020DHS,IND:413014,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,57.4,2196262
+IA2020DHS,IND:413015,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,65.9,296546
+IA2020DHS,IND:413016,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,71.8,3125773
+IA2020DHS,IND:413017,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,60.4,5993581
+IA2020DHS,IND:413018,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,62.2,8107531
+IA2020DHS,IND:413019,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,71.5,5639354
+IA2020DHS,IND:413020,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,87.7,816508
+IA2020DHS,IND:413021,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,54.1,6445218
+IA2020DHS,IND:413022,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,91.3,621348
+IA2020DHS,IND:413023,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,61.4,7046674
+IA2020DHS,IND:413024,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,72.2,7327591
+IA2020DHS,IND:413025,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,59.5,203357
+IA2020DHS,IND:413026,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,90.1,3721033
+IA2020DHS,IND:413027,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,66.7,7724673
+IA2020DHS,IND:413028,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,72.1,6558763
+IA2020DHS,IND:413029,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,65.4,400436
+IA2020DHS,IND:413030,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,79.4,4294010
+IA2020DHS,IND:413031,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,74.1,1053621
+IA2020DHS,IND:413032,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,77.9,4988088
+IA2020DHS,IND:413040,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,76.3,6928210
+IA2020DHS,IND:413041,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,72.3,6846358
+IA2020DHS,IND:413044,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,74.9,192586
+IA2020DHS,IND:413045,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,79.3,3706937
+IA2020DHS,IND:413046,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,63.0,5662803
+IA2020DHS,IND:413047,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,68.9,7839152
+IA2020DHS,IND:413050,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,65.2,7110416
+IA2020DHS,IND:413051,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,73.9,4873189
+IA2020DHS,IND:413052,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,63.8,8120520
+MD2021DHS,MDG,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,64.5,639549
+MD2021DHS,MDG:426001,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,76.1,3227943
+MD2021DHS,MDG:426002,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,79.7,71554
+MD2021DHS,MDG:426003,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,73.9,5979341
+MD2021DHS,MDG:426004,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,70.5,2851852
+MD2021DHS,MDG:426005,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,67.2,6351342
+MD2021DHS,MDG:426006,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,55.3,2844004
+MD2021DHS,MDG:426007,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,63.0,553380
+MD2021DHS,MDG:426008,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,71.9,6582703
+MD2021DHS,MDG:426009,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,50.9,3555297
+MD2021DHS,MDG:426010,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,51.9,4772503
+MD2021DHS,MDG:426011,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,32.0,3581160
+MD2021DHS,MDG:426012,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,65.0,6352434
+MD2021DHS,MDG:426013,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,60.7,1175230
+MD2021DHS,MDG:426014,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,65.8,282789
+MD2021DHS,MDG:426015,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,69.4,2836963
+MD2021DHS,MDG:426016,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,69.5,7229191
+MD2021DHS,MDG:426017,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,75.6,6930456
+MD2021DHS,MDG:426018,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,70.2,3382977
+MD2021DHS,MDG:426019,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,56.1,7568640
+MD2021DHS,MDG:426020,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,60.3,3227947
+MD2021DHS,MDG:426021,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,49.4,6196936
+MD2021DHS,MDG:426022,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,53.5,3124540
+MD2021DHS,MDG:426023,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,38.4,2858642
+MD2021DHS,MDG:426024,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,41.6,6363758
+MD2021DHS,MDG:426025,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,58.5,5101920
+MD2021DHS,MDG:426026,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,66.0,7494893
+MD2021DHS,MDG:426027,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,77.5,6559138
+MD2021DHS,MDG:426028,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,58.0,7934213
+MD2021DHS,MDG:426029,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,83.6,7913969
+MD2021DHS,MDG:426030,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,77.3,3398004
+MR2020DHS,MRT,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,33.0,403511
+MR2020DHS,MRT:428006,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,13.8,4568578
+MR2020DHS,MRT:428007,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,25.3,5877153
+MR2020DHS,MRT:428008,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,32.2,3895966
+MR2020DHS,MRT:428009,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,25.5,970685
+MR2020DHS,MRT:428010,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,27.7,5046005
+MR2020DHS,MRT:428011,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,38.2,5254628
+MR2020DHS,MRT:428012,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,22.8,7427106
+MR2020DHS,MRT:428013,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,50.0,4202872
+MR2020DHS,MRT:428014,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,17.6,5927381
+MR2020DHS,MRT:428015,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,36.3,755161
+MR2020DHS,MRT:428016,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,28.2,5901492
+MR2020DHS,MRT:428017,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,60.1,642136
+MR2020DHS,MRT:428018,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,38.9,6933881
+MR2020DHS,MRT:428019,dhs_hiv_condom_reduces_risk,HA_KHVP_W_CND,correct,48.2,713592
+IA2020DHS,IND,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,67.4,135264
+IA2020DHS,IND:413000,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,77.6,5114425
+IA2020DHS,IND:413001,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,67.9,7672072
+IA2020DHS,IND:413002,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,77.2,6508820
+IA2020DHS,IND:413003,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,72.8,3829620
+IA2020DHS,IND:413005,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,67.3,2196270
+IA2020DHS,IND:413006,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,73.3,5019079
+IA2020DHS,IND:413007,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,69.0,7098685
+IA2020DHS,IND:413008,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,66.0,400146
+IA2020DHS,IND:413009,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,75.8,6851732
+IA2020DHS,IND:413010,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,62.3,5885019
+IA2020DHS,IND:413011,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,61.8,6935268
+IA2020DHS,IND:413012,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,72.3,5636459
+IA2020DHS,IND:413013,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,60.1,748616
+IA2020DHS,IND:413014,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,57.4,2196256
+IA2020DHS,IND:413015,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,69.1,569286
+IA2020DHS,IND:413016,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,73.1,3070768
+IA2020DHS,IND:413017,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,68.0,7334641
+IA2020DHS,IND:413018,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,56.3,8105869
+IA2020DHS,IND:413019,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,82.4,5045985
+IA2020DHS,IND:413020,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,85.6,7685041
+IA2020DHS,IND:413021,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,47.9,3312167
+IA2020DHS,IND:413022,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,91.4,5877045
+IA2020DHS,IND:413023,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,63.5,3903067
+IA2020DHS,IND:413024,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,76.2,2189011
+IA2020DHS,IND:413025,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,74.7,5125079
+IA2020DHS,IND:413026,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,74.8,5268481
+IA2020DHS,IND:413027,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,62.3,365096
+IA2020DHS,IND:413028,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,69.5,6851739
+IA2020DHS,IND:413029,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,66.0,5898259
+IA2020DHS,IND:413030,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,70.2,769799
+IA2020DHS,IND:413031,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,78.5,1076147
+IA2020DHS,IND:413032,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,67.1,748873
+IA2020DHS,IND:413040,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,44.1,3305492
+IA2020DHS,IND:413041,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,71.7,5890744
+IA2020DHS,IND:413044,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,78.5,4973511
+IA2020DHS,IND:413045,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,68.8,5261662
+IA2020DHS,IND:413046,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,64.0,7426850
+IA2020DHS,IND:413047,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,69.2,6839142
+IA2020DHS,IND:413050,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,72.6,5902135
+IA2020DHS,IND:413051,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,78.7,866810
+IA2020DHS,IND:413052,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,49.8,8062681
+MD2021DHS,MDG,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,61.0,563729
+MD2021DHS,MDG:426001,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,75.5,2837002
+MD2021DHS,MDG:426002,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,79.8,7249782
+MD2021DHS,MDG:426003,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,74.2,4918605
+MD2021DHS,MDG:426004,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,66.7,3486313
+MD2021DHS,MDG:426005,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,64.1,6268678
+MD2021DHS,MDG:426006,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,53.0,4466114
+MD2021DHS,MDG:426007,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,62.9,130195
+MD2021DHS,MDG:426008,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,64.9,5241266
+MD2021DHS,MDG:426009,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,48.4,7823069
+MD2021DHS,MDG:426010,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,46.4,5144582
+MD2021DHS,MDG:426011,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,32.6,2851871
+MD2021DHS,MDG:426012,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,63.7,7582975
+MD2021DHS,MDG:426013,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,57.2,1175241
+MD2021DHS,MDG:426014,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,64.3,6085437
+MD2021DHS,MDG:426015,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,71.3,5985721
+MD2021DHS,MDG:426016,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,59.7,6977552
+MD2021DHS,MDG:426017,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,68.0,6371014
+MD2021DHS,MDG:426018,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,58.5,3298675
+MD2021DHS,MDG:426019,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,42.0,6623190
+MD2021DHS,MDG:426020,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,60.6,2836988
+MD2021DHS,MDG:426021,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,41.6,3534797
+MD2021DHS,MDG:426022,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,46.5,4950251
+MD2021DHS,MDG:426023,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,34.1,3498889
+MD2021DHS,MDG:426024,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,25.2,6254675
+MD2021DHS,MDG:426025,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,53.8,4472570
+MD2021DHS,MDG:426026,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,63.0,153868
+MD2021DHS,MDG:426027,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,72.9,5234133
+MD2021DHS,MDG:426028,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,56.1,7939564
+MD2021DHS,MDG:426029,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,79.0,7900323
+MD2021DHS,MDG:426030,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,80.2,3369944
+MR2020DHS,MRT,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,44.4,630815
+MR2020DHS,MRT:428006,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,26.6,6910636
+MR2020DHS,MRT:428007,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,48.8,45225
+MR2020DHS,MRT:428008,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,40.0,634351
+MR2020DHS,MRT:428009,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,48.5,969424
+MR2020DHS,MRT:428010,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,38.0,808171
+MR2020DHS,MRT:428011,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,42.4,2207645
+MR2020DHS,MRT:428012,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,41.3,630883
+MR2020DHS,MRT:428013,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,54.0,4945722
+MR2020DHS,MRT:428014,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,30.8,7316343
+MR2020DHS,MRT:428015,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,35.6,4708913
+MR2020DHS,MRT:428016,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,48.0,3618514
+MR2020DHS,MRT:428017,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,63.6,6460777
+MR2020DHS,MRT:428018,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,48.2,2200176
+MR2020DHS,MRT:428019,dhs_hiv_healthy_looking_person,HA_CKNA_W_HLT,correct,59.4,5890878
+IA2020DHS,IND,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,69.2,804292
+IA2020DHS,IND:413000,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,64.2,7046558
+IA2020DHS,IND:413001,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,63.7,6785911
+IA2020DHS,IND:413002,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,61.6,4432291
+IA2020DHS,IND:413003,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,72.8,7374076
+IA2020DHS,IND:413005,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,70.9,3027885
+IA2020DHS,IND:413006,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,66.8,7608785
+IA2020DHS,IND:413007,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,68.8,3984719
+IA2020DHS,IND:413008,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,66.6,484898
+IA2020DHS,IND:413009,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,74.0,6668363
+IA2020DHS,IND:413010,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,64.4,6985388
+IA2020DHS,IND:413011,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,64.5,4697004
+IA2020DHS,IND:413012,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,61.9,4089123
+IA2020DHS,IND:413013,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,64.0,7665979
+IA2020DHS,IND:413014,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,64.4,4486205
+IA2020DHS,IND:413015,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,62.5,4373772
+IA2020DHS,IND:413016,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,72.4,2173409
+IA2020DHS,IND:413017,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,58.6,5315883
+IA2020DHS,IND:413018,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,56.8,8102039
+IA2020DHS,IND:413019,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,74.5,7039514
+IA2020DHS,IND:413020,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,71.9,6799338
+IA2020DHS,IND:413021,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,55.4,6821209
+IA2020DHS,IND:413022,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,76.4,7358421
+IA2020DHS,IND:413023,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,75.6,5442835
+IA2020DHS,IND:413024,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,54.5,3021237
+IA2020DHS,IND:413025,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,71.5,923027
+IA2020DHS,IND:413026,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,90.5,4039298
+IA2020DHS,IND:413027,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,61.6,609229
+IA2020DHS,IND:413028,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,73.7,6668350
+IA2020DHS,IND:413029,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,76.7,7334680
+IA2020DHS,IND:413030,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,87.5,4752009
+IA2020DHS,IND:413031,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,64.6,1076826
+IA2020DHS,IND:413032,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,85.3,7644645
+IA2020DHS,IND:413040,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,69.3,6815211
+IA2020DHS,IND:413041,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,69.5,116281
+IA2020DHS,IND:413044,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,74.2,907558
+IA2020DHS,IND:413045,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,85.8,4053279
+IA2020DHS,IND:413046,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,72.4,684137
+IA2020DHS,IND:413047,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,83.4,6571205
+IA2020DHS,IND:413050,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,72.7,4596156
+IA2020DHS,IND:413051,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,75.3,7673495
+IA2020DHS,IND:413052,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,50.7,8090375
+MD2021DHS,MDG,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,48.0,750648
+MD2021DHS,MDG:426001,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,53.8,3676751
+MD2021DHS,MDG:426002,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,49.3,5874722
+MD2021DHS,MDG:426003,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,56.0,5373073
+MD2021DHS,MDG:426004,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,67.0,4249316
+MD2021DHS,MDG:426005,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,57.7,752276
+MD2021DHS,MDG:426006,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,44.3,4268789
+MD2021DHS,MDG:426007,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,51.4,6141957
+MD2021DHS,MDG:426008,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,55.1,7770501
+MD2021DHS,MDG:426009,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,43.2,5446837
+MD2021DHS,MDG:426010,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,35.5,6386764
+MD2021DHS,MDG:426011,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,26.5,4244063
+MD2021DHS,MDG:426012,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,43.6,416437
+MD2021DHS,MDG:426013,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,34.2,1174491
+MD2021DHS,MDG:426014,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,53.1,7233619
+MD2021DHS,MDG:426015,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,44.6,4939212
+MD2021DHS,MDG:426016,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,53.0,3861320
+MD2021DHS,MDG:426017,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,47.5,6240777
+MD2021DHS,MDG:426018,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,59.7,4116910
+MD2021DHS,MDG:426019,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,40.1,58728
+MD2021DHS,MDG:426020,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,50.2,3676730
+MD2021DHS,MDG:426021,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,40.4,7825954
+MD2021DHS,MDG:426022,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,48.6,5373080
+MD2021DHS,MDG:426023,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,33.7,4270304
+MD2021DHS,MDG:426024,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,25.4,7539220
+MD2021DHS,MDG:426025,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,42.0,3827923
+MD2021DHS,MDG:426026,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,51.3,6129703
+MD2021DHS,MDG:426027,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,60.8,5689489
+MD2021DHS,MDG:426028,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,44.8,7937532
+MD2021DHS,MDG:426029,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,47.5,7912249
+MD2021DHS,MDG:426030,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,50.4,4138652
+MR2020DHS,MRT,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,47.2,504407
+MR2020DHS,MRT:428006,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,29.2,3622464
+MR2020DHS,MRT:428007,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,48.2,7114087
+MR2020DHS,MRT:428008,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,45.2,4776841
+MR2020DHS,MRT:428009,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,55.1,970318
+MR2020DHS,MRT:428010,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,48.2,7464418
+MR2020DHS,MRT:428011,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,54.7,3969412
+MR2020DHS,MRT:428012,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,47.3,5803127
+MR2020DHS,MRT:428013,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,58.9,3784238
+MR2020DHS,MRT:428014,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,30.6,5870157
+MR2020DHS,MRT:428015,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,57.4,862035
+MR2020DHS,MRT:428016,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,47.5,4028578
+MR2020DHS,MRT:428017,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,51.2,7378728
+MR2020DHS,MRT:428018,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,43.2,3898339
+MR2020DHS,MRT:428019,dhs_hiv_mtct_breastfeeding,HA_KMTC_W_BRF,correct,53.2,82840
+AO2023DHS,AGO,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,44.8,482703
+AO2023DHS,AGO:506011,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,26.1,3401790
+AO2023DHS,AGO:506012,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,61.9,7232266
+AO2023DHS,AGO:506013,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,39.2,3661209
+AO2023DHS,AGO:506014,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,60.4,2927949
+AO2023DHS,AGO:506015,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,36.5,4162026
+AO2023DHS,AGO:506016,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,34.0,4096978
+AO2023DHS,AGO:506017,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,38.4,2927950
+AO2023DHS,AGO:506018,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,43.6,1469352
+AO2023DHS,AGO:506019,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,38.6,3170148
+AO2023DHS,AGO:506020,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,29.1,8222907
+AO2023DHS,AGO:506021,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,25.6,2919653
+AO2023DHS,AGO:506022,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,30.2,6324767
+AO2023DHS,AGO:506023,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,23.4,3838772
+AO2023DHS,AGO:506024,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,44.7,3463655
+AO2023DHS,AGO:506025,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,47.8,3794567
+AO2023DHS,AGO:506026,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,62.1,3227132
+AO2023DHS,AGO:506027,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,21.3,1006269
+AO2023DHS,AGO:506028,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,48.9,4228991
+BF2021DHS,BFA,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,55.0,418949
+BF2021DHS,BFA:374010,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,63.8,4904672
+BF2021DHS,BFA:374011,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,65.7,6121109
+BF2021DHS,BFA:374012,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,56.4,4012534
+BF2021DHS,BFA:374014,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,54.4,6398353
+BF2021DHS,BFA:374015,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,56.7,3373790
+BF2021DHS,BFA:374016,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,67.3,4777478
+BF2021DHS,BFA:374017,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,57.6,2826679
+BF2021DHS,BFA:374018,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,46.3,7393780
+BF2021DHS,BFA:374019,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,25.4,3898829
+BF2021DHS,BFA:374020,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,47.2,4615076
+BF2021DHS,BFA:374021,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,58.9,213692
+BF2021DHS,BFA:374022,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,57.5,3226221
+BF2021DHS,BFA:374023,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,55.0,5929589
+BF2021DHS,BFA:374024,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,40.3,1022339
+CD2023DHS,COD,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,34.3,535884
+CD2023DHS,COD:503010,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,52.1,5947795
+CD2023DHS,COD:503020,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,16.4,3384060
+CD2023DHS,COD:503030,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,23.1,3555142
+CD2023DHS,COD:503031,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,22.9,8085410
+CD2023DHS,COD:503032,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,24.0,3417595
+CD2023DHS,COD:503033,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,19.8,4476816
+CD2023DHS,COD:503040,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,33.6,4398959
+CD2023DHS,COD:503041,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,34.8,3148487
+CD2023DHS,COD:503042,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,28.6,2848746
+CD2023DHS,COD:503043,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,21.4,3118197
+CD2023DHS,COD:503044,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,41.8,2841907
+CD2023DHS,COD:503045,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,32.4,4039885
+CD2023DHS,COD:503050,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,35.1,3353585
+CD2023DHS,COD:503051,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,21.7,8120878
+CD2023DHS,COD:503052,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,40.1,4455464
+CD2023DHS,COD:503053,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,36.3,2827148
+CD2023DHS,COD:503054,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,34.4,3648020
+CD2023DHS,COD:503061,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,52.0,3604425
+CD2023DHS,COD:503062,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,14.4,3125281
+CD2023DHS,COD:503063,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,38.6,2827177
+CD2023DHS,COD:503070,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,31.4,4519997
+CD2023DHS,COD:503071,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,46.6,4470261
+CD2023DHS,COD:503072,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,8.4,992865
+CD2023DHS,COD:503073,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,36.9,3899303
+CD2023DHS,COD:503074,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,12.5,4168247
+CD2023DHS,COD:503080,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,29.9,3603662
+CD2023DHS,COD:503081,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,36.8,2990599
+CD2023DHS,COD:503082,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,30.7,3347185
+CD2023DHS,COD:503083,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,12.8,1083359
+CD2023DHS,COD:503090,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,20.1,3991665
+CD2023DHS,COD:503094,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,14.5,3770227
+CD2023DHS,COD:503095,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,25.6,4434883
+CI2021DHS,CIV,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,53.6,396365
+CI2021DHS,CIV:395001,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,62.2,2827426
+CI2021DHS,CIV:395008,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,54.4,6960218
+CI2021DHS,CIV:395010,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,50.3,4006204
+CI2021DHS,CIV:395012,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,34.6,596796
+CI2021DHS,CIV:395013,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,41.4,6581061
+CI2021DHS,CIV:395014,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,35.4,7305651
+CI2021DHS,CIV:395015,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,45.2,5590402
+CI2021DHS,CIV:395017,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,59.8,6364347
+CI2021DHS,CIV:395020,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,64.5,2834612
+CI2021DHS,CIV:395021,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,50.8,198207
+CI2021DHS,CIV:395022,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,58.1,1458552
+CI2021DHS,CIV:395023,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,32.1,7742452
+CI2021DHS,CIV:395024,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,36.5,367548
+CI2021DHS,CIV:395025,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,60.2,6830649
+CI2021DHS,CIV:395026,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,56.7,5955391
+CI2021DHS,CIV:395027,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,50.4,6976547
+ET2024DHS,ETH,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,63.6,277855
+ET2024DHS,ETH:406001,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,65.5,1084069
+ET2024DHS,ETH:406002,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,37.2,4412276
+ET2024DHS,ETH:406003,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,78.7,3754663
+ET2024DHS,ETH:406004,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,63.8,1463940
+ET2024DHS,ETH:406005,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,13.3,2958562
+ET2024DHS,ETH:406006,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,47.1,4459662
+ET2024DHS,ETH:406007,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,46.3,2958530
+ET2024DHS,ETH:406009,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,49.1,3881592
+ET2024DHS,ETH:406012,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,69.7,6788709
+ET2024DHS,ETH:406013,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,71.6,4404012
+ET2024DHS,ETH:406014,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,83.3,4060297
+ET2024DHS,ETH:406015,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,65.5,3255026
+ET2024DHS,ETH:406021,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,44.9,4411595
+ET2024DHS,ETH:406022,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,41.8,4515340
+ET2024DHS,ETH:406023,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,47.2,4647527
+GH2022DHS,GHA,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,69.8,338564
+GH2022DHS,GHA:408001,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,74.1,8137276
+GH2022DHS,GHA:408002,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,69.9,8045304
+GH2022DHS,GHA:408003,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,78.7,3283397
+GH2022DHS,GHA:408004,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,64.8,2834943
+GH2022DHS,GHA:408005,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,74.0,5348978
+GH2022DHS,GHA:408006,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,75.7,5078873
+GH2022DHS,GHA:408007,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,72.0,5488801
+GH2022DHS,GHA:408008,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,52.8,997751
+GH2022DHS,GHA:408009,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,43.6,6816318
+GH2022DHS,GHA:408010,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,61.7,1145700
+GH2022DHS,GHA:408011,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,72.4,513810
+GH2022DHS,GHA:408012,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,73.0,5653908
+GH2022DHS,GHA:408013,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,76.7,917833
+GH2022DHS,GHA:408014,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,69.8,956838
+GH2022DHS,GHA:408015,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,56.1,658657
+GH2022DHS,GHA:408016,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,79.6,7036673
+GH2022DHS,GHA:408017,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,77.8,1115936
+GH2022DHS,GHA:408018,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,63.6,198291
+GH2022DHS,GHA:408019,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,45.0,1231282
+GH2022DHS,GHA:408020,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,39.4,7681533
+GH2022DHS,GHA:408021,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,42.6,6463205
+GN2024DHS,GIN,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,24.5,822515
+GN2024DHS,GIN:409005,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,37.8,4855548
+GN2024DHS,GIN:409011,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,20.4,2949590
+GN2024DHS,GIN:409013,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,24.7,3352142
+GN2024DHS,GIN:409014,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,23.0,3475459
+GN2024DHS,GIN:409015,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,17.7,4614641
+GN2024DHS,GIN:409016,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,28.0,2949602
+GN2024DHS,GIN:409017,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,12.3,4084289
+GN2024DHS,GIN:409018,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,24.3,2949569
+IA2020DHS,IND,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,50.9,804293
+IA2020DHS,IND:413000,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,49.7,7046559
+IA2020DHS,IND:413001,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,45.0,6785912
+IA2020DHS,IND:413002,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,44.8,4432292
+IA2020DHS,IND:413003,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,49.2,7374077
+IA2020DHS,IND:413005,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,50.3,3027886
+IA2020DHS,IND:413006,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,49.0,7608786
+IA2020DHS,IND:413007,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,50.7,3984720
+IA2020DHS,IND:413008,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,45.2,484899
+IA2020DHS,IND:413009,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,63.4,6668364
+IA2020DHS,IND:413010,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,48.6,6985415
+IA2020DHS,IND:413011,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,48.8,4697005
+IA2020DHS,IND:413012,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,44.4,4089124
+IA2020DHS,IND:413013,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,44.4,7665980
+IA2020DHS,IND:413014,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,43.7,4486206
+IA2020DHS,IND:413015,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,46.5,4373773
+IA2020DHS,IND:413016,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,61.1,2173410
+IA2020DHS,IND:413017,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,38.5,5315884
+IA2020DHS,IND:413018,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,39.2,8102040
+IA2020DHS,IND:413019,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,43.3,7039526
+IA2020DHS,IND:413020,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,73.0,6799339
+IA2020DHS,IND:413021,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,34.9,6821225
+IA2020DHS,IND:413022,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,61.7,7358422
+IA2020DHS,IND:413023,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,35.1,5442836
+IA2020DHS,IND:413024,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,41.1,3021238
+IA2020DHS,IND:413025,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,49.2,923028
+IA2020DHS,IND:413026,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,65.0,4039299
+IA2020DHS,IND:413027,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,51.4,609240
+IA2020DHS,IND:413028,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,55.5,6668351
+IA2020DHS,IND:413029,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,64.1,7334681
+IA2020DHS,IND:413030,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,73.2,4752010
+IA2020DHS,IND:413031,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,50.0,1076827
+IA2020DHS,IND:413032,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,50.3,7644646
+IA2020DHS,IND:413040,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,48.3,6815223
+IA2020DHS,IND:413041,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,36.6,116282
+IA2020DHS,IND:413044,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,45.2,907560
+IA2020DHS,IND:413045,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,52.1,4053280
+IA2020DHS,IND:413046,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,61.6,684138
+IA2020DHS,IND:413047,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,68.0,6571206
+IA2020DHS,IND:413050,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,49.0,4596157
+IA2020DHS,IND:413051,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,55.4,7673496
+IA2020DHS,IND:413052,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,47.1,8090376
+JO2023DHS,JOR,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,17.4,764312
+JO2023DHS,JOR:415001,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,17.0,4175527
+JO2023DHS,JOR:415002,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,14.6,3756603
+JO2023DHS,JOR:415003,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,19.8,4626647
+JO2023DHS,JOR:415004,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,23.6,3356833
+JO2023DHS,JOR:415005,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,22.2,4405048
+JO2023DHS,JOR:415007,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,17.9,3604409
+JO2023DHS,JOR:415008,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,16.9,3135318
+JO2023DHS,JOR:415009,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,16.0,5328417
+JO2023DHS,JOR:415010,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,22.7,3039750
+JO2023DHS,JOR:415011,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,26.8,3456823
+JO2023DHS,JOR:415012,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,19.9,3949882
+JO2023DHS,JOR:415013,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,14.3,1127729
+JO2023DHS,JOR:415014,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,18.2,3736270
+JO2023DHS,JOR:415015,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,35.9,3409936
+JO2023DHS,JOR:415016,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,16.7,2834975
+KE2022DHS,KEN,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,75.9,517891
+KE2022DHS,KEN:416001,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,89.2,4039780
+KE2022DHS,KEN:416002,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,82.8,7177552
+KE2022DHS,KEN:416003,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,68.2,3750270
+KE2022DHS,KEN:416004,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,70.3,4330223
+KE2022DHS,KEN:416005,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,83.4,7849445
+KE2022DHS,KEN:416006,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,72.1,4274371
+KE2022DHS,KEN:416007,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,74.5,8216622
+KE2022DHS,KEN:416008,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,34.0,7812570
+KE2022DHS,KEN:416011,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,76.5,7532947
+KE2022DHS,KEN:416012,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,59.5,3949884
+KE2022DHS,KEN:416013,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,68.6,4555535
+KE2022DHS,KEN:416014,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,40.8,4939380
+KE2022DHS,KEN:416015,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,64.4,6969783
+KE2022DHS,KEN:416016,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,71.0,6197107
+KE2022DHS,KEN:416021,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,53.6,7170459
+KE2022DHS,KEN:416022,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,26.1,3750262
+KE2022DHS,KEN:416023,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,12.2,1307418
+KE2022DHS,KEN:416031,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,17.0,4032261
+KE2022DHS,KEN:416032,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,65.8,4138808
+KE2022DHS,KEN:416033,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,72.5,4939368
+KE2022DHS,KEN:416034,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,70.7,7114555
+KE2022DHS,KEN:416035,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,60.6,64809
+KE2022DHS,KEN:416036,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,81.2,4412506
+KE2022DHS,KEN:416037,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,73.9,7363687
+KE2022DHS,KEN:416038,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,66.9,510002
+KE2022DHS,KEN:416041,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,84.7,1012601
+KE2022DHS,KEN:416042,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,76.3,5924366
+KE2022DHS,KEN:416043,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,64.5,3949652
+KE2022DHS,KEN:416044,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,83.9,4405012
+KE2022DHS,KEN:416045,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,88.0,864596
+KE2022DHS,KEN:416051,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,53.8,4016029
+KE2022DHS,KEN:416052,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,52.1,4945536
+KE2022DHS,KEN:416053,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,27.4,7122955
+KE2022DHS,KEN:416054,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,81.3,56615
+KE2022DHS,KEN:416055,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,73.1,6816366
+KE2022DHS,KEN:416056,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,77.3,7421956
+KE2022DHS,KEN:416057,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,70.5,517278
+KE2022DHS,KEN:416058,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,76.9,4601571
+KE2022DHS,KEN:416059,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,85.3,5085557
+KE2022DHS,KEN:416060,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,78.5,3892655
+KE2022DHS,KEN:416061,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,61.3,5931483
+KE2022DHS,KEN:416062,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,73.9,3935594
+KE2022DHS,KEN:416063,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,78.2,6400165
+KE2022DHS,KEN:416064,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,69.1,755985
+KE2022DHS,KEN:416071,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,78.9,5073310
+KE2022DHS,KEN:416072,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,55.7,7131053
+KE2022DHS,KEN:416073,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,71.5,49213
+KE2022DHS,KEN:416074,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,82.4,6884103
+KE2022DHS,KEN:416081,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,92.7,4470178
+KE2022DHS,KEN:416082,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,93.0,6386801
+KE2022DHS,KEN:416083,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,84.5,832811
+KE2022DHS,KEN:416084,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,76.3,5548430
+KE2022DHS,KEN:416085,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,73.4,370292
+KE2022DHS,KEN:416086,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,86.1,1180069
+KH2021DHS,KHM,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,58.3,27978
+KH2021DHS,KHM:417001,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,67.1,4837803
+KH2021DHS,KHM:417002,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,45.0,589466
+KH2021DHS,KHM:417003,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,58.9,4012380
+KH2021DHS,KHM:417004,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,70.7,4637476
+KH2021DHS,KHM:417005,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,65.9,4939387
+KH2021DHS,KHM:417006,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,44.5,3367615
+KH2021DHS,KHM:417007,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,62.6,71513
+KH2021DHS,KHM:417008,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,70.3,8127577
+KH2021DHS,KHM:417009,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,40.1,7379073
+KH2021DHS,KHM:417010,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,58.0,6405628
+KH2021DHS,KHM:417011,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,77.5,4608611
+KH2021DHS,KHM:417012,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,45.3,7785554
+KH2021DHS,KHM:417013,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,39.6,1019501
+KH2021DHS,KHM:417014,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,52.1,5797887
+KH2021DHS,KHM:417015,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,60.6,1056528
+KH2021DHS,KHM:417016,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,64.0,8069894
+KH2021DHS,KHM:417017,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,39.5,700116
+KH2021DHS,KHM:417018,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,58.7,5864128
+KH2021DHS,KHM:417020,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,55.1,4856250
+KH2021DHS,KHM:417021,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,39.7,589465
+KH2021DHS,KHM:417022,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,33.9,3960282
+KH2021DHS,KHM:417023,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,40.3,5170292
+KH2021DHS,KHM:417024,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,58.3,4892073
+KH2021DHS,KHM:417025,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,55.1,3373532
+KH2021DHS,KHM:417026,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,54.6,56847
+KH2021DHS,KHM:417027,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,31.9,2857946
+KH2021DHS,KHM:417028,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,34.7,7414079
+KH2021DHS,KHM:417029,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,43.1,1365154
+KH2021DHS,KHM:417030,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,52.6,4615053
+KH2021DHS,KHM:417031,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,55.7,8170612
+KH2021DHS,KHM:417032,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,64.7,3899204
+KH2021DHS,KHM:417033,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,37.7,8065717
+KH2021DHS,KHM:417034,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,50.3,3950575
+LS2023DHS,LSO,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,74.0,374724
+LS2023DHS,LSO:423001,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,72.7,3402887
+LS2023DHS,LSO:423002,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,78.1,4168500
+LS2023DHS,LSO:423003,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,75.2,4109831
+LS2023DHS,LSO:423004,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,73.0,2836841
+LS2023DHS,LSO:423005,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,73.9,8176364
+LS2023DHS,LSO:423006,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,77.9,3211441
+LS2023DHS,LSO:423007,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,79.0,3330727
+LS2023DHS,LSO:423008,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,78.5,4094864
+LS2023DHS,LSO:423009,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,66.4,4329994
+LS2023DHS,LSO:423010,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,61.5,4467356
+MD2021DHS,MDG,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,31.3,750649
+MD2021DHS,MDG:426001,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,43.6,3676761
+MD2021DHS,MDG:426002,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,43.4,5874723
+MD2021DHS,MDG:426003,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,43.1,5373074
+MD2021DHS,MDG:426004,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,49.5,4249317
+MD2021DHS,MDG:426005,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,38.2,752277
+MD2021DHS,MDG:426006,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,25.6,4268790
+MD2021DHS,MDG:426007,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,32.5,6141958
+MD2021DHS,MDG:426008,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,38.0,7770502
+MD2021DHS,MDG:426009,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,25.2,5446838
+MD2021DHS,MDG:426010,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,9.2,6386765
+MD2021DHS,MDG:426011,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,10.1,4244064
+MD2021DHS,MDG:426012,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,30.5,416438
+MD2021DHS,MDG:426013,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,28.1,1174501
+MD2021DHS,MDG:426014,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,30.5,7233620
+MD2021DHS,MDG:426015,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,33.4,4939232
+MD2021DHS,MDG:426016,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,33.4,3861321
+MD2021DHS,MDG:426017,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,34.1,6240768
+MD2021DHS,MDG:426018,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,36.7,4116911
+MD2021DHS,MDG:426019,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,18.2,58729
+MD2021DHS,MDG:426020,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,31.5,3676731
+MD2021DHS,MDG:426021,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,16.2,7825955
+MD2021DHS,MDG:426022,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,15.9,5373081
+MD2021DHS,MDG:426023,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,9.4,4270305
+MD2021DHS,MDG:426024,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,11.3,7539221
+MD2021DHS,MDG:426025,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,29.0,3827924
+MD2021DHS,MDG:426026,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,29.1,6129704
+MD2021DHS,MDG:426027,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,42.6,5689490
+MD2021DHS,MDG:426028,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,19.8,7937533
+MD2021DHS,MDG:426029,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,39.9,7912250
+MD2021DHS,MDG:426030,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,45.4,4138653
+ML2023DHS,MLI,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,42.5,420096
+ML2023DHS,MLI:427001,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,35.0,3589144
+ML2023DHS,MLI:427002,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,45.6,2841047
+ML2023DHS,MLI:427003,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,28.1,3828071
+ML2023DHS,MLI:427004,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,45.0,6065138
+ML2023DHS,MLI:427005,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,43.3,3609614
+ML2023DHS,MLI:427006,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,47.0,3533396
+ML2023DHS,MLI:427007,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,40.8,4622744
+ML2023DHS,MLI:427008,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,47.8,2833497
+ML2023DHS,MLI:427010,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,26.8,3712318
+ML2023DHS,MLI:427012,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,29.3,3211603
+ML2023DHS,MLI:427013,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,22.4,2826372
+ML2023DHS,MLI:427014,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,57.1,8200692
+MR2020DHS,MRT,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,30.6,504408
+MR2020DHS,MRT:428006,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,18.9,3622465
+MR2020DHS,MRT:428007,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,27.5,7114088
+MR2020DHS,MRT:428008,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,26.8,4776842
+MR2020DHS,MRT:428009,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,35.1,970319
+MR2020DHS,MRT:428010,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,33.3,7464460
+MR2020DHS,MRT:428011,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,32.8,3969413
+MR2020DHS,MRT:428012,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,37.5,5803128
+MR2020DHS,MRT:428013,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,39.1,3784239
+MR2020DHS,MRT:428014,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,20.4,5870158
+MR2020DHS,MRT:428015,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,22.8,862036
+MR2020DHS,MRT:428016,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,39.9,4028584
+MR2020DHS,MRT:428017,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,51.1,7378729
+MR2020DHS,MRT:428018,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,27.0,3898356
+MR2020DHS,MRT:428019,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,40.4,82842
+MW2024DHS,MWI,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,80.2,349655
+MW2024DHS,MWI:429001,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,76.9,3072855
+MW2024DHS,MWI:429002,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,77.1,3540743
+MW2024DHS,MWI:429003,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,84.1,3297948
+MW2024DHS,MWI:429011,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,77.2,423330
+MW2024DHS,MWI:429012,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,79.8,4467648
+MW2024DHS,MWI:429013,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,71.4,138527
+MW2024DHS,MWI:429015,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,83.8,1468888
+MW2024DHS,MWI:429016,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,76.5,7911289
+MW2024DHS,MWI:429017,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,81.3,4600492
+MW2024DHS,MWI:429018,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,86.0,2956733
+MW2024DHS,MWI:429021,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,78.7,3540744
+MW2024DHS,MWI:429022,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,73.9,3278467
+MW2024DHS,MWI:429023,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,75.8,2941083
+MW2024DHS,MWI:429025,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,74.2,2941105
+MW2024DHS,MWI:429026,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,74.6,3718341
+MW2024DHS,MWI:429027,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,79.3,1461901
+MW2024DHS,MWI:429028,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,77.2,3336941
+MW2024DHS,MWI:429029,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,82.7,3463524
+MW2024DHS,MWI:429031,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,84.1,4461587
+MW2024DHS,MWI:429033,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,74.0,2950659
+MW2024DHS,MWI:429034,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,79.4,1468916
+MW2024DHS,MWI:429035,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,90.6,7911268
+MW2024DHS,MWI:429036,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,86.4,3982498
+MW2024DHS,MWI:429037,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,84.4,2932899
+MW2024DHS,MWI:429038,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,84.8,984001
+MW2024DHS,MWI:429039,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,85.9,4160868
+MW2024DHS,MWI:429040,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,62.9,4659357
+MW2024DHS,MWI:429041,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,86.2,3297900
+MW2024DHS,MWI:429042,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,85.0,2956697
+MW2024DHS,MWI:429044,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,86.3,7452584
+MW2024DHS,MWI:429045,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,86.2,3703946
+MW2024DHS,MWI:429046,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,81.3,1461923
+MW2024DHS,MWI:429047,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,86.4,3329565
+MW2024DHS,MWI:429048,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,86.2,4435372
+MW2024DHS,MWI:429049,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,82.0,863865
+MW2024DHS,MWI:429050,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,77.2,4461593
+MW2024DHS,MWI:429051,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,74.4,7374976
+MW2024DHS,MWI:429052,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,81.4,3574831
+MZ2022DHS,MOZ,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,63.9,543087
+MZ2022DHS,MOZ:431001,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,47.7,4343469
+MZ2022DHS,MOZ:431002,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,73.3,4203526
+MZ2022DHS,MOZ:431003,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,50.0,665181
+MZ2022DHS,MOZ:431004,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,55.6,2841234
+MZ2022DHS,MOZ:431005,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,57.2,4637509
+MZ2022DHS,MOZ:431006,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,72.9,4997245
+MZ2022DHS,MOZ:431007,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,78.0,3744657
+MZ2022DHS,MOZ:431008,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,79.6,3228431
+MZ2022DHS,MOZ:431009,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,87.3,4398943
+MZ2022DHS,MOZ:431010,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,77.5,4244203
+MZ2022DHS,MOZ:431011,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,83.3,8161735
+NG2024DHS,NGA,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,52.0,449559
+NG2024DHS,NGA:433005,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,50.4,3034718
+NG2024DHS,NGA:433006,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,48.3,3949770
+NG2024DHS,NGA:433007,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,46.9,2902686
+NG2024DHS,NGA:433008,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,56.0,1365690
+NG2024DHS,NGA:433009,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,57.9,4243315
+NG2024DHS,NGA:433010,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,63.8,5216182
+NG2024DHS,NGA:433011,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,86.3,3814943
+NG2024DHS,NGA:433012,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,55.5,3048647
+NG2024DHS,NGA:433013,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,40.7,3891336
+NG2024DHS,NGA:433014,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,27.4,4014331
+NG2024DHS,NGA:433015,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,64.4,2902699
+NG2024DHS,NGA:433016,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,23.6,3017037
+NG2024DHS,NGA:433017,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,75.7,2886394
+NG2024DHS,NGA:433021,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,62.5,4263396
+NG2024DHS,NGA:433022,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,40.8,3519358
+NG2024DHS,NGA:433023,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,49.5,3848883
+NG2024DHS,NGA:433024,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,61.2,3026223
+NG2024DHS,NGA:433025,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,53.8,4168644
+NG2024DHS,NGA:433026,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,34.8,2886410
+NG2024DHS,NGA:433031,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,49.0,3049444
+NG2024DHS,NGA:433032,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,45.3,3884874
+NG2024DHS,NGA:433033,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,59.3,4637190
+NG2024DHS,NGA:433034,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,47.0,3205912
+NG2024DHS,NGA:433035,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,19.6,3038011
+NG2024DHS,NGA:433036,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,13.9,2902733
+NG2024DHS,NGA:433037,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,65.2,3675718
+NG2024DHS,NGA:433041,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,57.1,3681165
+NG2024DHS,NGA:433042,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,58.9,4280731
+NG2024DHS,NGA:433043,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,54.2,3026296
+NG2024DHS,NGA:433044,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,37.9,3743580
+NG2024DHS,NGA:433045,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,68.1,2877506
+NG2024DHS,NGA:433051,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,27.7,3876774
+NG2024DHS,NGA:433052,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,62.1,4643443
+NG2024DHS,NGA:433053,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,61.2,3205401
+NG2024DHS,NGA:433054,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,41.7,3232107
+NG2024DHS,NGA:433055,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,56.2,2902732
+NG2024DHS,NGA:433056,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,64.4,3668308
+NG2024DHS,NGA:433061,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,69.2,4273593
+NG2024DHS,NGA:433062,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,54.5,2902762
+NG2024DHS,NGA:433063,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,86.8,1114161
+NG2024DHS,NGA:433064,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,56.5,2902743
+NG2024DHS,NGA:433065,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,58.3,3689139
+NG2024DHS,NGA:433066,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,63.1,4130852
+NP2022DHS,NPL,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,36.6,817498
+NP2022DHS,NPL:436011,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,43.4,3301432
+NP2022DHS,NPL:436012,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,15.4,8192085
+NP2022DHS,NPL:436013,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,41.2,4412556
+NP2022DHS,NPL:436014,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,43.5,7446142
+NP2022DHS,NPL:436015,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,36.2,903542
+NP2022DHS,NPL:436016,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,42.9,1458560
+NP2022DHS,NPL:436017,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,51.4,5500583
+NP2022DHS,NPL:436021,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,49.8,7054713
+NP2022DHS,NPL:436022,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,43.0,6303526
+NP2022DHS,NPL:436023,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,30.8,5318575
+PH2022DHS,PHL,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,48.6,528511
+PH2022DHS,PHL:439001,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,50.0,7726004
+PH2022DHS,PHL:439002,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,49.9,4053730
+PH2022DHS,PHL:439003,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,37.2,6470751
+PH2022DHS,PHL:439004,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,35.0,7305636
+PH2022DHS,PHL:439005,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,67.5,7000291
+PH2022DHS,PHL:439006,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,53.4,999407
+PH2022DHS,PHL:439007,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,48.3,6393867
+PH2022DHS,PHL:439008,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,52.3,6324699
+PH2022DHS,PHL:439009,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,56.5,576442
+PH2022DHS,PHL:439010,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,56.9,3949941
+PH2022DHS,PHL:439011,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,56.9,5941704
+PH2022DHS,PHL:439012,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,56.3,5633055
+PH2022DHS,PHL:439013,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,58.3,5464696
+PH2022DHS,PHL:439014,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,38.5,4456234
+PH2022DHS,PHL:439015,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,38.6,6836608
+PH2022DHS,PHL:439016,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,43.2,295632
+PH2022DHS,PHL:439017,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,56.0,2842152
+PH2022DHS,PHL:439018,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,37.8,5073308
+PH2022DHS,PHL:439019,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,8.8,5318193
+PH2022DHS,PHL:439020,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,45.7,7725906
+RW2025DHS,RWA,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,92.8,249150
+RW2025DHS,RWA:442001,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,93.8,2989038
+RW2025DHS,RWA:442002,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,94.8,8002096
+RW2025DHS,RWA:442003,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,92.6,3538169
+RW2025DHS,RWA:442004,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,90.5,3768821
+RW2025DHS,RWA:442005,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,92.1,2972847
+SN2023DHS,SEN,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,54.4,427356
+SN2023DHS,SEN:444001,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,63.7,166385
+SN2023DHS,SEN:444002,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,62.3,6400186
+SN2023DHS,SEN:444003,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,66.0,766339
+SN2023DHS,SEN:444004,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,55.5,4268966
+SN2023DHS,SEN:444005,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,61.7,7319245
+SN2023DHS,SEN:444006,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,52.0,6640646
+SN2023DHS,SEN:444007,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,38.0,5505790
+SN2023DHS,SEN:444008,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,59.6,510976
+SN2023DHS,SEN:444009,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,51.3,1130120
+SN2023DHS,SEN:444010,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,54.7,449919
+SN2023DHS,SEN:444011,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,42.8,3793554
+SN2023DHS,SEN:444012,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,52.6,7271267
+SN2023DHS,SEN:444013,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,37.9,8173117
+SN2023DHS,SEN:444014,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,32.7,5318228
+SN2023DHS,SEN:444015,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,41.8,7640406
+SN2023DHS,SEN:444016,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,36.4,3935687
+SN2023DHS,SEN:444017,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,31.4,6769578
+SN2023DHS,SEN:444018,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,51.3,3899242
+SN2023DHS,SEN:444019,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,20.2,7933704
+SN2023DHS,SEN:444020,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,34.5,5202776
+SN2023DHS,SEN:444021,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,17.1,6396181
+TJ2023DHS,TJK,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,27.4,357079
+TJ2023DHS,TJK:531001,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,32.5,4018822
+TJ2023DHS,TJK:531002,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,36.0,2842759
+TJ2023DHS,TJK:531003,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,27.2,4001304
+TJ2023DHS,TJK:531004,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,11.3,3373614
+TJ2023DHS,TJK:531005,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,36.5,1219520
+TL2025DHS,TLS,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,24.8,395293
+TL2025DHS,TLS:515001,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,39.2,3823415
+TL2025DHS,TLS:515002,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,24.8,3196819
+TL2025DHS,TLS:515003,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,19.0,4224059
+TL2025DHS,TLS:515004,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,10.3,4393615
+TL2025DHS,TLS:515005,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,19.2,1435327
+TL2025DHS,TLS:515006,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,35.2,887937
+TL2025DHS,TLS:515007,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,19.5,4606182
+TL2025DHS,TLS:515008,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,28.9,3612276
+TL2025DHS,TLS:515009,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,19.1,3815908
+TL2025DHS,TLS:515010,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,24.0,3169939
+TL2025DHS,TLS:515011,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,9.9,4507488
+TL2025DHS,TLS:515012,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,7.3,4388281
+TL2025DHS,TLS:515013,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,21.6,1443790
+TL2025DHS,TLS:515014,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,35.6,3883749
+TL2025DHS,TLS:515015,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,17.6,3666114
+TZ2022DHS,TZA,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,71.5,609707
+TZ2022DHS,TZA:451051,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,76.3,2990354
+TZ2022DHS,TZA:451052,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,81.4,190927
+TZ2022DHS,TZA:451053,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,69.6,4303183
+TZ2022DHS,TZA:451054,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,62.3,576574
+TZ2022DHS,TZA:451055,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,76.3,6463203
+TZ2022DHS,TZA:451056,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,56.2,7319227
+TZ2022DHS,TZA:451058,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,60.3,6971796
+TZ2022DHS,TZA:451059,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,64.8,7658700
+TZ2022DHS,TZA:451060,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,65.2,3991754
+TZ2022DHS,TZA:451061,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,69.8,302166
+TZ2022DHS,TZA:451062,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,54.0,3793656
+TZ2022DHS,TZA:451063,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,82.0,5941703
+TZ2022DHS,TZA:451064,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,95.1,5232896
+TZ2022DHS,TZA:451065,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,84.0,1260216
+TZ2022DHS,TZA:451066,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,69.7,911312
+TZ2022DHS,TZA:451067,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,72.1,1307590
+TZ2022DHS,TZA:451068,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,88.8,6184721
+TZ2022DHS,TZA:451069,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,62.2,3832043
+TZ2022DHS,TZA:451070,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,88.3,2990193
+TZ2022DHS,TZA:451071,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,47.4,205178
+TZ2022DHS,TZA:451072,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,47.2,4316339
+TZ2022DHS,TZA:451073,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,84.8,766359
+TZ2022DHS,TZA:451074,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,77.6,6483235
+TZ2022DHS,TZA:451075,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,83.0,7319229
+TZ2022DHS,TZA:451076,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,72.5,7979237
+TZ2022DHS,TZA:451077,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,71.1,1258832
+TZ2022DHS,TZA:451078,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,78.8,6411928
+TZ2022DHS,TZA:451079,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,78.8,4229884
+TZ2022DHS,TZA:451080,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,78.8,316104
+TZ2022DHS,TZA:451081,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,62.6,3815283
+TZ2022DHS,TZA:451083,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,63.4,5065649
+TZ2022DHS,TZA:451084,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,63.5,5190908
+TZ2022DHS,TZA:451085,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,66.5,8187328
+TZ2022DHS,TZA:451086,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,51.3,3885517
+TZ2022DHS,TZA:451087,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,79.3,88491
+TZ2022DHS,TZA:451088,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,72.5,3825496
+TZ2022DHS,TZA:451089,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,61.2,1458332
+TZ2022DHS,TZA:451090,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,56.2,5358376
+TZ2022DHS,TZA:451091,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,64.6,4310785
+TZ2022DHS,TZA:451092,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,57.9,759124
+ZM2024DHS,ZMB,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,67.1,558316
+ZM2024DHS,ZMB:456001,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,71.9,4097301
+ZM2024DHS,ZMB:456002,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,75.9,944788
+ZM2024DHS,ZMB:456004,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,66.8,995108
+ZM2024DHS,ZMB:456005,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,74.7,1169514
+ZM2024DHS,ZMB:456007,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,67.4,3434077
+ZM2024DHS,ZMB:456008,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,78.5,3777800
+ZM2024DHS,ZMB:456009,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,66.7,2908055
+ZM2024DHS,ZMB:456010,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,51.3,2923724
+ZM2024DHS,ZMB:456011,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,34.5,6702144
+ZM2024DHS,ZMB:456012,dhs_hiv_mtct_medicines,HA_KMTC_W_DRG,correct,50.5,2908069

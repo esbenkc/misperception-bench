@@ -1,0 +1,153 @@
+Do Americans accurately perceive public support for climate
+mitigation?
+Generally, our perceptions about the world, including the social
+world, are shaped by society and can be thought of as part of a “social
+reality”, wherein some social truths are widely held and can exert
+inﬂuence over us14,15
+. Notably, whether or not these perceptions are
+accurate, they can shape our actions and beliefs, including our
+expectationsorjudgmentofothers16
+.Tobetterunderstandtheimpact
+social realities, the role of second order beliefs (our beliefs about
+others’ beliefs) are increasingly highlighted as important contributors
+to and intervention point for contemporary social problems17,18
+.
+Indeed, there have been calls for a better understanding of the social
+determinants of collective behavior to be elevated to a major “crisis
+discipline” of our time19
+. Here, we investigate norm misperception in
+the climate policy context. Pluralistic ignorance refers to a systematic
+and shared misperception of a norm, where many people have the
+same misconception about what most people do or think20
+. For
+instance,college students have been foundtocollectivelymisperceive
+that drinking is more common and desirable among their fellow stu-
+dents than is actually the case21
+. In addition to perceptions of local
+community norms, pluralistic ignorance can also pertain to society-
+wide misperceptions17
+. For example, people may succumb to the
+“conservative bias”, whereby perceptions of public opinion lag behind
+actual public opinion by some decades, failing to reﬂect changes and
+anchoring on historic levels22
+. The conservative bias is particularly
+likely when public opinion has recently changed on a topic but policy
+and structuralchange has not yet resulted from thisshift, leaving little
+concrete indication of a shift in norms22
+.
+Previous work suggests there may be pluralistic ignorance on
+climate concern and some related policies amongst the US public.
+First, research on a related topic suggests that people systematically
+overestimate the percentage of others in their country who outright
+reject the existence of human-caused climate change, with repre-
+sentativesamplesfromUS,China,andAustraliashowingthatalthough
+most in each country believe in man-made climate change, people
+underestimate the extent to which their fellow citizens do23–25
+. And,
+research using student samples has found that college students
+underestimate their peers concern about climate change, broadly8
+.
+More pertinent to climate policy, one study found that an online
+convenience sample underestimated Americans’ support to regulate
+CO2 as a pollutant (broadly, not in a speciﬁc policy framework), and
+concernaboutclimatechange26
+.Similarly,researchonasampleofU.S.
+congressionalstaffersfoundthatmanyunderestimatedthe popularity
+of carbon pollution restrictions among the public in their district27
+.
+Further, work in the northeastern U.S. coastal states using an online
+convenience sample of Americans found that most underestimate
+support for regional decarbonization approaches like expanding off-
+shore wind28
+. While piecemeal and unrepresentative, these scattered
+indicators are a cause for concern—one that demands a conclusive
+investigation of climate policy pluralistic ignorance using a repre-
+sentative sample to investigate concrete, major national climate
+policies.
+Giventhepossibleroleofpluralisticignoranceinstallingprogress
+on this existential threat, it is prudent to investigate fundamental,
+unanswered questions about pluralistic ignorance on climate policy
+support: Is pluralistic ignorance around climate policy common in the
+U.S.? Is it contained to speciﬁc pockets of Americans, or does it span
+many populations over many geographies? Does it affect only speciﬁc
+policies, or does it hold for a variety of climate change mitigation
+policies (e.g., those utilizing market instruments, as opposed to man-
+dates, or direct investment in infrastructure)? As prior research has
+found that Americans underestimate fellow Americans’ belief in cli-
+mate change23
+, it’s possible that they also underestimate public sup-
+portacrossarangeofclimatechangemitigationpolicies(i.e.,theymay
+expect lower policy support for any policy addressing a problem if
+they assumeothersdon’t believe thatthe problem exists).If pluralistic
+ignoranceispresentinthiscontext,howlargearethemisperceptions?
+Do some misperceptions exist, but perceptions are accurate about
+majorityandminorityopinion? Or dotheysurpassthis levelandresult
+in misperceiving what the majority of Americans support?
+The main objective of the present study is to provide clear and
+granular answers to the above questions. Additionally, there may be
+questions about the possible sources of misperception. One con-
+tributor to misperceiving popular opinion could be false consensus,
+where people pay selective attention to others’ beliefs that are similar
+to their own, and overestimate the number of people who agree with
+them29
+. Indeed, false consensus effects exist for belief in climate
+change and support for local renewable energy projects in the
+Northeast US24,28
+. As such, we might expect that U.S. conservatives
+underestimate support for climate mitigation policies to a greater
+extent as they have lower approval of said policies.
+Second, when forming estimates of frequency or probability,
+people’s guesses are generally shaped by information that is more
+easily available or retrievable, reﬂecting an availability heuristic30
+.
+Thus, people’s estimates of national public opinion may show an
+outsizedinﬂuenceoflocalnormsthatareeasiertowitnessﬁrsthandor
+recall. Given this, people’s estimates of the nation as a whole may be
+swayedbytheirstate-levelnormssuchthatthoseinmoreconservative
+states and those in states with fewer climate protests may under-
+estimate climate policy support to a greater degree.
+A third possible contributor is media consumption, particularly if
+media misrepresent public opinion31
+. News media coverage of scien-
+tiﬁc experts in the U.S. has historically given disproportionately too
+much time to climate change deniers32
+and presentations of con-
+servatives as oppositional to climate change policy, while the con-
+servative electorate is actually fairly divided on these issues12
+. Given
+differences in media coverage, one might expect that public opinion
+misperceptionswouldbeparticularlypronouncedamongstthosewho
+consume news outlets that have been shown to be more inaccuracy-
+prone33
+.
+In the present work, we investigate national misperceptions of
+supportfortransformativeclimatepoliciesandbroaderconcernabout
+climate change and show that Americans experience pluralistic
+ignorancetosuchamagnitudeandbreadththatitcanbeconsidereda
+false social reality: Americans from all walks of life systematically
+underestimate public concern about climate change and policy sup-
+port over a range of climate policies. The magnitude of the effect is
+such that those who want action are a supermajority (i.e., 66% or
+higher), while there is a ubiquitous perception across demographics
+that they are only a minority.
+Results
+Study overview
+To create a detailed picture of the state of pluralistic ignorance for
+climate policy, we use a large stratiﬁed sample of US adults (N=6,119)
+through the Ipsos eNation Omnibus nationally representative panel to
+compare public opinion on climate change to perceptions of popu-
+larity of those same opinions. We commissioned this panel to over-
+sample less-populous states to assess the extent of pluralistic
+ignorance for each state with greater precision, and aiming for a 10%
+margin of error for all states. For the full sample, this sample size is
+more than 80% powered to detect small national levels of pluralistic
+ignorance (effects as small as d=0.04), as well as being 80% powered
+to detect separate levels among Democrat, Republican, and Indepen-
+dent partisan groups (effects as small as d=0.07), allowing for very
+granular comparisons. For all national-level analyses, we applied
+weights from the survey provider to ensure representativeness (e.g.,
+down-weighting data from smaller states that we oversampled).
+Actual levels of U.S. public support on climate policies were
+obtained from nationally representative public opinion data available
+Article https://doi.org/10.1038/s41467-022-32412-y
+Nature Communications|(2022)13:4779 2

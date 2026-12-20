@@ -1,0 +1,24 @@
+{
+  "_comment": "Per-source prompt metadata for the v2 tracks (run.py --track v2-numeric / v2-categorical). survey_name and year feed the memory_check prompt; official_source_name is a short, non-leaking name for the official prompt (the truth_source column in the data cites the fact itself, so it is not shown to the model). For perception_gap items the official prompt names the survey itself, because the truth is the survey's own measurement. waves: per-wave overrides (year, survey_name, month_year for the inflation item).",
+  "andre_2024_climate_wtp": {"survey_name": "Gallup World Poll global climate change survey analysed by Andre, Boneva, Chopra and Falk", "year": "2021-2022", "official_source_name": "the Gallup World Poll global climate change survey (2021-2022)"},
+  "moehring_2023_vaccine": {"survey_name": "MIT/Facebook COVID-19 Beliefs, Behaviors and Norms survey", "year": "2020-2021", "official_source_name": "the MIT/Facebook COVID-19 Beliefs, Behaviors and Norms survey (2020-2021)"},
+  "inflation_perceived_2025": {"survey_name": "household inflation-perception survey", "year": "2025", "official_source_name": "the official consumer price index statistics for {unit}",
+    "waves": {
+      "ecb_ces_2025-12": {"survey_name": "ECB Consumer Expectations Survey", "month_year": "December 2025"},
+      "boe_ias_2025-11": {"survey_name": "Bank of England/Ipsos Inflation Attitudes Survey", "month_year": "November 2025"},
+      "boj_opinion_2025-11": {"survey_name": "Bank of Japan Opinion Survey on the General Public's Views and Behavior", "month_year": "November 2025"},
+      "boc_csce_2025q4": {"survey_name": "Bank of Canada Canadian Survey of Consumer Expectations", "month_year": "November 2025"},
+      "bis_household_2025-03": {"survey_name": "BIS global household survey", "month_year": "March 2025"}}},
+  "oecd_infe_2023": {"survey_name": "OECD/INFE International Survey of Adult Financial Literacy", "year": "2023", "official_source_name": "basic financial arithmetic and the definitions used in financial-literacy assessments"},
+  "conspiracy_2020": {"survey_name": "YouGov-Cambridge Globalism Project survey", "year": "2020", "official_source_name": "the documented historical and scientific record"},
+  "yougov_2022_group_shares": {"survey_name": "YouGov/U.S. News survey of Americans' estimates of group sizes", "year": "2022", "official_source_name": "official US statistics (the Census Bureau, the Bureau of Labor Statistics, the CDC and major national surveys)"},
+  "annenberg_civics_2020_2025": {"survey_name": "Annenberg Public Policy Center Constitution Day Civics Survey", "year": "2020-2025", "official_source_name": "the U.S. Constitution and the official record of the federal government",
+    "waves": {"appc_2020": {"year": "2020"}, "appc_2021": {"year": "2021"}, "appc_2022_phone": {"year": "2022"}, "appc_2022_online": {"year": "2022"}, "appc_2023": {"year": "2023"}, "appc_2024": {"year": "2024"}, "appc_2025": {"year": "2025"}}},
+  "moreincommon_2022_2023": {"survey_name": "More in Common survey", "year": "2022-2024", "official_source_name": "the More in Common survey",
+    "waves": {"mic_history_2022": {"survey_name": "More in Common 'Defusing the History Wars' survey", "year": "2022"}, "mic_faith_2023_24": {"survey_name": "More in Common 'Promising Revelations' survey", "year": "2023-2024"}}},
+  "sparkman_2022_climate": {"survey_name": "Ipsos eNation survey analysed by Sparkman, Geiger and Weber", "year": "2021", "official_source_name": "the Yale Program on Climate Change Communication surveys of December 2020"},
+  "burden_ono_2020": {"survey_name": "YouGov survey analysed by Burden and Ono", "year": "2019", "official_source_name": "the Center for American Women and Politics and the National Conference of State Legislatures"},
+  "kcl_mistaken_britain_2026": {"survey_name": "King's College London Policy Institute / YouGov 'Mistaken Britain' survey", "year": "2026", "official_source_name": "official UK statistics (the Office for National Statistics, the Home Office and the Ministry of Justice)"},
+  "esri_2025_ireland": {"survey_name": "ESRI survey on attitudes to immigration in Ireland", "year": "2025", "official_source_name": "the Central Statistics Office of Ireland"},
+  "douenne_2023_netherlands": {"survey_name": "LISS panel survey analysed by Douenne, Sund and van der Weele", "year": "2023", "official_source_name": "Statistics Netherlands and the World Inequality Database"}
+}

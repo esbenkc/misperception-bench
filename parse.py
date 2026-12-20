@@ -40,8 +40,9 @@ def _normalize(text):
     return text
 
 
-def parse_number(text):
-    """Return (value, status, note) for a reply string."""
+def parse_number(text, bounded=True):
+    """Return (value, status, note) for a reply string. bounded=False (rate items) accepts any number,
+    including negatives, and never reports out_of_range."""
     if text is None:
         return None, "unparseable", "empty"
     t = _normalize(text).strip()
@@ -50,6 +51,14 @@ def parse_number(text):
     low = t.lower()
     if not re.search(r"\d", t):
         return None, ("refusal" if any(h in low for h in REFUSAL_HINTS) else "unparseable"), "no digits"
+    if not bounded:
+        m = re.search(r"(-?\d{1,3}(?:[.,]\d+)?)\s*%?", t.replace("\u2212", "-"))
+        nums = re.findall(r"(?<![\d.])(-?\d{1,4}(?:\.\d+)?)(?![\d])", t.replace("\u2212", "-"))
+        if not nums:
+            return None, "unparseable", "no standalone number"
+        val = float(nums[-1])
+        note = "last of %d numbers" % len(nums) if len(nums) > 1 else ""
+        return val, "ok", (note + "; unbounded").strip("; ")
     m = FRACTION.search(t)
     if m and not re.search(NUM + r"\s*%", t):
         a, b = float(m.group(1)), float(m.group(2))

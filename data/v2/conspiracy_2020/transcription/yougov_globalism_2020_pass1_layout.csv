@@ -1,0 +1,841 @@
+statement,country,unweighted_base,option,pct,pdf_page
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",France,1058,Definitely true,6,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Germany,1026,Definitely true,8,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Sweden,1047,Definitely true,3,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Denmark,1024,Definitely true,3,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Spain,1022,Definitely true,5,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Italy,1337,Definitely true,6,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Greece,1011,Definitely true,7,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Hungary,1023,Definitely true,5,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Poland,1001,Definitely true,5,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",GB,1383,Definitely true,3,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Australia,1048,Definitely true,6,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",US,1150,Definitely true,6,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",France,1058,Probably true,14,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Germany,1026,Probably true,19,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Sweden,1047,Probably true,8,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Denmark,1024,Probably true,5,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Spain,1022,Probably true,15,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Italy,1337,Probably true,19,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Greece,1011,Probably true,27,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Hungary,1023,Probably true,20,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Poland,1001,Probably true,18,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",GB,1383,Probably true,9,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Australia,1048,Probably true,12,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",US,1150,Probably true,14,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",France,1058,Probably false,18,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Germany,1026,Probably false,25,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Sweden,1047,Probably false,23,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Denmark,1024,Probably false,22,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Spain,1022,Probably false,26,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Italy,1337,Probably false,22,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Greece,1011,Probably false,25,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Hungary,1023,Probably false,27,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Poland,1001,Probably false,24,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",GB,1383,Probably false,24,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Australia,1048,Probably false,19,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",US,1150,Probably false,16,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",France,1058,Definitely false,39,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Germany,1026,Definitely false,27,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Sweden,1047,Definitely false,51,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Denmark,1024,Definitely false,55,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Spain,1022,Definitely false,35,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Italy,1337,Definitely false,28,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Greece,1011,Definitely false,21,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Hungary,1023,Definitely false,29,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Poland,1001,Definitely false,28,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",GB,1383,Definitely false,46,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Australia,1048,Definitely false,44,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",US,1150,Definitely false,46,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",France,1058,Don't know,23,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Germany,1026,Don't know,21,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Sweden,1047,Don't know,15,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Denmark,1024,Don't know,14,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Spain,1022,Don't know,20,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Italy,1337,Don't know,24,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Greece,1011,Don't know,20,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Hungary,1023,Don't know,18,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Poland,1001,Don't know,25,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",GB,1383,Don't know,18,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Australia,1048,Don't know,18,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",US,1150,Don't know,18,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,France,1058,Definitely true,14,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Germany,1026,Definitely true,16,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Sweden,1047,Definitely true,12,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Denmark,1024,Definitely true,13,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Spain,1022,Definitely true,15,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Italy,1337,Definitely true,7,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Greece,1011,Definitely true,6,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Hungary,1023,Definitely true,6,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Poland,1001,Definitely true,7,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,GB,1383,Definitely true,11,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Australia,1048,Definitely true,15,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,US,1150,Definitely true,23,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,France,1058,Probably true,38,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Germany,1026,Probably true,40,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Sweden,1047,Probably true,40,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Denmark,1024,Probably true,45,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Spain,1022,Probably true,41,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Italy,1337,Probably true,36,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Greece,1011,Probably true,38,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Hungary,1023,Probably true,30,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Poland,1001,Probably true,27,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,GB,1383,Probably true,44,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Australia,1048,Probably true,38,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,US,1150,Probably true,23,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,France,1058,Probably false,11,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Germany,1026,Probably false,17,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Sweden,1047,Probably false,17,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Denmark,1024,Probably false,16,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Spain,1022,Probably false,15,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Italy,1337,Probably false,17,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Greece,1011,Probably false,20,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Hungary,1023,Probably false,23,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Poland,1001,Probably false,22,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,GB,1383,Probably false,14,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Australia,1048,Probably false,16,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,US,1150,Probably false,12,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,France,1058,Definitely false,10,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Germany,1026,Definitely false,6,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Sweden,1047,Definitely false,8,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Denmark,1024,Definitely false,7,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Spain,1022,Definitely false,7,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Italy,1337,Definitely false,9,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Greece,1011,Definitely false,11,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Hungary,1023,Definitely false,11,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Poland,1001,Definitely false,13,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,GB,1383,Definitely false,6,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Australia,1048,Definitely false,10,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,US,1150,Definitely false,27,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,France,1058,Don't know,27,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Germany,1026,Don't know,21,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Sweden,1047,Don't know,24,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Denmark,1024,Don't know,20,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Spain,1022,Don't know,22,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Italy,1337,Don't know,32,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Greece,1011,Don't know,26,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Hungary,1023,Don't know,29,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Poland,1001,Don't know,32,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,GB,1383,Don't know,25,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Australia,1048,Don't know,21,1
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,US,1150,Don't know,15,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,France,1058,Definitely true,14,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Germany,1026,Definitely true,9,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Sweden,1047,Definitely true,5,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Denmark,1024,Definitely true,4,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Spain,1022,Definitely true,7,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Italy,1337,Definitely true,9,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Greece,1011,Definitely true,13,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Hungary,1023,Definitely true,10,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Poland,1001,Definitely true,11,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,GB,1383,Definitely true,4,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Australia,1048,Definitely true,6,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,US,1150,Definitely true,11,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,France,1058,Probably true,25,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Germany,1026,Probably true,22,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Sweden,1047,Probably true,21,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Denmark,1024,Probably true,11,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Spain,1022,Probably true,23,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Italy,1337,Probably true,21,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Greece,1011,Probably true,26,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Hungary,1023,Probably true,24,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Poland,1001,Probably true,20,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,GB,1383,Probably true,15,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Australia,1048,Probably true,15,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,US,1150,Probably true,22,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,France,1058,Probably false,18,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Germany,1026,Probably false,22,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Sweden,1047,Probably false,29,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Denmark,1024,Probably false,31,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Spain,1022,Probably false,23,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Italy,1337,Probably false,22,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Greece,1011,Probably false,21,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Hungary,1023,Probably false,27,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Poland,1001,Probably false,23,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,GB,1383,Probably false,27,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Australia,1048,Probably false,24,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,US,1150,Probably false,17,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,France,1058,Definitely false,25,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Germany,1026,Definitely false,30,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Sweden,1047,Definitely false,29,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Denmark,1024,Definitely false,41,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Spain,1022,Definitely false,31,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Italy,1337,Definitely false,33,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Greece,1011,Definitely false,27,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Hungary,1023,Definitely false,24,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Poland,1001,Definitely false,28,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,GB,1383,Definitely false,36,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Australia,1048,Definitely false,41,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,US,1150,Definitely false,31,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,France,1058,Don't know,19,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Germany,1026,Don't know,18,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Sweden,1047,Don't know,16,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Denmark,1024,Don't know,14,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Spain,1022,Don't know,15,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Italy,1337,Don't know,16,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Greece,1011,Don't know,13,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Hungary,1023,Don't know,15,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Poland,1001,Don't know,18,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,GB,1383,Don't know,19,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Australia,1048,Don't know,14,1
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,US,1150,Don't know,19,1
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Canada,1021,Definitely true,7,2
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Brazil,1010,Definitely true,7,2
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Mexico,1025,Definitely true,13,2
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Turkey,1007,Definitely true,23,2
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Egypt,1016,Definitely true,16,2
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Saudi Arabia,1003,Definitely true,16,2
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Japan,1018,Definitely true,3,2
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Nigeria,1007,Definitely true,8,2
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",South Africa,1001,Definitely true,10,2
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Canada,1021,Probably true,16,2
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Brazil,1010,Probably true,15,2
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Mexico,1025,Probably true,36,2
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Turkey,1007,Probably true,32,2
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Egypt,1016,Probably true,26,2
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Saudi Arabia,1003,Probably true,22,2
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Japan,1018,Probably true,16,2
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Nigeria,1007,Probably true,20,2
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",South Africa,1001,Probably true,22,2
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Canada,1021,Probably false,22,2
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Brazil,1010,Probably false,22,2
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Mexico,1025,Probably false,18,2
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Turkey,1007,Probably false,16,2
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Egypt,1016,Probably false,15,2
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Saudi Arabia,1003,Probably false,12,2
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Japan,1018,Probably false,35,2
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Nigeria,1007,Probably false,22,2
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",South Africa,1001,Probably false,20,2
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Canada,1021,Definitely false,38,2
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Brazil,1010,Definitely false,41,2
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Mexico,1025,Definitely false,15,2
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Turkey,1007,Definitely false,6,2
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Egypt,1016,Definitely false,9,2
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Saudi Arabia,1003,Definitely false,8,2
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Japan,1018,Definitely false,20,2
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Nigeria,1007,Definitely false,25,2
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",South Africa,1001,Definitely false,29,2
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Canada,1021,Don't know,17,2
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Brazil,1010,Don't know,15,2
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Mexico,1025,Don't know,18,2
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Turkey,1007,Don't know,23,2
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Egypt,1016,Don't know,33,2
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Saudi Arabia,1003,Don't know,42,2
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Japan,1018,Don't know,27,2
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",Nigeria,1007,Don't know,25,2
+"The US Government knowingly helped to make the 9/11 terrorist attacks happen in America on 11 September, 2001",South Africa,1001,Don't know,19,2
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Canada,1021,Definitely true,21,2
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Brazil,1010,Definitely true,11,2
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Mexico,1025,Definitely true,16,2
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Turkey,1007,Definitely true,18,2
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Egypt,1016,Definitely true,13,2
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Saudi Arabia,1003,Definitely true,16,2
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Japan,1018,Definitely true,5,2
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Nigeria,1007,Definitely true,12,2
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,South Africa,1001,Definitely true,13,2
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Canada,1021,Probably true,40,2
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Brazil,1010,Probably true,31,2
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Mexico,1025,Probably true,42,2
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Turkey,1007,Probably true,38,2
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Egypt,1016,Probably true,29,2
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Saudi Arabia,1003,Probably true,23,2
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Japan,1018,Probably true,31,2
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Nigeria,1007,Probably true,34,2
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,South Africa,1001,Probably true,37,2
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Canada,1021,Probably false,13,2
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Brazil,1010,Probably false,22,2
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Mexico,1025,Probably false,15,2
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Turkey,1007,Probably false,13,2
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Egypt,1016,Probably false,12,2
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Saudi Arabia,1003,Probably false,9,2
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Japan,1018,Probably false,23,2
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Nigeria,1007,Probably false,21,2
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,South Africa,1001,Probably false,17,2
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Canada,1021,Definitely false,10,2
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Brazil,1010,Definitely false,15,2
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Mexico,1025,Definitely false,7,2
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Turkey,1007,Definitely false,3,2
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Egypt,1016,Definitely false,5,2
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Saudi Arabia,1003,Definitely false,5,2
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Japan,1018,Definitely false,6,2
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Nigeria,1007,Definitely false,7,2
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,South Africa,1001,Definitely false,9,2
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Canada,1021,Don't know,16,2
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Brazil,1010,Don't know,20,2
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Mexico,1025,Don't know,19,2
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Turkey,1007,Don't know,28,2
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Egypt,1016,Don't know,40,2
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Saudi Arabia,1003,Don't know,46,2
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Japan,1018,Don't know,36,2
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,Nigeria,1007,Don't know,27,2
+Members of Donald Trump's election team knowingly worked with the Russian Government to help him win the 2016 US Presidential Election,South Africa,1001,Don't know,24,2
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Canada,1021,Definitely true,9,2
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Brazil,1010,Definitely true,8,2
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Mexico,1025,Definitely true,10,2
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Turkey,1007,Definitely true,19,2
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Egypt,1016,Definitely true,12,2
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Saudi Arabia,1003,Definitely true,14,2
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Japan,1018,Definitely true,5,2
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Nigeria,1007,Definitely true,18,2
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,South Africa,1001,Definitely true,23,2
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Canada,1021,Probably true,20,2
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Brazil,1010,Probably true,19,2
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Mexico,1025,Probably true,31,2
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Turkey,1007,Probably true,29,2
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Egypt,1016,Probably true,33,2
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Saudi Arabia,1003,Probably true,25,2
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Japan,1018,Probably true,25,2
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Nigeria,1007,Probably true,37,2
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,South Africa,1001,Probably true,35,2
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Canada,1021,Probably false,23,2
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Brazil,1010,Probably false,23,2
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Mexico,1025,Probably false,23,2
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Turkey,1007,Probably false,22,2
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Egypt,1016,Probably false,18,2
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Saudi Arabia,1003,Probably false,15,2
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Japan,1018,Probably false,33,2
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Nigeria,1007,Probably false,22,2
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,South Africa,1001,Probably false,19,2
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Canada,1021,Definitely false,33,2
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Brazil,1010,Definitely false,38,2
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Mexico,1025,Definitely false,23,2
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Turkey,1007,Definitely false,12,2
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Egypt,1016,Definitely false,7,2
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Saudi Arabia,1003,Definitely false,8,2
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Japan,1018,Definitely false,9,2
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Nigeria,1007,Definitely false,10,2
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,South Africa,1001,Definitely false,14,2
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Canada,1021,Don't know,15,2
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Brazil,1010,Don't know,12,2
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Mexico,1025,Don't know,13,2
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Turkey,1007,Don't know,19,2
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Egypt,1016,Don't know,29,2
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Saudi Arabia,1003,Don't know,38,2
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Japan,1018,Don't know,28,2
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,Nigeria,1007,Don't know,13,2
+The truth about the harmful effects of vaccines is being deliberately hidden from the public,South Africa,1001,Don't know,10,2
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",France,1058,Definitely true,12,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Germany,1026,Definitely true,9,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Sweden,1047,Definitely true,5,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Denmark,1024,Definitely true,4,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Spain,1022,Definitely true,17,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Italy,1337,Definitely true,12,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Greece,1011,Definitely true,17,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Hungary,1023,Definitely true,14,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Poland,1001,Definitely true,14,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",GB,1383,Definitely true,5,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Australia,1048,Definitely true,9,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",US,1150,Definitely true,11,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",France,1058,Probably true,24,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Germany,1026,Probably true,22,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Sweden,1047,Probably true,18,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Denmark,1024,Probably true,17,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Spain,1022,Probably true,39,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Italy,1337,Probably true,33,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Greece,1011,Probably true,39,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Hungary,1023,Probably true,31,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Poland,1001,Probably true,33,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",GB,1383,Probably true,23,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Australia,1048,Probably true,24,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",US,1150,Probably true,26,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",France,1058,Probably false,19,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Germany,1026,Probably false,24,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Sweden,1047,Probably false,28,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Denmark,1024,Probably false,26,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Spain,1022,Probably false,17,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Italy,1337,Probably false,19,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Greece,1011,Probably false,19,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Hungary,1023,Probably false,24,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Poland,1001,Probably false,18,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",GB,1383,Probably false,28,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Australia,1048,Probably false,24,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",US,1150,Probably false,21,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",France,1058,Definitely false,28,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Germany,1026,Definitely false,25,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Sweden,1047,Definitely false,31,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Denmark,1024,Definitely false,38,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Spain,1022,Definitely false,13,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Italy,1337,Definitely false,17,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Greece,1011,Definitely false,14,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Hungary,1023,Definitely false,16,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Poland,1001,Definitely false,15,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",GB,1383,Definitely false,28,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Australia,1048,Definitely false,28,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",US,1150,Definitely false,23,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",France,1058,Don't know,18,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Germany,1026,Don't know,21,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Sweden,1047,Don't know,18,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Denmark,1024,Don't know,16,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Spain,1022,Don't know,14,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Italy,1337,Don't know,19,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Greece,1011,Don't know,12,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Hungary,1023,Don't know,15,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Poland,1001,Don't know,19,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",GB,1383,Don't know,17,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Australia,1048,Don't know,15,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",US,1150,Don't know,19,3
+The idea of man-made global warming is a hoax that was invented to deceive people,France,1058,Definitely true,5,3
+The idea of man-made global warming is a hoax that was invented to deceive people,Germany,1026,Definitely true,6,3
+The idea of man-made global warming is a hoax that was invented to deceive people,Sweden,1047,Definitely true,4,3
+The idea of man-made global warming is a hoax that was invented to deceive people,Denmark,1024,Definitely true,3,3
+The idea of man-made global warming is a hoax that was invented to deceive people,Spain,1022,Definitely true,7,3
+The idea of man-made global warming is a hoax that was invented to deceive people,Italy,1337,Definitely true,6,3
+The idea of man-made global warming is a hoax that was invented to deceive people,Greece,1011,Definitely true,8,3
+The idea of man-made global warming is a hoax that was invented to deceive people,Hungary,1023,Definitely true,6,3
+The idea of man-made global warming is a hoax that was invented to deceive people,Poland,1001,Definitely true,6,3
+The idea of man-made global warming is a hoax that was invented to deceive people,GB,1383,Definitely true,2,3
+The idea of man-made global warming is a hoax that was invented to deceive people,Australia,1048,Definitely true,7,3
+The idea of man-made global warming is a hoax that was invented to deceive people,US,1150,Definitely true,10,3
+The idea of man-made global warming is a hoax that was invented to deceive people,France,1058,Probably true,9,3
+The idea of man-made global warming is a hoax that was invented to deceive people,Germany,1026,Probably true,10,3
+The idea of man-made global warming is a hoax that was invented to deceive people,Sweden,1047,Probably true,11,3
+The idea of man-made global warming is a hoax that was invented to deceive people,Denmark,1024,Probably true,9,3
+The idea of man-made global warming is a hoax that was invented to deceive people,Spain,1022,Probably true,12,3
+The idea of man-made global warming is a hoax that was invented to deceive people,Italy,1337,Probably true,9,3
+The idea of man-made global warming is a hoax that was invented to deceive people,Greece,1011,Probably true,15,3
+The idea of man-made global warming is a hoax that was invented to deceive people,Hungary,1023,Probably true,16,3
+The idea of man-made global warming is a hoax that was invented to deceive people,Poland,1001,Probably true,15,3
+The idea of man-made global warming is a hoax that was invented to deceive people,GB,1383,Probably true,7,3
+The idea of man-made global warming is a hoax that was invented to deceive people,Australia,1048,Probably true,13,3
+The idea of man-made global warming is a hoax that was invented to deceive people,US,1150,Probably true,17,3
+The idea of man-made global warming is a hoax that was invented to deceive people,France,1058,Probably false,15,3
+The idea of man-made global warming is a hoax that was invented to deceive people,Germany,1026,Probably false,20,3
+The idea of man-made global warming is a hoax that was invented to deceive people,Sweden,1047,Probably false,21,3
+The idea of man-made global warming is a hoax that was invented to deceive people,Denmark,1024,Probably false,19,3
+The idea of man-made global warming is a hoax that was invented to deceive people,Spain,1022,Probably false,16,3
+The idea of man-made global warming is a hoax that was invented to deceive people,Italy,1337,Probably false,16,3
+The idea of man-made global warming is a hoax that was invented to deceive people,Greece,1011,Probably false,20,3
+The idea of man-made global warming is a hoax that was invented to deceive people,Hungary,1023,Probably false,24,3
+The idea of man-made global warming is a hoax that was invented to deceive people,Poland,1001,Probably false,22,3
+The idea of man-made global warming is a hoax that was invented to deceive people,GB,1383,Probably false,20,3
+The idea of man-made global warming is a hoax that was invented to deceive people,Australia,1048,Probably false,22,3
+The idea of man-made global warming is a hoax that was invented to deceive people,US,1150,Probably false,18,3
+The idea of man-made global warming is a hoax that was invented to deceive people,France,1058,Definitely false,61,3
+The idea of man-made global warming is a hoax that was invented to deceive people,Germany,1026,Definitely false,53,3
+The idea of man-made global warming is a hoax that was invented to deceive people,Sweden,1047,Definitely false,52,3
+The idea of man-made global warming is a hoax that was invented to deceive people,Denmark,1024,Definitely false,59,3
+The idea of man-made global warming is a hoax that was invented to deceive people,Spain,1022,Definitely false,54,3
+The idea of man-made global warming is a hoax that was invented to deceive people,Italy,1337,Definitely false,59,3
+The idea of man-made global warming is a hoax that was invented to deceive people,Greece,1011,Definitely false,49,3
+The idea of man-made global warming is a hoax that was invented to deceive people,Hungary,1023,Definitely false,43,3
+The idea of man-made global warming is a hoax that was invented to deceive people,Poland,1001,Definitely false,43,3
+The idea of man-made global warming is a hoax that was invented to deceive people,GB,1383,Definitely false,56,3
+The idea of man-made global warming is a hoax that was invented to deceive people,Australia,1048,Definitely false,45,3
+The idea of man-made global warming is a hoax that was invented to deceive people,US,1150,Definitely false,39,3
+The idea of man-made global warming is a hoax that was invented to deceive people,France,1058,Don't know,10,3
+The idea of man-made global warming is a hoax that was invented to deceive people,Germany,1026,Don't know,12,3
+The idea of man-made global warming is a hoax that was invented to deceive people,Sweden,1047,Don't know,12,3
+The idea of man-made global warming is a hoax that was invented to deceive people,Denmark,1024,Don't know,10,3
+The idea of man-made global warming is a hoax that was invented to deceive people,Spain,1022,Don't know,11,3
+The idea of man-made global warming is a hoax that was invented to deceive people,Italy,1337,Don't know,10,3
+The idea of man-made global warming is a hoax that was invented to deceive people,Greece,1011,Don't know,8,3
+The idea of man-made global warming is a hoax that was invented to deceive people,Hungary,1023,Don't know,10,3
+The idea of man-made global warming is a hoax that was invented to deceive people,Poland,1001,Don't know,13,3
+The idea of man-made global warming is a hoax that was invented to deceive people,GB,1383,Don't know,15,3
+The idea of man-made global warming is a hoax that was invented to deceive people,Australia,1048,Don't know,13,3
+The idea of man-made global warming is a hoax that was invented to deceive people,US,1150,Don't know,16,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,France,1058,Definitely true,6,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Germany,1026,Definitely true,4,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Sweden,1047,Definitely true,4,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Denmark,1024,Definitely true,2,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Spain,1022,Definitely true,5,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Italy,1337,Definitely true,7,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Greece,1011,Definitely true,6,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Hungary,1023,Definitely true,9,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Poland,1001,Definitely true,7,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,GB,1383,Definitely true,3,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Australia,1048,Definitely true,5,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,US,1150,Definitely true,8,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,France,1058,Probably true,12,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Germany,1026,Probably true,9,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Sweden,1047,Probably true,11,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Denmark,1024,Probably true,9,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Spain,1022,Probably true,18,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Italy,1337,Probably true,19,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Greece,1011,Probably true,27,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Hungary,1023,Probably true,27,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Poland,1001,Probably true,15,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,GB,1383,Probably true,17,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Australia,1048,Probably true,19,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,US,1150,Probably true,21,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,France,1058,Probably false,16,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Germany,1026,Probably false,23,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Sweden,1047,Probably false,27,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Denmark,1024,Probably false,24,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Spain,1022,Probably false,23,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Italy,1337,Probably false,19,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Greece,1011,Probably false,23,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Hungary,1023,Probably false,24,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Poland,1001,Probably false,22,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,GB,1383,Probably false,29,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Australia,1048,Probably false,24,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,US,1150,Probably false,22,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,France,1058,Definitely false,46,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Germany,1026,Definitely false,47,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Sweden,1047,Definitely false,40,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Denmark,1024,Definitely false,52,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Spain,1022,Definitely false,37,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Italy,1337,Definitely false,34,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Greece,1011,Definitely false,27,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Hungary,1023,Definitely false,22,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Poland,1001,Definitely false,34,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,GB,1383,Definitely false,33,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Australia,1048,Definitely false,34,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,US,1150,Definitely false,27,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,France,1058,Don't know,19,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Germany,1026,Don't know,17,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Sweden,1047,Don't know,18,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Denmark,1024,Don't know,13,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Spain,1022,Don't know,17,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Italy,1337,Don't know,21,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Greece,1011,Don't know,17,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Hungary,1023,Don't know,19,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Poland,1001,Don't know,22,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,GB,1383,Don't know,18,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Australia,1048,Don't know,18,3
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,US,1150,Don't know,22,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,France,1058,Definitely true,5,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Germany,1026,Definitely true,3,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Sweden,1047,Definitely true,2,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Denmark,1024,Definitely true,1,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Spain,1022,Definitely true,5,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Italy,1337,Definitely true,4,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Greece,1011,Definitely true,5,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Hungary,1023,Definitely true,4,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Poland,1001,Definitely true,4,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,GB,1383,Definitely true,1,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Australia,1048,Definitely true,4,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,US,1150,Definitely true,5,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,France,1058,Probably true,12,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Germany,1026,Probably true,8,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Sweden,1047,Probably true,6,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Denmark,1024,Probably true,4,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Spain,1022,Probably true,18,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Italy,1337,Probably true,11,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Greece,1011,Probably true,19,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Hungary,1023,Probably true,15,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Poland,1001,Probably true,17,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,GB,1383,Probably true,6,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Australia,1048,Probably true,8,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,US,1150,Probably true,13,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,France,1058,Probably false,17,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Germany,1026,Probably false,23,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Sweden,1047,Probably false,26,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Denmark,1024,Probably false,19,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Spain,1022,Probably false,26,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Italy,1337,Probably false,20,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Greece,1011,Probably false,24,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Hungary,1023,Probably false,27,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Poland,1001,Probably false,24,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,GB,1383,Probably false,24,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Australia,1048,Probably false,22,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,US,1150,Probably false,20,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,France,1058,Definitely false,49,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Germany,1026,Definitely false,52,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Sweden,1047,Definitely false,54,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Denmark,1024,Definitely false,65,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Spain,1022,Definitely false,33,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Italy,1337,Definitely false,46,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Greece,1011,Definitely false,34,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Hungary,1023,Definitely false,33,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Poland,1001,Definitely false,32,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,GB,1383,Definitely false,53,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Australia,1048,Definitely false,50,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,US,1150,Definitely false,42,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,France,1058,Don't know,17,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Germany,1026,Don't know,15,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Sweden,1047,Don't know,12,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Denmark,1024,Don't know,11,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Spain,1022,Don't know,18,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Italy,1337,Don't know,20,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Greece,1011,Don't know,18,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Hungary,1023,Don't know,20,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Poland,1001,Don't know,24,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,GB,1383,Don't know,16,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Australia,1048,Don't know,16,3
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,US,1150,Don't know,19,3
+The 1969 moon landings were faked,France,1058,Definitely true,4,3
+The 1969 moon landings were faked,Germany,1026,Definitely true,3,3
+The 1969 moon landings were faked,Sweden,1047,Definitely true,7,3
+The 1969 moon landings were faked,Denmark,1024,Definitely true,8,3
+The 1969 moon landings were faked,Spain,1022,Definitely true,7,3
+The 1969 moon landings were faked,Italy,1337,Definitely true,4,3
+The 1969 moon landings were faked,Greece,1011,Definitely true,5,3
+The 1969 moon landings were faked,Hungary,1023,Definitely true,8,3
+The 1969 moon landings were faked,Poland,1001,Definitely true,6,3
+The 1969 moon landings were faked,GB,1383,Definitely true,3,3
+The 1969 moon landings were faked,Australia,1048,Definitely true,3,3
+The 1969 moon landings were faked,US,1150,Definitely true,4,3
+The 1969 moon landings were faked,France,1058,Probably true,5,3
+The 1969 moon landings were faked,Germany,1026,Probably true,9,3
+The 1969 moon landings were faked,Sweden,1047,Probably true,7,3
+The 1969 moon landings were faked,Denmark,1024,Probably true,8,3
+The 1969 moon landings were faked,Spain,1022,Probably true,15,3
+The 1969 moon landings were faked,Italy,1337,Probably true,10,3
+The 1969 moon landings were faked,Greece,1011,Probably true,17,3
+The 1969 moon landings were faked,Hungary,1023,Probably true,15,3
+The 1969 moon landings were faked,Poland,1001,Probably true,12,3
+The 1969 moon landings were faked,GB,1383,Probably true,7,3
+The 1969 moon landings were faked,Australia,1048,Probably true,10,3
+The 1969 moon landings were faked,US,1150,Probably true,9,3
+The 1969 moon landings were faked,France,1058,Probably false,14,3
+The 1969 moon landings were faked,Germany,1026,Probably false,22,3
+The 1969 moon landings were faked,Sweden,1047,Probably false,16,3
+The 1969 moon landings were faked,Denmark,1024,Probably false,19,3
+The 1969 moon landings were faked,Spain,1022,Probably false,24,3
+The 1969 moon landings were faked,Italy,1337,Probably false,19,3
+The 1969 moon landings were faked,Greece,1011,Probably false,23,3
+The 1969 moon landings were faked,Hungary,1023,Probably false,24,3
+The 1969 moon landings were faked,Poland,1001,Probably false,21,3
+The 1969 moon landings were faked,GB,1383,Probably false,21,3
+The 1969 moon landings were faked,Australia,1048,Probably false,21,3
+The 1969 moon landings were faked,US,1150,Probably false,14,3
+The 1969 moon landings were faked,France,1058,Definitely false,63,3
+The 1969 moon landings were faked,Germany,1026,Definitely false,48,3
+The 1969 moon landings were faked,Sweden,1047,Definitely false,55,3
+The 1969 moon landings were faked,Denmark,1024,Definitely false,47,3
+The 1969 moon landings were faked,Spain,1022,Definitely false,38,3
+The 1969 moon landings were faked,Italy,1337,Definitely false,50,3
+The 1969 moon landings were faked,Greece,1011,Definitely false,34,3
+The 1969 moon landings were faked,Hungary,1023,Definitely false,36,3
+The 1969 moon landings were faked,Poland,1001,Definitely false,35,3
+The 1969 moon landings were faked,GB,1383,Definitely false,56,3
+The 1969 moon landings were faked,Australia,1048,Definitely false,51,3
+The 1969 moon landings were faked,US,1150,Definitely false,55,3
+The 1969 moon landings were faked,France,1058,Don't know,14,3
+The 1969 moon landings were faked,Germany,1026,Don't know,19,3
+The 1969 moon landings were faked,Sweden,1047,Don't know,15,3
+The 1969 moon landings were faked,Denmark,1024,Don't know,18,3
+The 1969 moon landings were faked,Spain,1022,Don't know,16,3
+The 1969 moon landings were faked,Italy,1337,Don't know,17,3
+The 1969 moon landings were faked,Greece,1011,Don't know,21,3
+The 1969 moon landings were faked,Hungary,1023,Don't know,16,3
+The 1969 moon landings were faked,Poland,1001,Don't know,26,3
+The 1969 moon landings were faked,GB,1383,Don't know,14,3
+The 1969 moon landings were faked,Australia,1048,Don't know,15,3
+The 1969 moon landings were faked,US,1150,Don't know,18,3
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Canada,1021,Definitely true,11,4
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Brazil,1010,Definitely true,16,4
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Mexico,1025,Definitely true,17,4
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Turkey,1007,Definitely true,22,4
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Egypt,1016,Definitely true,22,4
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Saudi Arabia,1003,Definitely true,18,4
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Japan,1018,Definitely true,3,4
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Nigeria,1007,Definitely true,36,4
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",South Africa,1001,Definitely true,31,4
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Canada,1021,Probably true,26,4
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Brazil,1010,Probably true,31,4
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Mexico,1025,Probably true,42,4
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Turkey,1007,Probably true,35,4
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Egypt,1016,Probably true,33,4
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Saudi Arabia,1003,Probably true,26,4
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Japan,1018,Probably true,15,4
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Nigeria,1007,Probably true,42,4
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",South Africa,1001,Probably true,37,4
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Canada,1021,Probably false,22,4
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Brazil,1010,Probably false,18,4
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Mexico,1025,Probably false,15,4
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Turkey,1007,Probably false,19,4
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Egypt,1016,Probably false,14,4
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Saudi Arabia,1003,Probably false,12,4
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Japan,1018,Probably false,32,4
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Nigeria,1007,Probably false,10,4
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",South Africa,1001,Probably false,13,4
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Canada,1021,Definitely false,27,4
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Brazil,1010,Definitely false,22,4
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Mexico,1025,Definitely false,12,4
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Turkey,1007,Definitely false,7,4
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Egypt,1016,Definitely false,6,4
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Saudi Arabia,1003,Definitely false,8,4
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Japan,1018,Definitely false,18,4
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Nigeria,1007,Definitely false,4,4
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",South Africa,1001,Definitely false,10,4
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Canada,1021,Don't know,16,4
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Brazil,1010,Don't know,12,4
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Mexico,1025,Don't know,13,4
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Turkey,1007,Don't know,17,4
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Egypt,1016,Don't know,25,4
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Saudi Arabia,1003,Don't know,36,4
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Japan,1018,Don't know,32,4
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",Nigeria,1007,Don't know,8,4
+"Regardless of who is officially in charge of governments and other organisations, there is a single group of people who secretly control events and rule the world together",South Africa,1001,Don't know,8,4
+The idea of man-made global warming is a hoax that was invented to deceive people,Canada,1021,Definitely true,5,4
+The idea of man-made global warming is a hoax that was invented to deceive people,Brazil,1010,Definitely true,10,4
+The idea of man-made global warming is a hoax that was invented to deceive people,Mexico,1025,Definitely true,6,4
+The idea of man-made global warming is a hoax that was invented to deceive people,Turkey,1007,Definitely true,11,4
+The idea of man-made global warming is a hoax that was invented to deceive people,Egypt,1016,Definitely true,7,4
+The idea of man-made global warming is a hoax that was invented to deceive people,Saudi Arabia,1003,Definitely true,9,4
+The idea of man-made global warming is a hoax that was invented to deceive people,Japan,1018,Definitely true,3,4
+The idea of man-made global warming is a hoax that was invented to deceive people,Nigeria,1007,Definitely true,9,4
+The idea of man-made global warming is a hoax that was invented to deceive people,South Africa,1001,Definitely true,9,4
+The idea of man-made global warming is a hoax that was invented to deceive people,Canada,1021,Probably true,13,4
+The idea of man-made global warming is a hoax that was invented to deceive people,Brazil,1010,Probably true,12,4
+The idea of man-made global warming is a hoax that was invented to deceive people,Mexico,1025,Probably true,11,4
+The idea of man-made global warming is a hoax that was invented to deceive people,Turkey,1007,Probably true,15,4
+The idea of man-made global warming is a hoax that was invented to deceive people,Egypt,1016,Probably true,16,4
+The idea of man-made global warming is a hoax that was invented to deceive people,Saudi Arabia,1003,Probably true,18,4
+The idea of man-made global warming is a hoax that was invented to deceive people,Japan,1018,Probably true,11,4
+The idea of man-made global warming is a hoax that was invented to deceive people,Nigeria,1007,Probably true,22,4
+The idea of man-made global warming is a hoax that was invented to deceive people,South Africa,1001,Probably true,17,4
+The idea of man-made global warming is a hoax that was invented to deceive people,Canada,1021,Probably false,17,4
+The idea of man-made global warming is a hoax that was invented to deceive people,Brazil,1010,Probably false,18,4
+The idea of man-made global warming is a hoax that was invented to deceive people,Mexico,1025,Probably false,15,4
+The idea of man-made global warming is a hoax that was invented to deceive people,Turkey,1007,Probably false,22,4
+The idea of man-made global warming is a hoax that was invented to deceive people,Egypt,1016,Probably false,27,4
+The idea of man-made global warming is a hoax that was invented to deceive people,Saudi Arabia,1003,Probably false,21,4
+The idea of man-made global warming is a hoax that was invented to deceive people,Japan,1018,Probably false,34,4
+The idea of man-made global warming is a hoax that was invented to deceive people,Nigeria,1007,Probably false,27,4
+The idea of man-made global warming is a hoax that was invented to deceive people,South Africa,1001,Probably false,25,4
+The idea of man-made global warming is a hoax that was invented to deceive people,Canada,1021,Definitely false,51,4
+The idea of man-made global warming is a hoax that was invented to deceive people,Brazil,1010,Definitely false,53,4
+The idea of man-made global warming is a hoax that was invented to deceive people,Mexico,1025,Definitely false,61,4
+The idea of man-made global warming is a hoax that was invented to deceive people,Turkey,1007,Definitely false,41,4
+The idea of man-made global warming is a hoax that was invented to deceive people,Egypt,1016,Definitely false,29,4
+The idea of man-made global warming is a hoax that was invented to deceive people,Saudi Arabia,1003,Definitely false,19,4
+The idea of man-made global warming is a hoax that was invented to deceive people,Japan,1018,Definitely false,34,4
+The idea of man-made global warming is a hoax that was invented to deceive people,Nigeria,1007,Definitely false,27,4
+The idea of man-made global warming is a hoax that was invented to deceive people,South Africa,1001,Definitely false,37,4
+The idea of man-made global warming is a hoax that was invented to deceive people,Canada,1021,Don't know,13,4
+The idea of man-made global warming is a hoax that was invented to deceive people,Brazil,1010,Don't know,6,4
+The idea of man-made global warming is a hoax that was invented to deceive people,Mexico,1025,Don't know,7,4
+The idea of man-made global warming is a hoax that was invented to deceive people,Turkey,1007,Don't know,11,4
+The idea of man-made global warming is a hoax that was invented to deceive people,Egypt,1016,Don't know,21,4
+The idea of man-made global warming is a hoax that was invented to deceive people,Saudi Arabia,1003,Don't know,34,4
+The idea of man-made global warming is a hoax that was invented to deceive people,Japan,1018,Don't know,18,4
+The idea of man-made global warming is a hoax that was invented to deceive people,Nigeria,1007,Don't know,15,4
+The idea of man-made global warming is a hoax that was invented to deceive people,South Africa,1001,Don't know,12,4
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Canada,1021,Definitely true,8,4
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Brazil,1010,Definitely true,11,4
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Mexico,1025,Definitely true,13,4
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Turkey,1007,Definitely true,15,4
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Egypt,1016,Definitely true,8,4
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Saudi Arabia,1003,Definitely true,7,4
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Japan,1018,Definitely true,4,4
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Nigeria,1007,Definitely true,9,4
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,South Africa,1001,Definitely true,11,4
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Canada,1021,Probably true,22,4
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Brazil,1010,Probably true,20,4
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Mexico,1025,Probably true,31,4
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Turkey,1007,Probably true,26,4
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Egypt,1016,Probably true,18,4
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Saudi Arabia,1003,Probably true,12,4
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Japan,1018,Probably true,17,4
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Nigeria,1007,Probably true,33,4
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,South Africa,1001,Probably true,24,4
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Canada,1021,Probably false,23,4
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Brazil,1010,Probably false,19,4
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Mexico,1025,Probably false,16,4
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Turkey,1007,Probably false,24,4
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Egypt,1016,Probably false,21,4
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Saudi Arabia,1003,Probably false,16,4
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Japan,1018,Probably false,29,4
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Nigeria,1007,Probably false,21,4
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,South Africa,1001,Probably false,19,4
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Canada,1021,Definitely false,28,4
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Brazil,1010,Definitely false,38,4
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Mexico,1025,Definitely false,22,4
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Turkey,1007,Definitely false,16,4
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Egypt,1016,Definitely false,25,4
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Saudi Arabia,1003,Definitely false,25,4
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Japan,1018,Definitely false,22,4
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Nigeria,1007,Definitely false,16,4
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,South Africa,1001,Definitely false,32,4
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Canada,1021,Don't know,19,4
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Brazil,1010,Don't know,12,4
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Mexico,1025,Don't know,18,4
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Turkey,1007,Don't know,19,4
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Egypt,1016,Don't know,28,4
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Saudi Arabia,1003,Don't know,39,4
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Japan,1018,Don't know,28,4
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,Nigeria,1007,Don't know,20,4
+Humans have made contact with aliens and this fact has been deliberately hidden from the public,South Africa,1001,Don't know,14,4
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Canada,1021,Definitely true,4,4
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Brazil,1010,Definitely true,5,4
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Mexico,1025,Definitely true,8,4
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Turkey,1007,Definitely true,16,4
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Egypt,1016,Definitely true,10,4
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Saudi Arabia,1003,Definitely true,9,4
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Japan,1018,Definitely true,3,4
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Nigeria,1007,Definitely true,12,4
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,South Africa,1001,Definitely true,16,4
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Canada,1021,Probably true,10,4
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Brazil,1010,Probably true,13,4
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Mexico,1025,Probably true,25,4
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Turkey,1007,Probably true,24,4
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Egypt,1016,Probably true,23,4
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Saudi Arabia,1003,Probably true,18,4
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Japan,1018,Probably true,8,4
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Nigeria,1007,Probably true,30,4
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,South Africa,1001,Probably true,22,4
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Canada,1021,Probably false,23,4
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Brazil,1010,Probably false,22,4
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Mexico,1025,Probably false,22,4
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Turkey,1007,Probably false,23,4
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Egypt,1016,Probably false,22,4
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Saudi Arabia,1003,Probably false,15,4
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Japan,1018,Probably false,38,4
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Nigeria,1007,Probably false,21,4
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,South Africa,1001,Probably false,20,4
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Canada,1021,Definitely false,48,4
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Brazil,1010,Definitely false,50,4
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Mexico,1025,Definitely false,30,4
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Turkey,1007,Definitely false,15,4
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Egypt,1016,Definitely false,13,4
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Saudi Arabia,1003,Definitely false,17,4
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Japan,1018,Definitely false,27,4
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Nigeria,1007,Definitely false,20,4
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,South Africa,1001,Definitely false,31,4
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Canada,1021,Don't know,15,4
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Brazil,1010,Don't know,11,4
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Mexico,1025,Don't know,15,4
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Turkey,1007,Don't know,22,4
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Egypt,1016,Don't know,32,4
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Saudi Arabia,1003,Don't know,40,4
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Japan,1018,Don't know,25,4
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,Nigeria,1007,Don't know,17,4
+The AIDS virus was created and spread around the world on purpose by a secret group or organisation,South Africa,1001,Don't know,12,4
+The 1969 moon landings were faked,Canada,1021,Definitely true,4,4
+The 1969 moon landings were faked,Brazil,1010,Definitely true,10,4
+The 1969 moon landings were faked,Mexico,1025,Definitely true,6,4
+The 1969 moon landings were faked,Turkey,1007,Definitely true,10,4
+The 1969 moon landings were faked,Egypt,1016,Definitely true,9,4
+The 1969 moon landings were faked,Saudi Arabia,1003,Definitely true,11,4
+The 1969 moon landings were faked,Japan,1018,Definitely true,3,4
+The 1969 moon landings were faked,Nigeria,1007,Definitely true,7,4
+The 1969 moon landings were faked,South Africa,1001,Definitely true,7,4
+The 1969 moon landings were faked,Canada,1021,Probably true,9,4
+The 1969 moon landings were faked,Brazil,1010,Probably true,14,4
+The 1969 moon landings were faked,Mexico,1025,Probably true,24,4
+The 1969 moon landings were faked,Turkey,1007,Probably true,18,4
+The 1969 moon landings were faked,Egypt,1016,Probably true,18,4
+The 1969 moon landings were faked,Saudi Arabia,1003,Probably true,17,4
+The 1969 moon landings were faked,Japan,1018,Probably true,11,4
+The 1969 moon landings were faked,Nigeria,1007,Probably true,20,4
+The 1969 moon landings were faked,South Africa,1001,Probably true,17,4
+The 1969 moon landings were faked,Canada,1021,Probably false,19,4
+The 1969 moon landings were faked,Brazil,1010,Probably false,18,4
+The 1969 moon landings were faked,Mexico,1025,Probably false,21,4
+The 1969 moon landings were faked,Turkey,1007,Probably false,25,4
+The 1969 moon landings were faked,Egypt,1016,Probably false,22,4
+The 1969 moon landings were faked,Saudi Arabia,1003,Probably false,14,4
+The 1969 moon landings were faked,Japan,1018,Probably false,32,4
+The 1969 moon landings were faked,Nigeria,1007,Probably false,23,4
+The 1969 moon landings were faked,South Africa,1001,Probably false,22,4
+The 1969 moon landings were faked,Canada,1021,Definitely false,53,4
+The 1969 moon landings were faked,Brazil,1010,Definitely false,48,4
+The 1969 moon landings were faked,Mexico,1025,Definitely false,22,4
+The 1969 moon landings were faked,Turkey,1007,Definitely false,20,4
+The 1969 moon landings were faked,Egypt,1016,Definitely false,12,4
+The 1969 moon landings were faked,Saudi Arabia,1003,Definitely false,13,4
+The 1969 moon landings were faked,Japan,1018,Definitely false,26,4
+The 1969 moon landings were faked,Nigeria,1007,Definitely false,18,4
+The 1969 moon landings were faked,South Africa,1001,Definitely false,30,4
+The 1969 moon landings were faked,Canada,1021,Don't know,16,4
+The 1969 moon landings were faked,Brazil,1010,Don't know,10,4
+The 1969 moon landings were faked,Mexico,1025,Don't know,27,4
+The 1969 moon landings were faked,Turkey,1007,Don't know,27,4
+The 1969 moon landings were faked,Egypt,1016,Don't know,39,4
+The 1969 moon landings were faked,Saudi Arabia,1003,Don't know,46,4
+The 1969 moon landings were faked,Japan,1018,Don't know,28,4
+The 1969 moon landings were faked,Nigeria,1007,Don't know,32,4
+The 1969 moon landings were faked,South Africa,1001,Don't know,24,4

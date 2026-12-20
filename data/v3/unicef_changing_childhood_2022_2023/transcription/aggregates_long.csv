@@ -1,0 +1,1340 @@
+wave,country_iso3,country_name,item,base,code,label,n_unweighted,n_base_unweighted,pct_weighted
+unicef_cc_2022_23,AFG,Afghanistan,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,242,422,55.2870
+unicef_cc_2022_23,AFG,Afghanistan,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,165,422,40.6556
+unicef_cc_2022_23,AFG,Afghanistan,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),4,422,1.1160
+unicef_cc_2022_23,AFG,Afghanistan,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),11,422,2.9414
+unicef_cc_2022_23,AFG,Afghanistan,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),0,422,0.0000
+unicef_cc_2022_23,AFG,Afghanistan,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,426,1000,42.3892
+unicef_cc_2022_23,AFG,Afghanistan,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,225,1000,22.6353
+unicef_cc_2022_23,AFG,Afghanistan,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),105,1000,10.0548
+unicef_cc_2022_23,AFG,Afghanistan,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),242,1000,24.7677
+unicef_cc_2022_23,AFG,Afghanistan,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),2,1000,0.1529
+unicef_cc_2022_23,AFG,Afghanistan,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,71,133,49.1807
+unicef_cc_2022_23,AFG,Afghanistan,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,59,133,47.2608
+unicef_cc_2022_23,AFG,Afghanistan,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),1,133,1.3401
+unicef_cc_2022_23,AFG,Afghanistan,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),2,133,2.2184
+unicef_cc_2022_23,AFG,Afghanistan,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),0,133,0.0000
+unicef_cc_2022_23,AFG,Afghanistan,heard_of_climate_change (WP22125),all_respondents,1,Yes,422,1000,40.9761
+unicef_cc_2022_23,AFG,Afghanistan,heard_of_climate_change (WP22125),all_respondents,2,No,494,1000,50.3035
+unicef_cc_2022_23,AFG,Afghanistan,heard_of_climate_change (WP22125),all_respondents,8,(DK),83,1000,8.6410
+unicef_cc_2022_23,AFG,Afghanistan,heard_of_climate_change (WP22125),all_respondents,9,(Refused),1,1000,0.0794
+unicef_cc_2022_23,ARG,Argentina,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,309,903,37.5607
+unicef_cc_2022_23,ARG,Argentina,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,578,903,60.2793
+unicef_cc_2022_23,ARG,Argentina,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),5,903,0.7442
+unicef_cc_2022_23,ARG,Argentina,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),11,903,1.4158
+unicef_cc_2022_23,ARG,Argentina,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),0,903,0.0000
+unicef_cc_2022_23,ARG,Argentina,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,363,1005,40.2710
+unicef_cc_2022_23,ARG,Argentina,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,604,1005,55.8737
+unicef_cc_2022_23,ARG,Argentina,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),7,1005,0.7415
+unicef_cc_2022_23,ARG,Argentina,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),30,1005,3.0740
+unicef_cc_2022_23,ARG,Argentina,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),1,1005,0.0398
+unicef_cc_2022_23,ARG,Argentina,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,48,136,36.8540
+unicef_cc_2022_23,ARG,Argentina,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,87,136,61.9682
+unicef_cc_2022_23,ARG,Argentina,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),1,136,1.1777
+unicef_cc_2022_23,ARG,Argentina,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),0,136,0.0000
+unicef_cc_2022_23,ARG,Argentina,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),0,136,0.0000
+unicef_cc_2022_23,ARG,Argentina,heard_of_climate_change (WP22125),all_respondents,1,Yes,903,1005,87.5528
+unicef_cc_2022_23,ARG,Argentina,heard_of_climate_change (WP22125),all_respondents,2,No,100,1005,12.3263
+unicef_cc_2022_23,ARG,Argentina,heard_of_climate_change (WP22125),all_respondents,8,(DK),2,1005,0.1209
+unicef_cc_2022_23,ARG,Argentina,heard_of_climate_change (WP22125),all_respondents,9,(Refused),0,1005,0.0000
+unicef_cc_2022_23,AZE,Azerbaijan,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,319,707,45.2717
+unicef_cc_2022_23,AZE,Azerbaijan,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,330,707,47.3735
+unicef_cc_2022_23,AZE,Azerbaijan,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),17,707,2.3612
+unicef_cc_2022_23,AZE,Azerbaijan,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),39,707,4.6677
+unicef_cc_2022_23,AZE,Azerbaijan,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),2,707,0.3260
+unicef_cc_2022_23,AZE,Azerbaijan,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,442,1028,42.9723
+unicef_cc_2022_23,AZE,Azerbaijan,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,379,1028,37.7073
+unicef_cc_2022_23,AZE,Azerbaijan,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),54,1028,5.3759
+unicef_cc_2022_23,AZE,Azerbaijan,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),150,1028,13.5940
+unicef_cc_2022_23,AZE,Azerbaijan,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),3,1028,0.3505
+unicef_cc_2022_23,AZE,Azerbaijan,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,56,120,42.9666
+unicef_cc_2022_23,AZE,Azerbaijan,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,60,120,52.6221
+unicef_cc_2022_23,AZE,Azerbaijan,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),2,120,2.5437
+unicef_cc_2022_23,AZE,Azerbaijan,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),2,120,1.8676
+unicef_cc_2022_23,AZE,Azerbaijan,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),0,120,0.0000
+unicef_cc_2022_23,AZE,Azerbaijan,heard_of_climate_change (WP22125),all_respondents,1,Yes,707,1028,69.2288
+unicef_cc_2022_23,AZE,Azerbaijan,heard_of_climate_change (WP22125),all_respondents,2,No,288,1028,27.8052
+unicef_cc_2022_23,AZE,Azerbaijan,heard_of_climate_change (WP22125),all_respondents,8,(DK),31,1028,2.8292
+unicef_cc_2022_23,AZE,Azerbaijan,heard_of_climate_change (WP22125),all_respondents,9,(Refused),2,1028,0.1368
+unicef_cc_2022_23,BGD,Bangladesh,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,314,516,60.3335
+unicef_cc_2022_23,BGD,Bangladesh,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,170,516,34.7478
+unicef_cc_2022_23,BGD,Bangladesh,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),10,516,1.5921
+unicef_cc_2022_23,BGD,Bangladesh,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),19,516,2.8500
+unicef_cc_2022_23,BGD,Bangladesh,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),3,516,0.4766
+unicef_cc_2022_23,BGD,Bangladesh,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,494,1000,52.3601
+unicef_cc_2022_23,BGD,Bangladesh,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,233,1000,27.0831
+unicef_cc_2022_23,BGD,Bangladesh,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),94,1000,7.0500
+unicef_cc_2022_23,BGD,Bangladesh,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),147,1000,11.3698
+unicef_cc_2022_23,BGD,Bangladesh,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),32,1000,2.1370
+unicef_cc_2022_23,BGD,Bangladesh,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,108,179,57.3764
+unicef_cc_2022_23,BGD,Bangladesh,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,59,179,36.5456
+unicef_cc_2022_23,BGD,Bangladesh,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),2,179,0.5415
+unicef_cc_2022_23,BGD,Bangladesh,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),8,179,4.2846
+unicef_cc_2022_23,BGD,Bangladesh,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),2,179,1.2518
+unicef_cc_2022_23,BGD,Bangladesh,heard_of_climate_change (WP22125),all_respondents,1,Yes,516,1000,62.0938
+unicef_cc_2022_23,BGD,Bangladesh,heard_of_climate_change (WP22125),all_respondents,2,No,435,1000,34.2518
+unicef_cc_2022_23,BGD,Bangladesh,heard_of_climate_change (WP22125),all_respondents,8,(DK),40,1000,3.0909
+unicef_cc_2022_23,BGD,Bangladesh,heard_of_climate_change (WP22125),all_respondents,9,(Refused),9,1000,0.5634
+unicef_cc_2022_23,BRA,Brazil,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,298,785,40.2452
+unicef_cc_2022_23,BRA,Brazil,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,457,785,56.0136
+unicef_cc_2022_23,BRA,Brazil,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),3,785,0.2958
+unicef_cc_2022_23,BRA,Brazil,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),27,785,3.4454
+unicef_cc_2022_23,BRA,Brazil,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),0,785,0.0000
+unicef_cc_2022_23,BRA,Brazil,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,368,1000,39.0791
+unicef_cc_2022_23,BRA,Brazil,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,511,1000,50.1898
+unicef_cc_2022_23,BRA,Brazil,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),8,1000,0.6060
+unicef_cc_2022_23,BRA,Brazil,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),111,1000,10.0503
+unicef_cc_2022_23,BRA,Brazil,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),2,1000,0.0748
+unicef_cc_2022_23,BRA,Brazil,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,63,136,47.4108
+unicef_cc_2022_23,BRA,Brazil,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,72,136,51.8937
+unicef_cc_2022_23,BRA,Brazil,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),0,136,0.0000
+unicef_cc_2022_23,BRA,Brazil,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),1,136,0.6955
+unicef_cc_2022_23,BRA,Brazil,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),0,136,0.0000
+unicef_cc_2022_23,BRA,Brazil,heard_of_climate_change (WP22125),all_respondents,1,Yes,785,1000,80.3909
+unicef_cc_2022_23,BRA,Brazil,heard_of_climate_change (WP22125),all_respondents,2,No,209,1000,19.3000
+unicef_cc_2022_23,BRA,Brazil,heard_of_climate_change (WP22125),all_respondents,8,(DK),5,1000,0.2744
+unicef_cc_2022_23,BRA,Brazil,heard_of_climate_change (WP22125),all_respondents,9,(Refused),1,1000,0.0346
+unicef_cc_2022_23,CIV,Ivory Coast,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,298,675,45.3840
+unicef_cc_2022_23,CIV,Ivory Coast,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,312,675,42.1072
+unicef_cc_2022_23,CIV,Ivory Coast,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),37,675,6.1721
+unicef_cc_2022_23,CIV,Ivory Coast,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),28,675,6.3367
+unicef_cc_2022_23,CIV,Ivory Coast,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),0,675,0.0000
+unicef_cc_2022_23,CIV,Ivory Coast,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,402,1000,37.6648
+unicef_cc_2022_23,CIV,Ivory Coast,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,407,1000,36.5436
+unicef_cc_2022_23,CIV,Ivory Coast,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),60,1000,6.7299
+unicef_cc_2022_23,CIV,Ivory Coast,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),131,1000,19.0617
+unicef_cc_2022_23,CIV,Ivory Coast,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),0,1000,0.0000
+unicef_cc_2022_23,CIV,Ivory Coast,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,89,181,50.7514
+unicef_cc_2022_23,CIV,Ivory Coast,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,78,181,39.8752
+unicef_cc_2022_23,CIV,Ivory Coast,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),11,181,7.8406
+unicef_cc_2022_23,CIV,Ivory Coast,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),3,181,1.5329
+unicef_cc_2022_23,CIV,Ivory Coast,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),0,181,0.0000
+unicef_cc_2022_23,CIV,Ivory Coast,heard_of_climate_change (WP22125),all_respondents,1,Yes,675,1000,55.2338
+unicef_cc_2022_23,CIV,Ivory Coast,heard_of_climate_change (WP22125),all_respondents,2,No,295,1000,40.3548
+unicef_cc_2022_23,CIV,Ivory Coast,heard_of_climate_change (WP22125),all_respondents,8,(DK),30,1000,4.4114
+unicef_cc_2022_23,CIV,Ivory Coast,heard_of_climate_change (WP22125),all_respondents,9,(Refused),0,1000,0.0000
+unicef_cc_2022_23,CMR,Cameroon,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,412,758,52.0487
+unicef_cc_2022_23,CMR,Cameroon,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,311,758,41.8167
+unicef_cc_2022_23,CMR,Cameroon,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),7,758,0.8561
+unicef_cc_2022_23,CMR,Cameroon,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),28,758,5.2786
+unicef_cc_2022_23,CMR,Cameroon,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),0,758,0.0000
+unicef_cc_2022_23,CMR,Cameroon,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,517,1000,49.6661
+unicef_cc_2022_23,CMR,Cameroon,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,371,1000,36.9285
+unicef_cc_2022_23,CMR,Cameroon,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),17,1000,1.8268
+unicef_cc_2022_23,CMR,Cameroon,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),95,1000,11.5786
+unicef_cc_2022_23,CMR,Cameroon,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),0,1000,0.0000
+unicef_cc_2022_23,CMR,Cameroon,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,160,291,54.0718
+unicef_cc_2022_23,CMR,Cameroon,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,116,291,39.0109
+unicef_cc_2022_23,CMR,Cameroon,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),4,291,1.3115
+unicef_cc_2022_23,CMR,Cameroon,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),11,291,5.6059
+unicef_cc_2022_23,CMR,Cameroon,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),0,291,0.0000
+unicef_cc_2022_23,CMR,Cameroon,heard_of_climate_change (WP22125),all_respondents,1,Yes,758,1000,70.7022
+unicef_cc_2022_23,CMR,Cameroon,heard_of_climate_change (WP22125),all_respondents,2,No,226,1000,27.4676
+unicef_cc_2022_23,CMR,Cameroon,heard_of_climate_change (WP22125),all_respondents,8,(DK),16,1000,1.8301
+unicef_cc_2022_23,CMR,Cameroon,heard_of_climate_change (WP22125),all_respondents,9,(Refused),0,1000,0.0000
+unicef_cc_2022_23,COL,Colombia,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,345,900,38.2048
+unicef_cc_2022_23,COL,Colombia,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,529,900,58.9926
+unicef_cc_2022_23,COL,Colombia,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),3,900,0.3565
+unicef_cc_2022_23,COL,Colombia,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),21,900,2.1793
+unicef_cc_2022_23,COL,Colombia,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),2,900,0.2668
+unicef_cc_2022_23,COL,Colombia,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,386,1000,38.6692
+unicef_cc_2022_23,COL,Colombia,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,562,1000,56.1314
+unicef_cc_2022_23,COL,Colombia,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),8,1000,0.8324
+unicef_cc_2022_23,COL,Colombia,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),40,1000,4.0378
+unicef_cc_2022_23,COL,Colombia,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),4,1000,0.3292
+unicef_cc_2022_23,COL,Colombia,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,73,214,33.0988
+unicef_cc_2022_23,COL,Colombia,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,139,214,66.1378
+unicef_cc_2022_23,COL,Colombia,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),0,214,0.0000
+unicef_cc_2022_23,COL,Colombia,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),2,214,0.7634
+unicef_cc_2022_23,COL,Colombia,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),0,214,0.0000
+unicef_cc_2022_23,COL,Colombia,heard_of_climate_change (WP22125),all_respondents,1,Yes,900,1000,89.1424
+unicef_cc_2022_23,COL,Colombia,heard_of_climate_change (WP22125),all_respondents,2,No,99,1000,10.7884
+unicef_cc_2022_23,COL,Colombia,heard_of_climate_change (WP22125),all_respondents,8,(DK),1,1000,0.0693
+unicef_cc_2022_23,COL,Colombia,heard_of_climate_change (WP22125),all_respondents,9,(Refused),0,1000,0.0000
+unicef_cc_2022_23,DEU,Germany,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,113,988,12.6134
+unicef_cc_2022_23,DEU,Germany,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,836,988,83.9928
+unicef_cc_2022_23,DEU,Germany,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),27,988,2.5948
+unicef_cc_2022_23,DEU,Germany,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),10,988,0.5975
+unicef_cc_2022_23,DEU,Germany,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),2,988,0.2015
+unicef_cc_2022_23,DEU,Germany,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,117,1002,12.7668
+unicef_cc_2022_23,DEU,Germany,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,840,1002,82.7979
+unicef_cc_2022_23,DEU,Germany,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),29,1002,3.2402
+unicef_cc_2022_23,DEU,Germany,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),13,1002,0.9610
+unicef_cc_2022_23,DEU,Germany,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),3,1002,0.2341
+unicef_cc_2022_23,DEU,Germany,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,7,95,7.4635
+unicef_cc_2022_23,DEU,Germany,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,87,95,89.7928
+unicef_cc_2022_23,DEU,Germany,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),1,95,2.7437
+unicef_cc_2022_23,DEU,Germany,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),0,95,0.0000
+unicef_cc_2022_23,DEU,Germany,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),0,95,0.0000
+unicef_cc_2022_23,DEU,Germany,heard_of_climate_change (WP22125),all_respondents,1,Yes,988,1002,98.4860
+unicef_cc_2022_23,DEU,Germany,heard_of_climate_change (WP22125),all_respondents,2,No,11,1002,0.9904
+unicef_cc_2022_23,DEU,Germany,heard_of_climate_change (WP22125),all_respondents,8,(DK),2,1002,0.5050
+unicef_cc_2022_23,DEU,Germany,heard_of_climate_change (WP22125),all_respondents,9,(Refused),1,1002,0.0186
+unicef_cc_2022_23,EGY,Egypt,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,378,688,55.3828
+unicef_cc_2022_23,EGY,Egypt,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,297,688,43.2496
+unicef_cc_2022_23,EGY,Egypt,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),4,688,0.3384
+unicef_cc_2022_23,EGY,Egypt,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),9,688,1.0293
+unicef_cc_2022_23,EGY,Egypt,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),0,688,0.0000
+unicef_cc_2022_23,EGY,Egypt,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,496,1001,48.4829
+unicef_cc_2022_23,EGY,Egypt,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,347,1001,31.9215
+unicef_cc_2022_23,EGY,Egypt,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),58,1001,7.3464
+unicef_cc_2022_23,EGY,Egypt,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),100,1001,12.2493
+unicef_cc_2022_23,EGY,Egypt,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),0,1001,0.0000
+unicef_cc_2022_23,EGY,Egypt,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,83,152,54.9013
+unicef_cc_2022_23,EGY,Egypt,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,67,152,44.0204
+unicef_cc_2022_23,EGY,Egypt,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),1,152,0.5369
+unicef_cc_2022_23,EGY,Egypt,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),1,152,0.5414
+unicef_cc_2022_23,EGY,Egypt,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),0,152,0.0000
+unicef_cc_2022_23,EGY,Egypt,heard_of_climate_change (WP22125),all_respondents,1,Yes,688,1001,62.1537
+unicef_cc_2022_23,EGY,Egypt,heard_of_climate_change (WP22125),all_respondents,2,No,292,1001,35.0801
+unicef_cc_2022_23,EGY,Egypt,heard_of_climate_change (WP22125),all_respondents,8,(DK),21,1001,2.7663
+unicef_cc_2022_23,EGY,Egypt,heard_of_climate_change (WP22125),all_respondents,9,(Refused),0,1001,0.0000
+unicef_cc_2022_23,ESP,Spain,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,157,983,15.1862
+unicef_cc_2022_23,ESP,Spain,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,776,983,80.7327
+unicef_cc_2022_23,ESP,Spain,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),35,983,2.6089
+unicef_cc_2022_23,ESP,Spain,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),13,983,1.2676
+unicef_cc_2022_23,ESP,Spain,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),2,983,0.2047
+unicef_cc_2022_23,ESP,Spain,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,158,1000,15.0018
+unicef_cc_2022_23,ESP,Spain,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,792,1000,80.9949
+unicef_cc_2022_23,ESP,Spain,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),35,1000,2.5592
+unicef_cc_2022_23,ESP,Spain,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),13,1000,1.2434
+unicef_cc_2022_23,ESP,Spain,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),2,1000,0.2008
+unicef_cc_2022_23,ESP,Spain,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,7,50,15.7681
+unicef_cc_2022_23,ESP,Spain,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,42,50,82.6227
+unicef_cc_2022_23,ESP,Spain,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),1,50,1.6092
+unicef_cc_2022_23,ESP,Spain,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),0,50,0.0000
+unicef_cc_2022_23,ESP,Spain,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),0,50,0.0000
+unicef_cc_2022_23,ESP,Spain,heard_of_climate_change (WP22125),all_respondents,1,Yes,983,1000,98.0919
+unicef_cc_2022_23,ESP,Spain,heard_of_climate_change (WP22125),all_respondents,2,No,17,1000,1.9081
+unicef_cc_2022_23,ESP,Spain,heard_of_climate_change (WP22125),all_respondents,8,(DK),0,1000,0.0000
+unicef_cc_2022_23,ESP,Spain,heard_of_climate_change (WP22125),all_respondents,9,(Refused),0,1000,0.0000
+unicef_cc_2022_23,ETH,Ethiopia,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,221,473,45.3901
+unicef_cc_2022_23,ETH,Ethiopia,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,231,473,49.4125
+unicef_cc_2022_23,ETH,Ethiopia,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),11,473,2.3328
+unicef_cc_2022_23,ETH,Ethiopia,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),10,473,2.8646
+unicef_cc_2022_23,ETH,Ethiopia,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),0,473,0.0000
+unicef_cc_2022_23,ETH,Ethiopia,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,441,1000,41.4190
+unicef_cc_2022_23,ETH,Ethiopia,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,391,1000,37.6685
+unicef_cc_2022_23,ETH,Ethiopia,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),26,1000,2.1608
+unicef_cc_2022_23,ETH,Ethiopia,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),142,1000,18.7517
+unicef_cc_2022_23,ETH,Ethiopia,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),0,1000,0.0000
+unicef_cc_2022_23,ETH,Ethiopia,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,74,142,48.6045
+unicef_cc_2022_23,ETH,Ethiopia,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,62,142,46.4752
+unicef_cc_2022_23,ETH,Ethiopia,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),5,142,2.9115
+unicef_cc_2022_23,ETH,Ethiopia,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),1,142,2.0088
+unicef_cc_2022_23,ETH,Ethiopia,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),0,142,0.0000
+unicef_cc_2022_23,ETH,Ethiopia,heard_of_climate_change (WP22125),all_respondents,1,Yes,473,1000,42.3166
+unicef_cc_2022_23,ETH,Ethiopia,heard_of_climate_change (WP22125),all_respondents,2,No,481,1000,51.6623
+unicef_cc_2022_23,ETH,Ethiopia,heard_of_climate_change (WP22125),all_respondents,8,(DK),46,1000,6.0211
+unicef_cc_2022_23,ETH,Ethiopia,heard_of_climate_change (WP22125),all_respondents,9,(Refused),0,1000,0.0000
+unicef_cc_2022_23,FRA,France,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,215,979,22.6373
+unicef_cc_2022_23,FRA,France,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,721,979,72.2239
+unicef_cc_2022_23,FRA,France,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),38,979,4.6536
+unicef_cc_2022_23,FRA,France,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),2,979,0.3364
+unicef_cc_2022_23,FRA,France,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),3,979,0.1488
+unicef_cc_2022_23,FRA,France,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,220,1000,22.5136
+unicef_cc_2022_23,FRA,France,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,735,1000,71.9763
+unicef_cc_2022_23,FRA,France,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),39,1000,4.8133
+unicef_cc_2022_23,FRA,France,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),3,1000,0.5521
+unicef_cc_2022_23,FRA,France,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),3,1000,0.1447
+unicef_cc_2022_23,FRA,France,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,10,47,24.8042
+unicef_cc_2022_23,FRA,France,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,36,47,72.1948
+unicef_cc_2022_23,FRA,France,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),1,47,3.0010
+unicef_cc_2022_23,FRA,France,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),0,47,0.0000
+unicef_cc_2022_23,FRA,France,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),0,47,0.0000
+unicef_cc_2022_23,FRA,France,heard_of_climate_change (WP22125),all_respondents,1,Yes,979,1000,97.2042
+unicef_cc_2022_23,FRA,France,heard_of_climate_change (WP22125),all_respondents,2,No,21,1000,2.7958
+unicef_cc_2022_23,FRA,France,heard_of_climate_change (WP22125),all_respondents,8,(DK),0,1000,0.0000
+unicef_cc_2022_23,FRA,France,heard_of_climate_change (WP22125),all_respondents,9,(Refused),0,1000,0.0000
+unicef_cc_2022_23,GBR,United Kingdom,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,135,963,13.4494
+unicef_cc_2022_23,GBR,United Kingdom,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,775,963,80.6305
+unicef_cc_2022_23,GBR,United Kingdom,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),43,963,4.9260
+unicef_cc_2022_23,GBR,United Kingdom,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),10,963,0.9941
+unicef_cc_2022_23,GBR,United Kingdom,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),0,963,0.0000
+unicef_cc_2022_23,GBR,United Kingdom,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,142,1000,13.9579
+unicef_cc_2022_23,GBR,United Kingdom,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,798,1000,79.8221
+unicef_cc_2022_23,GBR,United Kingdom,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),48,1000,5.1360
+unicef_cc_2022_23,GBR,United Kingdom,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),12,1000,1.0840
+unicef_cc_2022_23,GBR,United Kingdom,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),0,1000,0.0000
+unicef_cc_2022_23,GBR,United Kingdom,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,2,25,7.4917
+unicef_cc_2022_23,GBR,United Kingdom,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,22,25,87.5307
+unicef_cc_2022_23,GBR,United Kingdom,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),1,25,4.9777
+unicef_cc_2022_23,GBR,United Kingdom,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),0,25,0.0000
+unicef_cc_2022_23,GBR,United Kingdom,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),0,25,0.0000
+unicef_cc_2022_23,GBR,United Kingdom,heard_of_climate_change (WP22125),all_respondents,1,Yes,963,1000,95.4039
+unicef_cc_2022_23,GBR,United Kingdom,heard_of_climate_change (WP22125),all_respondents,2,No,36,1000,4.5442
+unicef_cc_2022_23,GBR,United Kingdom,heard_of_climate_change (WP22125),all_respondents,8,(DK),1,1000,0.0519
+unicef_cc_2022_23,GBR,United Kingdom,heard_of_climate_change (WP22125),all_respondents,9,(Refused),0,1000,0.0000
+unicef_cc_2022_23,GHA,Ghana,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,361,656,55.0236
+unicef_cc_2022_23,GHA,Ghana,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,254,656,38.0731
+unicef_cc_2022_23,GHA,Ghana,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),19,656,3.9535
+unicef_cc_2022_23,GHA,Ghana,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),21,656,2.7436
+unicef_cc_2022_23,GHA,Ghana,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),1,656,0.2062
+unicef_cc_2022_23,GHA,Ghana,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,405,1000,40.1544
+unicef_cc_2022_23,GHA,Ghana,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,292,1000,28.2517
+unicef_cc_2022_23,GHA,Ghana,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),53,1000,5.3779
+unicef_cc_2022_23,GHA,Ghana,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),247,1000,25.8952
+unicef_cc_2022_23,GHA,Ghana,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),3,1000,0.3209
+unicef_cc_2022_23,GHA,Ghana,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,110,207,52.9464
+unicef_cc_2022_23,GHA,Ghana,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,89,207,43.1208
+unicef_cc_2022_23,GHA,Ghana,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),3,207,1.5117
+unicef_cc_2022_23,GHA,Ghana,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),4,207,1.7645
+unicef_cc_2022_23,GHA,Ghana,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),1,207,0.6567
+unicef_cc_2022_23,GHA,Ghana,heard_of_climate_change (WP22125),all_respondents,1,Yes,656,1000,64.0289
+unicef_cc_2022_23,GHA,Ghana,heard_of_climate_change (WP22125),all_respondents,2,No,276,1000,27.5531
+unicef_cc_2022_23,GHA,Ghana,heard_of_climate_change (WP22125),all_respondents,8,(DK),67,1000,8.3467
+unicef_cc_2022_23,GHA,Ghana,heard_of_climate_change (WP22125),all_respondents,9,(Refused),1,1000,0.0713
+unicef_cc_2022_23,GRC,Greece,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,91,954,9.7914
+unicef_cc_2022_23,GRC,Greece,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,833,954,86.9639
+unicef_cc_2022_23,GRC,Greece,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),23,954,2.3046
+unicef_cc_2022_23,GRC,Greece,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),7,954,0.9401
+unicef_cc_2022_23,GRC,Greece,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),0,954,0.0000
+unicef_cc_2022_23,GRC,Greece,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,94,1000,9.6511
+unicef_cc_2022_23,GRC,Greece,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,845,1000,84.3539
+unicef_cc_2022_23,GRC,Greece,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),23,1000,2.1999
+unicef_cc_2022_23,GRC,Greece,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),38,1000,3.7951
+unicef_cc_2022_23,GRC,Greece,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),0,1000,0.0000
+unicef_cc_2022_23,GRC,Greece,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,8,80,11.1055
+unicef_cc_2022_23,GRC,Greece,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,70,80,85.7073
+unicef_cc_2022_23,GRC,Greece,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),0,80,0.0000
+unicef_cc_2022_23,GRC,Greece,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),2,80,3.1872
+unicef_cc_2022_23,GRC,Greece,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),0,80,0.0000
+unicef_cc_2022_23,GRC,Greece,heard_of_climate_change (WP22125),all_respondents,1,Yes,954,1000,95.4578
+unicef_cc_2022_23,GRC,Greece,heard_of_climate_change (WP22125),all_respondents,2,No,41,1000,3.9235
+unicef_cc_2022_23,GRC,Greece,heard_of_climate_change (WP22125),all_respondents,8,(DK),5,1000,0.6188
+unicef_cc_2022_23,GRC,Greece,heard_of_climate_change (WP22125),all_respondents,9,(Refused),0,1000,0.0000
+unicef_cc_2022_23,GTM,Guatemala,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,382,809,48.9726
+unicef_cc_2022_23,GTM,Guatemala,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,384,809,46.0183
+unicef_cc_2022_23,GTM,Guatemala,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),7,809,0.8655
+unicef_cc_2022_23,GTM,Guatemala,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),33,809,3.8726
+unicef_cc_2022_23,GTM,Guatemala,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),3,809,0.2710
+unicef_cc_2022_23,GTM,Guatemala,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,465,1000,46.7965
+unicef_cc_2022_23,GTM,Guatemala,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,438,1000,41.7409
+unicef_cc_2022_23,GTM,Guatemala,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),20,1000,2.1291
+unicef_cc_2022_23,GTM,Guatemala,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),72,1000,8.9827
+unicef_cc_2022_23,GTM,Guatemala,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),5,1000,0.3508
+unicef_cc_2022_23,GTM,Guatemala,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,89,190,49.3987
+unicef_cc_2022_23,GTM,Guatemala,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,97,190,49.5449
+unicef_cc_2022_23,GTM,Guatemala,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),1,190,0.2384
+unicef_cc_2022_23,GTM,Guatemala,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),2,190,0.6590
+unicef_cc_2022_23,GTM,Guatemala,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),1,190,0.1589
+unicef_cc_2022_23,GTM,Guatemala,heard_of_climate_change (WP22125),all_respondents,1,Yes,809,1000,78.3062
+unicef_cc_2022_23,GTM,Guatemala,heard_of_climate_change (WP22125),all_respondents,2,No,185,1000,21.0117
+unicef_cc_2022_23,GTM,Guatemala,heard_of_climate_change (WP22125),all_respondents,8,(DK),5,1000,0.5972
+unicef_cc_2022_23,GTM,Guatemala,heard_of_climate_change (WP22125),all_respondents,9,(Refused),1,1000,0.0849
+unicef_cc_2022_23,IDN,Indonesia,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,483,778,62.8521
+unicef_cc_2022_23,IDN,Indonesia,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,263,778,32.7571
+unicef_cc_2022_23,IDN,Indonesia,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),1,778,0.0697
+unicef_cc_2022_23,IDN,Indonesia,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),31,778,4.3211
+unicef_cc_2022_23,IDN,Indonesia,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),0,778,0.0000
+unicef_cc_2022_23,IDN,Indonesia,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,582,1002,58.0987
+unicef_cc_2022_23,IDN,Indonesia,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,302,1002,29.6999
+unicef_cc_2022_23,IDN,Indonesia,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),7,1002,0.8092
+unicef_cc_2022_23,IDN,Indonesia,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),111,1002,11.3921
+unicef_cc_2022_23,IDN,Indonesia,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),0,1002,0.0000
+unicef_cc_2022_23,IDN,Indonesia,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,113,169,68.5738
+unicef_cc_2022_23,IDN,Indonesia,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,50,169,28.6114
+unicef_cc_2022_23,IDN,Indonesia,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),0,169,0.0000
+unicef_cc_2022_23,IDN,Indonesia,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),6,169,2.8149
+unicef_cc_2022_23,IDN,Indonesia,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),0,169,0.0000
+unicef_cc_2022_23,IDN,Indonesia,heard_of_climate_change (WP22125),all_respondents,1,Yes,778,1002,77.8650
+unicef_cc_2022_23,IDN,Indonesia,heard_of_climate_change (WP22125),all_respondents,2,No,188,1002,18.5043
+unicef_cc_2022_23,IDN,Indonesia,heard_of_climate_change (WP22125),all_respondents,8,(DK),36,1002,3.6307
+unicef_cc_2022_23,IDN,Indonesia,heard_of_climate_change (WP22125),all_respondents,9,(Refused),0,1002,0.0000
+unicef_cc_2022_23,IND,India,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,1061,1728,61.1271
+unicef_cc_2022_23,IND,India,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,560,1728,32.3541
+unicef_cc_2022_23,IND,India,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),45,1728,2.6500
+unicef_cc_2022_23,IND,India,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),58,1728,3.6741
+unicef_cc_2022_23,IND,India,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),4,1728,0.1947
+unicef_cc_2022_23,IND,India,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,1657,3000,54.6570
+unicef_cc_2022_23,IND,India,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,722,3000,23.1089
+unicef_cc_2022_23,IND,India,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),207,3000,7.7326
+unicef_cc_2022_23,IND,India,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),388,3000,13.5299
+unicef_cc_2022_23,IND,India,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),26,3000,0.9715
+unicef_cc_2022_23,IND,India,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,327,536,60.1943
+unicef_cc_2022_23,IND,India,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,181,536,33.7905
+unicef_cc_2022_23,IND,India,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),11,536,2.0733
+unicef_cc_2022_23,IND,India,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),15,536,3.5090
+unicef_cc_2022_23,IND,India,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),2,536,0.4329
+unicef_cc_2022_23,IND,India,heard_of_climate_change (WP22125),all_respondents,1,Yes,1728,3000,54.1287
+unicef_cc_2022_23,IND,India,heard_of_climate_change (WP22125),all_respondents,2,No,1222,3000,43.9471
+unicef_cc_2022_23,IND,India,heard_of_climate_change (WP22125),all_respondents,8,(DK),50,3000,1.9242
+unicef_cc_2022_23,IND,India,heard_of_climate_change (WP22125),all_respondents,9,(Refused),0,3000,0.0000
+unicef_cc_2022_23,IRQ,Iraq,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,497,711,68.8617
+unicef_cc_2022_23,IRQ,Iraq,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,208,711,29.6877
+unicef_cc_2022_23,IRQ,Iraq,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),6,711,1.4506
+unicef_cc_2022_23,IRQ,Iraq,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),0,711,0.0000
+unicef_cc_2022_23,IRQ,Iraq,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),0,711,0.0000
+unicef_cc_2022_23,IRQ,Iraq,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,710,1046,66.4687
+unicef_cc_2022_23,IRQ,Iraq,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,283,1046,27.6872
+unicef_cc_2022_23,IRQ,Iraq,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),48,1046,4.9772
+unicef_cc_2022_23,IRQ,Iraq,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),5,1046,0.8670
+unicef_cc_2022_23,IRQ,Iraq,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),0,1046,0.0000
+unicef_cc_2022_23,IRQ,Iraq,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,171,237,71.1613
+unicef_cc_2022_23,IRQ,Iraq,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,65,237,27.6030
+unicef_cc_2022_23,IRQ,Iraq,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),1,237,1.2357
+unicef_cc_2022_23,IRQ,Iraq,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),0,237,0.0000
+unicef_cc_2022_23,IRQ,Iraq,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),0,237,0.0000
+unicef_cc_2022_23,IRQ,Iraq,heard_of_climate_change (WP22125),all_respondents,1,Yes,711,1046,63.3260
+unicef_cc_2022_23,IRQ,Iraq,heard_of_climate_change (WP22125),all_respondents,2,No,334,1046,36.5791
+unicef_cc_2022_23,IRQ,Iraq,heard_of_climate_change (WP22125),all_respondents,8,(DK),1,1046,0.0950
+unicef_cc_2022_23,IRQ,Iraq,heard_of_climate_change (WP22125),all_respondents,9,(Refused),0,1046,0.0000
+unicef_cc_2022_23,JOR,Jordan,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,458,790,59.0532
+unicef_cc_2022_23,JOR,Jordan,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,307,790,37.9958
+unicef_cc_2022_23,JOR,Jordan,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),9,790,1.1669
+unicef_cc_2022_23,JOR,Jordan,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),16,790,1.7840
+unicef_cc_2022_23,JOR,Jordan,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),0,790,0.0000
+unicef_cc_2022_23,JOR,Jordan,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,567,1000,56.8726
+unicef_cc_2022_23,JOR,Jordan,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,348,1000,33.8153
+unicef_cc_2022_23,JOR,Jordan,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),18,1000,2.2826
+unicef_cc_2022_23,JOR,Jordan,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),66,1000,6.8839
+unicef_cc_2022_23,JOR,Jordan,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),1,1000,0.1456
+unicef_cc_2022_23,JOR,Jordan,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,115,185,63.1935
+unicef_cc_2022_23,JOR,Jordan,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,65,185,33.2994
+unicef_cc_2022_23,JOR,Jordan,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),2,185,1.4753
+unicef_cc_2022_23,JOR,Jordan,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),3,185,2.0318
+unicef_cc_2022_23,JOR,Jordan,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),0,185,0.0000
+unicef_cc_2022_23,JOR,Jordan,heard_of_climate_change (WP22125),all_respondents,1,Yes,790,1000,78.6879
+unicef_cc_2022_23,JOR,Jordan,heard_of_climate_change (WP22125),all_respondents,2,No,198,1000,20.1421
+unicef_cc_2022_23,JOR,Jordan,heard_of_climate_change (WP22125),all_respondents,8,(DK),11,1000,1.0243
+unicef_cc_2022_23,JOR,Jordan,heard_of_climate_change (WP22125),all_respondents,9,(Refused),1,1000,0.1456
+unicef_cc_2022_23,JPN,Japan,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,161,928,17.4131
+unicef_cc_2022_23,JPN,Japan,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,751,928,80.5563
+unicef_cc_2022_23,JPN,Japan,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),6,928,1.0908
+unicef_cc_2022_23,JPN,Japan,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),9,928,0.8818
+unicef_cc_2022_23,JPN,Japan,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),1,928,0.0580
+unicef_cc_2022_23,JPN,Japan,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,199,1005,20.6015
+unicef_cc_2022_23,JPN,Japan,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,777,1005,76.2747
+unicef_cc_2022_23,JPN,Japan,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),8,1005,1.0973
+unicef_cc_2022_23,JPN,Japan,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),20,1005,1.9741
+unicef_cc_2022_23,JPN,Japan,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),1,1005,0.0525
+unicef_cc_2022_23,JPN,Japan,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,10,52,17.7487
+unicef_cc_2022_23,JPN,Japan,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,42,52,82.2513
+unicef_cc_2022_23,JPN,Japan,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),0,52,0.0000
+unicef_cc_2022_23,JPN,Japan,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),0,52,0.0000
+unicef_cc_2022_23,JPN,Japan,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),0,52,0.0000
+unicef_cc_2022_23,JPN,Japan,heard_of_climate_change (WP22125),all_respondents,1,Yes,928,1005,90.5187
+unicef_cc_2022_23,JPN,Japan,heard_of_climate_change (WP22125),all_respondents,2,No,73,1005,9.2290
+unicef_cc_2022_23,JPN,Japan,heard_of_climate_change (WP22125),all_respondents,8,(DK),4,1005,0.2523
+unicef_cc_2022_23,JPN,Japan,heard_of_climate_change (WP22125),all_respondents,9,(Refused),0,1005,0.0000
+unicef_cc_2022_23,KEN,Kenya,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,455,768,59.7105
+unicef_cc_2022_23,KEN,Kenya,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,304,768,39.1458
+unicef_cc_2022_23,KEN,Kenya,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),2,768,0.2872
+unicef_cc_2022_23,KEN,Kenya,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),7,768,0.8564
+unicef_cc_2022_23,KEN,Kenya,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),0,768,0.0000
+unicef_cc_2022_23,KEN,Kenya,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,593,1000,59.6152
+unicef_cc_2022_23,KEN,Kenya,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,373,1000,36.8750
+unicef_cc_2022_23,KEN,Kenya,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),3,1000,0.3685
+unicef_cc_2022_23,KEN,Kenya,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),31,1000,3.1413
+unicef_cc_2022_23,KEN,Kenya,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),0,1000,0.0000
+unicef_cc_2022_23,KEN,Kenya,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,155,262,59.7477
+unicef_cc_2022_23,KEN,Kenya,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,105,262,39.2367
+unicef_cc_2022_23,KEN,Kenya,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),1,262,0.6014
+unicef_cc_2022_23,KEN,Kenya,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),1,262,0.4142
+unicef_cc_2022_23,KEN,Kenya,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),0,262,0.0000
+unicef_cc_2022_23,KEN,Kenya,heard_of_climate_change (WP22125),all_respondents,1,Yes,768,1000,74.3930
+unicef_cc_2022_23,KEN,Kenya,heard_of_climate_change (WP22125),all_respondents,2,No,231,1000,25.5363
+unicef_cc_2022_23,KEN,Kenya,heard_of_climate_change (WP22125),all_respondents,8,(DK),1,1000,0.0706
+unicef_cc_2022_23,KEN,Kenya,heard_of_climate_change (WP22125),all_respondents,9,(Refused),0,1000,0.0000
+unicef_cc_2022_23,KHM,Cambodia,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,421,726,58.3845
+unicef_cc_2022_23,KHM,Cambodia,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,268,726,37.4599
+unicef_cc_2022_23,KHM,Cambodia,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),4,726,0.6543
+unicef_cc_2022_23,KHM,Cambodia,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),32,726,3.4584
+unicef_cc_2022_23,KHM,Cambodia,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),1,726,0.0429
+unicef_cc_2022_23,KHM,Cambodia,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,533,1000,55.9314
+unicef_cc_2022_23,KHM,Cambodia,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,329,1000,34.2964
+unicef_cc_2022_23,KHM,Cambodia,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),22,1000,1.6298
+unicef_cc_2022_23,KHM,Cambodia,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),115,1000,8.1084
+unicef_cc_2022_23,KHM,Cambodia,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),1,1000,0.0340
+unicef_cc_2022_23,KHM,Cambodia,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,66,114,57.4587
+unicef_cc_2022_23,KHM,Cambodia,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,46,114,40.6179
+unicef_cc_2022_23,KHM,Cambodia,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),0,114,0.0000
+unicef_cc_2022_23,KHM,Cambodia,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),2,114,1.9234
+unicef_cc_2022_23,KHM,Cambodia,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),0,114,0.0000
+unicef_cc_2022_23,KHM,Cambodia,heard_of_climate_change (WP22125),all_respondents,1,Yes,726,1000,79.2501
+unicef_cc_2022_23,KHM,Cambodia,heard_of_climate_change (WP22125),all_respondents,2,No,261,1000,20.0185
+unicef_cc_2022_23,KHM,Cambodia,heard_of_climate_change (WP22125),all_respondents,8,(DK),13,1000,0.7313
+unicef_cc_2022_23,KHM,Cambodia,heard_of_climate_change (WP22125),all_respondents,9,(Refused),0,1000,0.0000
+unicef_cc_2022_23,KOR,South Korea,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,272,960,29.4779
+unicef_cc_2022_23,KOR,South Korea,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,664,960,68.6394
+unicef_cc_2022_23,KOR,South Korea,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),6,960,0.2946
+unicef_cc_2022_23,KOR,South Korea,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),18,960,1.5880
+unicef_cc_2022_23,KOR,South Korea,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),0,960,0.0000
+unicef_cc_2022_23,KOR,South Korea,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,290,1010,29.6131
+unicef_cc_2022_23,KOR,South Korea,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,675,1010,66.8430
+unicef_cc_2022_23,KOR,South Korea,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),8,1010,0.3896
+unicef_cc_2022_23,KOR,South Korea,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),37,1010,3.1543
+unicef_cc_2022_23,KOR,South Korea,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),0,1010,0.0000
+unicef_cc_2022_23,KOR,South Korea,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,22,68,33.6428
+unicef_cc_2022_23,KOR,South Korea,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,45,68,64.5244
+unicef_cc_2022_23,KOR,South Korea,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),0,68,0.0000
+unicef_cc_2022_23,KOR,South Korea,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),1,68,1.8328
+unicef_cc_2022_23,KOR,South Korea,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),0,68,0.0000
+unicef_cc_2022_23,KOR,South Korea,heard_of_climate_change (WP22125),all_respondents,1,Yes,960,1010,95.7878
+unicef_cc_2022_23,KOR,South Korea,heard_of_climate_change (WP22125),all_respondents,2,No,44,1010,3.7852
+unicef_cc_2022_23,KOR,South Korea,heard_of_climate_change (WP22125),all_respondents,8,(DK),6,1010,0.4270
+unicef_cc_2022_23,KOR,South Korea,heard_of_climate_change (WP22125),all_respondents,9,(Refused),0,1010,0.0000
+unicef_cc_2022_23,LBN,Lebanon,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,452,884,50.9922
+unicef_cc_2022_23,LBN,Lebanon,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,382,884,43.5230
+unicef_cc_2022_23,LBN,Lebanon,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),15,884,1.4419
+unicef_cc_2022_23,LBN,Lebanon,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),34,884,3.9237
+unicef_cc_2022_23,LBN,Lebanon,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),1,884,0.1191
+unicef_cc_2022_23,LBN,Lebanon,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,504,1000,49.9454
+unicef_cc_2022_23,LBN,Lebanon,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,406,1000,41.3500
+unicef_cc_2022_23,LBN,Lebanon,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),24,1000,2.4278
+unicef_cc_2022_23,LBN,Lebanon,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),65,1000,6.1695
+unicef_cc_2022_23,LBN,Lebanon,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),1,1000,0.1073
+unicef_cc_2022_23,LBN,Lebanon,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,71,152,45.9824
+unicef_cc_2022_23,LBN,Lebanon,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,78,152,51.9203
+unicef_cc_2022_23,LBN,Lebanon,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),2,152,1.6024
+unicef_cc_2022_23,LBN,Lebanon,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),1,152,0.4948
+unicef_cc_2022_23,LBN,Lebanon,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),0,152,0.0000
+unicef_cc_2022_23,LBN,Lebanon,heard_of_climate_change (WP22125),all_respondents,1,Yes,884,1000,90.0546
+unicef_cc_2022_23,LBN,Lebanon,heard_of_climate_change (WP22125),all_respondents,2,No,112,1000,9.5840
+unicef_cc_2022_23,LBN,Lebanon,heard_of_climate_change (WP22125),all_respondents,8,(DK),4,1000,0.3614
+unicef_cc_2022_23,LBN,Lebanon,heard_of_climate_change (WP22125),all_respondents,9,(Refused),0,1000,0.0000
+unicef_cc_2022_23,MAR,Morocco,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,252,724,36.0352
+unicef_cc_2022_23,MAR,Morocco,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,421,724,56.6429
+unicef_cc_2022_23,MAR,Morocco,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),5,724,0.4619
+unicef_cc_2022_23,MAR,Morocco,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),46,724,6.8601
+unicef_cc_2022_23,MAR,Morocco,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),0,724,0.0000
+unicef_cc_2022_23,MAR,Morocco,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,330,1015,33.2568
+unicef_cc_2022_23,MAR,Morocco,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,487,1015,47.6010
+unicef_cc_2022_23,MAR,Morocco,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),10,1015,0.6508
+unicef_cc_2022_23,MAR,Morocco,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),188,1015,18.4914
+unicef_cc_2022_23,MAR,Morocco,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),0,1015,0.0000
+unicef_cc_2022_23,MAR,Morocco,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,69,183,40.0824
+unicef_cc_2022_23,MAR,Morocco,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,110,183,56.9585
+unicef_cc_2022_23,MAR,Morocco,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),1,183,0.3410
+unicef_cc_2022_23,MAR,Morocco,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),3,183,2.6181
+unicef_cc_2022_23,MAR,Morocco,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),0,183,0.0000
+unicef_cc_2022_23,MAR,Morocco,heard_of_climate_change (WP22125),all_respondents,1,Yes,724,1015,70.4715
+unicef_cc_2022_23,MAR,Morocco,heard_of_climate_change (WP22125),all_respondents,2,No,267,1015,27.0458
+unicef_cc_2022_23,MAR,Morocco,heard_of_climate_change (WP22125),all_respondents,8,(DK),24,1015,2.4827
+unicef_cc_2022_23,MAR,Morocco,heard_of_climate_change (WP22125),all_respondents,9,(Refused),0,1015,0.0000
+unicef_cc_2022_23,MEX,Mexico,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,323,884,36.9486
+unicef_cc_2022_23,MEX,Mexico,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,528,884,59.2769
+unicef_cc_2022_23,MEX,Mexico,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),8,884,0.9992
+unicef_cc_2022_23,MEX,Mexico,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),23,884,2.6525
+unicef_cc_2022_23,MEX,Mexico,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),2,884,0.1227
+unicef_cc_2022_23,MEX,Mexico,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,372,1000,37.6801
+unicef_cc_2022_23,MEX,Mexico,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,565,1000,56.3519
+unicef_cc_2022_23,MEX,Mexico,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),13,1000,1.2725
+unicef_cc_2022_23,MEX,Mexico,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),48,1000,4.5857
+unicef_cc_2022_23,MEX,Mexico,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),2,1000,0.1099
+unicef_cc_2022_23,MEX,Mexico,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,76,178,46.3604
+unicef_cc_2022_23,MEX,Mexico,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,101,178,53.1675
+unicef_cc_2022_23,MEX,Mexico,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),1,178,0.4721
+unicef_cc_2022_23,MEX,Mexico,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),0,178,0.0000
+unicef_cc_2022_23,MEX,Mexico,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),0,178,0.0000
+unicef_cc_2022_23,MEX,Mexico,heard_of_climate_change (WP22125),all_respondents,1,Yes,884,1000,89.5308
+unicef_cc_2022_23,MEX,Mexico,heard_of_climate_change (WP22125),all_respondents,2,No,105,1000,9.5283
+unicef_cc_2022_23,MEX,Mexico,heard_of_climate_change (WP22125),all_respondents,8,(DK),9,1000,0.8654
+unicef_cc_2022_23,MEX,Mexico,heard_of_climate_change (WP22125),all_respondents,9,(Refused),2,1000,0.0755
+unicef_cc_2022_23,MLI,Mali,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,342,668,49.1139
+unicef_cc_2022_23,MLI,Mali,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,267,668,42.2469
+unicef_cc_2022_23,MLI,Mali,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),45,668,6.0583
+unicef_cc_2022_23,MLI,Mali,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),13,668,2.3812
+unicef_cc_2022_23,MLI,Mali,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),1,668,0.1997
+unicef_cc_2022_23,MLI,Mali,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,506,1000,48.9816
+unicef_cc_2022_23,MLI,Mali,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,354,1000,36.8098
+unicef_cc_2022_23,MLI,Mali,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),83,1000,7.2155
+unicef_cc_2022_23,MLI,Mali,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),56,1000,6.8617
+unicef_cc_2022_23,MLI,Mali,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),1,1000,0.1314
+unicef_cc_2022_23,MLI,Mali,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,89,175,48.7662
+unicef_cc_2022_23,MLI,Mali,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,73,175,45.4417
+unicef_cc_2022_23,MLI,Mali,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),11,175,4.3561
+unicef_cc_2022_23,MLI,Mali,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),2,175,1.4359
+unicef_cc_2022_23,MLI,Mali,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),0,175,0.0000
+unicef_cc_2022_23,MLI,Mali,heard_of_climate_change (WP22125),all_respondents,1,Yes,668,1000,65.7889
+unicef_cc_2022_23,MLI,Mali,heard_of_climate_change (WP22125),all_respondents,2,No,322,1000,33.0129
+unicef_cc_2022_23,MLI,Mali,heard_of_climate_change (WP22125),all_respondents,8,(DK),10,1000,1.1981
+unicef_cc_2022_23,MLI,Mali,heard_of_climate_change (WP22125),all_respondents,9,(Refused),0,1000,0.0000
+unicef_cc_2022_23,MMR,Myanmar,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,235,984,29.6183
+unicef_cc_2022_23,MMR,Myanmar,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,715,984,64.2532
+unicef_cc_2022_23,MMR,Myanmar,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),8,984,1.6823
+unicef_cc_2022_23,MMR,Myanmar,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),24,984,3.9522
+unicef_cc_2022_23,MMR,Myanmar,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),2,984,0.4940
+unicef_cc_2022_23,MMR,Myanmar,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,241,1000,29.4574
+unicef_cc_2022_23,MMR,Myanmar,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,722,1000,63.0955
+unicef_cc_2022_23,MMR,Myanmar,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),10,1000,2.5757
+unicef_cc_2022_23,MMR,Myanmar,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),25,1000,4.3929
+unicef_cc_2022_23,MMR,Myanmar,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),2,1000,0.4786
+unicef_cc_2022_23,MMR,Myanmar,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,83,356,28.6717
+unicef_cc_2022_23,MMR,Myanmar,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,266,356,68.0376
+unicef_cc_2022_23,MMR,Myanmar,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),2,356,0.3677
+unicef_cc_2022_23,MMR,Myanmar,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),4,356,2.7151
+unicef_cc_2022_23,MMR,Myanmar,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),1,356,0.2079
+unicef_cc_2022_23,MMR,Myanmar,heard_of_climate_change (WP22125),all_respondents,1,Yes,984,1000,96.8733
+unicef_cc_2022_23,MMR,Myanmar,heard_of_climate_change (WP22125),all_respondents,2,No,16,1000,3.1267
+unicef_cc_2022_23,MMR,Myanmar,heard_of_climate_change (WP22125),all_respondents,8,(DK),0,1000,0.0000
+unicef_cc_2022_23,MMR,Myanmar,heard_of_climate_change (WP22125),all_respondents,9,(Refused),0,1000,0.0000
+unicef_cc_2022_23,MOZ,Mozambique,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,302,644,45.2903
+unicef_cc_2022_23,MOZ,Mozambique,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,275,644,39.7258
+unicef_cc_2022_23,MOZ,Mozambique,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),19,644,4.7209
+unicef_cc_2022_23,MOZ,Mozambique,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),44,644,9.5895
+unicef_cc_2022_23,MOZ,Mozambique,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),4,644,0.6734
+unicef_cc_2022_23,MOZ,Mozambique,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,397,1000,35.6444
+unicef_cc_2022_23,MOZ,Mozambique,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,329,1000,28.8488
+unicef_cc_2022_23,MOZ,Mozambique,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),57,1000,7.6154
+unicef_cc_2022_23,MOZ,Mozambique,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),208,1000,27.0115
+unicef_cc_2022_23,MOZ,Mozambique,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),9,1000,0.8800
+unicef_cc_2022_23,MOZ,Mozambique,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,108,236,43.7218
+unicef_cc_2022_23,MOZ,Mozambique,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,105,236,43.6906
+unicef_cc_2022_23,MOZ,Mozambique,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),6,236,4.1753
+unicef_cc_2022_23,MOZ,Mozambique,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),16,236,7.0915
+unicef_cc_2022_23,MOZ,Mozambique,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),1,236,1.3208
+unicef_cc_2022_23,MOZ,Mozambique,heard_of_climate_change (WP22125),all_respondents,1,Yes,644,1000,50.0227
+unicef_cc_2022_23,MOZ,Mozambique,heard_of_climate_change (WP22125),all_respondents,2,No,327,1000,46.5428
+unicef_cc_2022_23,MOZ,Mozambique,heard_of_climate_change (WP22125),all_respondents,8,(DK),28,1000,3.3796
+unicef_cc_2022_23,MOZ,Mozambique,heard_of_climate_change (WP22125),all_respondents,9,(Refused),1,1000,0.0550
+unicef_cc_2022_23,MWI,Malawi,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,506,877,57.0363
+unicef_cc_2022_23,MWI,Malawi,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,363,877,41.9556
+unicef_cc_2022_23,MWI,Malawi,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),3,877,0.3042
+unicef_cc_2022_23,MWI,Malawi,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),4,877,0.4252
+unicef_cc_2022_23,MWI,Malawi,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),1,877,0.2788
+unicef_cc_2022_23,MWI,Malawi,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,566,1000,55.7346
+unicef_cc_2022_23,MWI,Malawi,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,413,1000,41.9813
+unicef_cc_2022_23,MWI,Malawi,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),11,1000,1.1571
+unicef_cc_2022_23,MWI,Malawi,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),9,1000,0.8852
+unicef_cc_2022_23,MWI,Malawi,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),1,1000,0.2418
+unicef_cc_2022_23,MWI,Malawi,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,177,326,52.1207
+unicef_cc_2022_23,MWI,Malawi,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,147,326,47.3511
+unicef_cc_2022_23,MWI,Malawi,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),2,326,0.5283
+unicef_cc_2022_23,MWI,Malawi,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),0,326,0.0000
+unicef_cc_2022_23,MWI,Malawi,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),0,326,0.0000
+unicef_cc_2022_23,MWI,Malawi,heard_of_climate_change (WP22125),all_respondents,1,Yes,877,1000,86.7214
+unicef_cc_2022_23,MWI,Malawi,heard_of_climate_change (WP22125),all_respondents,2,No,123,1000,13.2786
+unicef_cc_2022_23,MWI,Malawi,heard_of_climate_change (WP22125),all_respondents,8,(DK),0,1000,0.0000
+unicef_cc_2022_23,MWI,Malawi,heard_of_climate_change (WP22125),all_respondents,9,(Refused),0,1000,0.0000
+unicef_cc_2022_23,MYS,Malaysia,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,375,799,48.2247
+unicef_cc_2022_23,MYS,Malaysia,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,384,799,46.5837
+unicef_cc_2022_23,MYS,Malaysia,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),5,799,0.7445
+unicef_cc_2022_23,MYS,Malaysia,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),35,799,4.4471
+unicef_cc_2022_23,MYS,Malaysia,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),0,799,0.0000
+unicef_cc_2022_23,MYS,Malaysia,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,426,1000,43.9606
+unicef_cc_2022_23,MYS,Malaysia,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,422,1000,42.0360
+unicef_cc_2022_23,MYS,Malaysia,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),16,1000,1.7346
+unicef_cc_2022_23,MYS,Malaysia,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),136,1000,12.2688
+unicef_cc_2022_23,MYS,Malaysia,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),0,1000,0.0000
+unicef_cc_2022_23,MYS,Malaysia,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,69,137,49.6132
+unicef_cc_2022_23,MYS,Malaysia,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,64,137,45.8059
+unicef_cc_2022_23,MYS,Malaysia,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),0,137,0.0000
+unicef_cc_2022_23,MYS,Malaysia,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),4,137,4.5809
+unicef_cc_2022_23,MYS,Malaysia,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),0,137,0.0000
+unicef_cc_2022_23,MYS,Malaysia,heard_of_climate_change (WP22125),all_respondents,1,Yes,799,1000,79.7738
+unicef_cc_2022_23,MYS,Malaysia,heard_of_climate_change (WP22125),all_respondents,2,No,145,1000,14.9127
+unicef_cc_2022_23,MYS,Malaysia,heard_of_climate_change (WP22125),all_respondents,8,(DK),56,1000,5.3135
+unicef_cc_2022_23,MYS,Malaysia,heard_of_climate_change (WP22125),all_respondents,9,(Refused),0,1000,0.0000
+unicef_cc_2022_23,NGA,Nigeria,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,352,686,54.8138
+unicef_cc_2022_23,NGA,Nigeria,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,320,686,43.1894
+unicef_cc_2022_23,NGA,Nigeria,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),8,686,1.2765
+unicef_cc_2022_23,NGA,Nigeria,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),6,686,0.7203
+unicef_cc_2022_23,NGA,Nigeria,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),0,686,0.0000
+unicef_cc_2022_23,NGA,Nigeria,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,477,1000,45.7631
+unicef_cc_2022_23,NGA,Nigeria,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,367,1000,29.7410
+unicef_cc_2022_23,NGA,Nigeria,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),30,1000,4.9333
+unicef_cc_2022_23,NGA,Nigeria,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),126,1000,19.5626
+unicef_cc_2022_23,NGA,Nigeria,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),0,1000,0.0000
+unicef_cc_2022_23,NGA,Nigeria,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,90,197,43.2937
+unicef_cc_2022_23,NGA,Nigeria,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,104,197,55.4934
+unicef_cc_2022_23,NGA,Nigeria,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),2,197,1.0815
+unicef_cc_2022_23,NGA,Nigeria,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),1,197,0.1315
+unicef_cc_2022_23,NGA,Nigeria,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),0,197,0.0000
+unicef_cc_2022_23,NGA,Nigeria,heard_of_climate_change (WP22125),all_respondents,1,Yes,686,1000,57.8166
+unicef_cc_2022_23,NGA,Nigeria,heard_of_climate_change (WP22125),all_respondents,2,No,304,1000,40.8031
+unicef_cc_2022_23,NGA,Nigeria,heard_of_climate_change (WP22125),all_respondents,8,(DK),10,1000,1.3803
+unicef_cc_2022_23,NGA,Nigeria,heard_of_climate_change (WP22125),all_respondents,9,(Refused),0,1000,0.0000
+unicef_cc_2022_23,NPL,Nepal,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,272,501,54.7874
+unicef_cc_2022_23,NPL,Nepal,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,183,501,32.7635
+unicef_cc_2022_23,NPL,Nepal,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),10,501,2.0159
+unicef_cc_2022_23,NPL,Nepal,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),36,501,10.4333
+unicef_cc_2022_23,NPL,Nepal,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),0,501,0.0000
+unicef_cc_2022_23,NPL,Nepal,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,448,1000,41.8325
+unicef_cc_2022_23,NPL,Nepal,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,251,1000,20.1891
+unicef_cc_2022_23,NPL,Nepal,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),27,1000,3.0308
+unicef_cc_2022_23,NPL,Nepal,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),274,1000,34.9476
+unicef_cc_2022_23,NPL,Nepal,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),0,1000,0.0000
+unicef_cc_2022_23,NPL,Nepal,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,78,149,51.6897
+unicef_cc_2022_23,NPL,Nepal,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,55,149,36.0623
+unicef_cc_2022_23,NPL,Nepal,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),5,149,2.5254
+unicef_cc_2022_23,NPL,Nepal,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),11,149,9.7226
+unicef_cc_2022_23,NPL,Nepal,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),0,149,0.0000
+unicef_cc_2022_23,NPL,Nepal,heard_of_climate_change (WP22125),all_respondents,1,Yes,501,1000,39.5823
+unicef_cc_2022_23,NPL,Nepal,heard_of_climate_change (WP22125),all_respondents,2,No,400,1000,46.6007
+unicef_cc_2022_23,NPL,Nepal,heard_of_climate_change (WP22125),all_respondents,8,(DK),99,1000,13.8170
+unicef_cc_2022_23,NPL,Nepal,heard_of_climate_change (WP22125),all_respondents,9,(Refused),0,1000,0.0000
+unicef_cc_2022_23,PAK,Pakistan,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,566,752,77.9962
+unicef_cc_2022_23,PAK,Pakistan,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,172,752,19.4412
+unicef_cc_2022_23,PAK,Pakistan,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),12,752,2.4364
+unicef_cc_2022_23,PAK,Pakistan,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),2,752,0.1262
+unicef_cc_2022_23,PAK,Pakistan,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),0,752,0.0000
+unicef_cc_2022_23,PAK,Pakistan,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,694,1012,68.1586
+unicef_cc_2022_23,PAK,Pakistan,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,197,1012,16.7620
+unicef_cc_2022_23,PAK,Pakistan,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),56,1012,7.6216
+unicef_cc_2022_23,PAK,Pakistan,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),65,1012,7.4578
+unicef_cc_2022_23,PAK,Pakistan,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),0,1012,0.0000
+unicef_cc_2022_23,PAK,Pakistan,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,129,168,77.9925
+unicef_cc_2022_23,PAK,Pakistan,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,35,168,19.4827
+unicef_cc_2022_23,PAK,Pakistan,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),4,168,2.5248
+unicef_cc_2022_23,PAK,Pakistan,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),0,168,0.0000
+unicef_cc_2022_23,PAK,Pakistan,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),0,168,0.0000
+unicef_cc_2022_23,PAK,Pakistan,heard_of_climate_change (WP22125),all_respondents,1,Yes,752,1012,71.6931
+unicef_cc_2022_23,PAK,Pakistan,heard_of_climate_change (WP22125),all_respondents,2,No,243,1012,26.3727
+unicef_cc_2022_23,PAK,Pakistan,heard_of_climate_change (WP22125),all_respondents,8,(DK),17,1012,1.9342
+unicef_cc_2022_23,PAK,Pakistan,heard_of_climate_change (WP22125),all_respondents,9,(Refused),0,1012,0.0000
+unicef_cc_2022_23,PER,Peru,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,425,900,45.7744
+unicef_cc_2022_23,PER,Peru,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,447,900,50.9970
+unicef_cc_2022_23,PER,Peru,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),9,900,0.9356
+unicef_cc_2022_23,PER,Peru,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),16,900,2.0462
+unicef_cc_2022_23,PER,Peru,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),3,900,0.2468
+unicef_cc_2022_23,PER,Peru,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,477,1000,46.3625
+unicef_cc_2022_23,PER,Peru,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,472,1000,48.4124
+unicef_cc_2022_23,PER,Peru,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),14,1000,1.3257
+unicef_cc_2022_23,PER,Peru,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),33,1000,3.6073
+unicef_cc_2022_23,PER,Peru,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),4,1000,0.2921
+unicef_cc_2022_23,PER,Peru,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,85,201,38.9881
+unicef_cc_2022_23,PER,Peru,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,112,201,59.0035
+unicef_cc_2022_23,PER,Peru,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),2,201,1.3191
+unicef_cc_2022_23,PER,Peru,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),2,201,0.6893
+unicef_cc_2022_23,PER,Peru,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),0,201,0.0000
+unicef_cc_2022_23,PER,Peru,heard_of_climate_change (WP22125),all_respondents,1,Yes,900,1000,89.0269
+unicef_cc_2022_23,PER,Peru,heard_of_climate_change (WP22125),all_respondents,2,No,96,1000,10.4049
+unicef_cc_2022_23,PER,Peru,heard_of_climate_change (WP22125),all_respondents,8,(DK),4,1000,0.5682
+unicef_cc_2022_23,PER,Peru,heard_of_climate_change (WP22125),all_respondents,9,(Refused),0,1000,0.0000
+unicef_cc_2022_23,PHL,Philippines,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,304,761,39.0629
+unicef_cc_2022_23,PHL,Philippines,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,437,761,58.5614
+unicef_cc_2022_23,PHL,Philippines,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),8,761,1.1149
+unicef_cc_2022_23,PHL,Philippines,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),12,761,1.2608
+unicef_cc_2022_23,PHL,Philippines,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),0,761,0.0000
+unicef_cc_2022_23,PHL,Philippines,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,397,1000,39.5352
+unicef_cc_2022_23,PHL,Philippines,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,511,1000,51.0529
+unicef_cc_2022_23,PHL,Philippines,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),13,1000,1.4912
+unicef_cc_2022_23,PHL,Philippines,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),78,1000,7.8081
+unicef_cc_2022_23,PHL,Philippines,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),1,1000,0.1127
+unicef_cc_2022_23,PHL,Philippines,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,71,201,37.2455
+unicef_cc_2022_23,PHL,Philippines,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,127,201,61.3844
+unicef_cc_2022_23,PHL,Philippines,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),2,201,1.0798
+unicef_cc_2022_23,PHL,Philippines,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),1,201,0.2903
+unicef_cc_2022_23,PHL,Philippines,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),0,201,0.0000
+unicef_cc_2022_23,PHL,Philippines,heard_of_climate_change (WP22125),all_respondents,1,Yes,761,1000,73.7570
+unicef_cc_2022_23,PHL,Philippines,heard_of_climate_change (WP22125),all_respondents,2,No,212,1000,24.0173
+unicef_cc_2022_23,PHL,Philippines,heard_of_climate_change (WP22125),all_respondents,8,(DK),26,1000,2.1611
+unicef_cc_2022_23,PHL,Philippines,heard_of_climate_change (WP22125),all_respondents,9,(Refused),1,1000,0.0646
+unicef_cc_2022_23,ROU,Romania,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,252,905,29.5822
+unicef_cc_2022_23,ROU,Romania,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,598,905,64.6787
+unicef_cc_2022_23,ROU,Romania,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),18,905,2.2025
+unicef_cc_2022_23,ROU,Romania,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),37,905,3.5365
+unicef_cc_2022_23,ROU,Romania,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),0,905,0.0000
+unicef_cc_2022_23,ROU,Romania,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,276,1000,29.6074
+unicef_cc_2022_23,ROU,Romania,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,626,1000,60.8996
+unicef_cc_2022_23,ROU,Romania,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),22,1000,2.2578
+unicef_cc_2022_23,ROU,Romania,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),76,1000,7.2352
+unicef_cc_2022_23,ROU,Romania,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),0,1000,0.0000
+unicef_cc_2022_23,ROU,Romania,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,23,76,32.4402
+unicef_cc_2022_23,ROU,Romania,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,53,76,67.5598
+unicef_cc_2022_23,ROU,Romania,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),0,76,0.0000
+unicef_cc_2022_23,ROU,Romania,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),0,76,0.0000
+unicef_cc_2022_23,ROU,Romania,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),0,76,0.0000
+unicef_cc_2022_23,ROU,Romania,heard_of_climate_change (WP22125),all_respondents,1,Yes,905,1000,89.3745
+unicef_cc_2022_23,ROU,Romania,heard_of_climate_change (WP22125),all_respondents,2,No,90,1000,10.1775
+unicef_cc_2022_23,ROU,Romania,heard_of_climate_change (WP22125),all_respondents,8,(DK),5,1000,0.4480
+unicef_cc_2022_23,ROU,Romania,heard_of_climate_change (WP22125),all_respondents,9,(Refused),0,1000,0.0000
+unicef_cc_2022_23,RUS,Russia,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,702,1876,38.2680
+unicef_cc_2022_23,RUS,Russia,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,1039,1876,53.9151
+unicef_cc_2022_23,RUS,Russia,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),58,1876,3.5220
+unicef_cc_2022_23,RUS,Russia,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),74,1876,4.2014
+unicef_cc_2022_23,RUS,Russia,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),3,1876,0.0934
+unicef_cc_2022_23,RUS,Russia,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,760,2006,38.6371
+unicef_cc_2022_23,RUS,Russia,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,1056,2006,50.6649
+unicef_cc_2022_23,RUS,Russia,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),73,2006,4.2425
+unicef_cc_2022_23,RUS,Russia,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),111,2006,6.2368
+unicef_cc_2022_23,RUS,Russia,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),6,2006,0.2187
+unicef_cc_2022_23,RUS,Russia,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,119,276,44.5221
+unicef_cc_2022_23,RUS,Russia,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,152,276,53.1226
+unicef_cc_2022_23,RUS,Russia,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),5,276,2.3553
+unicef_cc_2022_23,RUS,Russia,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),0,276,0.0000
+unicef_cc_2022_23,RUS,Russia,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),0,276,0.0000
+unicef_cc_2022_23,RUS,Russia,heard_of_climate_change (WP22125),all_respondents,1,Yes,1876,2006,91.8034
+unicef_cc_2022_23,RUS,Russia,heard_of_climate_change (WP22125),all_respondents,2,No,121,2006,7.6283
+unicef_cc_2022_23,RUS,Russia,heard_of_climate_change (WP22125),all_respondents,8,(DK),6,2006,0.4354
+unicef_cc_2022_23,RUS,Russia,heard_of_climate_change (WP22125),all_respondents,9,(Refused),3,2006,0.1329
+unicef_cc_2022_23,SEN,Senegal,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,272,759,37.0223
+unicef_cc_2022_23,SEN,Senegal,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,434,759,55.5915
+unicef_cc_2022_23,SEN,Senegal,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),10,759,1.3248
+unicef_cc_2022_23,SEN,Senegal,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),43,759,6.0615
+unicef_cc_2022_23,SEN,Senegal,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),0,759,0.0000
+unicef_cc_2022_23,SEN,Senegal,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,309,1000,30.1685
+unicef_cc_2022_23,SEN,Senegal,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,496,1000,45.5864
+unicef_cc_2022_23,SEN,Senegal,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),33,1000,4.1744
+unicef_cc_2022_23,SEN,Senegal,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),161,1000,19.9232
+unicef_cc_2022_23,SEN,Senegal,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),1,1000,0.1476
+unicef_cc_2022_23,SEN,Senegal,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,88,248,34.8695
+unicef_cc_2022_23,SEN,Senegal,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,141,248,58.1965
+unicef_cc_2022_23,SEN,Senegal,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),5,248,2.2809
+unicef_cc_2022_23,SEN,Senegal,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),14,248,4.6531
+unicef_cc_2022_23,SEN,Senegal,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),0,248,0.0000
+unicef_cc_2022_23,SEN,Senegal,heard_of_climate_change (WP22125),all_respondents,1,Yes,759,1000,69.1134
+unicef_cc_2022_23,SEN,Senegal,heard_of_climate_change (WP22125),all_respondents,2,No,186,1000,22.6900
+unicef_cc_2022_23,SEN,Senegal,heard_of_climate_change (WP22125),all_respondents,8,(DK),54,1000,8.0491
+unicef_cc_2022_23,SEN,Senegal,heard_of_climate_change (WP22125),all_respondents,9,(Refused),1,1000,0.1476
+unicef_cc_2022_23,SLE,Sierra Leone,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,457,772,60.7680
+unicef_cc_2022_23,SLE,Sierra Leone,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,267,772,32.4109
+unicef_cc_2022_23,SLE,Sierra Leone,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),9,772,1.1225
+unicef_cc_2022_23,SLE,Sierra Leone,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),27,772,4.0812
+unicef_cc_2022_23,SLE,Sierra Leone,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),12,772,1.6174
+unicef_cc_2022_23,SLE,Sierra Leone,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,512,1000,51.4618
+unicef_cc_2022_23,SLE,Sierra Leone,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,289,1000,26.5170
+unicef_cc_2022_23,SLE,Sierra Leone,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),22,1000,2.1666
+unicef_cc_2022_23,SLE,Sierra Leone,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),147,1000,16.7679
+unicef_cc_2022_23,SLE,Sierra Leone,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),30,1000,3.0867
+unicef_cc_2022_23,SLE,Sierra Leone,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,156,252,62.9211
+unicef_cc_2022_23,SLE,Sierra Leone,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,82,252,30.9082
+unicef_cc_2022_23,SLE,Sierra Leone,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),3,252,0.8858
+unicef_cc_2022_23,SLE,Sierra Leone,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),9,252,4.2521
+unicef_cc_2022_23,SLE,Sierra Leone,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),2,252,1.0327
+unicef_cc_2022_23,SLE,Sierra Leone,heard_of_climate_change (WP22125),all_respondents,1,Yes,772,1000,75.5981
+unicef_cc_2022_23,SLE,Sierra Leone,heard_of_climate_change (WP22125),all_respondents,2,No,182,1000,19.1887
+unicef_cc_2022_23,SLE,Sierra Leone,heard_of_climate_change (WP22125),all_respondents,8,(DK),38,1000,4.2568
+unicef_cc_2022_23,SLE,Sierra Leone,heard_of_climate_change (WP22125),all_respondents,9,(Refused),8,1000,0.9564
+unicef_cc_2022_23,THA,Thailand,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,517,949,54.7346
+unicef_cc_2022_23,THA,Thailand,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,363,949,38.0914
+unicef_cc_2022_23,THA,Thailand,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),9,949,0.6641
+unicef_cc_2022_23,THA,Thailand,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),57,949,6.3162
+unicef_cc_2022_23,THA,Thailand,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),3,949,0.1937
+unicef_cc_2022_23,THA,Thailand,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,536,1000,54.1293
+unicef_cc_2022_23,THA,Thailand,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,369,1000,37.0968
+unicef_cc_2022_23,THA,Thailand,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),14,1000,0.9594
+unicef_cc_2022_23,THA,Thailand,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),77,1000,7.5775
+unicef_cc_2022_23,THA,Thailand,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),4,1000,0.2370
+unicef_cc_2022_23,THA,Thailand,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,44,82,53.0441
+unicef_cc_2022_23,THA,Thailand,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,30,82,35.8282
+unicef_cc_2022_23,THA,Thailand,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),0,82,0.0000
+unicef_cc_2022_23,THA,Thailand,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),8,82,11.1277
+unicef_cc_2022_23,THA,Thailand,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),0,82,0.0000
+unicef_cc_2022_23,THA,Thailand,heard_of_climate_change (WP22125),all_respondents,1,Yes,949,1000,95.5330
+unicef_cc_2022_23,THA,Thailand,heard_of_climate_change (WP22125),all_respondents,2,No,36,1000,3.3832
+unicef_cc_2022_23,THA,Thailand,heard_of_climate_change (WP22125),all_respondents,8,(DK),15,1000,1.0838
+unicef_cc_2022_23,THA,Thailand,heard_of_climate_change (WP22125),all_respondents,9,(Refused),0,1000,0.0000
+unicef_cc_2022_23,TJK,Tajikistan,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,462,731,61.7328
+unicef_cc_2022_23,TJK,Tajikistan,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,248,731,35.3296
+unicef_cc_2022_23,TJK,Tajikistan,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),4,731,0.6426
+unicef_cc_2022_23,TJK,Tajikistan,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),17,731,2.2951
+unicef_cc_2022_23,TJK,Tajikistan,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),0,731,0.0000
+unicef_cc_2022_23,TJK,Tajikistan,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,525,1000,50.6614
+unicef_cc_2022_23,TJK,Tajikistan,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,276,1000,28.6958
+unicef_cc_2022_23,TJK,Tajikistan,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),17,1000,2.0530
+unicef_cc_2022_23,TJK,Tajikistan,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),179,1000,18.3307
+unicef_cc_2022_23,TJK,Tajikistan,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),3,1000,0.2591
+unicef_cc_2022_23,TJK,Tajikistan,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,92,145,63.5494
+unicef_cc_2022_23,TJK,Tajikistan,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,52,145,35.7793
+unicef_cc_2022_23,TJK,Tajikistan,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),0,145,0.0000
+unicef_cc_2022_23,TJK,Tajikistan,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),1,145,0.6713
+unicef_cc_2022_23,TJK,Tajikistan,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),0,145,0.0000
+unicef_cc_2022_23,TJK,Tajikistan,heard_of_climate_change (WP22125),all_respondents,1,Yes,731,1000,72.7708
+unicef_cc_2022_23,TJK,Tajikistan,heard_of_climate_change (WP22125),all_respondents,2,No,203,1000,20.1850
+unicef_cc_2022_23,TJK,Tajikistan,heard_of_climate_change (WP22125),all_respondents,8,(DK),64,1000,6.8579
+unicef_cc_2022_23,TJK,Tajikistan,heard_of_climate_change (WP22125),all_respondents,9,(Refused),2,1000,0.1862
+unicef_cc_2022_23,TUN,Tunisia,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,368,771,50.4944
+unicef_cc_2022_23,TUN,Tunisia,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,369,771,44.6805
+unicef_cc_2022_23,TUN,Tunisia,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),14,771,2.0390
+unicef_cc_2022_23,TUN,Tunisia,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),19,771,2.7118
+unicef_cc_2022_23,TUN,Tunisia,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),1,771,0.0742
+unicef_cc_2022_23,TUN,Tunisia,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,477,1000,50.1793
+unicef_cc_2022_23,TUN,Tunisia,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,393,1000,35.9735
+unicef_cc_2022_23,TUN,Tunisia,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),24,1000,2.8789
+unicef_cc_2022_23,TUN,Tunisia,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),99,1000,10.4744
+unicef_cc_2022_23,TUN,Tunisia,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),7,1000,0.4939
+unicef_cc_2022_23,TUN,Tunisia,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,65,165,38.3066
+unicef_cc_2022_23,TUN,Tunisia,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,89,165,54.0798
+unicef_cc_2022_23,TUN,Tunisia,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),9,165,5.4347
+unicef_cc_2022_23,TUN,Tunisia,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),2,165,2.1790
+unicef_cc_2022_23,TUN,Tunisia,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),0,165,0.0000
+unicef_cc_2022_23,TUN,Tunisia,heard_of_climate_change (WP22125),all_respondents,1,Yes,771,1000,75.1688
+unicef_cc_2022_23,TUN,Tunisia,heard_of_climate_change (WP22125),all_respondents,2,No,211,1000,23.0261
+unicef_cc_2022_23,TUN,Tunisia,heard_of_climate_change (WP22125),all_respondents,8,(DK),16,1000,1.7388
+unicef_cc_2022_23,TUN,Tunisia,heard_of_climate_change (WP22125),all_respondents,9,(Refused),2,1000,0.0664
+unicef_cc_2022_23,TUR,Turkey,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,352,851,45.7088
+unicef_cc_2022_23,TUR,Turkey,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,446,851,48.1599
+unicef_cc_2022_23,TUR,Turkey,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),35,851,3.3344
+unicef_cc_2022_23,TUR,Turkey,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),18,851,2.7969
+unicef_cc_2022_23,TUR,Turkey,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),0,851,0.0000
+unicef_cc_2022_23,TUR,Turkey,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,403,1000,43.3098
+unicef_cc_2022_23,TUR,Turkey,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,491,1000,44.5774
+unicef_cc_2022_23,TUR,Turkey,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),44,1000,3.3287
+unicef_cc_2022_23,TUR,Turkey,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),62,1000,8.7840
+unicef_cc_2022_23,TUR,Turkey,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),0,1000,0.0000
+unicef_cc_2022_23,TUR,Turkey,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,64,165,40.7674
+unicef_cc_2022_23,TUR,Turkey,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,92,165,52.5031
+unicef_cc_2022_23,TUR,Turkey,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),7,165,5.0022
+unicef_cc_2022_23,TUR,Turkey,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),2,165,1.7273
+unicef_cc_2022_23,TUR,Turkey,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),0,165,0.0000
+unicef_cc_2022_23,TUR,Turkey,heard_of_climate_change (WP22125),all_respondents,1,Yes,851,1000,81.3219
+unicef_cc_2022_23,TUR,Turkey,heard_of_climate_change (WP22125),all_respondents,2,No,132,1000,16.3324
+unicef_cc_2022_23,TUR,Turkey,heard_of_climate_change (WP22125),all_respondents,8,(DK),17,1000,2.3457
+unicef_cc_2022_23,TUR,Turkey,heard_of_climate_change (WP22125),all_respondents,9,(Refused),0,1000,0.0000
+unicef_cc_2022_23,TZA,Tanzania,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,378,750,52.1534
+unicef_cc_2022_23,TZA,Tanzania,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,338,750,41.7490
+unicef_cc_2022_23,TZA,Tanzania,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),3,750,0.8547
+unicef_cc_2022_23,TZA,Tanzania,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),31,750,5.2429
+unicef_cc_2022_23,TZA,Tanzania,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),0,750,0.0000
+unicef_cc_2022_23,TZA,Tanzania,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,511,1001,51.5199
+unicef_cc_2022_23,TZA,Tanzania,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,415,1001,38.4480
+unicef_cc_2022_23,TZA,Tanzania,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),7,1001,1.2400
+unicef_cc_2022_23,TZA,Tanzania,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),68,1001,8.7921
+unicef_cc_2022_23,TZA,Tanzania,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),0,1001,0.0000
+unicef_cc_2022_23,TZA,Tanzania,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,117,217,53.7349
+unicef_cc_2022_23,TZA,Tanzania,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,93,217,41.4117
+unicef_cc_2022_23,TZA,Tanzania,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),2,217,1.6296
+unicef_cc_2022_23,TZA,Tanzania,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),5,217,3.2238
+unicef_cc_2022_23,TZA,Tanzania,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),0,217,0.0000
+unicef_cc_2022_23,TZA,Tanzania,heard_of_climate_change (WP22125),all_respondents,1,Yes,750,1001,69.6673
+unicef_cc_2022_23,TZA,Tanzania,heard_of_climate_change (WP22125),all_respondents,2,No,242,1001,29.2972
+unicef_cc_2022_23,TZA,Tanzania,heard_of_climate_change (WP22125),all_respondents,8,(DK),8,1001,0.9963
+unicef_cc_2022_23,TZA,Tanzania,heard_of_climate_change (WP22125),all_respondents,9,(Refused),1,1001,0.0392
+unicef_cc_2022_23,UGA,Uganda,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,508,877,58.8851
+unicef_cc_2022_23,UGA,Uganda,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,296,877,32.7090
+unicef_cc_2022_23,UGA,Uganda,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),47,877,5.4320
+unicef_cc_2022_23,UGA,Uganda,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),24,877,2.8149
+unicef_cc_2022_23,UGA,Uganda,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),2,877,0.1591
+unicef_cc_2022_23,UGA,Uganda,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,565,1000,56.3993
+unicef_cc_2022_23,UGA,Uganda,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,308,1000,29.5312
+unicef_cc_2022_23,UGA,Uganda,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),65,1000,7.1343
+unicef_cc_2022_23,UGA,Uganda,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),60,1000,6.8008
+unicef_cc_2022_23,UGA,Uganda,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),2,1000,0.1344
+unicef_cc_2022_23,UGA,Uganda,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,208,337,64.9183
+unicef_cc_2022_23,UGA,Uganda,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,105,337,28.9129
+unicef_cc_2022_23,UGA,Uganda,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),15,337,4.0450
+unicef_cc_2022_23,UGA,Uganda,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),8,337,2.0739
+unicef_cc_2022_23,UGA,Uganda,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),1,337,0.0499
+unicef_cc_2022_23,UGA,Uganda,heard_of_climate_change (WP22125),all_respondents,1,Yes,877,1000,84.4756
+unicef_cc_2022_23,UGA,Uganda,heard_of_climate_change (WP22125),all_respondents,2,No,116,1000,15.0366
+unicef_cc_2022_23,UGA,Uganda,heard_of_climate_change (WP22125),all_respondents,8,(DK),7,1000,0.4878
+unicef_cc_2022_23,UGA,Uganda,heard_of_climate_change (WP22125),all_respondents,9,(Refused),0,1000,0.0000
+unicef_cc_2022_23,UKR,Ukraine,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,303,986,36.5882
+unicef_cc_2022_23,UKR,Ukraine,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,651,986,59.1732
+unicef_cc_2022_23,UKR,Ukraine,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),18,986,2.2312
+unicef_cc_2022_23,UKR,Ukraine,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),12,986,1.8710
+unicef_cc_2022_23,UKR,Ukraine,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),2,986,0.1363
+unicef_cc_2022_23,UKR,Ukraine,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,308,1000,36.5347
+unicef_cc_2022_23,UKR,Ukraine,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,657,1000,58.6876
+unicef_cc_2022_23,UKR,Ukraine,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),19,1000,2.4637
+unicef_cc_2022_23,UKR,Ukraine,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),14,1000,2.1805
+unicef_cc_2022_23,UKR,Ukraine,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),2,1000,0.1334
+unicef_cc_2022_23,UKR,Ukraine,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,20,73,29.5877
+unicef_cc_2022_23,UKR,Ukraine,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,53,73,70.4123
+unicef_cc_2022_23,UKR,Ukraine,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),0,73,0.0000
+unicef_cc_2022_23,UKR,Ukraine,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),0,73,0.0000
+unicef_cc_2022_23,UKR,Ukraine,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),0,73,0.0000
+unicef_cc_2022_23,UKR,Ukraine,heard_of_climate_change (WP22125),all_respondents,1,Yes,986,1000,97.8741
+unicef_cc_2022_23,UKR,Ukraine,heard_of_climate_change (WP22125),all_respondents,2,No,13,1000,1.8930
+unicef_cc_2022_23,UKR,Ukraine,heard_of_climate_change (WP22125),all_respondents,8,(DK),1,1000,0.2329
+unicef_cc_2022_23,UKR,Ukraine,heard_of_climate_change (WP22125),all_respondents,9,(Refused),0,1000,0.0000
+unicef_cc_2022_23,USA,United States,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,318,994,32.3216
+unicef_cc_2022_23,USA,United States,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,647,994,65.8296
+unicef_cc_2022_23,USA,United States,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),18,994,1.0365
+unicef_cc_2022_23,USA,United States,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),5,994,0.2563
+unicef_cc_2022_23,USA,United States,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),6,994,0.5560
+unicef_cc_2022_23,USA,United States,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,326,1006,33.1032
+unicef_cc_2022_23,USA,United States,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,649,1006,64.8227
+unicef_cc_2022_23,USA,United States,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),18,1006,1.0159
+unicef_cc_2022_23,USA,United States,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),6,1006,0.4700
+unicef_cc_2022_23,USA,United States,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),7,1006,0.5882
+unicef_cc_2022_23,USA,United States,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,17,89,19.9931
+unicef_cc_2022_23,USA,United States,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,71,89,79.5357
+unicef_cc_2022_23,USA,United States,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),1,89,0.4712
+unicef_cc_2022_23,USA,United States,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),0,89,0.0000
+unicef_cc_2022_23,USA,United States,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),0,89,0.0000
+unicef_cc_2022_23,USA,United States,heard_of_climate_change (WP22125),all_respondents,1,Yes,994,1006,98.0112
+unicef_cc_2022_23,USA,United States,heard_of_climate_change (WP22125),all_respondents,2,No,12,1006,1.9888
+unicef_cc_2022_23,USA,United States,heard_of_climate_change (WP22125),all_respondents,8,(DK),0,1006,0.0000
+unicef_cc_2022_23,USA,United States,heard_of_climate_change (WP22125),all_respondents,9,(Refused),0,1006,0.0000
+unicef_cc_2022_23,VEN,Venezuela,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,407,905,44.4584
+unicef_cc_2022_23,VEN,Venezuela,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,467,905,52.4986
+unicef_cc_2022_23,VEN,Venezuela,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),3,905,0.1774
+unicef_cc_2022_23,VEN,Venezuela,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),25,905,2.6528
+unicef_cc_2022_23,VEN,Venezuela,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),3,905,0.2127
+unicef_cc_2022_23,VEN,Venezuela,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,460,1000,45.3634
+unicef_cc_2022_23,VEN,Venezuela,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,490,1000,50.2647
+unicef_cc_2022_23,VEN,Venezuela,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),5,1000,0.2823
+unicef_cc_2022_23,VEN,Venezuela,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),41,1000,3.7881
+unicef_cc_2022_23,VEN,Venezuela,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),4,1000,0.3015
+unicef_cc_2022_23,VEN,Venezuela,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,71,136,52.5600
+unicef_cc_2022_23,VEN,Venezuela,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,63,136,45.8521
+unicef_cc_2022_23,VEN,Venezuela,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),0,136,0.0000
+unicef_cc_2022_23,VEN,Venezuela,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),2,136,1.5879
+unicef_cc_2022_23,VEN,Venezuela,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),0,136,0.0000
+unicef_cc_2022_23,VEN,Venezuela,heard_of_climate_change (WP22125),all_respondents,1,Yes,905,1000,90.6776
+unicef_cc_2022_23,VEN,Venezuela,heard_of_climate_change (WP22125),all_respondents,2,No,93,1000,9.2001
+unicef_cc_2022_23,VEN,Venezuela,heard_of_climate_change (WP22125),all_respondents,8,(DK),2,1000,0.1224
+unicef_cc_2022_23,VEN,Venezuela,heard_of_climate_change (WP22125),all_respondents,9,(Refused),0,1000,0.0000
+unicef_cc_2022_23,VNM,Vietnam,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,294,854,33.0788
+unicef_cc_2022_23,VNM,Vietnam,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,553,854,65.9396
+unicef_cc_2022_23,VNM,Vietnam,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),3,854,0.8151
+unicef_cc_2022_23,VNM,Vietnam,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),4,854,0.1665
+unicef_cc_2022_23,VNM,Vietnam,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),0,854,0.0000
+unicef_cc_2022_23,VNM,Vietnam,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,374,1000,35.6155
+unicef_cc_2022_23,VNM,Vietnam,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,589,1000,60.8909
+unicef_cc_2022_23,VNM,Vietnam,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),10,1000,1.5990
+unicef_cc_2022_23,VNM,Vietnam,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),27,1000,1.8946
+unicef_cc_2022_23,VNM,Vietnam,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),0,1000,0.0000
+unicef_cc_2022_23,VNM,Vietnam,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,71,188,38.2560
+unicef_cc_2022_23,VNM,Vietnam,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,117,188,61.7440
+unicef_cc_2022_23,VNM,Vietnam,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),0,188,0.0000
+unicef_cc_2022_23,VNM,Vietnam,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),0,188,0.0000
+unicef_cc_2022_23,VNM,Vietnam,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),0,188,0.0000
+unicef_cc_2022_23,VNM,Vietnam,heard_of_climate_change (WP22125),all_respondents,1,Yes,854,1000,88.3675
+unicef_cc_2022_23,VNM,Vietnam,heard_of_climate_change (WP22125),all_respondents,2,No,139,1000,10.9298
+unicef_cc_2022_23,VNM,Vietnam,heard_of_climate_change (WP22125),all_respondents,8,(DK),7,1000,0.7027
+unicef_cc_2022_23,VNM,Vietnam,heard_of_climate_change (WP22125),all_respondents,9,(Refused),0,1000,0.0000
+unicef_cc_2022_23,YEM,Yemen,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,319,613,50.4342
+unicef_cc_2022_23,YEM,Yemen,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,256,613,39.4503
+unicef_cc_2022_23,YEM,Yemen,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),22,613,5.2930
+unicef_cc_2022_23,YEM,Yemen,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),16,613,4.8225
+unicef_cc_2022_23,YEM,Yemen,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),0,613,0.0000
+unicef_cc_2022_23,YEM,Yemen,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,408,1000,35.9398
+unicef_cc_2022_23,YEM,Yemen,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,293,1000,24.7866
+unicef_cc_2022_23,YEM,Yemen,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),110,1000,11.2309
+unicef_cc_2022_23,YEM,Yemen,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),188,1000,28.0229
+unicef_cc_2022_23,YEM,Yemen,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),1,1000,0.0197
+unicef_cc_2022_23,YEM,Yemen,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,82,152,53.1236
+unicef_cc_2022_23,YEM,Yemen,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,61,152,39.9096
+unicef_cc_2022_23,YEM,Yemen,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),6,152,5.2230
+unicef_cc_2022_23,YEM,Yemen,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),3,152,1.7437
+unicef_cc_2022_23,YEM,Yemen,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),0,152,0.0000
+unicef_cc_2022_23,YEM,Yemen,heard_of_climate_change (WP22125),all_respondents,1,Yes,613,1000,52.3883
+unicef_cc_2022_23,YEM,Yemen,heard_of_climate_change (WP22125),all_respondents,2,No,338,1000,39.4283
+unicef_cc_2022_23,YEM,Yemen,heard_of_climate_change (WP22125),all_respondents,8,(DK),49,1000,8.1833
+unicef_cc_2022_23,YEM,Yemen,heard_of_climate_change (WP22125),all_respondents,9,(Refused),0,1000,0.0000
+unicef_cc_2022_23,ZAF,South Africa,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,389,823,49.6949
+unicef_cc_2022_23,ZAF,South Africa,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,386,823,44.1775
+unicef_cc_2022_23,ZAF,South Africa,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),26,823,3.4961
+unicef_cc_2022_23,ZAF,South Africa,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),18,823,2.3926
+unicef_cc_2022_23,ZAF,South Africa,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),4,823,0.2389
+unicef_cc_2022_23,ZAF,South Africa,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,438,1007,45.2711
+unicef_cc_2022_23,ZAF,South Africa,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,417,1007,38.7199
+unicef_cc_2022_23,ZAF,South Africa,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),40,1007,4.1358
+unicef_cc_2022_23,ZAF,South Africa,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),105,1007,11.2795
+unicef_cc_2022_23,ZAF,South Africa,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),7,1007,0.5937
+unicef_cc_2022_23,ZAF,South Africa,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,90,190,50.8508
+unicef_cc_2022_23,ZAF,South Africa,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,88,190,42.9451
+unicef_cc_2022_23,ZAF,South Africa,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),6,190,3.3782
+unicef_cc_2022_23,ZAF,South Africa,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),4,190,2.2199
+unicef_cc_2022_23,ZAF,South Africa,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),2,190,0.6059
+unicef_cc_2022_23,ZAF,South Africa,heard_of_climate_change (WP22125),all_respondents,1,Yes,823,1007,79.4116
+unicef_cc_2022_23,ZAF,South Africa,heard_of_climate_change (WP22125),all_respondents,2,No,167,1007,18.2857
+unicef_cc_2022_23,ZAF,South Africa,heard_of_climate_change (WP22125),all_respondents,8,(DK),16,1007,2.1128
+unicef_cc_2022_23,ZAF,South Africa,heard_of_climate_change (WP22125),all_respondents,9,(Refused),1,1007,0.1899
+unicef_cc_2022_23,ZWE,Zimbabwe,unicef_cc_climate_change_definition_2022,heard_of_climate_change,1,Seasonal changes in weather that occur every year,363,671,52.1726
+unicef_cc_2022_23,ZWE,Zimbabwe,unicef_cc_climate_change_definition_2022,heard_of_climate_change,2,More extreme weather events and a rise in average world temperatures resulting from human activity,295,671,43.5107
+unicef_cc_2022_23,ZWE,Zimbabwe,unicef_cc_climate_change_definition_2022,heard_of_climate_change,3,(Neither/Something else),8,671,2.7073
+unicef_cc_2022_23,ZWE,Zimbabwe,unicef_cc_climate_change_definition_2022,heard_of_climate_change,8,(DK),5,671,1.6094
+unicef_cc_2022_23,ZWE,Zimbabwe,unicef_cc_climate_change_definition_2022,heard_of_climate_change,9,(Refused),0,671,0.0000
+unicef_cc_2022_23,ZWE,Zimbabwe,unicef_cc_climate_change_definition_2022,all_respondents,1,Seasonal changes in weather that occur every year,553,1000,53.3977
+unicef_cc_2022_23,ZWE,Zimbabwe,unicef_cc_climate_change_definition_2022,all_respondents,2,More extreme weather events and a rise in average world temperatures resulting from human activity,388,1000,37.3058
+unicef_cc_2022_23,ZWE,Zimbabwe,unicef_cc_climate_change_definition_2022,all_respondents,3,(Neither/Something else),30,1000,5.9090
+unicef_cc_2022_23,ZWE,Zimbabwe,unicef_cc_climate_change_definition_2022,all_respondents,8,(DK),29,1000,3.3875
+unicef_cc_2022_23,ZWE,Zimbabwe,unicef_cc_climate_change_definition_2022,all_respondents,9,(Refused),0,1000,0.0000
+unicef_cc_2022_23,ZWE,Zimbabwe,unicef_cc_climate_change_definition_2022,age_15_24_heard,1,Seasonal changes in weather that occur every year,102,200,47.6825
+unicef_cc_2022_23,ZWE,Zimbabwe,unicef_cc_climate_change_definition_2022,age_15_24_heard,2,More extreme weather events and a rise in average world temperatures resulting from human activity,96,200,49.9558
+unicef_cc_2022_23,ZWE,Zimbabwe,unicef_cc_climate_change_definition_2022,age_15_24_heard,3,(Neither/Something else),1,200,1.5094
+unicef_cc_2022_23,ZWE,Zimbabwe,unicef_cc_climate_change_definition_2022,age_15_24_heard,8,(DK),1,200,0.8523
+unicef_cc_2022_23,ZWE,Zimbabwe,unicef_cc_climate_change_definition_2022,age_15_24_heard,9,(Refused),0,200,0.0000
+unicef_cc_2022_23,ZWE,Zimbabwe,heard_of_climate_change (WP22125),all_respondents,1,Yes,671,1000,62.4719
+unicef_cc_2022_23,ZWE,Zimbabwe,heard_of_climate_change (WP22125),all_respondents,2,No,329,1000,37.5281
+unicef_cc_2022_23,ZWE,Zimbabwe,heard_of_climate_change (WP22125),all_respondents,8,(DK),0,1000,0.0000
+unicef_cc_2022_23,ZWE,Zimbabwe,heard_of_climate_change (WP22125),all_respondents,9,(Refused),0,1000,0.0000
+unicef_cc_2021,ARG,Argentina,unicef_cc_climate_change_definition_2021,heard_of_climate_change,1,Seasonal changes in temperature and weather,209,945,26.8270
+unicef_cc_2021,ARG,Argentina,unicef_cc_climate_change_definition_2021,heard_of_climate_change,2,Changes in the world’s weather resulting in more extreme weather events and a rise in average world temperatures.,723,945,71.9115
+unicef_cc_2021,ARG,Argentina,unicef_cc_climate_change_definition_2021,heard_of_climate_change,3,(Neither/Something else),4,945,0.1737
+unicef_cc_2021,ARG,Argentina,unicef_cc_climate_change_definition_2021,heard_of_climate_change,8,(DK),3,945,0.6005
+unicef_cc_2021,ARG,Argentina,unicef_cc_climate_change_definition_2021,heard_of_climate_change,9,(Refused),6,945,0.4873
+unicef_cc_2021,ARG,Argentina,unicef_cc_climate_change_definition_2021,age_15_24_heard,1,Seasonal changes in temperature and weather,121,464,31.1916
+unicef_cc_2021,ARG,Argentina,unicef_cc_climate_change_definition_2021,age_15_24_heard,2,Changes in the world’s weather resulting in more extreme weather events and a rise in average world temperatures.,341,464,68.2025
+unicef_cc_2021,ARG,Argentina,unicef_cc_climate_change_definition_2021,age_15_24_heard,3,(Neither/Something else),0,464,0.0000
+unicef_cc_2021,ARG,Argentina,unicef_cc_climate_change_definition_2021,age_15_24_heard,8,(DK),1,464,0.4710
+unicef_cc_2021,ARG,Argentina,unicef_cc_climate_change_definition_2021,age_15_24_heard,9,(Refused),1,464,0.1349
+unicef_cc_2021,ARG,Argentina,heard_of_climate_change (WP22125),all_respondents,1,Yes,945,1005,90.9501
+unicef_cc_2021,ARG,Argentina,heard_of_climate_change (WP22125),all_respondents,2,No,59,1005,9.0271
+unicef_cc_2021,ARG,Argentina,heard_of_climate_change (WP22125),all_respondents,8,(DK),1,1005,0.0228
+unicef_cc_2021,ARG,Argentina,heard_of_climate_change (WP22125),all_respondents,9,(Refused),0,1005,0.0000
+unicef_cc_2021,BGD,Bangladesh,unicef_cc_climate_change_definition_2021,heard_of_climate_change,1,Seasonal changes in temperature and weather,261,670,43.7907
+unicef_cc_2021,BGD,Bangladesh,unicef_cc_climate_change_definition_2021,heard_of_climate_change,2,Changes in the world’s weather resulting in more extreme weather events and a rise in average world temperatures.,341,670,42.0478
+unicef_cc_2021,BGD,Bangladesh,unicef_cc_climate_change_definition_2021,heard_of_climate_change,3,(Neither/Something else),8,670,0.7372
+unicef_cc_2021,BGD,Bangladesh,unicef_cc_climate_change_definition_2021,heard_of_climate_change,8,(DK),60,670,13.4242
+unicef_cc_2021,BGD,Bangladesh,unicef_cc_climate_change_definition_2021,heard_of_climate_change,9,(Refused),0,670,0.0000
+unicef_cc_2021,BGD,Bangladesh,unicef_cc_climate_change_definition_2021,age_15_24_heard,1,Seasonal changes in temperature and weather,129,357,35.4872
+unicef_cc_2021,BGD,Bangladesh,unicef_cc_climate_change_definition_2021,age_15_24_heard,2,Changes in the world’s weather resulting in more extreme weather events and a rise in average world temperatures.,184,357,46.5913
+unicef_cc_2021,BGD,Bangladesh,unicef_cc_climate_change_definition_2021,age_15_24_heard,3,(Neither/Something else),5,357,0.8365
+unicef_cc_2021,BGD,Bangladesh,unicef_cc_climate_change_definition_2021,age_15_24_heard,8,(DK),39,357,17.0850
+unicef_cc_2021,BGD,Bangladesh,unicef_cc_climate_change_definition_2021,age_15_24_heard,9,(Refused),0,357,0.0000
+unicef_cc_2021,BGD,Bangladesh,heard_of_climate_change (WP22125),all_respondents,1,Yes,670,1013,51.1549
+unicef_cc_2021,BGD,Bangladesh,heard_of_climate_change (WP22125),all_respondents,2,No,326,1013,47.2115
+unicef_cc_2021,BGD,Bangladesh,heard_of_climate_change (WP22125),all_respondents,8,(DK),16,1013,1.5876
+unicef_cc_2021,BGD,Bangladesh,heard_of_climate_change (WP22125),all_respondents,9,(Refused),1,1013,0.0460
+unicef_cc_2021,BRA,Brazil,unicef_cc_climate_change_definition_2021,heard_of_climate_change,1,Seasonal changes in temperature and weather,268,930,31.5300
+unicef_cc_2021,BRA,Brazil,unicef_cc_climate_change_definition_2021,heard_of_climate_change,2,Changes in the world’s weather resulting in more extreme weather events and a rise in average world temperatures.,646,930,66.4706
+unicef_cc_2021,BRA,Brazil,unicef_cc_climate_change_definition_2021,heard_of_climate_change,3,(Neither/Something else),4,930,0.6524
+unicef_cc_2021,BRA,Brazil,unicef_cc_climate_change_definition_2021,heard_of_climate_change,8,(DK),12,930,1.3471
+unicef_cc_2021,BRA,Brazil,unicef_cc_climate_change_definition_2021,heard_of_climate_change,9,(Refused),0,930,0.0000
+unicef_cc_2021,BRA,Brazil,unicef_cc_climate_change_definition_2021,age_15_24_heard,1,Seasonal changes in temperature and weather,149,471,35.3589
+unicef_cc_2021,BRA,Brazil,unicef_cc_climate_change_definition_2021,age_15_24_heard,2,Changes in the world’s weather resulting in more extreme weather events and a rise in average world temperatures.,319,471,64.3453
+unicef_cc_2021,BRA,Brazil,unicef_cc_climate_change_definition_2021,age_15_24_heard,3,(Neither/Something else),1,471,0.0666
+unicef_cc_2021,BRA,Brazil,unicef_cc_climate_change_definition_2021,age_15_24_heard,8,(DK),2,471,0.2292
+unicef_cc_2021,BRA,Brazil,unicef_cc_climate_change_definition_2021,age_15_24_heard,9,(Refused),0,471,0.0000
+unicef_cc_2021,BRA,Brazil,heard_of_climate_change (WP22125),all_respondents,1,Yes,930,1007,86.9461
+unicef_cc_2021,BRA,Brazil,heard_of_climate_change (WP22125),all_respondents,2,No,76,1007,12.5981
+unicef_cc_2021,BRA,Brazil,heard_of_climate_change (WP22125),all_respondents,8,(DK),1,1007,0.4557
+unicef_cc_2021,BRA,Brazil,heard_of_climate_change (WP22125),all_respondents,9,(Refused),0,1007,0.0000
+unicef_cc_2021,CMR,Cameroon,unicef_cc_climate_change_definition_2021,heard_of_climate_change,1,Seasonal changes in temperature and weather,458,806,65.0885
+unicef_cc_2021,CMR,Cameroon,unicef_cc_climate_change_definition_2021,heard_of_climate_change,2,Changes in the world’s weather resulting in more extreme weather events and a rise in average world temperatures.,342,806,33.6954
+unicef_cc_2021,CMR,Cameroon,unicef_cc_climate_change_definition_2021,heard_of_climate_change,3,(Neither/Something else),2,806,0.0182
+unicef_cc_2021,CMR,Cameroon,unicef_cc_climate_change_definition_2021,heard_of_climate_change,8,(DK),4,806,1.1979
+unicef_cc_2021,CMR,Cameroon,unicef_cc_climate_change_definition_2021,heard_of_climate_change,9,(Refused),0,806,0.0000
+unicef_cc_2021,CMR,Cameroon,unicef_cc_climate_change_definition_2021,age_15_24_heard,1,Seasonal changes in temperature and weather,221,403,69.2794
+unicef_cc_2021,CMR,Cameroon,unicef_cc_climate_change_definition_2021,age_15_24_heard,2,Changes in the world’s weather resulting in more extreme weather events and a rise in average world temperatures.,182,403,30.7206
+unicef_cc_2021,CMR,Cameroon,unicef_cc_climate_change_definition_2021,age_15_24_heard,3,(Neither/Something else),0,403,0.0000
+unicef_cc_2021,CMR,Cameroon,unicef_cc_climate_change_definition_2021,age_15_24_heard,8,(DK),0,403,0.0000
+unicef_cc_2021,CMR,Cameroon,unicef_cc_climate_change_definition_2021,age_15_24_heard,9,(Refused),0,403,0.0000
+unicef_cc_2021,CMR,Cameroon,heard_of_climate_change (WP22125),all_respondents,1,Yes,806,1006,72.6286
+unicef_cc_2021,CMR,Cameroon,heard_of_climate_change (WP22125),all_respondents,2,No,199,1006,27.2587
+unicef_cc_2021,CMR,Cameroon,heard_of_climate_change (WP22125),all_respondents,8,(DK),1,1006,0.1127
+unicef_cc_2021,CMR,Cameroon,heard_of_climate_change (WP22125),all_respondents,9,(Refused),0,1006,0.0000
+unicef_cc_2021,DEU,Germany,unicef_cc_climate_change_definition_2021,heard_of_climate_change,1,Seasonal changes in temperature and weather,166,942,20.1866
+unicef_cc_2021,DEU,Germany,unicef_cc_climate_change_definition_2021,heard_of_climate_change,2,Changes in the world’s weather resulting in more extreme weather events and a rise in average world temperatures.,750,942,75.0292
+unicef_cc_2021,DEU,Germany,unicef_cc_climate_change_definition_2021,heard_of_climate_change,3,(Neither/Something else),19,942,3.5649
+unicef_cc_2021,DEU,Germany,unicef_cc_climate_change_definition_2021,heard_of_climate_change,8,(DK),5,942,1.0508
+unicef_cc_2021,DEU,Germany,unicef_cc_climate_change_definition_2021,heard_of_climate_change,9,(Refused),2,942,0.1684
+unicef_cc_2021,DEU,Germany,unicef_cc_climate_change_definition_2021,age_15_24_heard,1,Seasonal changes in temperature and weather,57,455,12.3548
+unicef_cc_2021,DEU,Germany,unicef_cc_climate_change_definition_2021,age_15_24_heard,2,Changes in the world’s weather resulting in more extreme weather events and a rise in average world temperatures.,395,455,87.3842
+unicef_cc_2021,DEU,Germany,unicef_cc_climate_change_definition_2021,age_15_24_heard,3,(Neither/Something else),3,455,0.2610
+unicef_cc_2021,DEU,Germany,unicef_cc_climate_change_definition_2021,age_15_24_heard,8,(DK),0,455,0.0000
+unicef_cc_2021,DEU,Germany,unicef_cc_climate_change_definition_2021,age_15_24_heard,9,(Refused),0,455,0.0000
+unicef_cc_2021,DEU,Germany,heard_of_climate_change (WP22125),all_respondents,1,Yes,942,1000,96.5215
+unicef_cc_2021,DEU,Germany,heard_of_climate_change (WP22125),all_respondents,2,No,57,1000,3.4741
+unicef_cc_2021,DEU,Germany,heard_of_climate_change (WP22125),all_respondents,8,(DK),1,1000,0.0044
+unicef_cc_2021,DEU,Germany,heard_of_climate_change (WP22125),all_respondents,9,(Refused),0,1000,0.0000
+unicef_cc_2021,ESP,Spain,unicef_cc_climate_change_definition_2021,heard_of_climate_change,1,Seasonal changes in temperature and weather,189,968,21.5779
+unicef_cc_2021,ESP,Spain,unicef_cc_climate_change_definition_2021,heard_of_climate_change,2,Changes in the world’s weather resulting in more extreme weather events and a rise in average world temperatures.,764,968,75.8345
+unicef_cc_2021,ESP,Spain,unicef_cc_climate_change_definition_2021,heard_of_climate_change,3,(Neither/Something else),12,968,2.2522
+unicef_cc_2021,ESP,Spain,unicef_cc_climate_change_definition_2021,heard_of_climate_change,8,(DK),2,968,0.2436
+unicef_cc_2021,ESP,Spain,unicef_cc_climate_change_definition_2021,heard_of_climate_change,9,(Refused),1,968,0.0918
+unicef_cc_2021,ESP,Spain,unicef_cc_climate_change_definition_2021,age_15_24_heard,1,Seasonal changes in temperature and weather,96,487,21.2138
+unicef_cc_2021,ESP,Spain,unicef_cc_climate_change_definition_2021,age_15_24_heard,2,Changes in the world’s weather resulting in more extreme weather events and a rise in average world temperatures.,387,487,78.1653
+unicef_cc_2021,ESP,Spain,unicef_cc_climate_change_definition_2021,age_15_24_heard,3,(Neither/Something else),4,487,0.6209
+unicef_cc_2021,ESP,Spain,unicef_cc_climate_change_definition_2021,age_15_24_heard,8,(DK),0,487,0.0000
+unicef_cc_2021,ESP,Spain,unicef_cc_climate_change_definition_2021,age_15_24_heard,9,(Refused),0,487,0.0000
+unicef_cc_2021,ESP,Spain,heard_of_climate_change (WP22125),all_respondents,1,Yes,968,1000,96.0555
+unicef_cc_2021,ESP,Spain,heard_of_climate_change (WP22125),all_respondents,2,No,31,1000,3.8943
+unicef_cc_2021,ESP,Spain,heard_of_climate_change (WP22125),all_respondents,8,(DK),1,1000,0.0502
+unicef_cc_2021,ESP,Spain,heard_of_climate_change (WP22125),all_respondents,9,(Refused),0,1000,0.0000
+unicef_cc_2021,ETH,Ethiopia,unicef_cc_climate_change_definition_2021,heard_of_climate_change,1,Seasonal changes in temperature and weather,366,694,64.4094
+unicef_cc_2021,ETH,Ethiopia,unicef_cc_climate_change_definition_2021,heard_of_climate_change,2,Changes in the world’s weather resulting in more extreme weather events and a rise in average world temperatures.,312,694,32.6582
+unicef_cc_2021,ETH,Ethiopia,unicef_cc_climate_change_definition_2021,heard_of_climate_change,3,(Neither/Something else),9,694,1.9330
+unicef_cc_2021,ETH,Ethiopia,unicef_cc_climate_change_definition_2021,heard_of_climate_change,8,(DK),7,694,0.9993
+unicef_cc_2021,ETH,Ethiopia,unicef_cc_climate_change_definition_2021,heard_of_climate_change,9,(Refused),0,694,0.0000
+unicef_cc_2021,ETH,Ethiopia,unicef_cc_climate_change_definition_2021,age_15_24_heard,1,Seasonal changes in temperature and weather,200,334,66.3986
+unicef_cc_2021,ETH,Ethiopia,unicef_cc_climate_change_definition_2021,age_15_24_heard,2,Changes in the world’s weather resulting in more extreme weather events and a rise in average world temperatures.,127,334,31.2150
+unicef_cc_2021,ETH,Ethiopia,unicef_cc_climate_change_definition_2021,age_15_24_heard,3,(Neither/Something else),5,334,1.9044
+unicef_cc_2021,ETH,Ethiopia,unicef_cc_climate_change_definition_2021,age_15_24_heard,8,(DK),2,334,0.4821
+unicef_cc_2021,ETH,Ethiopia,unicef_cc_climate_change_definition_2021,age_15_24_heard,9,(Refused),0,334,0.0000
+unicef_cc_2021,ETH,Ethiopia,heard_of_climate_change (WP22125),all_respondents,1,Yes,694,1049,52.7552
+unicef_cc_2021,ETH,Ethiopia,heard_of_climate_change (WP22125),all_respondents,2,No,313,1049,41.2370
+unicef_cc_2021,ETH,Ethiopia,heard_of_climate_change (WP22125),all_respondents,8,(DK),40,1049,5.9158
+unicef_cc_2021,ETH,Ethiopia,heard_of_climate_change (WP22125),all_respondents,9,(Refused),2,1049,0.0921
+unicef_cc_2021,FRA,France,unicef_cc_climate_change_definition_2021,heard_of_climate_change,1,Seasonal changes in temperature and weather,175,947,16.0007
+unicef_cc_2021,FRA,France,unicef_cc_climate_change_definition_2021,heard_of_climate_change,2,Changes in the world’s weather resulting in more extreme weather events and a rise in average world temperatures.,732,947,79.8190
+unicef_cc_2021,FRA,France,unicef_cc_climate_change_definition_2021,heard_of_climate_change,3,(Neither/Something else),38,947,4.1468
+unicef_cc_2021,FRA,France,unicef_cc_climate_change_definition_2021,heard_of_climate_change,8,(DK),2,947,0.0335
+unicef_cc_2021,FRA,France,unicef_cc_climate_change_definition_2021,heard_of_climate_change,9,(Refused),0,947,0.0000
+unicef_cc_2021,FRA,France,unicef_cc_climate_change_definition_2021,age_15_24_heard,1,Seasonal changes in temperature and weather,103,473,20.1574
+unicef_cc_2021,FRA,France,unicef_cc_climate_change_definition_2021,age_15_24_heard,2,Changes in the world’s weather resulting in more extreme weather events and a rise in average world temperatures.,346,473,71.8303
+unicef_cc_2021,FRA,France,unicef_cc_climate_change_definition_2021,age_15_24_heard,3,(Neither/Something else),23,473,7.9675
+unicef_cc_2021,FRA,France,unicef_cc_climate_change_definition_2021,age_15_24_heard,8,(DK),1,473,0.0449
+unicef_cc_2021,FRA,France,unicef_cc_climate_change_definition_2021,age_15_24_heard,9,(Refused),0,473,0.0000
+unicef_cc_2021,FRA,France,heard_of_climate_change (WP22125),all_respondents,1,Yes,947,1000,93.5782
+unicef_cc_2021,FRA,France,heard_of_climate_change (WP22125),all_respondents,2,No,50,1000,6.0195
+unicef_cc_2021,FRA,France,heard_of_climate_change (WP22125),all_respondents,8,(DK),3,1000,0.4023
+unicef_cc_2021,FRA,France,heard_of_climate_change (WP22125),all_respondents,9,(Refused),0,1000,0.0000
+unicef_cc_2021,GBR,United Kingdom,unicef_cc_climate_change_definition_2021,heard_of_climate_change,1,Seasonal changes in temperature and weather,121,955,13.3728
+unicef_cc_2021,GBR,United Kingdom,unicef_cc_climate_change_definition_2021,heard_of_climate_change,2,Changes in the world’s weather resulting in more extreme weather events and a rise in average world temperatures.,814,955,84.2227
+unicef_cc_2021,GBR,United Kingdom,unicef_cc_climate_change_definition_2021,heard_of_climate_change,3,(Neither/Something else),15,955,1.7464
+unicef_cc_2021,GBR,United Kingdom,unicef_cc_climate_change_definition_2021,heard_of_climate_change,8,(DK),5,955,0.6581
+unicef_cc_2021,GBR,United Kingdom,unicef_cc_climate_change_definition_2021,heard_of_climate_change,9,(Refused),0,955,0.0000
+unicef_cc_2021,GBR,United Kingdom,unicef_cc_climate_change_definition_2021,age_15_24_heard,1,Seasonal changes in temperature and weather,62,470,13.6544
+unicef_cc_2021,GBR,United Kingdom,unicef_cc_climate_change_definition_2021,age_15_24_heard,2,Changes in the world’s weather resulting in more extreme weather events and a rise in average world temperatures.,401,470,85.6576
+unicef_cc_2021,GBR,United Kingdom,unicef_cc_climate_change_definition_2021,age_15_24_heard,3,(Neither/Something else),7,470,0.6880
+unicef_cc_2021,GBR,United Kingdom,unicef_cc_climate_change_definition_2021,age_15_24_heard,8,(DK),0,470,0.0000
+unicef_cc_2021,GBR,United Kingdom,unicef_cc_climate_change_definition_2021,age_15_24_heard,9,(Refused),0,470,0.0000
+unicef_cc_2021,GBR,United Kingdom,heard_of_climate_change (WP22125),all_respondents,1,Yes,955,1000,96.5257
+unicef_cc_2021,GBR,United Kingdom,heard_of_climate_change (WP22125),all_respondents,2,No,39,1000,2.9993
+unicef_cc_2021,GBR,United Kingdom,heard_of_climate_change (WP22125),all_respondents,8,(DK),6,1000,0.4750
+unicef_cc_2021,GBR,United Kingdom,heard_of_climate_change (WP22125),all_respondents,9,(Refused),0,1000,0.0000
+unicef_cc_2021,IDN,Indonesia,unicef_cc_climate_change_definition_2021,heard_of_climate_change,1,Seasonal changes in temperature and weather,444,885,53.9358
+unicef_cc_2021,IDN,Indonesia,unicef_cc_climate_change_definition_2021,heard_of_climate_change,2,Changes in the world’s weather resulting in more extreme weather events and a rise in average world temperatures.,437,885,45.4975
+unicef_cc_2021,IDN,Indonesia,unicef_cc_climate_change_definition_2021,heard_of_climate_change,3,(Neither/Something else),1,885,0.1464
+unicef_cc_2021,IDN,Indonesia,unicef_cc_climate_change_definition_2021,heard_of_climate_change,8,(DK),2,885,0.3546
+unicef_cc_2021,IDN,Indonesia,unicef_cc_climate_change_definition_2021,heard_of_climate_change,9,(Refused),1,885,0.0657
+unicef_cc_2021,IDN,Indonesia,unicef_cc_climate_change_definition_2021,age_15_24_heard,1,Seasonal changes in temperature and weather,232,456,53.9143
+unicef_cc_2021,IDN,Indonesia,unicef_cc_climate_change_definition_2021,age_15_24_heard,2,Changes in the world’s weather resulting in more extreme weather events and a rise in average world temperatures.,223,456,46.0055
+unicef_cc_2021,IDN,Indonesia,unicef_cc_climate_change_definition_2021,age_15_24_heard,3,(Neither/Something else),0,456,0.0000
+unicef_cc_2021,IDN,Indonesia,unicef_cc_climate_change_definition_2021,age_15_24_heard,8,(DK),1,456,0.0802
+unicef_cc_2021,IDN,Indonesia,unicef_cc_climate_change_definition_2021,age_15_24_heard,9,(Refused),0,456,0.0000
+unicef_cc_2021,IDN,Indonesia,heard_of_climate_change (WP22125),all_respondents,1,Yes,885,1041,76.1827
+unicef_cc_2021,IDN,Indonesia,heard_of_climate_change (WP22125),all_respondents,2,No,153,1041,23.0217
+unicef_cc_2021,IDN,Indonesia,heard_of_climate_change (WP22125),all_respondents,8,(DK),3,1041,0.7956
+unicef_cc_2021,IDN,Indonesia,heard_of_climate_change (WP22125),all_respondents,9,(Refused),0,1041,0.0000
+unicef_cc_2021,IND,India,unicef_cc_climate_change_definition_2021,heard_of_climate_change,1,Seasonal changes in temperature and weather,519,844,69.3606
+unicef_cc_2021,IND,India,unicef_cc_climate_change_definition_2021,heard_of_climate_change,2,Changes in the world’s weather resulting in more extreme weather events and a rise in average world temperatures.,268,844,22.6350
+unicef_cc_2021,IND,India,unicef_cc_climate_change_definition_2021,heard_of_climate_change,3,(Neither/Something else),21,844,2.0248
+unicef_cc_2021,IND,India,unicef_cc_climate_change_definition_2021,heard_of_climate_change,8,(DK),31,844,5.7432
+unicef_cc_2021,IND,India,unicef_cc_climate_change_definition_2021,heard_of_climate_change,9,(Refused),5,844,0.2364
+unicef_cc_2021,IND,India,unicef_cc_climate_change_definition_2021,age_15_24_heard,1,Seasonal changes in temperature and weather,299,472,72.9502
+unicef_cc_2021,IND,India,unicef_cc_climate_change_definition_2021,age_15_24_heard,2,Changes in the world’s weather resulting in more extreme weather events and a rise in average world temperatures.,147,472,23.3175
+unicef_cc_2021,IND,India,unicef_cc_climate_change_definition_2021,age_15_24_heard,3,(Neither/Something else),10,472,0.7158
+unicef_cc_2021,IND,India,unicef_cc_climate_change_definition_2021,age_15_24_heard,8,(DK),16,472,3.0165
+unicef_cc_2021,IND,India,unicef_cc_climate_change_definition_2021,age_15_24_heard,9,(Refused),0,472,0.0000
+unicef_cc_2021,IND,India,heard_of_climate_change (WP22125),all_respondents,1,Yes,844,1500,47.3248
+unicef_cc_2021,IND,India,heard_of_climate_change (WP22125),all_respondents,2,No,608,1500,48.3858
+unicef_cc_2021,IND,India,heard_of_climate_change (WP22125),all_respondents,8,(DK),41,1500,3.9380
+unicef_cc_2021,IND,India,heard_of_climate_change (WP22125),all_respondents,9,(Refused),7,1500,0.3514
+unicef_cc_2021,JPN,Japan,unicef_cc_climate_change_definition_2021,heard_of_climate_change,1,Seasonal changes in temperature and weather,129,890,10.7970
+unicef_cc_2021,JPN,Japan,unicef_cc_climate_change_definition_2021,heard_of_climate_change,2,Changes in the world’s weather resulting in more extreme weather events and a rise in average world temperatures.,752,890,87.6103
+unicef_cc_2021,JPN,Japan,unicef_cc_climate_change_definition_2021,heard_of_climate_change,3,(Neither/Something else),5,890,0.8790
+unicef_cc_2021,JPN,Japan,unicef_cc_climate_change_definition_2021,heard_of_climate_change,8,(DK),4,890,0.7137
+unicef_cc_2021,JPN,Japan,unicef_cc_climate_change_definition_2021,heard_of_climate_change,9,(Refused),0,890,0.0000
+unicef_cc_2021,JPN,Japan,unicef_cc_climate_change_definition_2021,age_15_24_heard,1,Seasonal changes in temperature and weather,85,418,20.2690
+unicef_cc_2021,JPN,Japan,unicef_cc_climate_change_definition_2021,age_15_24_heard,2,Changes in the world’s weather resulting in more extreme weather events and a rise in average world temperatures.,333,418,79.7310
+unicef_cc_2021,JPN,Japan,unicef_cc_climate_change_definition_2021,age_15_24_heard,3,(Neither/Something else),0,418,0.0000
+unicef_cc_2021,JPN,Japan,unicef_cc_climate_change_definition_2021,age_15_24_heard,8,(DK),0,418,0.0000
+unicef_cc_2021,JPN,Japan,unicef_cc_climate_change_definition_2021,age_15_24_heard,9,(Refused),0,418,0.0000
+unicef_cc_2021,JPN,Japan,heard_of_climate_change (WP22125),all_respondents,1,Yes,890,1019,87.7159
+unicef_cc_2021,JPN,Japan,heard_of_climate_change (WP22125),all_respondents,2,No,126,1019,11.5309
+unicef_cc_2021,JPN,Japan,heard_of_climate_change (WP22125),all_respondents,8,(DK),3,1019,0.7531
+unicef_cc_2021,JPN,Japan,heard_of_climate_change (WP22125),all_respondents,9,(Refused),0,1019,0.0000
+unicef_cc_2021,KEN,Kenya,unicef_cc_climate_change_definition_2021,heard_of_climate_change,1,Seasonal changes in temperature and weather,442,816,62.8777
+unicef_cc_2021,KEN,Kenya,unicef_cc_climate_change_definition_2021,heard_of_climate_change,2,Changes in the world’s weather resulting in more extreme weather events and a rise in average world temperatures.,370,816,36.3284
+unicef_cc_2021,KEN,Kenya,unicef_cc_climate_change_definition_2021,heard_of_climate_change,3,(Neither/Something else),0,816,0.0000
+unicef_cc_2021,KEN,Kenya,unicef_cc_climate_change_definition_2021,heard_of_climate_change,8,(DK),4,816,0.7939
+unicef_cc_2021,KEN,Kenya,unicef_cc_climate_change_definition_2021,heard_of_climate_change,9,(Refused),0,816,0.0000
+unicef_cc_2021,KEN,Kenya,unicef_cc_climate_change_definition_2021,age_15_24_heard,1,Seasonal changes in temperature and weather,222,411,61.2734
+unicef_cc_2021,KEN,Kenya,unicef_cc_climate_change_definition_2021,age_15_24_heard,2,Changes in the world’s weather resulting in more extreme weather events and a rise in average world temperatures.,186,411,37.2562
+unicef_cc_2021,KEN,Kenya,unicef_cc_climate_change_definition_2021,age_15_24_heard,3,(Neither/Something else),0,411,0.0000
+unicef_cc_2021,KEN,Kenya,unicef_cc_climate_change_definition_2021,age_15_24_heard,8,(DK),3,411,1.4703
+unicef_cc_2021,KEN,Kenya,unicef_cc_climate_change_definition_2021,age_15_24_heard,9,(Refused),0,411,0.0000
+unicef_cc_2021,KEN,Kenya,heard_of_climate_change (WP22125),all_respondents,1,Yes,816,1006,75.6478
+unicef_cc_2021,KEN,Kenya,heard_of_climate_change (WP22125),all_respondents,2,No,187,1006,24.0488
+unicef_cc_2021,KEN,Kenya,heard_of_climate_change (WP22125),all_respondents,8,(DK),3,1006,0.3034
+unicef_cc_2021,KEN,Kenya,heard_of_climate_change (WP22125),all_respondents,9,(Refused),0,1006,0.0000
+unicef_cc_2021,LBN,Lebanon,unicef_cc_climate_change_definition_2021,heard_of_climate_change,1,Seasonal changes in temperature and weather,276,527,52.9362
+unicef_cc_2021,LBN,Lebanon,unicef_cc_climate_change_definition_2021,heard_of_climate_change,2,Changes in the world’s weather resulting in more extreme weather events and a rise in average world temperatures.,222,527,41.4147
+unicef_cc_2021,LBN,Lebanon,unicef_cc_climate_change_definition_2021,heard_of_climate_change,3,(Neither/Something else),15,527,3.1938
+unicef_cc_2021,LBN,Lebanon,unicef_cc_climate_change_definition_2021,heard_of_climate_change,8,(DK),14,527,2.4554
+unicef_cc_2021,LBN,Lebanon,unicef_cc_climate_change_definition_2021,heard_of_climate_change,9,(Refused),0,527,0.0000
+unicef_cc_2021,LBN,Lebanon,unicef_cc_climate_change_definition_2021,age_15_24_heard,1,Seasonal changes in temperature and weather,135,263,48.4664
+unicef_cc_2021,LBN,Lebanon,unicef_cc_climate_change_definition_2021,age_15_24_heard,2,Changes in the world’s weather resulting in more extreme weather events and a rise in average world temperatures.,119,263,48.5422
+unicef_cc_2021,LBN,Lebanon,unicef_cc_climate_change_definition_2021,age_15_24_heard,3,(Neither/Something else),4,263,1.3539
+unicef_cc_2021,LBN,Lebanon,unicef_cc_climate_change_definition_2021,age_15_24_heard,8,(DK),5,263,1.6375
+unicef_cc_2021,LBN,Lebanon,unicef_cc_climate_change_definition_2021,age_15_24_heard,9,(Refused),0,263,0.0000
+unicef_cc_2021,LBN,Lebanon,heard_of_climate_change (WP22125),all_respondents,1,Yes,527,1017,50.7754
+unicef_cc_2021,LBN,Lebanon,heard_of_climate_change (WP22125),all_respondents,2,No,466,1017,47.0579
+unicef_cc_2021,LBN,Lebanon,heard_of_climate_change (WP22125),all_respondents,8,(DK),20,1017,1.8696
+unicef_cc_2021,LBN,Lebanon,heard_of_climate_change (WP22125),all_respondents,9,(Refused),4,1017,0.2971
+unicef_cc_2021,MAR,Morocco,unicef_cc_climate_change_definition_2021,heard_of_climate_change,1,Seasonal changes in temperature and weather,221,730,30.0778
+unicef_cc_2021,MAR,Morocco,unicef_cc_climate_change_definition_2021,heard_of_climate_change,2,Changes in the world’s weather resulting in more extreme weather events and a rise in average world temperatures.,434,730,55.7507
+unicef_cc_2021,MAR,Morocco,unicef_cc_climate_change_definition_2021,heard_of_climate_change,3,(Neither/Something else),19,730,2.8967
+unicef_cc_2021,MAR,Morocco,unicef_cc_climate_change_definition_2021,heard_of_climate_change,8,(DK),51,730,10.4698
+unicef_cc_2021,MAR,Morocco,unicef_cc_climate_change_definition_2021,heard_of_climate_change,9,(Refused),5,730,0.8050
+unicef_cc_2021,MAR,Morocco,unicef_cc_climate_change_definition_2021,age_15_24_heard,1,Seasonal changes in temperature and weather,120,373,31.5284
+unicef_cc_2021,MAR,Morocco,unicef_cc_climate_change_definition_2021,age_15_24_heard,2,Changes in the world’s weather resulting in more extreme weather events and a rise in average world temperatures.,231,373,60.5050
+unicef_cc_2021,MAR,Morocco,unicef_cc_climate_change_definition_2021,age_15_24_heard,3,(Neither/Something else),8,373,2.8343
+unicef_cc_2021,MAR,Morocco,unicef_cc_climate_change_definition_2021,age_15_24_heard,8,(DK),11,373,4.5089
+unicef_cc_2021,MAR,Morocco,unicef_cc_climate_change_definition_2021,age_15_24_heard,9,(Refused),3,373,0.6233
+unicef_cc_2021,MAR,Morocco,heard_of_climate_change (WP22125),all_respondents,1,Yes,730,1015,62.6249
+unicef_cc_2021,MAR,Morocco,heard_of_climate_change (WP22125),all_respondents,2,No,267,1015,34.9465
+unicef_cc_2021,MAR,Morocco,heard_of_climate_change (WP22125),all_respondents,8,(DK),18,1015,2.4287
+unicef_cc_2021,MAR,Morocco,heard_of_climate_change (WP22125),all_respondents,9,(Refused),0,1015,0.0000
+unicef_cc_2021,MLI,Mali,unicef_cc_climate_change_definition_2021,heard_of_climate_change,1,Seasonal changes in temperature and weather,401,591,69.0559
+unicef_cc_2021,MLI,Mali,unicef_cc_climate_change_definition_2021,heard_of_climate_change,2,Changes in the world’s weather resulting in more extreme weather events and a rise in average world temperatures.,166,591,26.9389
+unicef_cc_2021,MLI,Mali,unicef_cc_climate_change_definition_2021,heard_of_climate_change,3,(Neither/Something else),14,591,2.4470
+unicef_cc_2021,MLI,Mali,unicef_cc_climate_change_definition_2021,heard_of_climate_change,8,(DK),10,591,1.5582
+unicef_cc_2021,MLI,Mali,unicef_cc_climate_change_definition_2021,heard_of_climate_change,9,(Refused),0,591,0.0000
+unicef_cc_2021,MLI,Mali,unicef_cc_climate_change_definition_2021,age_15_24_heard,1,Seasonal changes in temperature and weather,199,291,66.5379
+unicef_cc_2021,MLI,Mali,unicef_cc_climate_change_definition_2021,age_15_24_heard,2,Changes in the world’s weather resulting in more extreme weather events and a rise in average world temperatures.,80,291,29.6071
+unicef_cc_2021,MLI,Mali,unicef_cc_climate_change_definition_2021,age_15_24_heard,3,(Neither/Something else),7,291,2.6774
+unicef_cc_2021,MLI,Mali,unicef_cc_climate_change_definition_2021,age_15_24_heard,8,(DK),5,291,1.1776
+unicef_cc_2021,MLI,Mali,unicef_cc_climate_change_definition_2021,age_15_24_heard,9,(Refused),0,291,0.0000
+unicef_cc_2021,MLI,Mali,heard_of_climate_change (WP22125),all_respondents,1,Yes,591,1004,51.8783
+unicef_cc_2021,MLI,Mali,heard_of_climate_change (WP22125),all_respondents,2,No,395,1004,44.7805
+unicef_cc_2021,MLI,Mali,heard_of_climate_change (WP22125),all_respondents,8,(DK),14,1004,2.3948
+unicef_cc_2021,MLI,Mali,heard_of_climate_change (WP22125),all_respondents,9,(Refused),4,1004,0.9464
+unicef_cc_2021,NGA,Nigeria,unicef_cc_climate_change_definition_2021,heard_of_climate_change,1,Seasonal changes in temperature and weather,300,517,65.1654
+unicef_cc_2021,NGA,Nigeria,unicef_cc_climate_change_definition_2021,heard_of_climate_change,2,Changes in the world’s weather resulting in more extreme weather events and a rise in average world temperatures.,209,517,34.4254
+unicef_cc_2021,NGA,Nigeria,unicef_cc_climate_change_definition_2021,heard_of_climate_change,3,(Neither/Something else),2,517,0.1027
+unicef_cc_2021,NGA,Nigeria,unicef_cc_climate_change_definition_2021,heard_of_climate_change,8,(DK),6,517,0.3066
+unicef_cc_2021,NGA,Nigeria,unicef_cc_climate_change_definition_2021,heard_of_climate_change,9,(Refused),0,517,0.0000
+unicef_cc_2021,NGA,Nigeria,unicef_cc_climate_change_definition_2021,age_15_24_heard,1,Seasonal changes in temperature and weather,135,229,66.8934
+unicef_cc_2021,NGA,Nigeria,unicef_cc_climate_change_definition_2021,age_15_24_heard,2,Changes in the world’s weather resulting in more extreme weather events and a rise in average world temperatures.,91,229,32.7718
+unicef_cc_2021,NGA,Nigeria,unicef_cc_climate_change_definition_2021,age_15_24_heard,3,(Neither/Something else),1,229,0.1116
+unicef_cc_2021,NGA,Nigeria,unicef_cc_climate_change_definition_2021,age_15_24_heard,8,(DK),2,229,0.2232
+unicef_cc_2021,NGA,Nigeria,unicef_cc_climate_change_definition_2021,age_15_24_heard,9,(Refused),0,229,0.0000
+unicef_cc_2021,NGA,Nigeria,heard_of_climate_change (WP22125),all_respondents,1,Yes,517,1020,41.9923
+unicef_cc_2021,NGA,Nigeria,heard_of_climate_change (WP22125),all_respondents,2,No,491,1020,57.0055
+unicef_cc_2021,NGA,Nigeria,heard_of_climate_change (WP22125),all_respondents,8,(DK),12,1020,1.0022
+unicef_cc_2021,NGA,Nigeria,heard_of_climate_change (WP22125),all_respondents,9,(Refused),0,1020,0.0000
+unicef_cc_2021,PER,Peru,unicef_cc_climate_change_definition_2021,heard_of_climate_change,1,Seasonal changes in temperature and weather,305,979,39.1681
+unicef_cc_2021,PER,Peru,unicef_cc_climate_change_definition_2021,heard_of_climate_change,2,Changes in the world’s weather resulting in more extreme weather events and a rise in average world temperatures.,660,979,58.3376
+unicef_cc_2021,PER,Peru,unicef_cc_climate_change_definition_2021,heard_of_climate_change,3,(Neither/Something else),2,979,0.1339
+unicef_cc_2021,PER,Peru,unicef_cc_climate_change_definition_2021,heard_of_climate_change,8,(DK),12,979,2.3605
+unicef_cc_2021,PER,Peru,unicef_cc_climate_change_definition_2021,heard_of_climate_change,9,(Refused),0,979,0.0000
+unicef_cc_2021,PER,Peru,unicef_cc_climate_change_definition_2021,age_15_24_heard,1,Seasonal changes in temperature and weather,155,493,44.2850
+unicef_cc_2021,PER,Peru,unicef_cc_climate_change_definition_2021,age_15_24_heard,2,Changes in the world’s weather resulting in more extreme weather events and a rise in average world temperatures.,337,493,55.5890
+unicef_cc_2021,PER,Peru,unicef_cc_climate_change_definition_2021,age_15_24_heard,3,(Neither/Something else),1,493,0.1259
+unicef_cc_2021,PER,Peru,unicef_cc_climate_change_definition_2021,age_15_24_heard,8,(DK),0,493,0.0000
+unicef_cc_2021,PER,Peru,unicef_cc_climate_change_definition_2021,age_15_24_heard,9,(Refused),0,493,0.0000
+unicef_cc_2021,PER,Peru,heard_of_climate_change (WP22125),all_respondents,1,Yes,979,1009,94.1546
+unicef_cc_2021,PER,Peru,heard_of_climate_change (WP22125),all_respondents,2,No,28,1009,5.3085
+unicef_cc_2021,PER,Peru,heard_of_climate_change (WP22125),all_respondents,8,(DK),2,1009,0.5369
+unicef_cc_2021,PER,Peru,heard_of_climate_change (WP22125),all_respondents,9,(Refused),0,1009,0.0000
+unicef_cc_2021,UKR,Ukraine,unicef_cc_climate_change_definition_2021,heard_of_climate_change,1,Seasonal changes in temperature and weather,170,986,20.2859
+unicef_cc_2021,UKR,Ukraine,unicef_cc_climate_change_definition_2021,heard_of_climate_change,2,Changes in the world’s weather resulting in more extreme weather events and a rise in average world temperatures.,783,986,74.2547
+unicef_cc_2021,UKR,Ukraine,unicef_cc_climate_change_definition_2021,heard_of_climate_change,3,(Neither/Something else),18,986,2.7430
+unicef_cc_2021,UKR,Ukraine,unicef_cc_climate_change_definition_2021,heard_of_climate_change,8,(DK),15,986,2.7163
+unicef_cc_2021,UKR,Ukraine,unicef_cc_climate_change_definition_2021,heard_of_climate_change,9,(Refused),0,986,0.0000
+unicef_cc_2021,UKR,Ukraine,unicef_cc_climate_change_definition_2021,age_15_24_heard,1,Seasonal changes in temperature and weather,92,483,25.9453
+unicef_cc_2021,UKR,Ukraine,unicef_cc_climate_change_definition_2021,age_15_24_heard,2,Changes in the world’s weather resulting in more extreme weather events and a rise in average world temperatures.,387,483,73.2779
+unicef_cc_2021,UKR,Ukraine,unicef_cc_climate_change_definition_2021,age_15_24_heard,3,(Neither/Something else),2,483,0.5850
+unicef_cc_2021,UKR,Ukraine,unicef_cc_climate_change_definition_2021,age_15_24_heard,8,(DK),2,483,0.1918
+unicef_cc_2021,UKR,Ukraine,unicef_cc_climate_change_definition_2021,age_15_24_heard,9,(Refused),0,483,0.0000
+unicef_cc_2021,UKR,Ukraine,heard_of_climate_change (WP22125),all_respondents,1,Yes,986,1011,97.3968
+unicef_cc_2021,UKR,Ukraine,heard_of_climate_change (WP22125),all_respondents,2,No,21,1011,1.7882
+unicef_cc_2021,UKR,Ukraine,heard_of_climate_change (WP22125),all_respondents,8,(DK),4,1011,0.8150
+unicef_cc_2021,UKR,Ukraine,heard_of_climate_change (WP22125),all_respondents,9,(Refused),0,1011,0.0000
+unicef_cc_2021,USA,United States,unicef_cc_climate_change_definition_2021,heard_of_climate_change,1,Seasonal changes in temperature and weather,191,1273,21.8172
+unicef_cc_2021,USA,United States,unicef_cc_climate_change_definition_2021,heard_of_climate_change,2,Changes in the world’s weather resulting in more extreme weather events and a rise in average world temperatures.,1066,1273,76.9634
+unicef_cc_2021,USA,United States,unicef_cc_climate_change_definition_2021,heard_of_climate_change,3,(Neither/Something else),13,1273,0.9471
+unicef_cc_2021,USA,United States,unicef_cc_climate_change_definition_2021,heard_of_climate_change,8,(DK),0,1273,0.0000
+unicef_cc_2021,USA,United States,unicef_cc_climate_change_definition_2021,heard_of_climate_change,9,(Refused),3,1273,0.2723
+unicef_cc_2021,USA,United States,unicef_cc_climate_change_definition_2021,age_15_24_heard,1,Seasonal changes in temperature and weather,53,499,11.2212
+unicef_cc_2021,USA,United States,unicef_cc_climate_change_definition_2021,age_15_24_heard,2,Changes in the world’s weather resulting in more extreme weather events and a rise in average world temperatures.,442,499,88.3281
+unicef_cc_2021,USA,United States,unicef_cc_climate_change_definition_2021,age_15_24_heard,3,(Neither/Something else),3,499,0.2841
+unicef_cc_2021,USA,United States,unicef_cc_climate_change_definition_2021,age_15_24_heard,8,(DK),0,499,0.0000
+unicef_cc_2021,USA,United States,unicef_cc_climate_change_definition_2021,age_15_24_heard,9,(Refused),1,499,0.1665
+unicef_cc_2021,USA,United States,heard_of_climate_change (WP22125),all_respondents,1,Yes,1273,1291,98.2748
+unicef_cc_2021,USA,United States,heard_of_climate_change (WP22125),all_respondents,2,No,18,1291,1.7252
+unicef_cc_2021,USA,United States,heard_of_climate_change (WP22125),all_respondents,8,(DK),0,1291,0.0000
+unicef_cc_2021,USA,United States,heard_of_climate_change (WP22125),all_respondents,9,(Refused),0,1291,0.0000
+unicef_cc_2021,ZWE,Zimbabwe,unicef_cc_climate_change_definition_2021,heard_of_climate_change,1,Seasonal changes in temperature and weather,387,648,58.8846
+unicef_cc_2021,ZWE,Zimbabwe,unicef_cc_climate_change_definition_2021,heard_of_climate_change,2,Changes in the world’s weather resulting in more extreme weather events and a rise in average world temperatures.,245,648,37.4214
+unicef_cc_2021,ZWE,Zimbabwe,unicef_cc_climate_change_definition_2021,heard_of_climate_change,3,(Neither/Something else),14,648,2.9664
+unicef_cc_2021,ZWE,Zimbabwe,unicef_cc_climate_change_definition_2021,heard_of_climate_change,8,(DK),2,648,0.7276
+unicef_cc_2021,ZWE,Zimbabwe,unicef_cc_climate_change_definition_2021,heard_of_climate_change,9,(Refused),0,648,0.0000
+unicef_cc_2021,ZWE,Zimbabwe,unicef_cc_climate_change_definition_2021,age_15_24_heard,1,Seasonal changes in temperature and weather,199,316,63.5008
+unicef_cc_2021,ZWE,Zimbabwe,unicef_cc_climate_change_definition_2021,age_15_24_heard,2,Changes in the world’s weather resulting in more extreme weather events and a rise in average world temperatures.,113,316,34.8774
+unicef_cc_2021,ZWE,Zimbabwe,unicef_cc_climate_change_definition_2021,age_15_24_heard,3,(Neither/Something else),3,316,1.0834
+unicef_cc_2021,ZWE,Zimbabwe,unicef_cc_climate_change_definition_2021,age_15_24_heard,8,(DK),1,316,0.5384
+unicef_cc_2021,ZWE,Zimbabwe,unicef_cc_climate_change_definition_2021,age_15_24_heard,9,(Refused),0,316,0.0000
+unicef_cc_2021,ZWE,Zimbabwe,heard_of_climate_change (WP22125),all_respondents,1,Yes,648,1030,56.1946
+unicef_cc_2021,ZWE,Zimbabwe,heard_of_climate_change (WP22125),all_respondents,2,No,380,1030,43.7114
+unicef_cc_2021,ZWE,Zimbabwe,heard_of_climate_change (WP22125),all_respondents,8,(DK),2,1030,0.0940
+unicef_cc_2021,ZWE,Zimbabwe,heard_of_climate_change (WP22125),all_respondents,9,(Refused),0,1030,0.0000

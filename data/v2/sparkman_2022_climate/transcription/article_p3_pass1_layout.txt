@@ -1,0 +1,80 @@
+Article                                                                                                                   https://doi.org/10.1038/s41467-022-32412-y
+
+
+                                                                                        Table 1 | Differences in real vs perceived national policy
+                                                                                        support
+           Worried about Climate Change
+                                                                                         Policy           Actual            Perceived          T         Cohen’s d      95% CI
+                                                                                                          support (%)       support (%)                                 of diff. (%)
+                                                                                         Carbon Tax       67                36.6               96.26      1.27          29.7–31.0
+                            Carbon Tax
+                                                                                         Siting RE        80                43.4               113.10     1.48          35.9–37.2
+                                                                                         100% RE          66                39.5               69.79     0.91           21.9–23.2
+                                                                                         GND              66                37.9               89.81      1.17          27.5–28.7
+  Policy       Siting RE on Public Lands                                                Note. Real, perceived and 95% CI are all in percentages. One sample t-tests (two-tailed) were
+                                                                                        conducted against constant for real policy support values and each have 6118 degrees of
+                                                                                        freedom. RE refers to renewable energy. GND refers to the Green New Deal.
+
+                      100% RE by 2035
+
+
+                                                                                        environmental legislation, as research shows that bundling more
+                        Green New Deal                                                  redistributive, social equity, and job-creating measures into major
+                                                                                        environmental policies makes them more popular35.
+                                                                                             Finally, we asked participants about their news consumption,
+                                           0       25        50        75        100
+                                      Perceived Prevalence of Support / Agreement (%)   political afﬁliation, and demographic characteristics, which we used to
+                                                                                        conduct an exploratory cross-sectional analysis of possible sources of
+Fig. 1 | Perceived climate change worry and support for climate policies com-
+                                                                                        pluralistic ignorance in norm perceptions.
+pared to actual levels. Boxes inside the violin plot represent the middle 50% of the
+sample, with a line at the median, while the minima and maxima illustrated
+                                                                                        Prevalence and magnitude of pluralistic ignorance
+represent the full range of responses (from 0–100%). The red line represents the
+true prevalence, as indicated by contemporaneous national polling12,43. RE refers to
+                                                                                        Figure 1 shows that the vast majority of Americans greatly under-
+renewable energy. N = 6119 survey participants.                                         estimate how many of their fellow Americans worry about climate
+                                                                                        change and support transformative climate policies to remedy the
+                                                                                        situation. While most Americans believe that less than half of the
+from Yale’s Program on Climate Change Communication (YPCCC),                            country is worried about climate change (Mest = 43.3), in actuality it is
+who used the same survey provider who collected the data for the                        two-thirds (Mreal = 66), t(6118) = 70.9, d = 0.92, P < 0.001, 95% CIdiff =
+present study (which may help account for any surveyor-speciﬁc                           [22.0, 23.3] (see Methods for additional notes on these analyses).
+sampling or data practices)11,12. We also use YPCCC’s state level esti-                 Americans’ estimates for major climate policy support is the same or
+mates of public opinion (which are estimated from their national sur-                   even lower (Ms = 37–43%), when in fact two-thirds of the country or
+vey data via multilevel regression with post-stratiﬁcation). These data                 more support each of these policies (Table 1). The distributions of
+were collected during the same year as the data in the present study                    these estimates in Fig. 1 show two noticeable concentrations, one at
+(see Methods). Further, to avoid any differences in policy support                      around 50% and another around 25%, salient proportions that seem to
+estimates due to item wording in comparing actual levels to responses                   serve as focal points for answering these questions, even though a
+from our panel, we used precisely the same policy descriptions as used                  similarly salient proportion—75%—would have been a far more accu-
+by YPCCC. Thus, if wording for any of the policy items is subtly leading                rate answer. The misperceptions in estimates are so robust that, for
+to inﬂated (or deﬂated) support numbers, this wording should also                       every item assessed, the estimates of the lowest 25% and of the middle
+lead to inﬂated (or deﬂated) estimates of opinion estimates; thus,                      50% of respondents falls well below the true values. More precisely,
+speciﬁc item wording would be unlikely to create discrepancies                          between 79% and 88% of our national sample underestimate public
+between actual and perceived policy support.                                            concern or each policy support.
+     We asked participants to estimate the percent of Americans who                          We also asked participants for estimates of support in their home
+were at least somewhat concerned about climate change (see Methods                      state, and found these perceptions (when averaged across states) to
+for full survey text, and a discussion about using the phrase “climate                  not vary substantially from the national-level estimates and to have
+change” vs “global warming” for this item). We then chose a set of                      very similar distributions (see Supplementary Fig. 1 in the Supple-
+speciﬁc climate policies especially relevant to the decarbonization of                  mentary Information File). Overall, this pattern of results suggests that
+the US and the attainment of climate mitigation goals such as the 2015                  people misperceive support for climate action broadly, having non-
+Paris Agreement. We intentionally selected a set of climate change                      speciﬁc and robust misestimates for support for a variety of climate
+mitigation policies that varied in core features such as utilizing market               policies. Indeed, in an exploratory factor analysis of the ﬁve responses
+instruments as opposed to mandates, or those that facilitate invest-                    shown in Fig. 1, a single factor emerged (all other factors had eigen-
+ment and the creation of infrastructure. For each policy, we asked                      values <1).
+participants to estimate the percent of Americans who would support
+it. Our list of policies included support for a carbon tax levied against               Pluralistic ignorance across partisans and policies
+fossil fuel companies and redistributed to Americans through tax                        Breaking these perceptions of national public concern and policy
+breaks. The list also included a renewable energy standard that man-                    support down by partisan politics, we found that Democrats, Inde-
+dates 100% electricity generated by renewable energy in the near term                   pendents, and Republicans all estimate levels for climate concern and
+—an essential step in decarbonizing our energy production34. And, as                    climate policy support below 50%, while actual values are much higher.
+decarbonizing our energy infrastructure will require rapidly siting of                  However, Fig. 2 shows that Republicans’ estimates were reliably lower
+wind and solar across the US, we also included support for siting                       than Democrats’ by 5–12%, with Independents falling somewhere in
+renewables on public lands34. Given the need to consider infra-                         between.
+structure, jobs, and social equity in transitioning to renewable energy,                     For the national policy items, contemporaneous polling was
+we also asked participants to estimate the support for the Green New                    available broken down by partisans, so we can compare partisans’
+Deal (GND). Notably, large environmental policy packages like the                       estimates of nationwide support to actual partisan levels of support.
+GND and the American Jobs Plan may play a key role in passing                           Figure 2 shows that when Democrats, Independents, and Republicans
+
+
+Nature Communications | (2022)13:4779                                                                                                                                                  3
+

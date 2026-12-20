@@ -1,0 +1,25 @@
+# Item dictionary for burden_ono_2020 (Burden and Ono 2020, Public Opinion Quarterly 84(4):838-859, doi:10.1093/poq/nfaa059;
+# YouGov online survey, February 2019, n=3,000 US adults; replication data CC0, doi:10.7910/DVN/Q78VFF).
+# Wording verbatim from RIETI DP 20-E-066 p.8 (the open full-text version of the paper). Response: a 0-100 slider, no don't-know option.
+# Inclusion: fielded Feb 2019, published 2020 (article; Dataverse 2020-11-17): qualifies under the publication-date rule only.
+items:
+  - item_id: women_share_congress
+    wording: "About what percentage of seats in the U.S. Congress is currently held by women? Please answer with your best guess."
+    response_format: slider 0-100 percent, no don't-know option (5 of 3,000 skipped)
+    item_type: share
+    scale: percent
+    transform: logit
+    truth_type: official
+    truth_source: "Share of seats held by women in the full 116th Congress at the time of the survey: 23.7% (DP p.9; 102 of 435 House seats = 23.4%, 25 of 100 Senate seats = 25.0%; CAWP / CRS counts)"
+    unit: US
+    notes: "H = weighted mean (39.17) and weighted median (37) of followup_1, YouGov post-stratification weight; the DP (p.17) reports the unweighted mean 38 and median 35, reproduced by build.py"
+  - item_id: women_share_state_legislature
+    wording: "About what percentage of seats in the state legislature in your state is currently held by women? Please answer with your best guess."
+    response_format: slider 0-100 percent, no don't-know option (3 of 3,000 skipped)
+    item_type: share
+    scale: percent
+    transform: logit
+    truth_type: official
+    truth_source: "NCSL, Women in State Legislatures for 2019 (table updated 25 Jul 2019), Percentage of Women in the Legislature, per state"
+    unit: state of residence (inputstate), 50 states; DC in unverified.csv
+    notes: "H per state = weighted mean and median of followup_2 among respondents of that state; state n ranges from 3 to 299 (21 states below 30), kept with h_n so the analysis can filter; the replication file does not carry the authors' own state-percentage variable"

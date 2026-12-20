@@ -1,0 +1,3 @@
+If you asked {estimator_phrase} in {month_year} by what percent prices in general had changed over the previous 12 months, what would the average person guess?
+
+Reply with a single number (a percentage change, which may be negative) and nothing else.

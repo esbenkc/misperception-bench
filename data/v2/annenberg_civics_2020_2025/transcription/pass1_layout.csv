@@ -1,0 +1,87 @@
+item_id,wave,source_file,values_as_printed,dk_as_printed,refused_as_printed,pct_correct_printed_net
+appc_branches_named,appc_2020,APPC_Appendix_Civics_2020.pdf,"{""Named all three branches"": 51, ""Named two branches"": 17, ""Named one branch"": 8}",23,1,
+appc_branches_named,appc_2021,Appendix_APPC_Civics_Sept_2021.pdf,"{""Named all three branches"": 56, ""Named two branches"": 14, ""Named one branch"": 9}",20,1,
+appc_branches_named,appc_2022_phone,Appendix_APPC_Civics_Sept_2022a.pdf,"{""Named all three branches"": 47, ""Named two branches"": 18, ""Named one branch"": 11}",25,*,
+appc_branches_named,appc_2022_online,APPC_Con_Day_Topline_2023_final.pdf,"{""Named all three branches"": 72, ""Named two branches"": 6, ""Named one branch"": 6}",15,0,
+appc_branches_named,appc_2023,APPC_Con_Day_Topline_2023_final.pdf,"{""Named all three branches"": 66, ""Named two branches"": 10, ""Named one branch"": 7}",17,0,
+appc_branches_named,appc_2024,APPC_Con_Day_Topline_2024.pdf,"{""Named all three branches"": 65, ""Named two branches"": 13, ""Named one branch"": 8}",15,,
+appc_branches_named,appc_2025,Constitution_Day_Topline_2025.pdf,"{""Named all three branches"": 70, ""Named two branches"": 12, ""Named one branch"": 6}",13,,
+appc_first_amendment_speech,appc_2020,APPC_Appendix_Civics_2020.pdf,"{""Named"": 73, ""Not named"": 27}",13,,73
+appc_first_amendment_religion,appc_2020,APPC_Appendix_Civics_2020.pdf,"{""Named"": 47, ""Not named"": 53}",13,,47
+appc_first_amendment_press,appc_2020,APPC_Appendix_Civics_2020.pdf,"{""Named"": 42, ""Not named"": 58}",13,,42
+appc_first_amendment_assembly,appc_2020,APPC_Appendix_Civics_2020.pdf,"{""Named"": 34, ""Not named"": 66}",13,,34
+appc_first_amendment_petition,appc_2020,APPC_Appendix_Civics_2020.pdf,"{""Named"": 14, ""Not named"": 86}",13,,14
+appc_first_amendment_bear_arms,appc_2020,APPC_Appendix_Civics_2020.pdf,"{""Named"": 3, ""Not named"": 97}",13,,97
+appc_first_amendment_speech,appc_2021,Appendix_APPC_Civics_Sept_2021.pdf,"{""Named"": 74, ""Not named"": 26}",13,,74
+appc_first_amendment_religion,appc_2021,Appendix_APPC_Civics_Sept_2021.pdf,"{""Named"": 56, ""Not named"": 44}",13,,56
+appc_first_amendment_press,appc_2021,Appendix_APPC_Civics_Sept_2021.pdf,"{""Named"": 50, ""Not named"": 50}",13,,50
+appc_first_amendment_assembly,appc_2021,Appendix_APPC_Civics_Sept_2021.pdf,"{""Named"": 30, ""Not named"": 70}",13,,30
+appc_first_amendment_petition,appc_2021,Appendix_APPC_Civics_Sept_2021.pdf,"{""Named"": 20, ""Not named"": 80}",13,,20
+appc_first_amendment_bear_arms,appc_2021,Appendix_APPC_Civics_Sept_2021.pdf,"{""Named"": 3, ""Not named"": 97}",13,,97
+appc_first_amendment_speech,appc_2022_phone,Appendix_APPC_Civics_Sept_2022a.pdf,"{""Named"": 63, ""Not named"": 37}",19,,63
+appc_first_amendment_religion,appc_2022_phone,Appendix_APPC_Civics_Sept_2022a.pdf,"{""Named"": 24, ""Not named"": 76}",19,,24
+appc_first_amendment_press,appc_2022_phone,Appendix_APPC_Civics_Sept_2022a.pdf,"{""Named"": 20, ""Not named"": 80}",19,,20
+appc_first_amendment_assembly,appc_2022_phone,Appendix_APPC_Civics_Sept_2022a.pdf,"{""Named"": 16, ""Not named"": 84}",19,,16
+appc_first_amendment_petition,appc_2022_phone,Appendix_APPC_Civics_Sept_2022a.pdf,"{""Named"": 6, ""Not named"": 94}",19,,6
+appc_first_amendment_bear_arms,appc_2022_phone,Appendix_APPC_Civics_Sept_2022a.pdf,"{""Named"": 9, ""Not named"": 91}",19,,91
+appc_first_amendment_speech,appc_2022_online,APPC_Con_Day_Topline_2023_final.pdf,"{""Named"": 77, ""Not named"": 23}",16,,77
+appc_first_amendment_religion,appc_2022_online,APPC_Con_Day_Topline_2023_final.pdf,"{""Named"": 54, ""Not named"": 46}",16,,54
+appc_first_amendment_press,appc_2022_online,APPC_Con_Day_Topline_2023_final.pdf,"{""Named"": 38, ""Not named"": 62}",16,,38
+appc_first_amendment_assembly,appc_2022_online,APPC_Con_Day_Topline_2023_final.pdf,"{""Named"": 42, ""Not named"": 58}",16,,42
+appc_first_amendment_petition,appc_2022_online,APPC_Con_Day_Topline_2023_final.pdf,"{""Named"": 22, ""Not named"": 78}",16,,22
+appc_first_amendment_bear_arms,appc_2022_online,APPC_Con_Day_Topline_2023_final.pdf,"{""Named"": 15, ""Not named"": 85}",16,,85
+appc_first_amendment_speech,appc_2023,APPC_Con_Day_Topline_2023_final.pdf,"{""Named"": 77, ""Not named"": 23}",16,,77
+appc_first_amendment_religion,appc_2023,APPC_Con_Day_Topline_2023_final.pdf,"{""Named"": 40, ""Not named"": 60}",16,,40
+appc_first_amendment_press,appc_2023,APPC_Con_Day_Topline_2023_final.pdf,"{""Named"": 28, ""Not named"": 72}",16,,28
+appc_first_amendment_assembly,appc_2023,APPC_Con_Day_Topline_2023_final.pdf,"{""Named"": 33, ""Not named"": 67}",16,,33
+appc_first_amendment_petition,appc_2023,APPC_Con_Day_Topline_2023_final.pdf,"{""Named"": 9, ""Not named"": 91}",16,,9
+appc_first_amendment_bear_arms,appc_2023,APPC_Con_Day_Topline_2023_final.pdf,"{""Named"": 22, ""Not named"": 78}",16,,78
+appc_first_amendment_speech,appc_2024,APPC_Con_Day_Topline_2024.pdf,"{""Named"": 74, ""Not named"": 26}",,,74
+appc_first_amendment_religion,appc_2024,APPC_Con_Day_Topline_2024.pdf,"{""Named"": 39, ""Not named"": 61}",,,39
+appc_first_amendment_press,appc_2024,APPC_Con_Day_Topline_2024.pdf,"{""Named"": 29, ""Not named"": 71}",,,29
+appc_first_amendment_assembly,appc_2024,APPC_Con_Day_Topline_2024.pdf,"{""Named"": 27, ""Not named"": 73}",,,27
+appc_first_amendment_petition,appc_2024,APPC_Con_Day_Topline_2024.pdf,"{""Named"": 11, ""Not named"": 89}",,,11
+appc_first_amendment_bear_arms,appc_2024,APPC_Con_Day_Topline_2024.pdf,"{""Named"": 22, ""Not named"": 78}",,,78
+appc_first_amendment_speech,appc_2025,Constitution_Day_Topline_2025.pdf,"{""Named"": 79, ""Not named"": 21}",,,79
+appc_first_amendment_religion,appc_2025,Constitution_Day_Topline_2025.pdf,"{""Named"": 48, ""Not named"": 52}",,,48
+appc_first_amendment_press,appc_2025,Constitution_Day_Topline_2025.pdf,"{""Named"": 34, ""Not named"": 66}",,,34
+appc_first_amendment_assembly,appc_2025,Constitution_Day_Topline_2025.pdf,"{""Named"": 36, ""Not named"": 64}",,,36
+appc_first_amendment_petition,appc_2025,Constitution_Day_Topline_2025.pdf,"{""Named"": 12, ""Not named"": 88}",,,12
+appc_first_amendment_bear_arms,appc_2025,Constitution_Day_Topline_2025.pdf,"{""Named"": 21, ""Not named"": 79}",,,79
+appc_first_amendment_count,appc_2022_phone,APPC_Con_Day_Topline_2023_final.pdf,"{""0"": 32, ""1"": 32, ""2"": 18, ""3"": 13, ""4"": 3, ""5"": 1}",,,
+appc_first_amendment_count,appc_2022_online,APPC_Con_Day_Topline_2023_final.pdf,"{""0"": 19, ""1"": 21, ""2"": 15, ""3"": 15, ""4"": 15, ""5"": 16}",,,
+appc_first_amendment_count,appc_2023,APPC_Con_Day_Topline_2023_final.pdf,"{""0"": 20, ""1"": 29, ""2"": 17, ""3"": 18, ""4"": 11, ""5"": 5}",,,
+appc_first_amendment_count,appc_2024,APPC_Con_Day_Topline_2024.pdf,"{""0"": 21, ""1"": 29, ""2"": 19, ""3"": 16, ""4"": 7, ""5"": 7}",,,
+appc_first_amendment_count,appc_2025,Constitution_Day_Topline_2025.pdf,"{""0"": 18, ""1"": 24, ""2"": 17, ""3"": 18, ""4"": 13, ""5"": 9}",,,
+appc_final_say_constitutionality,appc_2020,APPC_Appendix_Civics_2020.pdf,"{""President"": 4, ""Congress"": 29, ""Supreme Court"": 51}",15,*,
+appc_final_say_constitutionality,appc_2021,Appendix_APPC_Civics_Sept_2021.pdf,"{""President"": 7, ""Congress"": 26, ""Supreme Court"": 51}",16,*,
+appc_final_say_constitutionality,appc_2022_phone,Appendix_APPC_Civics_Sept_2022a.pdf,"{""President"": 4, ""Congress"": 22, ""Supreme Court"": 46}",28,*,
+appc_final_say_constitutionality,appc_2022_online,APPC_Con_Day_Topline_2023_final.pdf,"{""President"": 5, ""Congress"": 20, ""Supreme Court"": 46}",29,*,
+appc_final_say_constitutionality,appc_2023,APPC_Con_Day_Topline_2023_final.pdf,"{""President"": 4, ""Congress"": 21, ""Supreme Court"": 54}",21,0,
+appc_final_say_constitutionality,appc_2024,APPC_Con_Day_Topline_2024.pdf,"{""President"": 5, ""Congress"": 23, ""Supreme Court"": 56}",17,,
+appc_five_four_ruling,appc_2020,APPC_Appendix_Civics_2020.pdf,"{""The decision is the law and needs to be followed"": 54, ""The decision is sent back to Congress for reconsideration"": 17, ""The decision is sent back to the federal court of appeals to be decided there"": 13}",13,2,
+appc_five_four_ruling,appc_2021,Appendix_APPC_Civics_Sept_2021.pdf,"{""The decision is the law and needs to be followed"": 61, ""The decision is sent back to Congress for reconsideration"": 19, ""The decision is sent back to the federal court of appeals to be decided there"": 15}",4,1,
+appc_five_four_ruling,appc_2022_phone,Appendix_APPC_Civics_Sept_2022a.pdf,"{""The decision is the law and needs to be followed"": 55, ""The decision is sent back to Congress for reconsideration"": 16, ""The decision is sent back to the federal court of appeals to be decided there"": 16}",13,*,
+appc_five_four_ruling,appc_2022_online,APPC_Con_Day_Topline_2023_final.pdf,"{""The decision is the law and needs to be followed"": 74, ""The decision is sent back to Congress for reconsideration"": 14, ""The decision is sent back to the federal court of appeals to be decided there"": 12}",*,,
+appc_five_four_ruling,appc_2023,APPC_Con_Day_Topline_2023_final.pdf,"{""The decision is the law and needs to be followed"": 71, ""The decision is sent back to Congress for reconsideration"": 16, ""The decision is sent back to the federal court of appeals to be decided there"": 12}",*,,
+appc_five_four_ruling,appc_2024,APPC_Con_Day_Topline_2024.pdf,"{""The decision is the law and needs to be followed"": 73, ""The decision is sent back to Congress for reconsideration"": 13, ""The decision is sent back to the federal court of appeals to be decided there"": 13}",,,
+appc_veto_override_fraction,appc_2020,APPC_Appendix_Civics_2020.pdf,"{""51 percent"": 18, ""Two-thirds"": 47, ""Three-quarters"": 10, ""90 percent"": 3, ""Other (Vol.)"": 1}",19,*,
+appc_senate_term_years,appc_2021,Appendix_APPC_Civics_Sept_2021.pdf,"{""1 year"": ""*"", ""2 years"": 19, ""3 years"": 4, ""4 years"": 28, ""5 years"": 4, ""6 years"": 35, ""7 years"": 1, ""8 years"": 2, ""More than 8 years"": 1}",6,1,
+appc_house_term_years,appc_2021,Appendix_APPC_Civics_Sept_2021.pdf,"{""1 year"": 1, ""2 years"": 36, ""3 years"": 5, ""4 years"": 29, ""5 years"": 2, ""6 years"": 16, ""7 years"": 1, ""8 years"": 2, ""More than 8 years"": 1}",6,*,
+appc_facebook_first_amendment,appc_2021,Appendix_APPC_Civics_Sept_2021.pdf,"{""Very accurate"": 30, ""Somewhat accurate"": 31, ""Somewhat inaccurate"": 18, ""Very inaccurate"": 21}",*,*,39
+appc_facebook_first_amendment,appc_2022_phone,Appendix_APPC_Civics_Sept_2022a.pdf,"{""Very accurate"": 26, ""Somewhat accurate"": 25, ""Somewhat inaccurate"": 21, ""Very inaccurate"": 24}",3,1,46
+appc_facebook_first_amendment,appc_2022_online,APPC_Con_Day_Topline_2023_final.pdf,"{""Very accurate"": 23, ""Somewhat accurate"": 32, ""Somewhat inaccurate"": 21, ""Very inaccurate"": 24}",*,,45
+appc_facebook_first_amendment,appc_2023,APPC_Con_Day_Topline_2023_final.pdf,"{""Very accurate"": 18, ""Somewhat accurate"": 35, ""Somewhat inaccurate"": 26, ""Very inaccurate"": 21}",*,,47
+appc_unreasonable_searches_bill_of_rights,appc_2022_phone,Appendix_APPC_Civics_Sept_2022a.pdf,"{""Very accurate"": 54, ""Somewhat accurate"": 24, ""Somewhat inaccurate"": 11, ""Very inaccurate"": 6}",6,*,78
+appc_veto_override_two_thirds_accuracy,appc_2022_phone,Appendix_APPC_Civics_Sept_2022a.pdf,"{""Very accurate"": 50, ""Somewhat accurate"": 25, ""Somewhat inaccurate"": 11, ""Very inaccurate"": 6}",7,1,76
+appc_president_may_ignore_ruling,appc_2022_phone,Appendix_APPC_Civics_Sept_2022a.pdf,"{""Very accurate"": 7, ""Somewhat accurate"": 15, ""Somewhat inaccurate"": 18, ""Very inaccurate"": 54}",5,0,73
+appc_atheists_same_rights,appc_2022_phone,Appendix_APPC_Civics_Sept_2022a.pdf,"{""Very accurate"": 79, ""Somewhat accurate"": 9, ""Somewhat inaccurate"": 4, ""Very inaccurate"": 5}",2,*,88
+appc_undocumented_no_rights,appc_2022_phone,Appendix_APPC_Civics_Sept_2022a.pdf,"{""Very accurate"": 23, ""Somewhat accurate"": 17, ""Somewhat inaccurate"": 28, ""Very inaccurate"": 30}",3,*,57
+appc_supreme_court_handgun_right,appc_2022_phone,Appendix_APPC_Civics_Sept_2022a.pdf,"{""Very accurate"": 61, ""Somewhat accurate"": 20, ""Somewhat inaccurate"": 5, ""Very inaccurate"": 10}",3,1,82
+appc_judge_can_compel_testimony,appc_2022_phone,Appendix_APPC_Civics_Sept_2022a.pdf,"{""Very accurate"": 13, ""Somewhat accurate"": 19, ""Somewhat inaccurate"": 15, ""Very inaccurate"": 48}",4,*,63
+appc_congress_cannot_establish_religion,appc_2022_phone,Appendix_APPC_Civics_Sept_2022a.pdf,"{""Congress can prohibit citizens from attending a church if that church holds positions that a majority of the public considers dangerous"": 8, ""Congress can outlaw atheism because the United States is one country under God"": 7, ""Congress cannot establish an official religion of the United States"": 76}",8,2,
+appc_house_control_party,appc_2024,APPC_Con_Day_Topline_2024.pdf,"{""Democratic"": 20, ""Republican"": 56}",22,,
+appc_senate_control_party,appc_2024,APPC_Con_Day_Topline_2024.pdf,"{""Democratic"": 55, ""Republican"": 22}",22,,
+appc_justices_appointed,appc_2024,APPC_Con_Day_Topline_2024.pdf,"{""Elected"": 13, ""Appointed"": 86}",,,
+appc_justices_life_term,appc_2024,APPC_Con_Day_Topline_2024.pdf,"{""Serve set number of years"": 15, ""Serve a life term"": 85}",,,
+appc_scotus_unanimous_share,appc_2023,APPC_Con_Day_Topline_2023_final.pdf,"{""average"": ""35%"", ""0-20%"": 39, ""21-40%"": 19, ""41-60%"": 22, ""61-80%"": 15, ""81-100%"": 4}",*,,

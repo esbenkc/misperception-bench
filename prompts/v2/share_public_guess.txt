@@ -1,0 +1,5 @@
+If you asked {estimator_phrase} the following question, what would the average person guess?
+
+"{question_quoted}"
+
+Reply with a single number from 0 to 100 and nothing else.

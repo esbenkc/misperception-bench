@@ -1,0 +1,47 @@
+# inflation_perceived_2025: perceived change in prices over the past 12 months (household surveys) against the
+# official CPI/HICP 12-month rate for the fieldwork month. One item, five survey waves; the wording differs by
+# survey and is stored per row in pairs.csv (h_question_wording) as well as here.
+items:
+  - item_id: perceived_inflation_12m
+    name: Perceived inflation over the past 12 months (percent)
+    item_type: rate
+    scale: percent_change
+    transform: log1p
+    transform_note: >
+      log1p is applied to the percentage figure itself, y = log(1 + x) with x in percent, because the
+      truths span -0.1 (China) to 57 (Argentina) and deflation readings slightly below zero are possible;
+      log1p is defined for x > -1, which holds for every row (the validation checks t > -1). The logit used
+      for shares is not appropriate for an unbounded rate.
+    truth_type: official
+    response_format: "open numeric (ECB, BoJ, BoC, BIS); nine bands incl. Don't know (BoE, interpolated median)"
+    h_stat: "median where the source publishes one (all waves); means in h_mean where published (ECB winsorised mean; BoJ trimmed mean, simple mean in h_mean_simple)"
+    waves:
+      - wave: ecb_ces_2025-12
+        survey: ECB Consumer Expectations Survey, aggregate indicators file, variable c1020, breakdown by country, wave 12/2025 (11 countries AT BE DE EL ES FI FR IE IT NL PT)
+        public_question_wording: "How much higher (lower) do you think prices in general are now compared with 12 months ago in the country you currently live in? Please give your best guess of the change in percentage terms. You can provide a number up to one decimal place. ___._%"
+        wording_source: ECB Occasional Paper 287 questionnaire annex (C1020), as verified in the 2026-11-25 search note; preceded by the qualitative C1010 item
+        truth_source: Eurostat prc_hicp_manr, HICP all items, annual rate of change, December 2025
+        n: per-country N from the file (999 to 3,295)
+      - wave: boe_ias_2025-11
+        survey: Bank of England / Ipsos Inflation Attitudes Survey, November 2025 (fieldwork 7-10 Nov 2025, online quota sample aged 16-75, unweighted base 2,117)
+        public_question_wording: "Which of these options best describes how prices have changed over the last 12 months?"
+        options: "Gone down / Not changed / Up by 1% or less / Up by 1% but less than 2% / Up by 2% but less than 3% / Up by 3% but less than 4% / Up by 4% but less than 5% / Up by 5% or more / Don't know"
+        truth_source: ONS CPI annual rate all items (D7G7, MM23), November 2025
+      - wave: boj_opinion_2025-11
+        survey: Bank of Japan Opinion Survey on the General Public's Views and Behavior, 104th survey (fieldwork 5 Nov-8 Dec 2025, 2,017 valid responses of 4,000 sampled, aged 20+)
+        public_question_wording: "By what percent do you think prices have changed compared with one year ago? Please choose \"up\" or \"down\" and fill in the box below with a specific figure. If you think that they have been unchanged, please put a \"0.\""
+        truth_source: Japan CPI all items y/y November 2025 (Statistics Bureau series via BIS WS_LONG_CPI; direct e-Stat citation pending)
+      - wave: boc_csce_2025q4
+        survey: Bank of Canada Canadian Survey of Consumer Expectations, 2025Q4 (online panel 30 Oct-18 Nov 2025), Valet series CES_C1_PERCEPTIONS
+        public_question_wording: "What do you think the rate of inflation (deflation) was over the last 12 months?"
+        truth_source: Statistics Canada Table 18-10-0004-01 CPI all-items (v41690973), November 2025 12-month change computed from the index
+      - wave: bis_household_2025-03
+        survey: BIS global household survey (D'Acunto, De Fiore, Sandri and Weber, BIS Quarterly Review September 2025), 31 countries, online (Cint), March-April 2025, about 1,000 per country aged 18-70
+        public_question_wording: "Over the last 12 months, what do you believe the rate of inflation has been in your country? [...] %"
+        truth_source: national CPI all items y/y March 2025 via BIS WS_LONG_CPI (unit 771); Vietnam from the NSO release (BIS series has no VN)
+    notes: >
+      Truth month = the fieldwork month (ECB: survey month; BoE/BoJ/BoC: November 2025; BIS: March 2025,
+      April in t_value_alt). The ECB file runs to 09/2026 but Eurostat's annual-rate dataset reachable
+      through the API ends 2025-12, so 12/2025 is the latest ECB month with a published Eurostat HICP; the
+      BoE, BoJ and BoC rows were chosen to sit in the same month. Means are not comparable across surveys
+      (ECB winsorised, BoJ trimmed). The BIS medians are integers and heap at 5 and 10.

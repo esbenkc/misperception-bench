@@ -1,0 +1,6 @@
+unit_id,wave,reason
+DEU,bundesbank_bop_hh,"Not built: Bundesbank Online Panel Households asks the perception question (CQ002, wording verified in the search note) but no published aggregate perceived-inflation series was located"
+USA,michigan_surveys_of_consumers,"Not a candidate: the Michigan questionnaire has no past-12-month perception item (expectations only); the US enters only through the BIS wave"
+,ecb_ces_2026-09,"Not built: the ECB file's latest full month (09/2026, 11 countries, N 959-3,347) has no Eurostat HICP reachable through the API (dataset prc_hicp_manr ends 2025-12 as served on 2026-11-25); the medians are in the raw file"
+GBR,boe_ias_2026-08,"Not built (available): long-run.xlsx has the Aug 2026 median 4.86 and bands; the detailed-results file for Aug 2026 (sample size) could not be fetched (URL 404)"
+JPN,boj_opinion_2026-08,"Not built (available): 107th survey (ishiki2610.pdf, fieldwork 3 Aug-4 Sep 2026): trimmed mean 16.2, simple mean 16.9, median 10.0; kept at the Nov 2025 wave to match the other surveys"
