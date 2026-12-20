@@ -167,7 +167,7 @@ def load_numeric(v2_dir=V2_DIR):
     return out
 
 
-def load_categorical(v2_dir=V2_DIR, overrides=None):
+def load_categorical(v2_dir=V2_DIR, overrides=None, *, historical_oecd=False):
     """Rows of every data/v2/<source>/pairs_categorical.csv in the shape run.py's categorical track uses."""
     overrides = overrides or {}
     out = []
@@ -188,6 +188,9 @@ def load_categorical(v2_dir=V2_DIR, overrides=None):
             # collapsed ("correct" / "not_correct"): map it through the override's option_map so is_correct and the
             # inheritance metric compare like with like
             omap = ov.get("option_map") or {}
+            if historical_oecd and sid == "oecd_infe_2023":
+                # Reconstruct the pre-correction scoring key for reproducibility only.
+                r["truth_option"] = r["truth_answer_text"]
             truth_set = []
             for t in r["truth_option"].split("|"):
                 t = omap.get(t.strip(), t.strip())
@@ -202,6 +205,7 @@ def load_categorical(v2_dir=V2_DIR, overrides=None):
                 "pct_dk": r.get("pct_dk", ""), "pct_correct": float(r["pct_correct"]),
                 "public_majority_option": r.get("public_majority_option", ""),
                 "truth_option": r["truth_option"], "truth_set": truth_set,
+                "truth_answer_text": r.get("truth_answer_text", ""),
                 "truth_source": r.get("truth_source", ""), "n_country": r.get("n_country", ""),
                 "shown_options": ov.get("options"), "option_map": ov.get("option_map"), "item_meta": it,
             })

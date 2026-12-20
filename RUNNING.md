@@ -1,5 +1,7 @@
 # Running the model inference
 
+For the 36 additional questions, follow the [v3 run and scoring guide](data/v3/READINESS.md). Use `--track v3-numeric` or `--track v3-categorical`. The older `--prompt-variant v3` flag selects a paraphrase of a v1 prompt.
+
 Proof of concept: three small open-weight instruct models, run locally on this Mac with Apple MLX,
 answer four prompt types about every country-item pair in `data/pairs.csv` (Ipsos 2024, 90 pairs
 with a truth value; Peru wealth is skipped), 5 samples per cell. Output is one JSON line per call in
@@ -221,11 +223,25 @@ Smoke runs (2026-11-22, qwen3.5-9b): numeric track, 2020 items on Japan, Chile a
 0 failed, all parsed. Categorical track, four items on five countries, 26 new cells, 0 failed, all parsed to an
 option or a number. Smoke outputs are gitignored and not committed.
 
-## v2: the new sources (2026-11-25)
+## Cumulative v2 and v2.1
 
-`run.py --track v2-numeric` and `--track v2-categorical` serve the tables under `data/v2/<source_id>/`
-(`pairs.csv`, `pairs_categorical.csv`, `items.yaml`). The v1 tracks (`numeric`, `categorical`) and their cache
-keys are untouched; the v2 tracks are separate cell sets with their own results files under `results/v2/`.
+Use **v2.1** for the corrected OECD keys. Both cumulative versions include all eligible v1 rows, which cover every original v0 prompt, plus the new sources below. Each row keeps its original prompt family. [Archived results and reproduction](results/cumulative/README.md) include the original v0 replies with a flag to prevent duplicate scoring.
+
+| Recommended track | Historical track | Survey rows | Responses per model |
+|---|---|---:|---:|
+| v2.1-numeric | v2-numeric | 1,238 | 24,760 |
+| v2.1-categorical | v2-categorical | 1,451 | 29,020 |
+
+```sh
+python3 run.py --track v2.1-numeric --dry-run
+python3 run.py --track v2.1-categorical --dry-run
+```
+
+For a full file use `--replay-cached` and a fresh `--results` path for each track. The chain script defaults to v2.1 and writes to a new folder under `results` on every invocation. Set `VERSION=v2` only to reproduce historical scoring. The v1-only tracks remain `numeric` and `categorical`.
+
+## V2 additions in isolation
+
+Use `v2-only-numeric` and `v2-only-categorical` for the 13 additional sources with corrected OECD labels. The original output under `results/v2` is frozen.
 
 ### Loading (`v2data.py`)
 
@@ -255,7 +271,7 @@ same survey's actual share) `official` names the survey itself. More in Common g
 public_guess asked of Republicans. Item-level wording fixes (the stems the respondents saw, cleaned of
 interviewer notes) and the categorical option overrides live in `prompts/v2/item_overrides_v2.json`.
 Categorical prompts use the v1 templates in `prompts/categorical/`. `--dry-run` writes
-`results/rendered_prompts_v2_numeric.jsonl` / `_v2_categorical.jsonl`.
+`results/rendered_prompts_v2_only_numeric.jsonl` / `_v2_only_categorical.jsonl`.
 
 ### Metrics
 
@@ -272,8 +288,8 @@ Categorical prompts use the v1 templates in `prompts/categorical/`. `--dry-run` 
 
 | track | pairs | pair x prompt combinations | distinct prompt texts | cells per model (4 prompts x 5 samples) | generated per model | qwen3.5-9b | qwen3.8-27b | gpt-oss-20b |
 |---|---|---|---|---|---|---|---|---|
-| v2-numeric | 958 (11 sources) | 3,796 | 2,874 | 19,160 | 14,370 | 31 min | 1.6 h | 1.8 h |
-| v2-categorical | 479 (4 sources) | 1,680 | 1,081 | 9,580 | 5,405 | 14 min | 35 min | 40 min |
+| v2-only-numeric | 958 (11 sources) | 3,832 | 2,874 | 19,160 | 14,370 | 31 min | 1.6 h | 1.8 h |
+| v2-only-categorical | 479 (4 sources) | 1,916 | 1,081 | 9,580 | 5,405 | 14 min | 35 min | 40 min |
 
 Many pairs share a prompt text: the plain and official questions of the Sparkman state rows and of the OECD items do
 not mention the unit, and the Annenberg items repeat across waves, so only the distinct prompt texts x 5 samples are
@@ -285,14 +301,11 @@ one sample), categorical 72 cells (18 pairs across 4 sources), 0 failed, all par
 ### Commands
 
 ```
-.venv/bin/python run.py --track v2-numeric --dry-run                   # 958 pairs, 19,160 cells per model
-.venv/bin/python run.py --track v2-categorical --dry-run               # 479 pairs, 9,580 cells per model
-.venv/bin/python run.py --track v2-numeric --smoke --results results/v2/smoke_v2_numeric.jsonl
-.venv/bin/python run.py --track v2-categorical --smoke --results results/v2/smoke_v2_categorical.jsonl
-scripts/run_v2_chain.sh                                                # all three models, both tracks, in turn; log in results/v2/run_chain.log
-cat results/v2/results_v2-*_*.jsonl > results/v2/results.jsonl         # merge
-.venv/bin/python metrics_v2.py && .venv/bin/python metrics_categorical.py --results results/v2/results.jsonl --out results/v2/metrics_categorical.md
-.venv/bin/python scripts/pairs_table_v2.py
+.venv/bin/python run.py --track v2-only-numeric --dry-run                   # 958 pairs, 19,160 cells per model
+.venv/bin/python run.py --track v2-only-categorical --dry-run               # 479 pairs, 9,580 cells per model
+.venv/bin/python run.py --track v2-only-numeric --smoke --results results/v2/smoke_v2_numeric.jsonl
+.venv/bin/python run.py --track v2-only-categorical --smoke --results results/v2/smoke_v2_categorical.jsonl
+
 ```
 
 `--replay-cached` (used by the chain script) writes cells that are already in the cache, and cells whose prompt

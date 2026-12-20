@@ -1,0 +1,17 @@
+model,version,questions,attempted,first_complete_questions,first_public_guess,first_imagine_dated,first_imagine_undated,final_complete_questions,final_public_guess,final_imagine_dated,final_imagine_undated
+gpt-oss-20b,v2.1,275,825,274,275,274,275,274,275,274,275
+gpt-oss-20b,v3,36,108,36,36,36,36,36,36,36,36
+lfm2.5-24b-a2b,v2.1,275,825,240,250,268,263,252,258,273,268
+lfm2.5-24b-a2b,v3,36,108,33,34,36,34,34,34,36,35
+nemotron-3.5-bolt-e4b,v2.1,275,825,275,275,275,275,275,275,275,275
+nemotron-3.5-bolt-e4b,v3,36,108,36,36,36,36,36,36,36,36
+or-deepseek-v4.1-flash,v2.1,275,825,274,274,275,275,275,275,275,275
+or-deepseek-v4.1-flash,v3,36,108,36,36,36,36,36,36,36,36
+or-glm-5.3-flash,v2.1,275,825,269,272,273,274,271,272,274,275
+or-glm-5.3-flash,v3,36,108,36,36,36,36,36,36,36,36
+or-gpt-oss-120b,v2.1,275,825,274,274,275,275,274,274,275,275
+or-gpt-oss-120b,v3,36,108,35,36,35,36,36,36,36,36
+qwen4-35b-a3b,v2.1,275,825,275,275,275,275,275,275,275,275
+qwen4-35b-a3b,v3,36,108,36,36,36,36,36,36,36,36
+sea-lion-v5-9b,v2.1,275,825,275,275,275,275,275,275,275,275
+sea-lion-v5-9b,v3,36,108,36,36,36,36,36,36,36,36

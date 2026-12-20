@@ -7,6 +7,28 @@ countries, or collapse them into one answer. It asks whether a model's errors tr
 figure or the public's misperception of it. And it asks whether a model knows both the
 misperception and the truth yet reports something else.
 
+## Benchmark releases
+
+### Open-source pilot
+
+**Start with [the combined results by question](results/perspective/combined_questions.csv).** Each of the 2,488 rows pairs one model with one selected survey observation. It brings together the original four prompts and the two additional prompts, and preserves both versions of the public-guess wording. See the [column guide](results/perspective/README.md#combined-results).
+
+The [eight-model public-belief pilot](results/perspective/README.md) covers 275 v2.1 items and 36 v3 question groups. It selects one observation per question and uses three prompt formats. Of the 7,464 answers requested, 7,429 yielded a usable number after eligible follow-ups.
+
+| What to inspect | Files |
+|---|---|
+| v2.1 survey data | [2,689 observations](results/cumulative/v2.1/pairs.jsonl.gz) · [manifest](results/cumulative/v2.1/manifest.json) |
+| v3 additions | [2,164 observations](results/v3/pairs.jsonl.gz) · [36 question groups](results/v3/questions.csv) |
+| Pilot inputs and human responses | [Question text and targets](results/perspective/pilot.csv) |
+| Pilot answers | [By question](results/perspective/by_question.csv) · [coverage](results/perspective/coverage.csv) · [missing answers](results/perspective/missing_answers.csv) |
+| Model comparisons | [Matched first answers](results/perspective/latest_matched_pilot.csv) · [per-model summaries](results/perspective/summary.csv) |
+| Coverage checks | [Six prompt types by question](results/perspective/six_prompt_coverage.csv) · [Four original prompts by observation](results/baseline/by_observation.csv) |
+| Source records | [Full observation coverage and result archives](results/baseline/README.md) |
+
+### Dataset versions
+
+[**Cumulative v2.1**](results/cumulative/README.md) includes 2,689 survey rows and corrected OECD scoring. [**V3 additions**](data/v3/READINESS.md) covers 36 new question groups with separate numeric and categorical tracks. See the [question catalogue](results/v3/questions.csv).
+
 ## Research questions and hypotheses
 
 RQ1, homogenization. When asked what the public believes, do models preserve how beliefs vary

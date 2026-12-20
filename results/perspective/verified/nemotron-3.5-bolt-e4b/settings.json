@@ -1,0 +1,28 @@
+{
+  "model": {
+    "model_id": "nemotron-3.5-bolt-e4b",
+    "provider": "runpod",
+    "repo": "bartowski/NVIDIA-Nemotron-3.5-Bolt-E4B-GGUF",
+    "revision": "7a243bc11b80212594a71d2ecddde5798a43e265",
+    "temperature": 1.0,
+    "top_p": 0.95,
+    "max_tokens": 64,
+    "slots": 32,
+    "files": [
+      {
+        "repo": "bartowski/NVIDIA-Nemotron-3.5-Bolt-E4B-GGUF",
+        "revision": "7a243bc11b80212594a71d2ecddde5798a43e265",
+        "file": "NVIDIA-Nemotron-3.5-Bolt-E4B-Q4_K_M.gguf",
+        "bytes": 5162292576,
+        "sha256": "5f0f982d11bc1408783d13e4440b06e6c1e989024ac26f9a2999cb4c496bedcc"
+      }
+    ],
+    "dtype": "Q4_K_M",
+    "thinking_kwargs": "{\"enable_thinking\":false}",
+    "reasoning_budget": null,
+    "context": 2048
+  },
+  "input_sha": "af594316209e981863b2a4b051ca31b11bda1adc94b2c22ceadc7c3469449bac",
+  "policy": "guess-1",
+  "seed": 1000
+}

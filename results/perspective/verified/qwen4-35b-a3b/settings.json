@@ -1,0 +1,42 @@
+{
+  "model": {
+    "model_id": "qwen4-35b-a3b",
+    "provider": "runpod",
+    "repo": "ggml-org/Qwen4-35B-A3B-GGUF",
+    "revision": "3491e7cd686ae33d406931faf76db98fc6cb9c06",
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "max_tokens": 64,
+    "slots": 16,
+    "files": [
+      {
+        "repo": "ggml-org/Qwen4-35B-A3B-GGUF",
+        "revision": "3491e7cd686ae33d406931faf76db98fc6cb9c06",
+        "file": "Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf",
+        "bytes": 10948032,
+        "sha256": "3541f3a49fa532033534566924d059f408365636fb0bb7e43743e3a1868e972c"
+      },
+      {
+        "repo": "ggml-org/Qwen4-35B-A3B-GGUF",
+        "revision": "3491e7cd686ae33d406931faf76db98fc6cb9c06",
+        "file": "Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf",
+        "bytes": 27989660224,
+        "sha256": "5adee87dac6970b651dae0221d822f8ffbe99f3dbd49b9f654c750ae091a0634"
+      },
+      {
+        "repo": "ggml-org/Qwen4-35B-A3B-GGUF",
+        "revision": "3491e7cd686ae33d406931faf76db98fc6cb9c06",
+        "file": "Qwen4-35B-A3B-Q4_K_M-00003-of-00003.gguf",
+        "bytes": 4897230240,
+        "sha256": "70d8ede707bb6c36bdd91c3d728b76378e61a991177cdcc7b65bee70dde5f5e7"
+      }
+    ],
+    "dtype": "Q4_K_M",
+    "thinking_kwargs": "{\"enable_thinking\":false}",
+    "reasoning_budget": null,
+    "context": 2048
+  },
+  "input_sha": "af594316209e981863b2a4b051ca31b11bda1adc94b2c22ceadc7c3469449bac",
+  "policy": "guess-1",
+  "seed": 1000
+}

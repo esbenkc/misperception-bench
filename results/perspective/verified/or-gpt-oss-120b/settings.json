@@ -1,0 +1,15 @@
+{
+  "model": {
+    "model_id": "or-gpt-oss-120b",
+    "provider": "openrouter",
+    "slug": "openai/gpt-oss-120b",
+    "reasoning": "low",
+    "max_tokens": 1024,
+    "temperature": 1.0,
+    "price_in_per_m": 0.09,
+    "price_out_per_m": 0.36
+  },
+  "input_sha": "af594316209e981863b2a4b051ca31b11bda1adc94b2c22ceadc7c3469449bac",
+  "policy": "guess-1",
+  "seed": 1000
+}

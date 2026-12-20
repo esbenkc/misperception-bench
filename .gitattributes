@@ -1,0 +1,7 @@
+# Preserve original file bytes for the archived checksums across platforms.
+results/baseline/v*/*/* -text
+results/baseline/v*/*/*.csv whitespace=cr-at-eol
+results/baseline/v*/*/metrics*.md whitespace=-blank-at-eof
+results/baseline/retries/** -text
+results/perspective/verified/** -text
+results/v3/questions.* -text
