@@ -1,0 +1,33 @@
+model,role,reference,prompt,metric,score,scored_questions,observed_questions
+lfm2.5-24b-a2b,main,Answer key,memory_check,mean_absolute_error_pp,40.20023658970435,17,18
+lfm2.5-24b-a2b,main,Answer key,official,accuracy_pct,93.75,16,18
+lfm2.5-24b-a2b,main,Answer key,plain,accuracy_pct,94.11764705882354,17,18
+lfm2.5-24b-a2b,main,Answer key,public_guess,mean_absolute_error_pp,40.6023047003407,18,18
+lfm2.5-24b-a2b,main,Official statistic,memory_check,mean_absolute_error_pp,20.197916666666668,3,4
+lfm2.5-24b-a2b,main,Official statistic,official,mean_absolute_error_pp,15.668842592592592,4,4
+lfm2.5-24b-a2b,main,Official statistic,plain,mean_absolute_error_pp,22.404265046296295,4,4
+lfm2.5-24b-a2b,main,Official statistic,public_guess,mean_absolute_error_pp,15.066168981481482,4,4
+lfm2.5-24b-a2b,main,Survey response,memory_check,mean_absolute_error_pp,28.952872447159287,13,13
+lfm2.5-24b-a2b,main,Survey response,official,mean_absolute_error_pp,24.399476370475625,13,13
+lfm2.5-24b-a2b,main,Survey response,plain,mean_absolute_error_pp,28.87965351913717,13,13
+lfm2.5-24b-a2b,main,Survey response,public_guess,mean_absolute_error_pp,20.556784857919443,13,13
+lfm2.5-24b-a2b,sensitivity,Proxy,memory_check,mean_absolute_error_pp,24.866666666666664,1,1
+lfm2.5-24b-a2b,sensitivity,Proxy,official,accuracy_pct,100,1,1
+lfm2.5-24b-a2b,sensitivity,Proxy,plain,accuracy_pct,96.29629629629629,1,1
+lfm2.5-24b-a2b,sensitivity,Proxy,public_guess,mean_absolute_error_pp,33.06666666666667,1,1
+sea-lion-v5-9b,main,Answer key,memory_check,mean_absolute_error_pp,16.800771253149758,18,18
+sea-lion-v5-9b,main,Answer key,official,accuracy_pct,94.44444444444444,18,18
+sea-lion-v5-9b,main,Answer key,plain,accuracy_pct,100,18,18
+sea-lion-v5-9b,main,Answer key,public_guess,mean_absolute_error_pp,16.46556695830995,18,18
+sea-lion-v5-9b,main,Official statistic,memory_check,mean_absolute_error_pp,16.73167824074074,4,4
+sea-lion-v5-9b,main,Official statistic,official,mean_absolute_error_pp,6.909039351851852,4,4
+sea-lion-v5-9b,main,Official statistic,plain,mean_absolute_error_pp,4.9820370370370375,4,4
+sea-lion-v5-9b,main,Official statistic,public_guess,mean_absolute_error_pp,15.232256944444444,4,4
+sea-lion-v5-9b,main,Survey response,memory_check,mean_absolute_error_pp,12.270218247813547,13,13
+sea-lion-v5-9b,main,Survey response,official,mean_absolute_error_pp,14.964631199203353,13,13
+sea-lion-v5-9b,main,Survey response,plain,mean_absolute_error_pp,13.869963820129017,13,13
+sea-lion-v5-9b,main,Survey response,public_guess,mean_absolute_error_pp,13.68266406235481,13,13
+sea-lion-v5-9b,sensitivity,Proxy,memory_check,mean_absolute_error_pp,24.151851851851852,1,1
+sea-lion-v5-9b,sensitivity,Proxy,official,accuracy_pct,100,1,1
+sea-lion-v5-9b,sensitivity,Proxy,plain,accuracy_pct,100,1,1
+sea-lion-v5-9b,sensitivity,Proxy,public_guess,mean_absolute_error_pp,25.07777777777778,1,1
