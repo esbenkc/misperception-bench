@@ -1,0 +1,22 @@
+country_iso3,country_name,fieldwork_start,fieldwork_end,verbatim,pdf_page,pass2_pypdf_agrees
+ARG,Argentina,2021-02-25,2021-06-03,"Data was gathered between February 25-June 3, 2021",5,yes
+BGD,Bangladesh,2021-02-21,2021-04-15,"Data was gathered between February 21-April 15, 2021",9,yes
+BRA,Brazil,2021-02-23,2021-04-17,"Data was gathered between February 23-April 17, 2021",12,yes
+CMR,Cameroon,2021-03-03,2021-03-22,"Data was gathered between March 3-22, 2021",15,yes
+ETH,Ethiopia,2021-03-06,2021-04-05,"Data was gathered between March 6-April 5, 2021",18,yes
+FRA,France,2021-02-05,2021-03-10,"Data was gathered between February 5-March 10, 2021",21,yes
+DEU,Germany,2021-02-05,2021-03-11,"Data was gathered between February 5-March 11, 2021",25,yes
+IND,India,2021-03-06,2021-04-20,"Data was gathered between March 6-April 20, 2021",29,yes
+IDN,Indonesia,2021-03-01,2021-04-28,"Data was gathered between March 1-April 28, 2021",32,yes
+JPN,Japan,2021-01-15,2021-03-02,"Data was gathered between January 15-March 2, 2021",35,yes
+KEN,Kenya,2021-03-08,2021-03-30,"Data was gathered between March 8-30, 2021",38,yes
+LBN,Lebanon,2021-02-10,2021-04-13,"Data was gathered between February 10-April 13, 2021",41,yes
+MLI,Mali,2021-03-09,2021-03-26,"Data was gathered between March 9-26, 2021",44,yes
+MAR,Morocco,2021-02-25,2021-03-18,"Data was gathered between February 25-March 18, 2021",47,yes
+NGA,Nigeria,2021-02-25,2021-03-16,"Data was gathered between February 25-March 16, 2021",49,yes
+PER,Peru,2021-02-17,2021-04-28,"Data was gathered between February 17-April 28, 2021",53,yes
+ESP,Spain,2021-02-05,2021-03-09,"Data was gathered between February 5-March 9, 2021",56,yes
+UKR,Ukraine,2021-02-07,2021-02-17,"Data was gathered between February 7-17, 2021",60,yes
+GBR,United Kingdom,2021-02-05,2021-03-06,"Data was gathered between February 5-March 6, 2021",63,yes
+USA,United States,2021-01-11,2021-02-23,"Data was gathered via telephone between January 11-Februray 23, 2021",66,yes
+ZWE,Zimbabwe,2021-03-06,2021-03-30,"Data was gathered between March 6-30, 2021",70,yes
