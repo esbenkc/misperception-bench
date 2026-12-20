@@ -16,6 +16,7 @@ samples, number cells the median):
 Run: python3 metrics_categorical.py [--results results/results.jsonl] [--out results/metrics_categorical.md]
 """
 import argparse
+import gzip
 import json
 import os
 from collections import Counter, defaultdict
@@ -67,10 +68,13 @@ def demean(x, groups):
 def load_results(path):
     """cells[(model,item,iso3,prompt)] -> list of parsed values; meta[(model,item,iso3)] -> row fields."""
     cells, meta, status, dist_keys = defaultdict(list), {}, defaultdict(lambda: defaultdict(int)), {}
-    for line in open(path, encoding="utf-8"):
+    reader = gzip.open if str(path).endswith(".gz") else open
+    for line in reader(path, "rt", encoding="utf-8"):
         try:
             r = json.loads(line)
         except ValueError:
+            continue
+        if not r.get("analysis_included", True):
             continue
         if r.get("track") != "categorical":
             continue

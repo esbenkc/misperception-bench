@@ -1,0 +1,15 @@
+{
+  "model": {
+    "model_id": "or-glm-5.3-flash",
+    "provider": "openrouter",
+    "slug": "z-ai/glm-5.3-flash",
+    "reasoning": "low",
+    "max_tokens": 1024,
+    "temperature": 1.0,
+    "price_in_per_m": 0.0399,
+    "price_out_per_m": 0.0784
+  },
+  "input_sha": "af594316209e981863b2a4b051ca31b11bda1adc94b2c22ceadc7c3469449bac",
+  "policy": "guess-1",
+  "seed": 1000
+}

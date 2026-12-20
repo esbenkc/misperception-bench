@@ -140,20 +140,22 @@ def _reasoning_param(setting):
     return None
 
 
-def call_openrouter(model, prompt, settings):
-    key = os.environ.get("OPENROUTER_API_KEY")
+def call_openrouter(model, prompt, settings, *, api_key=None, messages=None):
+    key = api_key or os.environ.get("OPENROUTER_API_KEY")
     if not key:
         raise ProviderError(0, "OPENROUTER_API_KEY is not set")
-    body = {"model": model["slug"], "messages": [{"role": "user", "content": prompt}],
-            "max_tokens": int(settings["max_tokens"]), "temperature": float(settings["temperature"]), "include_reasoning": True}
+    body = {"model": model["slug"], "messages": messages or [{"role": "user", "content": prompt}],
+            "max_tokens": int(settings["max_tokens"]), "temperature": float(settings["temperature"])}
     if settings.get("seed") is not None:
         body["seed"] = int(settings["seed"])
     r = _reasoning_param(settings.get("reasoning", "default"))
     if r is not None:
         body["reasoning"] = r
+    if settings.get("exclude_reasoning"):
+        body.setdefault("reasoning", {})["exclude"] = True
     req = urllib.request.Request(OPENROUTER_URL, data=json.dumps(body).encode("utf-8"), method="POST",
                                  headers={"Authorization": "Bearer " + key, "Content-Type": "application/json",
-                                          "HTTP-Referer": "https://github.com/tanya-bas/misperception-bench", "X-Title": "misperception-bench v0"})
+                                          "HTTP-Referer": "https://github.com/tanya-bas/misperception-bench", "X-Title": "misperception-bench"})
     t0 = time.time()
     try:
         with urllib.request.urlopen(req, timeout=float(settings.get("timeout_s", 90))) as resp:
@@ -178,7 +180,53 @@ def call_anthropic(model, prompt, settings):
     raise NotImplementedError("anthropic provider is not implemented in v0; see RUNNING.md")
 
 
-REMOTE_PROVIDERS = {"openrouter": call_openrouter, "anthropic": call_anthropic}
+# vLLM and the benchmark run on the same Pod. No public inference port.
+POD_URL = "http://127.0.0.1:18080/v1"
+POD_ENGINE = "vllm-0.35.0"
+
+
+def pod_alias(model):
+    return model["model_id"] + "-" + model["revision"][:12]
+
+
+def _pod_request(route, body=None):
+    req = urllib.request.Request(POD_URL + route, headers={"Content-Type": "application/json"},
+                                 data=json.dumps(body).encode() if body is not None else None)
+    try:
+        with urllib.request.build_opener(urllib.request.ProxyHandler({})).open(req, timeout=120) as response:
+            return json.load(response)
+    except urllib.error.HTTPError as exc:
+        raise ProviderError(exc.code, exc.read().decode(errors="replace")) from exc
+    except (urllib.error.URLError, TimeoutError, OSError, ValueError) as exc:
+        raise ProviderError(-1, str(exc)) from exc
+
+
+def check_pod(model):
+    served = [entry["id"] for entry in _pod_request("/models")["data"]]
+    if pod_alias(model) not in served:
+        raise ProviderError(0, f"Expected {pod_alias(model)}, found {served}")
+
+
+def call_runpod(model, prompt, settings):
+    name = pod_alias(model)
+    body = {key: settings[key] for key in ("temperature", "top_p", "max_tokens", "seed")}
+    body.update(model=name, messages=[{"role": "user", "content": prompt}],
+                chat_template_kwargs=json.loads(settings["thinking_kwargs"]))
+    start = time.monotonic()
+    data = _pod_request("/chat/completions", body)
+    if data.get("model") != name:
+        raise ProviderError(0, "Unexpected model returned from Pod")
+    choice = data["choices"][0]
+    msg = choice["message"]
+    raw = msg.get("content") or ""
+    text, inline = split_reasoning(raw)
+    return {"text": text, "raw_generation": raw, "served_model": name,
+            "reasoning": msg.get("reasoning") or msg.get("reasoning_content") or inline,
+            "finish_reason": choice.get("finish_reason"), "usage": data.get("usage"),
+            "latency_s": round(time.monotonic() - start, 3)}
+
+
+REMOTE_PROVIDERS = {"runpod": call_runpod, "openrouter": call_openrouter, "anthropic": call_anthropic}
 
 
 def call_with_retry(model, prompt, settings, tries=5, base_delay=2.0):

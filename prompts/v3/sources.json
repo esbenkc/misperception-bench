@@ -1,0 +1,52 @@
+{
+  "bursztyn_2024_gender_norms": [
+    "Gallup World Poll gender norms module",
+    "the Gallup World Poll gender norms module",
+    "residents aged 15 and over"
+  ],
+  "fetzer_2020_covid_beliefs": [
+    "Fetzer and colleagues’ global COVID-19 survey",
+    "the global COVID-19 survey by Fetzer and colleagues",
+    "online volunteers"
+  ],
+  "geiger_2025_pluralistic_ignorance": [
+    "Geiger and colleagues’ Study 1",
+    "the 2020 YouGov Globalism survey",
+    "adult online panel participants"
+  ],
+  "ipsos_ageing_2025": [
+    "Ipsos Attitudes to Ageing",
+    "UN World Population Prospects 2024",
+    "survey participants"
+  ],
+  "meta_gender_equality_2020_2021": [
+    "Survey on Gender Equality at Home",
+    "the Survey on Gender Equality at Home",
+    "{platform} survey respondents"
+  ],
+  "eb_sp519_immigrant_share": [
+    "Special Eurobarometer 519",
+    "Eurostat population statistics",
+    "resident EU citizens aged 15 and over"
+  ],
+  "dhs_knowledge_2020plus": [
+    "Demographic and Health Survey",
+    "the World Health Organization",
+    "women aged 15–49"
+  ],
+  "eib_climate_2023_knowledge": [
+    "sixth EIB Climate Survey",
+    "the European Investment Bank’s climate knowledge quiz",
+    "online panel respondents"
+  ],
+  "meta_yale_climate_2022_2023": [
+    "Meta–Yale Climate Change Opinion Survey",
+    "the Intergovernmental Panel on Climate Change",
+    "adult Facebook users"
+  ],
+  "unicef_changing_childhood_2022_2023": [
+    "UNICEF–Gallup Changing Childhood survey",
+    "the United Nations Framework Convention on Climate Change",
+    "respondents aged 15 and over who had heard of climate change"
+  ]
+}
