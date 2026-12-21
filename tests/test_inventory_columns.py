@@ -191,3 +191,32 @@ class InventoryColumns(unittest.TestCase):
                 if sid.startswith('geiger'):
                     self.assertTrue(r['response_option'])
                     self.assertEqual(r['survey_year'], '2020')
+
+    def test_statistical_references_by_place(self):
+        studies = {s['survey_id']: s for s in inventory()[0]}
+        for sid, expected in {
+            'ipsos_perils_2020_causes_of_death_deck': (6, 190, 184),
+            'ipsos_ageing_2025': (3, 96, 96),
+            'ipsos_perils_2024_report': (3, 90, 0),
+            'burden_ono_2020': (2, 51, 51),
+            'eb_sp519_immigrant_share': (2, 54, 27),
+            'ipsos_homicide_2024': (1, 30, 0),
+        }.items():
+            groups = studies[sid]['questions']
+            rows = [r for g in groups for r in g['samples']]
+            self.assertEqual((len(groups), len(rows), sum(bool(r['latest_pct']) for r in rows)), expected)
+            self.assertEqual(len({(r['place_id'], r['question_id']) for r in rows}), len(rows))
+            for r in rows:
+                self.assertTrue(0 <= float(r['human_response_pct']) <= 100)
+                self.assertTrue(r['fieldwork_source'] and r['study_source'])
+                self.assertTrue(bool(r['fieldwork_pct']) != bool(r['fieldwork_answer']))
+                self.assertEqual(r['analysis_role'] == 'sensitivity', r['question_id'] == 'immigrants_more_legal_or_illegal')
+                if r['latest_pct']:
+                    self.assertTrue(0 <= float(r['latest_pct']) <= 100)
+                    self.assertGreater(int(r['latest_year']), int(r['fieldwork_year']))
+                    self.assertTrue(r['latest_source'] and r['latest_source_type'])
+        eb = studies['eb_sp519_immigrant_share']
+        record = next(g['samples'][0] for g in eb['questions'] if g['samples'][0]['fieldwork_pct'])
+        self.assertEqual(record['fieldwork_year'], '2022')
+        with self.assertRaises(ValueError):
+            validate_wave_references(eb, [dict(record, fieldwork_year='2025')])

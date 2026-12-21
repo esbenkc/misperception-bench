@@ -90,6 +90,11 @@ tbody tr:hover{background:#f3f8f7}mark{background:#def3e9;color:#155b48;border-r
 #detail .paired>#questions>tr:not(.history)>td:is(:nth-child(2),:nth-child(3),:nth-child(5),:nth-child(9),:last-child){width:auto}
 #detail .paired>#questions>tr:not(.history)>td:is(:nth-child(9),:nth-child(11)){width:11%;overflow-wrap:anywhere}
 #detail .paired>#questions>tr:not(.history)>td:nth-child(7){background:#f1f6fc}
+#detail table.statistical{min-width:1480px}
+#detail table.statistical th:nth-child(3){width:18%}
+#detail table.statistical th:nth-child(9),#detail table.statistical th:nth-child(11){width:10%}
+#detail table.statistical td:nth-child(7){background:#f1f6fc}
+#detail table.statistical td,#detail table.statistical th{padding:10px 7px}
 </style>
 <main><header><strong>LOST IN AVERAGE &nbsp; / &nbsp; SURVEY INVENTORY</strong><span id="status">Saved snapshot</span></header>
 <section id="inventory"><h1>Studies</h1>
@@ -215,6 +220,17 @@ function hasComparison(r){
         r.latest_year!==r.fieldwork_year || r.latest_source!==r.fieldwork_source;
 
 }
+function pairedHeaders(head){
+ head.cells[5].textContent='Study-period GT';
+ head.cells[6].textContent='Recent GT';
+ head.cells[7].textContent='Study GT date';
+ head.cells[8].textContent='Study GT source';
+ for(const label of ['Recent GT source','Recent GT date']){
+  const th=add(head,'th',label);
+  th.className='recent';
+  head.insertBefore(th,head.cells[9]);
+ }
+}
 function showWaves(cell,samples,study){
  const table=add(cell,'table','');table.className='waves';
  const head=table.createTHead().insertRow();
@@ -225,7 +241,14 @@ function showWaves(cell,samples,study){
   head.cells[5].textContent='Reported by target group';
  }
  if(samples[0].survey_answer&&!samples[0].respondent_group)head.cells[5].textContent='Measured survey response';
- if(samples[0].question_template)head.cells[5].textContent='Survey comparison';
+ if(samples[0].question_template&&samples[0].survey_answer)head.cells[5].textContent='Survey comparison';
+ const paired=!!samples[0].analysis_role;
+ if(paired){
+  pairedHeaders(head);
+  head.cells[0].textContent='Fieldwork';
+  if(samples[0].analysis_role==='sensitivity')head.cells[5].textContent='Proxy only';
+  table.classList.add('statistical');
+ }
  if(samples[0].market_code)head.cells[0].textContent='Survey / fieldwork';
  const body=table.createTBody();
  for(const r of samples){
@@ -245,9 +268,16 @@ function showWaves(cell,samples,study){
 
   waveReference(tr,r,true);
   completeColumns(tr,r,study);
+  if(paired)inlineComparison(tr,r);
  }
 }
 function inlineComparison(tr,r){
+ if(r.analysis_role==='sensitivity'){
+  tr.cells[6].textContent='N/A';
+  tr.insertCell(9).textContent='N/A';
+  tr.insertCell(10).textContent='N/A';
+  return;
+ }
  const value=tr.cells[6],date=tr.insertCell(9),source=tr.insertCell(10);
  if(!hasComparison(r)){
   value.textContent=r.latest_status==='fixed event'?'N/A':r.latest_year?'Same reference':'—';
@@ -259,6 +289,30 @@ function inlineComparison(tr,r){
  date.textContent=r.latest_year;
  referenceSource(source,r,'latest');
  if(r.latest_status==='approximate')add(source,'small','Approximate');
+}
+function percentRange(records,key){
+ const values=records.map(r=>parseFloat(r[key]));
+ const lo=Math.min(...values),hi=Math.max(...values);
+ return lo===hi?lo+'%':lo+'–'+hi+'%';
+}
+function statisticalSummary(tr,samples,study){
+ const unique=key=>[...new Set(samples.map(r=>r[key]))];
+ const item=samples[0],recent=samples.filter(hasComparison);
+ const answer=item.fieldwork_answer?(unique('fieldwork_answer').length===1?item.fieldwork_answer:'Varies by country'):percentRange(samples,'fieldwork_pct');
+ const summary={...item,fieldwork_year:unique('fieldwork_year').join(', '),latest_pct:'',latest_answer:'',latest_year:'',latest_source:'',latest_notes:'',source_table:''};
+ if(recent.length){
+  Object.assign(summary,{latest_pct:percentRange(recent,'latest_pct').slice(0,-1),latest_year:recent[0].latest_year,latest_source:recent[0].latest_source,latest_source_type:recent[0].latest_source_type,latest_status:'range'});
+ }
+ const human=tr.insertCell();human.textContent=percentRange(samples,'human_response_pct');
+ const ref=tr.insertCell();ref.textContent=answer;
+ const source=tr.insertCell();
+ const byType=new Map(samples.map(r=>[r.fieldwork_source_type,r.fieldwork_source]));
+ for(const [kind,url] of byType){
+  const link=add(source,'a',kind+' ↗');link.href=url;link.target='_blank';link.rel='noopener';link.style.display='block';
+ }
+ completeColumns(tr,summary,study);
+ inlineComparison(tr,summary);
+ if(recent.length&&recent.length<samples.length)add(tr.cells[6],'small',recent.length+' of '+samples.length+' places');
 }
 function questionRow(body,study,group){
  const samples=group.samples||[group],item=samples[0];
@@ -279,13 +333,13 @@ function questionRow(body,study,group){
  }else if(!item.question_template&&item.respondent_group&&item.wording_status.startsWith('Reconstructed')){
   add(q,'small','Estimation prompt reconstructed');
  }
- const prompt=item.question_template?'View '+samples.length+' estimates and sources':item.market_code?'View '+samples.length+' results and wording':item.respondent_group?'View '+samples.length+' group estimates and wording':'View responses and sources';
+ const prompt=item.analysis_role?'View '+samples.length+' places and sources':item.question_template?'View '+samples.length+' estimates and sources':item.market_code?'View '+samples.length+' results and wording':item.respondent_group?'View '+samples.length+' group estimates and wording':'View responses and sources';
  const hint=expandable?add(q,'small',prompt):null;
  const geo=tr.insertCell();geo.textContent=item.market_code?new Set(samples.map(r=>r.market_code)).size:london?'2':'1';
  add(geo,'small',single?sampleLabel(item,study):item.market_code?'Markets':london?'UK + London':item.population?'UK':study.country);
  if(item.question_template&&!single){
   geo.textContent=new Set(samples.map(r=>r.place_id)).size;
-  add(geo,'small',study.countries==='1'?'US geographies':'Countries / regions');
+  add(geo,'small',item.question_id==='women_share_state_legislature'?'States':study.countries==='1'?'US geographies':'Countries / regions');
  }
  const waveCell=tr.insertCell();
  waveCell.textContent=!item.topic&&waves.size>1?waves.size:'—';
@@ -297,6 +351,8 @@ function questionRow(body,study,group){
   if(item.respondent_group)add(human,'small',item.respondent_group+' estimating '+item.target_group);
   waveReference(tr,item);
   if(item.target_group)add(tr.cells[4],'small',item.target_group);
+ }else if(item.analysis_role){
+  statisticalSummary(tr,samples,study);
  }else if(item.question_template){
   const human=tr.insertCell(),comparison=tr.insertCell(),source=tr.insertCell();
   const range=(rows,key)=>{
@@ -369,10 +425,10 @@ function questionRow(body,study,group){
  waveReference(tr,item);
  }
  const dates=study.survey_id==='inflation_perceived_2025'?[...new Set(samples.map(r=>r.fieldwork_year))].sort():[];
- completeColumns(tr,item,study,dates.join(', '));
+ if(single||!item.analysis_role)completeColumns(tr,item,study,dates.join(', '));
  if(item.question_template&&metrics.length>1)tr.cells[4].textContent=metrics.join(' / ');
  if(item.topic&&metrics.length>1)tr.cells[4].textContent='2023 · Share correct. 2020–21 · Share correct on both items.';
- if(body.closest('table').classList.contains('paired'))inlineComparison(tr,item);
+ if((single||!item.analysis_role)&&body.closest('table').classList.contains('paired'))inlineComparison(tr,item);
  if(!expandable)return;
  const panel=body.insertRow();panel.hidden=true;panel.className='history';
  const cell=panel.insertCell();cell.colSpan=tr.cells.length;
@@ -390,30 +446,26 @@ function showStudy(study){
 
  const financial=study.survey_id==='oecd_infe';
  const inflation=study.survey_id==='inflation_perceived_2025';
- const beliefs=!!study.questions[0]?.samples?.[0]?.question_template;
+ const grouped=!!study.questions[0]?.samples?.[0]?.question_template;
+ const beliefs=grouped&&study.question_type==='Second-order belief';
+ const statistics=grouped&&!beliefs;
  const mic=study.survey_id==='moreincommon';
  const survey=study.question_type==='Second-order belief';
  const table=el('questions').closest('table'),head=table.tHead.rows[0];
  head.querySelectorAll('.recent').forEach(th=>th.remove());
  const headings=head.cells;
- const paired=study.questions.some(g=>hasComparison(g.samples?g.samples[0]:g));
+ const paired=statistics||study.questions.some(g=>(g.samples||[g]).some(hasComparison));
  table.classList.toggle('paired',paired);
  headings[2].textContent=inflation?'Surveys':'Waves';
  headings[0].textContent=financial?'OECD question':inflation?'Example question':mic?'Statement':'Human question';
- headings[3].firstChild.textContent=beliefs?'Average guess (%)':financial?'Human response range':inflation?'Perceived inflation':mic?'Average guess':'Latest human response';
+ headings[3].firstChild.textContent=statistics?'Human response (%)':beliefs?'Average guess (%)':financial?'Human response range':inflation?'Perceived inflation':mic?'Average guess':'Latest human response';
  headings[5].textContent=beliefs?'Survey comparison (%)':mic?'Reported by target group':survey?'Measured survey response':'Ground truth for this wave';
  headings[8].textContent=survey?'Survey source':'Ground truth source';
  headings[6].textContent='Ground truth timing';
  headings[7].textContent='Reference date';
  if(paired){
-  headings[5].textContent='Study-period GT';
-  headings[6].textContent='Recent GT';
-  headings[7].textContent='Study GT date';
-  headings[8].textContent='Study GT source';
-  for(const label of ['Recent GT source','Recent GT date']){
-   const th=document.createElement('th');th.className='recent';th.textContent=label;
-   head.insertBefore(th,headings[9]);
-  }
+  pairedHeaders(head);
+  if(study.survey_id==='eb_sp519_immigrant_share')headings[5].textContent='Study GT or proxy';
  }
  el('filter').hidden=survey||study.latest_coverage==='N/A';
  questionDownload(study);
@@ -423,6 +475,18 @@ function showStudy(study){
  if(study.survey_id.startsWith('annenberg_'))el('caption').textContent='Each wave retains the archived wording and answer key. The 2022 phone and online samples are separate. The latest Court statistic is an approximate comparison.';
  if(study.survey_id==='esri_2025_ireland'){
   el('caption').textContent='Estimates are weighted means after excluding the highest 5% of guesses. Counts out of 100 are shown as percentages. The seven reference statistics are approximate. See the source notes for differences in population and definitions. No newer comparable figures have been verified.';
+ }
+ if(statistics){
+  const notes={
+   ipsos_perils_2020_causes_of_death_deck:'WHO death shares are for 2019 and 2023. Hong Kong has separate references. Five of its six measurement dates are unknown.',
+   ipsos_ageing_2025:'UN projections use 1 January of each year. The older age bands are 65+ and 75+. The younger band includes age 18.',
+   ipsos_perils_2024_report:'Reference years differ by question. Wealth measures personal wealth as a proxy for household wealth.',
+   burden_ono_2020:'The federal question has one US response. The state question has a separate response from each of the 50 states.',
+   eb_sp519_immigrant_share:'The non-EU-born share uses 1 January 2022, the closest measurement to late 2021 fieldwork. The legal-status item uses a proxy and is for sensitivity analysis only.',
+   ipsos_homicide_2024:'The benchmark uses a 10% change threshold. Some countries lack 2000 or 2024 data. Each row shows the actual years used.'
+  };
+  el('studyInfo').textContent=study.fieldwork_dates+' · '+study.unique_questions+' question groups · '+study.latest_coverage+' statistical references with newer values';
+  el('caption').textContent='Ranges cover the displayed places. A dash means no later comparison has been verified. '+notes[study.survey_id];
  }
  if(beliefs){
   const notes={
@@ -452,8 +516,8 @@ function showStudy(study){
  const query=el('find').value.trim().toLowerCase(),filter=el('filter').value;
  const body=el('questions');body.replaceChildren();
  for(const group of study.questions){
-  if(financial||beliefs){
-   const samples=group.samples.filter(r=>[r.country,r.market_code,r.survey_name,r.question,r.topic,r.response_format,r.publication_year,r.response_option,r.respondent_group,r.target_group,r.fieldwork_start].join(' ').toLowerCase().includes(query));
+  if(financial||grouped){
+   const samples=group.samples.filter(r=>(!statistics||!filter||r.latest_status===filter)&&[r.country,r.market_code,r.survey_name,r.question,r.topic,r.response_format,r.publication_year,r.response_option,r.respondent_group,r.target_group,r.fieldwork_start].join(' ').toLowerCase().includes(query));
    if(samples.length){
     const toggle=questionRow(body,study,{samples});
     if(query)toggle?.click();
@@ -632,7 +696,10 @@ def validate_wave_references(study, questions):
         year = row.get(prefix + '_year', '')
         first = re.search(r'\b(?:19|20)\d{2}\b', year)
         end = row.get('fieldwork_end') or study['survey_year']
-        if first and int(first[0]) > int(end[:4]):
+        nearest_january = (study['survey_id'] == 'eb_sp519_immigrant_share' and
+                           row['question_id'] == 'immigrant_share_non_eu_born' and
+                           end == '2021-12-03' and year == '2022')
+        if first and int(first[0]) > int(end[:4]) and not nearest_january:
             raise ValueError(f'{key}: reference {year} starts after fieldwork {end}')
         if row.get('wave') and row.get('substudy') == 'political' and year != end[:4]:
             raise ValueError(f'{key}: party control must match the survey year')

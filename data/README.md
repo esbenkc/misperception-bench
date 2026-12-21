@@ -102,3 +102,16 @@ The human prediction target is the mean estimate (`human_response_pct`). The sep
 - [Geiger](references/geiger_2025_pluralistic_ignorance.csv) has one question with five options per country. The estimates were gathered in 2022 and the comparison survey in 2020.
 
 Run `python3 scripts/export_inventory.py /path/to/inventory.html` to create a standalone snapshot with embedded downloads.
+
+## Statistical beliefs by geography
+
+The six source extracts below cover 17 question groups and 511 results. The two 2024 Ipsos extracts use the same fieldwork. The main human score is a percentage. For categorical questions the metric column distinguishes the share correct from the share selecting a proxy. A missing newer comparison means we have not verified a later comparable observation. Source dates are measurement years, independent of the publication year.
+
+| Extract | Study reference | Later comparison |
+|---|---|---|
+| [Causes of death](references/ipsos_perils_2020_causes_of_death_deck.csv) | WHO 2019 and six Hong Kong references. Five Hong Kong dates are unknown. Saudi Arabia lacks two questions. | WHO 2023 for 184 records, using the same cause codes and all-age denominator as in 2019. |
+| [Ageing](references/ipsos_ageing_2025.csv) | UN WPP 2024 medium projection for 1 January 2025 | Same projection series for 1 January 2026. Calculate ages 0–18, 65+ and 75+ as shares of ages 0–100+, including both sexes. |
+| [Perils of Perception](references/ipsos_perils_2024_report.csv) | World Bank migrant stock 2024, Pew 2020 and WID 2024 | No newer matched series verified. WID measures personal wealth and the question refers to households. |
+| [Women in politics](references/burden_ono_2020.csv) | Congress and state legislature seats in 2019 | CAWP 2026 snapshot. Congress excludes non-voting delegates. Numerators and denominators appear in the notes. |
+| [Immigration](references/eb_sp519_immigrant_share.csv) | Eurostat 1 January 2022, nearest to late 2021 fieldwork. The legal-status item uses an indirect comparison only. | Eurostat 1 January 2025 for non-EU birthplace, using the same population denominator. Exclude the legal-status proxy from primary scoring. |
+| [Homicide trends](references/ipsos_homicide_2024.csv) | UNODC and World Bank rates per 100,000. A change of at least 10% counts as higher or lower. Ten countries have substitute dates. | No separate later trend verified. |
