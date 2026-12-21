@@ -26,14 +26,14 @@ nav{margin:18px 0 12px}input{font:inherit;padding:10px;border:1px solid #cad7d3;
 table{border-collapse:collapse;width:100%;font-size:14px}
 td,th{padding:14px 12px;text-align:left;border-bottom:1px solid #e2e9e6;vertical-align:top}
 th{background:#193e40;color:white;font-size:12px}td:first-child{min-width:145px;font-weight:650}
-td:nth-child(5){min-width:165px}td:last-child{min-width:210px}small{display:block;color:#526d6a;margin:6px 0;font-weight:400}
+td:nth-child(5),td:nth-child(6){min-width:190px}td:last-child{min-width:210px}small{display:block;color:#526d6a;margin:6px 0;font-weight:400}
 tbody tr:hover{background:#f3f8f7}mark{background:#def3e9;color:#155b48;border-radius:5px;padding:3px 7px}
 </style>
 <main><header><strong>LOST IN AVERAGE &nbsp; / &nbsp; SURVEY INVENTORY</strong><span id="status">Saved snapshot</span></header>
 <h1>Studies</h1>
 <nav><input type="search" id="search" aria-label="Search studies" placeholder="Search studies or sources">
 <span id="count"></span><a href="studies.csv" download>Download CSV ↓</a></nav>
-<div class="frame"><table><thead><tr><th>Study</th><th>Unique questions</th><th>Geographic coverage</th><th>Survey year</th><th>Summary</th><th>Question type</th><th>Ground truth data type</th><th>Output data type</th><th>Closest to fieldwork</th><th>Latest available</th><th>Sources</th></tr></thead><tbody id="body"></tbody></table></div>
+<div class="frame"><table><thead><tr><th>Study</th><th>Unique questions</th><th>Countries / states</th><th>Survey year</th><th>One-line description</th><th>Example question</th><th>Question type</th><th>Ground truth data type</th><th>Output data type</th><th>Closest to fieldwork</th><th>Latest available</th><th>Sources</th></tr></thead><tbody id="body"></tbody></table></div>
 <p>Coverage includes approximate matches. Latest coverage excludes fixed events. Download the references to compare percentages, dates and source definitions.</p></main>
 <script>
 let rows=__ROWS__,version="__HASH__";
@@ -47,9 +47,10 @@ function refresh(){
   const add=(parent,tag,text)=>{const c=document.createElement(tag);c.textContent=text;parent.append(c);return c};
   tr.insertCell().textContent=r.study;
   tr.insertCell().textContent=r.unique_questions;
-  const geo=tr.insertCell();geo.textContent=r.country;
-  add(geo,'small',r.countries+(r.countries==='1'?' country':' countries')+' · '+r.states_or_regions+' states/regions');
-  tr.insertCell().textContent=r.survey_year;tr.insertCell().textContent=r.summary;
+  const geo=tr.insertCell();geo.textContent=r.number_of_countries_states;
+  add(geo,'small',r.country+' · '+r.countries+(r.countries==='1'?' country':' countries')+' · '+r.states_or_regions+' states/regions');
+  tr.insertCell().textContent=r.survey_year;tr.insertCell().textContent=r.one_line_description;
+  tr.insertCell().textContent=r.example_question;
   for(const key of ['question_type','ground_truth_data_type','output_data_type'])add(tr.insertCell(),'mark',r[key]);
   const field=tr.insertCell();field.style.minWidth='165px';
   field.textContent=r.fieldwork_coverage+' · '+r.fieldwork_dates;
