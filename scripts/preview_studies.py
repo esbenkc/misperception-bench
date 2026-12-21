@@ -67,6 +67,9 @@ let rows=__ROWS__,version="__HASH__";
 const layout="__LAYOUT__";
 const el=id=>document.getElementById(id);
 const add=(parent,tag,text)=>{const c=document.createElement(tag);c.textContent=text;parent.append(c);return c};
+function fullQuestion(text){
+ return text.replace('American adults... ', 'American adults ');
+}
 function publisher(url){
  if(!url)return '';
  const host=new URL(url).hostname;
@@ -93,13 +96,13 @@ function showStudy(study){
  el('studyTitle').textContent=study.study;
  el('studyInfo').textContent=[study.country,study.fieldwork_dates,study.questions.length+' questions','References reviewed '+study.as_of].join('  ·  ');
  el('download').href=study.references_file;
- el('caption').textContent='Score the model’s public-guess prediction against the average percentage estimated by respondents. The two factual references measure the actual group share. Wording combines the published question stem and chart label. Publication year indicates an unknown measurement date.';
+ el('caption').textContent='Score the model’s public-guess prediction against the average percentage estimated by respondents. The two factual references measure the actual group share. Questions join the published stem and chart label. The CSV retains the original punctuation. Publication year indicates an unknown measurement date.';
  const query=el('find').value.trim().toLowerCase(),filter=el('filter').value;
  const body=el('questions');body.replaceChildren();
  for(const item of study.questions){
   if(filter&&item.latest_status!==filter)continue;
-  if(query&&![...Object.values(item),publisher(item.fieldwork_source),publisher(item.latest_source)].join(' ').toLowerCase().includes(query))continue;
-  const tr=body.insertRow();tr.insertCell().textContent=item.question;
+  if(query&&![fullQuestion(item.question),...Object.values(item),publisher(item.fieldwork_source),publisher(item.latest_source)].join(' ').toLowerCase().includes(query))continue;
+  const tr=body.insertRow();tr.insertCell().textContent=fullQuestion(item.question);
   tr.insertCell().textContent=item.human_mean_pct?item.human_mean_pct+'%':'Unavailable';
   reference(tr,item,'latest');reference(tr,item,'fieldwork');
  }
@@ -112,7 +115,7 @@ function refresh(){
  const body=el('body'),q=el('search').value.trim().toLowerCase();
  body.replaceChildren();
  for(const r of rows){
-  if(!Object.values(r).join(' ').toLowerCase().includes(q))continue;
+  if(![fullQuestion(r.example_question),...Object.values(r)].join(' ').toLowerCase().includes(q))continue;
   const tr=body.insertRow();
   const name=tr.insertCell();
   if(r.questions){
@@ -124,7 +127,7 @@ function refresh(){
   const geo=tr.insertCell();geo.textContent=r.number_of_countries_states;
   add(geo,'small',r.country+' · '+r.countries+(r.countries==='1'?' country':' countries')+' · '+r.states_or_regions+' states/regions');
   tr.insertCell().textContent=r.survey_year;tr.insertCell().textContent=r.one_line_description;
-  tr.insertCell().textContent=r.example_question;
+  tr.insertCell().textContent=fullQuestion(r.example_question);
   for(const key of ['question_type','ground_truth_data_type','output_data_type'])add(tr.insertCell(),'mark',r[key]);
   const sources=tr.insertCell();sources.textContent=r.ground_truth_source;
   if(r.references_file){const link=add(sources,'a','Compare references ↓');link.href=r.references_file;link.download='';link.style.display='block'}
