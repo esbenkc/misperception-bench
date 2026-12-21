@@ -10,6 +10,9 @@
 | 2026-12-20 | UNICEF — Changing Childhood | 1 | Climate knowledge excluded during inventory review. |
 | 2026-12-20 | Dechezleprêtre et al. — Climate Knowledge | 14 | Climate knowledge excluded during inventory review. |
 | 2026-12-20 | EIB — Climate Knowledge | 10 | Climate knowledge excluded during inventory review. |
+| 2026-12-20 | [Eurobarometer 516 — Science](eb516_volume_a.csv) | 10 | True/false format excluded, as for OECD. |
+| 2026-12-20 | [Eurobarometer 522 — Antibiotics](eb522_volume_a.csv) | 4 | True/false format excluded, as for OECD. |
+| 2026-12-20 | [Eurobarometer 104 — EU Knowledge](eb104_volume_a.csv) | 3 | True/false format excluded, as for OECD. |
 
 [Study metadata](studies.csv) retains the inventory entry for restoration.
 
@@ -52,5 +55,8 @@ The 27 questions count the runnable records only. The supplement also retains EI
 |---|---|---|---|
 | 2026-12-20 | Eurobarometer 519 | [Legal versus irregular residence, 27 countries](eb_sp519_legal_status.csv) | Permit counts and detections cannot establish which population is larger. The non-EU-born share remains in the inventory. |
 | 2026-12-20 | KCL — Mistaken Britain | [Historical trends, 15 questions and 45 results](kcl_2026_historical_trends.csv) | Change questions are hard to measure consistently across time periods and response scales. |
+| 2026-12-20 | Gapminder — Refugees | [UNHCR funding in 1990 and 2022](gapminder_unhcr_funding.csv) | Choices measure relative change over time. All seven countries are retained here. |
+
+The three Eurobarometer extracts contain 380, 108 and 111 responses. The Gapminder file can be appended to the remaining eight questions. All four extracts retain the original options, response shares, keys and source references. The original v4 records remain unchanged.
 
 The KCL archive covers five crime trends in England and Wales, six London crime trends, police staffing, London air quality, net migration and small boat crossings. All response variants, sources and answer keys are preserved.

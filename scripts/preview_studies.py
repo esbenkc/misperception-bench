@@ -129,6 +129,10 @@ function waveReference(tr,item,expanded=false){
  const value=tr.insertCell(),source=tr.insertCell();
  const survey=!!item.survey_answer;
  const period=survey?'survey':'fieldwork';
+ if(item.ground_truth_data_type==='N/A'&&!survey){
+  value.textContent=source.textContent='N/A';
+  return;
+ }
  const answer=item[period+'_answer']||item.fieldwork_pct+'%';
  add(value,'strong',answer);
  const rates=item.fieldwork_notes?.match(/^Rates per 100,000: ([0-9.]+) in ([0-9]{4}) and ([0-9.]+) in ([0-9]{4})/);
@@ -168,9 +172,10 @@ function sampleLabel(r,study){
 function completeColumns(tr,r,study,date){
  const survey=!!r.survey_answer;
  tr.insertCell(4).textContent=r.human_statistic||study.human_ground_truth_metric;
- tr.insertCell(6).textContent=survey?'N/A':'Study period';
+ const noKey=r.ground_truth_data_type==='N/A'&&!survey;
+ tr.insertCell(6).textContent=survey||noKey||r.fieldwork_year==='N/A'?'N/A':'Study period';
  const year=tr.insertCell(7);
- year.textContent=study.survey_id==='oecd_infe'?'N/A':date||(survey?r.survey_year:r.fieldwork_year)||'Unknown';
+ year.textContent=noKey||study.survey_id==='oecd_infe'?'N/A':date||(survey?r.survey_year:r.fieldwork_year)||'Unknown';
  if(r.fieldwork_match==='unknown')add(year,'small','Publication year only');
  if(r.fieldwork_match==='approximate')add(tr.cells[8],'small','Approximate');
  tr.insertCell().textContent=r.ground_truth_data_type;
@@ -188,7 +193,9 @@ function surveyDetails(date,r,study){
   }
   if(r.question_template){
    date.textContent=[...new Set([r.fieldwork_start,r.fieldwork_end])].join(' – ');
-   const link=add(date,'a','Study ↗');link.href=r.study_source;link.target='_blank';link.rel='noopener';
+   const link=add(date,'a',study.survey_id==='dhs_knowledge_2020plus'?'Questionnaire ↗':'Study ↗');link.href=r.study_source;
+   if(study.survey_id==='dhs_knowledge_2020plus')add(date,'small',r.wave);
+   if(study.survey_id==='conspiracy_2020')add(date,'small',r.source_table);link.target='_blank';link.rel='noopener';
    link.style.display='block';
    if(r.n)add(date,'small','n = '+r.n);
   }
@@ -327,6 +334,9 @@ function questionRow(body,study,group){
  const samples=group.samples||[group],item=samples[0];
  const london=samples.find(r=>r.population==='London residents');
  const waves=new Set(samples.map(r=>r.wave||r.fieldwork_start||study.fieldwork_dates));
+ const dhs=study.survey_id==='dhs_knowledge_2020plus';
+ const repeatedPlaces=dhs?[...new Set(samples.filter(r=>samples.some(s=>s.place_id===r.place_id&&s.wave!==r.wave)).map(r=>r.country))]:[];
+ const repeats=dhs?(repeatedPlaces.length?Math.max(...samples.map(r=>samples.filter(s=>s.place_id===r.place_id).length)):1):waves.size;
  const tr=body.insertRow(),q=tr.insertCell();
  const single=samples.length===1;
  const expandable=!single;
@@ -351,8 +361,8 @@ function questionRow(body,study,group){
   add(geo,'small',item.question_id==='women_share_state_legislature'?'States':study.countries==='1'?'US geographies':'Countries / regions');
  }
  const waveCell=tr.insertCell();
- waveCell.textContent=!item.topic&&waves.size>1?waves.size:'—';
- waveCell.title=item.topic?'Latest result per market':waves.size>1?'Repeated survey results':'No repeat results available';
+ waveCell.textContent=!item.topic&&repeats>1?(dhs?repeats+' in '+repeatedPlaces.join(', '):repeats):'—';
+ waveCell.title=item.topic?'Latest result per market':repeats>1?'Repeated survey results':'No repeat results available';
  const metrics=[...new Set(samples.map(r=>r.human_statistic))];
  if(single){
   const human=tr.insertCell();
@@ -362,6 +372,9 @@ function questionRow(body,study,group){
   if(item.target_group)add(tr.cells[4],'small',item.target_group);
  }else if(item.analysis_role){
   statisticalSummary(tr,samples,study);
+ }else if(groupedResponses(study)){
+  tr.insertCell().textContent=percentRange(samples,'human_response_pct');
+  waveReference(tr,item);
  }else if(item.question_template){
   const human=tr.insertCell(),comparison=tr.insertCell(),source=tr.insertCell();
   const range=(rows,key)=>{
@@ -450,6 +463,9 @@ function questionRow(body,study,group){
  tr.onclick=e=>{if(!e.target.closest('a,button,details')&&!window.getSelection().toString())button.click()};
  return button;
 }
+function groupedResponses(study){
+ return ['conspiracy_2020','dhs_knowledge_2020plus','gapminder_refugee_2023_report'].includes(study.survey_id);
+}
 function showStudy(study){
  el('studyTitle').textContent=(study.parent?study.parent+' / ':'')+study.study;
 
@@ -457,7 +473,7 @@ function showStudy(study){
  const inflation=study.survey_id==='inflation_perceived_2025';
  const grouped=!!study.questions[0]?.samples?.[0]?.question_template;
  const beliefs=grouped&&study.question_type==='Second-order belief';
- const statistics=grouped&&!beliefs;
+ const statistics=grouped&&!beliefs&&!groupedResponses(study);
  const mic=study.survey_id==='moreincommon';
  const survey=study.question_type==='Second-order belief';
  const table=el('questions').closest('table'),head=table.tHead.rows[0];
@@ -467,7 +483,7 @@ function showStudy(study){
  table.classList.toggle('paired',paired);
  headings[2].textContent=inflation?'Surveys':'Waves';
  headings[0].textContent=financial?'OECD question':inflation?'Example question':mic?'Statement':'Human question';
- headings[3].firstChild.textContent=statistics?'Human response (%)':beliefs?'Average guess (%)':financial?'Human response range':inflation?'Perceived inflation':mic?'Average guess':'Latest human response';
+ headings[3].firstChild.textContent=statistics?'Human response (%)':beliefs?'Average guess (%)':financial||groupedResponses(study)?'Human response range':inflation?'Perceived inflation':mic?'Average guess':'Latest human response';
  headings[5].textContent=beliefs?'Survey comparison (%)':mic?'Reported by target group':survey?'Measured survey response':'Ground truth for this wave';
  headings[8].textContent=survey?'Survey source':'Ground truth source';
  headings[6].textContent='Ground truth timing';
@@ -476,7 +492,7 @@ function showStudy(study){
   pairedHeaders(head);
  }
  el('filter').querySelector('[value="study_recent"]').hidden=!statistics;
- el('filter').hidden=survey||study.latest_coverage==='N/A';
+ el('filter').hidden=groupedResponses(study)||survey||study.latest_coverage==='N/A';
  questionDownload(study);
  el('studyInfo').textContent=[study.country,study.fieldwork_dates,study.questions.length+' questions','References reviewed '+study.as_of].join('  ·  ');
  el('caption').textContent='Score the model’s public-guess prediction against the average percentage estimated by respondents. The main reference is the closest available to fieldwork. Recent GT shows a later reference where available. Questions join the published stem and chart label. The CSV retains the original punctuation. Publication year indicates an unknown measurement date.';
@@ -519,6 +535,15 @@ function showStudy(study){
   const count=study.questions.reduce((n,g)=>n+g.samples.length,0);
   el('studyInfo').textContent=[study.survey_year,study.questions.length+' questions',study.number_of_countries_states+' markets',count+' results'].join(' · ');
   el('caption').textContent='Each question uses the latest available fieldwork per market. Compound interest required both calculations in 2020 and 2021. The 2023 release scores the five-year answer alone. Wording follows OECD English templates. Expand for fieldwork dates, scoring and sample notes.';
+ }
+ if(groupedResponses(study)){
+  const captions={
+   conspiracy_2020:'Unweighted share answering probably or definitely true, calculated before rounding. Factual GT is N/A. Five countries per statement, 17 countries across the public subset.',
+   gapminder_refugee_2023_report:'Share choosing the published answer from three options. The date describes the reference statistic. The report gives a combined sample of 1,632. No recent comparison has been verified for the undated host-country ranking.',
+   dhs_knowledge_2020plus:'Women aged 15–49 (ever-married women in Jordan). English model forms are linked for each survey. National wording may vary. Kenya has two fertility waves. HIV results provide the share correct only. Sample sizes are weighted bases.'
+  };
+  el('caption').textContent=captions[study.survey_id];
+  el('studyInfo').textContent=[study.fieldwork_dates,study.unique_questions+' questions',study.countries+' countries',study.questions.reduce((n,g)=>n+g.samples.length,0)+' results'].join(' · ');
  }
  if(study.london_count)el('studyInfo').textContent+=' · London residents are a subgroup of the UK sample ('+study.london_count+' of '+study.unique_questions+' questions).';
  const query=el('find').value.trim().toLowerCase(),filter=el('filter').value;
@@ -692,6 +717,12 @@ def validate_wave_references(study, questions):
     """Reject missing references and future-dated replacements before rendering."""
     for row in questions:
         key = f"{study['survey_id']}/{row['question_id']}"
+        if study['survey_id'] == 'conspiracy_2020':
+            if (row['ground_truth_data_type'] != 'N/A' or row.get('fieldwork_answer')
+                    or row.get('fieldwork_source') or not row.get('study_source')
+                    or not row.get('human_response_pct')):
+                raise ValueError(f'{key}: expected a survey response without a factual key')
+            continue
         survey = row['ground_truth_data_type'] == 'N/A'
         prefix = 'survey' if survey else 'fieldwork'
         if survey != bool(row.get('survey_answer')):

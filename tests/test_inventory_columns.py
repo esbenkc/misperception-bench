@@ -254,3 +254,39 @@ class InventoryColumns(unittest.TestCase):
             if r['question_id'] == 'muslim_share':
                 self.assertIn('Ipsos reported', r['fieldwork_notes'])
                 self.assertEqual(r['fieldwork_year'], '2020')
+
+    def test_final_survey_selection(self):
+        studies = {s['survey_id']: s for s in inventory()[0]}
+        for sid, count in [('eb516_volume_a', 380), ('eb522_volume_a', 108), ('eb104_volume_a', 111)]:
+            self.assertNotIn(sid, studies)
+            with (DATA / 'exclusions' / (sid + '.csv')).open() as f:
+                records = list(csv.DictReader(f))
+            self.assertEqual(len(records), count)
+            self.assertTrue(all(r['response_format'] == 'True / false' for r in records))
+
+        def samples(sid):
+            return [r for g in studies[sid]['questions'] for r in g['samples']]
+
+        gap = samples('gapminder_refugee_2023_report')
+        with (DATA / 'exclusions/gapminder_unhcr_funding.csv').open() as f:
+            excluded = list(csv.DictReader(f))
+        self.assertEqual((len(gap), len(excluded)), (56, 7))
+        self.assertEqual({r['question_id'] for r in excluded}, {'gm_q4_unhcr_funding_change'})
+        self.assertFalse(any(r['question_id'] == 'gm_q4_unhcr_funding_change' for r in gap))
+        beliefs = samples('conspiracy_2020')
+        self.assertEqual(len(beliefs), 40)
+        for r in beliefs:
+            self.assertEqual(r['ground_truth_data_type'], 'N/A')
+            self.assertFalse(r['fieldwork_answer'] or r['fieldwork_source'] or r['latest_source'])
+            shares = json.loads(r['option_shares_pct'])
+            self.assertAlmostEqual(float(r['human_response_pct']),
+                                   shares['Probably true'] + shares['Definitely true'], delta=0.101)
+        dhs = samples('dhs_knowledge_2020plus')
+        self.assertEqual((len(dhs), len({r['place_id'] for r in dhs})), (62, 26))
+        for r in dhs:
+            self.assertIn('English model', r['wording_status'])
+            if r['question_id'] == 'dhs_fertile_period':
+                self.assertIn('If yes', r['question'])
+                self.assertIn('Halfway between two periods', json.loads(r['option_shares_pct']))
+            else:
+                self.assertEqual(set(json.loads(r['option_shares_pct'])), {'Correct', 'All other outcomes'})
