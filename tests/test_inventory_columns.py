@@ -16,13 +16,13 @@ class InventoryColumns(unittest.TestCase):
             'One-line description', 'Example question', 'Question type',
             'Ground truth data type', 'Output data type', 'Human ground truth metric', 'Sources'])
         self.assertEqual(headers[1], [
-            'Human question', 'Countries / regions', 'Waves', 'Latest human response',
-            'Ground truth for this wave', 'Ground truth source', 'Ground truth data type',
+            'Human question', 'Countries / regions', 'Waves', 'Latest human response', 'Human ground truth metric',
+            'Ground truth for this wave', 'Ground truth timing', 'Reference date', 'Ground truth source', 'Ground truth data type',
             'Ground truth refreshable?'])
         wave = re.search(r'for\(const name of (\[.*?\])\)add\(head,', PAGE)
         self.assertEqual(ast.literal_eval(wave[1]), [
-            'Wave / mode', 'Country / region', 'Question wording', 'Human response',
-            'Ground truth for this wave', 'Reference source', 'Ground truth data type'])
+            'Wave / mode', 'Country / region', 'Question wording', 'Human response', 'Human ground truth metric',
+            'Ground truth for this wave', 'Ground truth timing', 'Reference date', 'Reference source', 'Ground truth data type', 'Ground truth refreshable?'])
 
     def test_question_types_match_samples(self):
         studies, _ = inventory()

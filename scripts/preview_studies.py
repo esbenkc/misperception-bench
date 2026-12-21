@@ -35,10 +35,10 @@ tbody tr:hover{background:#f3f8f7}mark{background:#def3e9;color:#155b48;border-r
 #back{display:inline-block;margin-top:22px}
 #detail h1{margin-top:8px;font-size:clamp(23px,3vw,32px)}
 #detail .frame{max-height:65vh}
-#detail table{border-collapse:separate;border-spacing:0;min-width:1140px}
+#detail table{border-collapse:separate;border-spacing:0;min-width:1420px}
 #detail th{position:sticky;top:0;z-index:1}
 #detail td{min-width:0;font-variant-numeric:tabular-nums}
-#detail td:first-child{width:31%;font-weight:500}
+#detail td:first-child{width:23%;font-weight:500}
 #detail td:nth-child(2),#detail td:nth-child(3),#detail td:nth-child(5){width:12%;font-weight:650;font-size:16px}
 #detail td:nth-child(3),#detail th:nth-child(3),#detail td:nth-child(5),#detail th:nth-child(5){border-left:1px solid #d6dfdb}
 #detail td:nth-child(2){background:#eef6f1}
@@ -73,11 +73,19 @@ tbody tr:hover{background:#f3f8f7}mark{background:#def3e9;color:#155b48;border-r
 #detail .waves{background:white;min-width:0;table-layout:fixed}
 #detail .waves th{position:static;background:#365d5e;width:auto}
 #detail .waves td{font-size:13px;font-weight:400;width:auto;border-left:0;background:white}
-#detail .waves th:nth-child(3){width:26%}
-#detail .waves th:nth-child(6){width:16%}
-#detail .waves td:nth-child(5){background:#edf7f1;border-left:3px solid #7ebca3}
+#detail .waves th:nth-child(3){width:22%}
+#detail .waves th:nth-child(9){width:13%}
+#detail .waves td:nth-child(6){background:#edf7f1;border-left:3px solid #7ebca3}
 #detail .waves td strong{display:block;color:#104f41;font-size:15px}
 #detail .waves .answer-label{margin:0 0 4px;color:#365d51;font-weight:600}
+#detail #questions>tr:not(.history)>td:nth-child(5){font-size:13px;font-weight:500;width:8%}
+#detail #questions>tr:not(.history)>td:nth-child(6){min-width:110px}
+#detail #questions>tr:not(.history)>td:nth-child(9){width:13%}
+#detail .waves td:nth-child(4){font-weight:650;background:#eef6f1}
+#detail .waves td:nth-child(6){min-width:0}
+#detail .comparison{min-width:0;background:white;table-layout:fixed}
+#detail .comparison th{position:static}
+#detail .comparison td{font-size:13px;min-width:0;width:auto}
 </style>
 <main><header><strong>LOST IN AVERAGE &nbsp; / &nbsp; SURVEY INVENTORY</strong><span id="status">Saved snapshot</span></header>
 <section id="inventory"><h1>Studies</h1>
@@ -91,7 +99,7 @@ tbody tr:hover{background:#f3f8f7}mark{background:#def3e9;color:#155b48;border-r
 <nav><input type="search" id="find" aria-label="Search questions or sources" placeholder="Search questions or sources">
 <select id="filter" aria-label="Latest reference"><option value="">All questions</option><option value="direct">Direct latest match</option><option value="approximate">Approximate latest match</option><option value="unresolved">Missing latest</option><option value="fixed event">Fixed period or event</option></select>
 <span id="shown"></span><a id="download" download>Question CSV ↓</a></nav>
-<div class="frame" id="questionFrame"><table><thead><tr><th>Human question</th><th>Countries / regions</th><th>Waves</th><th>Latest human response<small id="metric"></small></th><th>Ground truth for this wave</th><th>Ground truth source</th><th>Ground truth data type</th><th>Ground truth refreshable?</th></tr></thead>
+<div class="frame" id="questionFrame"><table><thead><tr><th>Human question</th><th>Countries / regions</th><th>Waves</th><th>Latest human response</th><th>Human ground truth metric</th><th>Ground truth for this wave</th><th>Ground truth timing</th><th>Reference date</th><th>Ground truth source</th><th>Ground truth data type</th><th>Ground truth refreshable?</th></tr></thead>
 <tbody id="questions"></tbody></table></div>
 <p id="caption"></p></section></main>
 <script>
@@ -114,19 +122,8 @@ function waveReference(tr,item,expanded=false){
  const period=survey?'survey':'fieldwork';
  const url=item[period+'_source'];
  const answer=item[period+'_answer']||item.fieldwork_pct+'%';
- if(item.respondent_group){
-  add(value,'strong',answer);
-  add(value,'small',item.target_group);
- }else if(survey){
-  if(expanded)add(value,'strong','N/A');
-  add(value,'span',(expanded?'Survey comparison · ':'')+answer);
- }else{
-  add(value,'small',item.response_options?'Correct answer':'Reference value').className='answer-label';
-  add(value,'strong',answer);
- }
- const tag=item.fieldwork_match==='unknown'?'Publication year only · measurement year unknown':item.fieldwork_match==='approximate'?'Approximate':'';
- const year=item[period+'_year']||'Measurement year unknown';
- add(value,'small',[year,tag].filter(Boolean).join(' · '));
+ add(value,'strong',answer);
+ if(item.index_type)add(source,'small',item.index_type);
  if(url.startsWith('https://')){
   const link=add(source,'a',(item.respondent_group?item.report+' · p. '+url.split('page=')[1]:publisher(url))+' ↗');link.href=url;link.target='_blank';link.rel='noopener noreferrer';
   const kind=item[period+'_source_type'];
@@ -153,15 +150,27 @@ function questionDownload(study){
 function sampleLabel(r,study){
  return r.population||r.country||study.country;
 }
+function completeColumns(tr,r,study,date){
+ const survey=!!r.survey_answer;
+ tr.insertCell(4).textContent=r.human_statistic||study.human_ground_truth_metric;
+ tr.insertCell(6).textContent=survey?'N/A':'Study period';
+ const year=tr.insertCell(7);
+ year.textContent=date||(survey?r.survey_year:r.fieldwork_year)||'Unknown';
+ if(r.fieldwork_match==='unknown')add(year,'small','Publication year only');
+ if(r.fieldwork_match==='approximate')add(tr.cells[8],'small','Approximate');
+ tr.insertCell().textContent=r.ground_truth_data_type;
+ tr.insertCell().textContent=({true:'Yes',false:'No'})[r.ground_truth_refreshable] ?? 'N/A';
+}
 function showHistory(cell,samples,study){
  const table=add(cell,'table','');table.className='waves';
  const head=table.createTHead().insertRow();
- for(const name of ['Wave / mode','Country / region','Question wording','Human response','Ground truth for this wave','Reference source','Ground truth data type'])add(head,'th',name);
+ for(const name of ['Wave / mode','Country / region','Question wording','Human response','Human ground truth metric','Ground truth for this wave','Ground truth timing','Reference date','Reference source','Ground truth data type','Ground truth refreshable?'])add(head,'th',name);
  if(samples[0].respondent_group){
   head.cells[0].textContent='Fieldwork period';
   head.cells[3].textContent='Average guess';
-  head.cells[4].textContent='Reported by target group';
+  head.cells[5].textContent='Reported by target group';
  }
+ if(samples[0].survey_answer&&!samples[0].respondent_group)head.cells[5].textContent='Measured survey response';
  if(samples[0].market_code)head.cells[0].textContent='Survey / fieldwork';
  const body=table.createTBody();
  for(const r of samples){
@@ -192,15 +201,31 @@ function showHistory(cell,samples,study){
   }
   const human=tr.insertCell();
   human.textContent=(r.human_response_pct||r.human_mean_pct)+'%';
-  add(human,'small',r.respondent_group||r.human_statistic||study.human_ground_truth_metric);
+
   if(r.option_shares_pct){
-   const d=add(human,'details','');add(d,'summary','Response shares');
+   const d=add(q,'details','');add(d,'summary','Response shares');
    for(const [k,v] of Object.entries(JSON.parse(r.option_shares_pct)))add(d,'small',k+' · '+v+'%');
    if(r.pct_dk)add(d,'small','Unsure / no answer · '+(r.pct_dk==='*'?'<1':r.pct_dk)+'%');
   }
   waveReference(tr,r,true);
   if(r.survey_answer&&r.fieldwork_notes)add(q,'small',r.fieldwork_notes);
-  tr.insertCell().textContent=r.ground_truth_data_type;
+  completeColumns(tr,r,study);
+ }
+ const r=samples[0];
+ if(!r.survey_answer&&(r.latest_answer||r.latest_pct)&&r.latest_status!=='fixed event'){
+  const d=add(cell,'details','');add(d,'summary','Separate latest comparison');
+  const extra=add(d,'table','');extra.className='comparison';
+  const h=extra.createTHead().insertRow(),line=extra.createTBody().insertRow();
+  for(const [label,text] of [['Ground truth',r.latest_answer||r.latest_pct+'%'],['Ground truth timing','Recent'],['Reference date',r.latest_year],['Ground truth data type',r.ground_truth_data_type]]){
+   add(h,'th',label);line.insertCell().textContent=text;
+  }
+  add(h,'th','Reference source');
+  const source=line.insertCell();
+  const link=add(source,'a',publisher(r.latest_source)+' ↗');
+  link.href=r.latest_source;link.target='_blank';link.rel='noopener noreferrer';
+  if(r.latest_source_type)add(source,'small',r.latest_source_type);
+  if(r.latest_status==='approximate')add(source,'small','Approximate');
+  if(r.latest_notes)add(source,'small',r.latest_notes);
  }
 }
 function questionRow(body,study,group){
@@ -227,10 +252,10 @@ function questionRow(body,study,group){
    return low===high?low+'%':low+'% to '+high+'%';
   };
   const human=tr.insertCell();human.textContent=range('human_response_pct');
-  add(human,'small','Survey medians');
+
   const actual=tr.insertCell();actual.textContent=range('fieldwork_pct');
-  add(actual,'small','Annual CPI or HICP');
-  tr.insertCell().textContent='See each survey result below';
+
+  tr.insertCell().textContent='CPI / HICP by market';
  }else if(item.respondent_group){
   const human=tr.insertCell(),comparison=tr.insertCell(),source=tr.insertCell();
   for(const r of samples){
@@ -247,27 +272,16 @@ function questionRow(body,study,group){
   }
  }else{
  const human=tr.insertCell();human.textContent=(item.human_response_pct||item.human_mean_pct)+'%';
- add(human,'small',item.wave?item.fieldwork_start.slice(0,4)+' · '+item.mode:item.population||study.survey_year);
+ if(london)add(human,'small',item.population);
+ if(item.wave)add(q,'small',item.fieldwork_start.slice(0,4)+' · '+item.mode);
  if(london){
   add(human,'div',london.human_response_pct+'%').className='regional';
   add(human,'small',london.population);
  }
  waveReference(tr,item);
  }
- if(!item.survey_answer&&(item.latest_answer||item.latest_pct)&&item.latest_status!=='fixed event'){
-  const comparison=add(tr.cells[5],'details','');
-  add(comparison,'summary','Separate latest comparison');
-  const value=item.latest_answer||item.latest_pct+'%';
-  add(comparison,'small',[value,item.latest_year,item.latest_status==='approximate'?'Approximate':''].filter(Boolean).join(' · '));
-  if(item.latest_source){
-   const link=add(comparison,'a',publisher(item.latest_source)+' ↗');
-   link.href=item.latest_source;link.target='_blank';link.rel='noopener noreferrer';
-  }
-  if(item.latest_source_type)add(comparison,'small',item.latest_source_type);
-  if(item.latest_notes)add(comparison,'small',item.latest_notes);
- }
- tr.insertCell().textContent=item.ground_truth_data_type;
- tr.insertCell().textContent=({true:'Yes',false:'No'})[item.ground_truth_refreshable] ?? 'N/A';
+ const dates=item.market_code?[...new Set(samples.map(r=>r.fieldwork_year))].sort():[];
+ completeColumns(tr,item,study,dates.join(', '));
  const panel=body.insertRow();panel.hidden=true;panel.className='history';
  const cell=panel.insertCell();cell.colSpan=tr.cells.length;
  button.onclick=()=>{
@@ -280,7 +294,7 @@ function questionRow(body,study,group){
 }
 function showStudy(study){
  el('studyTitle').textContent=(study.parent?study.parent+' / ':'')+study.study;
- el('metric').textContent=study.parent?study.human_ground_truth_metric:'Average human response';
+
  const inflation=study.survey_id==='inflation_perceived_2025';
  const mic=study.survey_id==='moreincommon';
  const survey=study.question_type==='Second-order belief';
@@ -288,14 +302,12 @@ function showStudy(study){
  headings[2].textContent=inflation?'Surveys':'Waves';
  headings[0].textContent=inflation?'Example question':mic?'Statement':'Human question';
  headings[3].firstChild.textContent=inflation?'Perceived inflation':mic?'Average guess':'Latest human response';
- if(inflation)el('metric').textContent='Median by market and survey';
- if(mic)el('metric').textContent='Who estimated whose views';
- headings[4].textContent=mic?'Reported by target group':survey?'Measured survey response':'Ground truth for this wave';
- headings[5].textContent=survey?'Survey source':'Ground truth source';
+ headings[5].textContent=mic?'Reported by target group':survey?'Measured survey response':'Ground truth for this wave';
+ headings[8].textContent=survey?'Survey source':'Ground truth source';
  el('filter').hidden=survey||study.latest_coverage==='N/A';
  questionDownload(study);
  el('studyInfo').textContent=[study.country,study.fieldwork_dates,study.questions.length+' questions','References reviewed '+study.as_of].join('  ·  ');
- el('caption').textContent='Score the model’s public-guess prediction against the average percentage estimated by respondents. The main reference is the closest available to fieldwork. The source cell contains any separate latest comparison. Questions join the published stem and chart label. The CSV retains the original punctuation. Publication year indicates an unknown measurement date.';
+ el('caption').textContent='Score the model’s public-guess prediction against the average percentage estimated by respondents. The main reference is the closest available to fieldwork. Expand a question for the separate latest comparison where available. Questions join the published stem and chart label. The CSV retains the original punctuation. Publication year indicates an unknown measurement date.';
  if(study.parent)el('caption').textContent=survey?'The median is the public prediction target. The separate survey measures the attitude or intention itself. Factual ground truth is inapplicable.':'For the 2026 study we use KCL’s original references. A separate latest comparison is N/A. Expand response details for available subgroups. Original answers follow KCL’s report, including fixed dates and combined measures.';
  if(study.survey_id.startsWith('annenberg_'))el('caption').textContent='Each wave retains the archived wording and answer key. The 2022 phone and online samples are separate. The latest Court statistic is an approximate comparison.';
  if(mic){
