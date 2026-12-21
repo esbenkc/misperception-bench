@@ -54,7 +54,7 @@ tbody tr:hover{background:#f3f8f7}mark{background:#def3e9;color:#155b48;border-r
 <section id="inventory"><h1>Studies</h1>
 <nav><input type="search" id="search" aria-label="Search studies" placeholder="Search studies or sources">
 <span id="count"></span><a href="studies.csv" download>Download CSV ↓</a></nav>
-<div class="frame"><table><thead><tr><th>Study</th><th>Unique questions</th><th>Countries / states</th><th>Survey year</th><th>One-line description</th><th>Example question</th><th>Question type</th><th>Ground truth data type</th><th>Output data type</th><th>Sources</th></tr></thead><tbody id="body"></tbody></table></div>
+<div class="frame"><table><thead><tr><th>Study</th><th>Unique questions</th><th>Countries / states</th><th>Survey year</th><th>One-line description</th><th>Example question</th><th>Question type</th><th>Ground truth data type</th><th>Output data type</th><th>Human ground truth metric</th><th>Sources</th></tr></thead><tbody id="body"></tbody></table></div>
 <p>Select a study to compare average human responses with factual references for each question.</p></section>
 <section id="detail" hidden>
 <a id="back" href="#studies">← All studies</a>
@@ -136,7 +136,7 @@ function refresh(){
   add(geo,'small',r.country+' · '+r.countries+(r.countries==='1'?' country':' countries')+' · '+r.states_or_regions+' states/regions');
   tr.insertCell().textContent=r.survey_year;tr.insertCell().textContent=r.one_line_description;
   tr.insertCell().textContent=fullQuestion(r.example_question);
-  for(const key of ['question_type','ground_truth_data_type','output_data_type'])add(tr.insertCell(),'mark',r[key]);
+  for(const key of ['question_type','ground_truth_data_type','output_data_type','human_ground_truth_metric'])add(tr.insertCell(),'mark',r[key]);
   const sources=tr.insertCell();sources.textContent=r.ground_truth_source;
   if(r.references_file){const link=add(sources,'a','Compare references ↓');link.href=r.references_file;link.download='';link.style.display='block'}
   if(r.source_url.startsWith('https://'))add(sources,'a','Archive ↗').href=r.source_url;
