@@ -34,3 +34,6 @@ The [30 country records](ipsos_homicide_2024.csv) retain the survey responses, c
 | Date | Study | Question | Reason |
 |---|---|---|---|
 | 2026-12-20 | Eurobarometer 519 | [Legal versus irregular residence, 27 countries](eb_sp519_legal_status.csv) | Permit counts and detections cannot establish which population is larger. The non-EU-born share remains in the inventory. |
+| 2026-12-20 | KCL — Mistaken Britain | [Historical trends, 15 questions and 45 results](kcl_2026_historical_trends.csv) | Change questions are hard to measure consistently across time periods and response scales. |
+
+The KCL archive covers five crime trends in England and Wales, six London crime trends, police staffing, London air quality, net migration and small boat crossings. All response variants, sources and answer keys are preserved.

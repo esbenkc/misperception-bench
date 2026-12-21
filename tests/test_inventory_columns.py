@@ -9,6 +9,17 @@ from scripts.preview_studies import DATA, PAGE, inventory, validate_wave_referen
 
 
 class InventoryColumns(unittest.TestCase):
+    def test_kcl_trends_archived(self):
+        with (DATA / 'exclusions/kcl_2026_historical_trends.csv').open() as f:
+            removed = list(csv.DictReader(f))
+        with (DATA / 'references/kcl_mistaken_britain_2026.csv').open() as f:
+            kept = list(csv.DictReader(f))
+        self.assertEqual({r['substudy'] for r in removed}, {'trends'})
+        self.assertNotIn('trends', {r['substudy'] for r in kept})
+        self.assertEqual((len(removed), len(kept)), (45, 270))
+        self.assertEqual(len({r['question_id'] for r in removed}), 15)
+        self.assertEqual(len({r['question_id'] for r in kept}), 75)
+
     def test_inventory_headers(self):
         tables = re.findall(r'<thead><tr>(.*?)</tr></thead>', PAGE)
         headers = [[s.split('<')[0] for s in re.findall(r'<th>(.*?)</th>', table)]

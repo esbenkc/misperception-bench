@@ -621,7 +621,6 @@ SUBSTUDIES = {
     'allocation': ('Statistical beliefs · allocation', 'Respondents divided 100% among groups.'),
     'bands': ('Statistical beliefs · bands', 'Respondents selected a percentage band for births to foreign-born parents.'),
     'second-order': ('Second-order beliefs', 'Respondents estimated other people’s attitudes and intentions.'),
-    'trends': ('Historical trends', 'Respondents identified changes over time.'),
     'ranking': ('Ranking', 'Respondents identified which place, group or period ranked first.'),
     'comparisons': ('Comparisons', 'Respondents compared representation or relative group sizes.'),
     'claims': ('Factual claims', 'Respondents judged statements about London finances and UK asylum policy.'),
