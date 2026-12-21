@@ -1,8 +1,8 @@
-# Survey sources
+# Survey inventory
 
-[questions.csv](questions.csv) is the new inventory. Each row records a survey question for a population. The first 44 rows cover the January 2022 YouGov / U.S. News national surveys. The human wording combines the published stem with each chart label. The percentages use the 0–100 scale. The reference statistic comes from the archived benchmark, and `definition_match` records how well its definition fits the question.
+[studies.csv](studies.csv) has one row per study. Geographic counts describe available estimates. The 2022 YouGov study has national results only. Of 45 questions, 44 have a usable reference statistic. The source counts and definition matches apply to those 44. [See the archived source notes](https://github.com/tanya-bas/misperception-bench/tree/archive/data/v2/yougov_2022_group_shares).
 
-To view the table, run `python3 scripts/preview_questions.py --live` from the repository root and open [the live preview](http://127.0.0.1:8764/). It checks the CSV every two seconds. Without `--live`, the command saves a standalone copy at `data/index.html`.
+Run `python3 scripts/preview_studies.py --live` from the repository root to open the [live inventory](http://127.0.0.1:8764/). The table checks for updates every two seconds. Without `--live`, the command writes a standalone copy to `data/index.html`.
 
 ## Historical sources
 
