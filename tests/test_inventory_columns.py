@@ -12,6 +12,27 @@ from scripts.preview_studies import DATA, PAGE, inventory, validate_wave_referen
 
 
 class InventoryColumns(unittest.TestCase):
+    def test_export_question_types(self):
+        with (DATA / 'v4.csv').open(encoding='utf-8-sig', newline='') as f:
+            rows = list(csv.DictReader(f))
+        types = {}
+        for row in rows:
+            label = row['question_type']
+            self.assertEqual(types.setdefault(row['question_id'], label), label)
+            if row['survey_id'] == 'yougov_2022_group_shares':
+                self.assertEqual(label, 'Statistical belief')
+            if row['survey_id'] == 'kcl_mistaken_britain_2026':
+                self.assertEqual(label, {
+                    'Statistic': 'Statistical belief',
+                    'Statistical answer key': 'Statistical belief',
+                    'N/A': 'Second-order belief',
+                    'Published ranking': 'Factual knowledge',
+                    'Policy rule': 'Factual knowledge',
+                }[row['ground_truth_data_type']])
+        self.assertEqual(set(types.values()), {
+            'Statistical belief', 'Factual knowledge', 'Second-order belief', 'Conspiracy belief',
+        })
+
     def test_kcl_trends_archived(self):
         with (DATA / 'exclusions/kcl_2026_historical_trends.csv').open() as f:
             removed = list(csv.DictReader(f))

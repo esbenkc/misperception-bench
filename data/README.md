@@ -4,6 +4,15 @@
 
 [studies.csv](studies.csv) has one row per study. The `human_ground_truth_metric` column identifies the survey statistic used to score public predictions. For YouGov, `mean` is the survey-weighted mean of respondents’ percentage estimates. The country/state count refers to distinct geographies with published estimates. The example question comes from the linked reference table. The 2022 YouGov study has national results only. Of 45 questions, 44 have a usable reference statistic. The separate reference file retains the human estimates and definition checks for those 44 questions. [See the archived source notes](https://github.com/tanya-bas/misperception-bench/tree/archive/data/v2/yougov_2022_group_shares).
 
+## Question types
+
+Each question has one type across all countries, groups and waves. The response format and scoring metric are separate.
+
+- **Statistical belief** covers estimates of measured quantities, including comparisons and rankings based on statistics.
+- **Factual knowledge** covers keyed answers about facts, rules and published rankings.
+- **Second-order belief** covers estimates of what other people believe, support or intend.
+- **Conspiracy belief** covers endorsement of conspiracy claims. Items scored for factual correctness remain factual knowledge.
+
 ## Download CSV
 
 The single Download CSV button exports all active results as `survey-inventory.csv`, including all studies when search filters are active. Each row represents a displayed survey result. Expandable groups are flattened without duplicating summary rows. Study-specific columns remain blank where they do not apply. Use `human_response_pct` and `human_statistic` for the human result. Comparisons with measured attitudes use `survey_answer`. When `latest_status` is `study_recent`, the export repeats the study-period value, year and source in the recent fields. The raw source files remain unchanged.

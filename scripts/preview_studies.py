@@ -10,6 +10,7 @@ from pathlib import Path
 
 DATA = Path(__file__).resolve().parents[1] / 'data'
 CSV = DATA / 'studies.csv'
+QUESTION_TYPES = {'Statistical belief', 'Factual knowledge', 'Second-order belief', 'Conspiracy belief'}
 HTML = DATA / 'index.html'
 
 PAGE = """<!doctype html>
@@ -55,7 +56,7 @@ tbody tr:hover{background:#f3f8f7}mark{background:#def3e9;color:#155b48;border-r
 #body .child{background:#f6faf9}
 #body .child td:first-child{padding-left:26px;border-left:4px solid #92cabb}
 #body tr[data-group]{cursor:pointer;background:#eff7f4}
-#body mark{display:inline-block}
+#body mark{display:inline-block}#body mark+mark{margin-top:4px}
 #body small{line-height:1.4}
 #detail td{overflow-wrap:anywhere}
 #detail td:last-child,#detail th:last-child{width:10%}
@@ -388,6 +389,7 @@ function questionRow(body,study,group){
  const button=expandable?add(q,'button',title):null;
  if(button)button.setAttribute('aria-expanded','false');
  else q.textContent=title;
+ if(study.question_type.includes(' / '))add(q,'small',item.question_type);
  if(item.topic)add(q,'small',item.topic);
  if(single){
   questionDetails(q,item,study);
@@ -655,7 +657,9 @@ function refresh(){
   if(r.london_count)add(geo,'small','London breakdown for '+r.london_count+' of '+r.unique_questions);
   tr.insertCell().textContent=r.survey_year;tr.insertCell().textContent=r.one_line_description;
   tr.insertCell().textContent=fullQuestion(r.example_question);
-  for(const key of ['question_type','ground_truth_data_type','output_data_type','human_ground_truth_metric'])add(tr.insertCell(),'mark',r[key]);
+  const types=tr.insertCell();
+  for(const label of r.question_type.split(' / '))add(types,'mark',label);
+  for(const key of ['ground_truth_data_type','output_data_type','human_ground_truth_metric'])add(tr.insertCell(),'mark',r[key]);
   const sources=tr.insertCell();sources.textContent=r.ground_truth_source;
   if(r.source_url.startsWith('https://'))add(sources,'a',r.source_url.includes('github.com/')?'Archive ↗':'Study ↗').href=r.source_url;
  }
@@ -817,6 +821,10 @@ def inventory():
             raise ValueError(f'{path.name} missing columns {sorted(missing)}')
         if any(not q['ground_truth_data_type'].strip() for q in questions):
             raise ValueError(f'{path.name} missing ground truth type')
+        declared = set(study['question_type'].split(' / '))
+        observed = {q.get('question_type') or study['question_type'] for q in questions}
+        if observed != declared or not observed <= QUESTION_TYPES:
+            raise ValueError(f'{path.name} has inconsistent question types: {observed}, expected {declared}')
         validate_wave_references(study, questions)
         if study['survey_id'] == 'oecd_infe':
             questions = latest_oecd_results(questions)
