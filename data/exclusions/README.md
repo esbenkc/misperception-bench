@@ -6,6 +6,10 @@
 | 2026-12-20 | Fetzer et al. — COVID-19 Beliefs | 4 | Excluded during review before inclusion in the rebuilt inventory. |
 | 2026-12-20 | Moehring et al. — COVID-19 Vaccine Acceptance | 1 | Excluded alongside Fetzer during review of COVID-19 studies. |
 | 2026-12-20 | [Ipsos — Homicide Trends](ipsos_homicide_2024.csv) | 1 | Change questions are hard to measure consistently across countries. |
+| 2026-12-20 | Meta/Yale — Climate Change | 2 | Climate knowledge excluded during inventory review. |
+| 2026-12-20 | UNICEF — Changing Childhood | 1 | Climate knowledge excluded during inventory review. |
+| 2026-12-20 | Dechezleprêtre et al. — Climate Knowledge | 14 | Climate knowledge excluded during inventory review. |
+| 2026-12-20 | EIB — Climate Knowledge | 10 | Climate knowledge excluded during inventory review. |
 
 [Study metadata](studies.csv) retains the inventory entry for restoration.
 
@@ -28,6 +32,19 @@ The [v4 dataset](../../results/v4/dataset/pairs.jsonl.gz) retains all 23 country
 ## Ipsos — Homicide Trends
 
 The [30 country records](ipsos_homicide_2024.csv) retain the survey responses, comparison rates, years and sources. Ten countries needed substitute dates for the 2000–2024 comparison. The scoring rule used a 10% threshold for higher or lower. If restored, check the dates, especially Thailand’s 2011 endpoint and the six other series ending before 2024.
+
+## Climate knowledge
+
+These four studies were excluded before conversion to the live inventory. The [v4 records](../../results/v4/dataset/pairs.jsonl.gz) retain the original fields, including question wording, response shares, scoring keys and sources. To recover a study, filter by its exact `source_id` below. Filter the [supplement](../../results/v4/dataset/supplement.jsonl.gz) separately to keep regional and previously excluded results distinct.
+
+| Source ID | Countries | Runnable records | Supplementary records |
+|---|---:|---:|---:|
+| `meta_yale_climate_2022_2023` | 107 | 428 | 0 |
+| `unicef_changing_childhood_2022_2023` | 55 | 55 | 21 |
+| `climate_attitudes_nber30265` | 20 | 280 | 0 |
+| `eib_climate_2023_knowledge` | 35 | 490 | 5,432 |
+
+The 27 questions count the runnable records only. The supplement also retains EIB questions 9 and 13. Climate policy and belief studies that measure perceptions of other people remain in scope.
 
 ## Removed questions
 
