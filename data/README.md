@@ -15,6 +15,19 @@
 
 Run `python3 scripts/preview_studies.py --live` from the repository root to open the [live inventory](http://127.0.0.1:8764/). Select a study name to open its questions. Each row shows the human mean and both dated references with source links and expandable notes. The table checks the inventory and question files for updates every two seconds. Without `--live`, the command writes a standalone copy to `data/index.html`.
 
+### Ground truth source types
+
+The question CSV records `fieldwork_source_type` and `latest_source_type` separately. These describe how the reference percentage was obtained. The match fields separately describe how closely its definition fits the question.
+
+| Type | Meaning |
+|---|---|
+| Official statistic | A government agency directly reported the percentage. |
+| Derived from official statistics | We calculated the percentage from government data, such as Census counts of US adults. |
+| Survey estimate | A nongovernment survey measured the underlying share, such as a Gallup or Pew poll. |
+| YouGov chart only | The reference comes from the original YouGov chart without a separately verified source. |
+
+Missing references have a blank source type. Search by type in the question view to find matching rows in either period.
+
 ## Historical sources
 
 The [archived source files](https://github.com/tanya-bas/misperception-bench/tree/c644bb04792a4ed4a0cb74c6ef7b02e2aacca167/data) include the original paired tables, transcription notes, validation checks and candidate studies.

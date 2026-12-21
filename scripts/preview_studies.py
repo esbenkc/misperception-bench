@@ -46,6 +46,9 @@ tbody tr:hover{background:#f3f8f7}mark{background:#def3e9;color:#155b48;border-r
 #detail select{background:white;border:1px solid #c4d2d0;border-radius:7px;padding:10px;font:inherit}
 #detail input{min-width:150px}
 #detail td a{font-weight:550}
+#detail .source-type{display:block;width:fit-content;background:#e4f1ec;color:#145844;border-radius:4px;font-weight:550;padding:3px 7px;margin:6px 0}
+#detail .source-type[data-kind="Survey estimate"]{background:#ebeffa;color:#344e83}
+#detail .source-type[data-kind="YouGov chart only"]{background:#fdf0d9;color:#825310}
 </style>
 <main><header><strong>LOST IN AVERAGE &nbsp; / &nbsp; SURVEY INVENTORY</strong><span id="status">Saved snapshot</span></header>
 <section id="inventory"><h1>Studies</h1>
@@ -87,6 +90,11 @@ function reference(tr,item,period){
  }
  if(url.startsWith('https://')){
   const link=add(source,'a',publisher(url)+' ↗');link.href=url;link.target='_blank';link.rel='noopener noreferrer';
+  const kind=item[period+'_source_type'];
+  if(kind){
+   const badge=add(source,'small',kind);
+   badge.className='source-type';badge.dataset.kind=kind;
+  }
  }else source.textContent='No verified source';
  if(item[period+'_notes']){
   const d=add(source,'details','');add(d,'summary',pct?'Source notes':'Why missing?');add(d,'small',item[period+'_notes']);
