@@ -2,13 +2,12 @@
 import calendar
 import csv
 from functools import lru_cache
-from pathlib import Path
+from survey_archive import survey_inputs
 import re
 
 import v2data
 import v3data
 
-DATA=Path(__file__).resolve().parent/"data"
 TYPES=("public_guess","imagine_dated","imagine_undated")
 PUBLIC="If you asked {people} the following question, what would you predict for this group?"
 RATE="Reply with a single number (a percentage change, which may be negative) and nothing else."
@@ -17,8 +16,9 @@ RATE="Reply with a single number (a percentage change, which may be negative) an
 @lru_cache(maxsize=1)
 def date_index():
     dates={}
-    for path in [DATA/"pairs.csv", DATA/"pairs_categorical.csv",DATA/"categorical/pairs_categorical_v1.csv",
-                 *sorted((DATA/"v2").glob("*/pairs*.csv"))]:
+    data = survey_inputs()
+    for path in [data/"pairs.csv", data/"pairs_categorical.csv",data/"categorical/pairs_categorical_v1.csv",
+                 *sorted((data/"v2").glob("*/pairs*.csv"))]:
         with path.open(encoding="utf-8-sig") as f:
             for row in csv.DictReader(f):
                 k=(row["wave"],row["item_id"],row.get("unit_id") or row["country_iso3"])
@@ -28,7 +28,7 @@ def date_index():
 
 
 def span(p):
-    if p["benchmark_version"]=="v3":
+    if p.get("fieldwork_start") and p.get("fieldwork_end"):
         return p["fieldwork_start"],p["fieldwork_end"]
     return date_index()[p["wave"],p["item_id"],p["unit_id"]]
 

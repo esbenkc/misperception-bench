@@ -37,7 +37,7 @@ Use `retry_used` for the broad recovery flag. It identifies **503 answers across
 
 Use the reference for direct and official answers. For public predictions, check whether the question asks for an average estimate or a response share. For recall, check the statistic named in the prompt.
 
-**French inflation is a special case.** For `perceived_inflation_12m`, the unified pilot records the ECB winsorized mean of 3.8%. The [selected observation](raw_runs/perspective/pilot.csv) and the memory prompt use the median of 2.1%. The official inflation reference is 0.7%. The [source table](../../data/v2/inflation_perceived_2025/pairs.csv) retains both survey statistics. The other 310 pilot groups have matching human values across the two CSVs.
+**French inflation is a special case.** For `perceived_inflation_12m`, the unified pilot records the ECB winsorized mean of 3.8%. The [selected observation](raw_runs/perspective/pilot.csv) and the memory prompt use the median of 2.1%. The official inflation reference is 0.7%. The [source table](https://github.com/tanya-bas/misperception-bench/blob/archive/data/v2/inflation_perceived_2025/pairs.csv) retains both survey statistics. The other 310 pilot groups have matching human values across the two CSVs.
 
 The immigration-status question `immigrants_more_legal_or_illegal` has an indirect reference. Keep it separate for sensitivity analysis.
 

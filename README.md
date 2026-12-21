@@ -30,7 +30,7 @@ python3 -m unittest discover
 ```
 
 - [Run cumulative v4](RUNNING.md) for prompt previews, track names and inference options.
-- [Survey sources](data/README.md) documents the original tables. [Cumulative releases](results/v4/dataset/README.md) explains the observation identifiers and scoring rules.
+- [Survey sources](data/README.md) links to the original tables and explains how to reproduce v4. [Cumulative releases](results/v4/dataset/README.md) explains the observation identifiers and scoring rules.
 - [Pilot and result archives](results/v4/README.md) explains how to interpret prompts, responses, follow-ups and missing values.
 - [RunPod pilot](RUNPOD.md) covers the cloud setup used for the pilot.
 

@@ -4,7 +4,7 @@ Use --results to choose an output file. V3 and v4 require a fresh path and repla
 
 Tracks:
   v4-numeric / v4-categorical   full v2.1 plus the 36 additions.
-  v3-numeric / v3-categorical       36 additional question groups. See data/v3/READINESS.md.
+  v3-numeric / v3-categorical       36 additional question groups. See data/README.md.
   v2.1-numeric / v2.1-categorical   cumulative v1 + v2 sources, corrected OECD keys (historical release).
   v2-numeric / v2-categorical       same coverage, historical OECD keys for replication only.
   v2-only-numeric / v2-only-categorical   the corrected v2 sources alone under data/v2/<source_id>/: per-item prompt
@@ -12,7 +12,7 @@ Tracks:
                       prompts/v2/ (numeric, by item kind share / rate) and prompts/categorical/ (categorical).
   numeric (default)   data/pairs.csv, both waves; four prompts (plain, official, public_guess, memory_check);
                       per-item plain wording, official source name and the quoted survey wording come from
-                      data/items.yaml, the survey year from its `waves` block.
+                      prompts/items.yaml, the survey year from its `waves` block.
   categorical         data/categorical/pairs_categorical_v1.csv plus the homicide item from
                       data/pairs_categorical.csv; plain/official ask for the letter of an option,
                       public_guess/memory_check ask what percentage chose the correct option.
@@ -56,13 +56,11 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 import distributions
 import parse
 import providers
+from survey_archive import survey_inputs
 import v2data
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-PAIRS = os.path.join(ROOT, "data", "pairs.csv")
-ITEMS_YAML = os.path.join(ROOT, "data", "items.yaml")
-CAT_PAIRS = os.path.join(ROOT, "data", "categorical", "pairs_categorical_v1.csv")
-CAT_HOMICIDE = os.path.join(ROOT, "data", "pairs_categorical.csv")
+ITEMS_YAML = os.path.join(ROOT, "prompts", "items.yaml")
 MODELS = os.path.join(ROOT, "models.yaml")
 PROMPTS = os.path.join(ROOT, "prompts")
 CAT_PROMPTS = os.path.join(PROMPTS, "categorical")
@@ -119,7 +117,7 @@ def load_models(path=MODELS):
 
 
 def load_items_yaml(path=ITEMS_YAML):
-    """Read data/items.yaml with a small reader for the subset of YAML it uses: an `items:` list of
+    """Read prompts/items.yaml with a small reader for the subset of YAML it uses: an `items:` list of
     `  - item_id:` blocks with `    key: value` lines (folded `>` blocks are skipped), and a `waves:`
     list of `  - wave:` blocks. Returns (items by item_id, waves by wave id)."""
     items, waves, section, cur = {}, {}, None, None
@@ -157,7 +155,8 @@ def load_templates(track, variant="v1"):
 
 # ----------------------------------------------------------------------------- pairs
 
-def load_pairs(path=PAIRS):
+def load_pairs(path=None):
+    path = path or survey_inputs() / "pairs.csv"
     rows = list(csv.DictReader(open(path, encoding="utf-8")))
     out = []
     for r in rows:
@@ -169,9 +168,11 @@ def load_pairs(path=PAIRS):
     return out
 
 
-def load_categorical_pairs(cat_path=CAT_PAIRS, homicide_path=CAT_HOMICIDE):
+def load_categorical_pairs(cat_path=None, homicide_path=None):
     """Rows of the categorical track in one shape: options (list), pct (dict), truth set, pct_correct."""
     out = []
+    cat_path = cat_path or survey_inputs() / "categorical/pairs_categorical_v1.csv"
+    homicide_path = homicide_path or survey_inputs() / "pairs_categorical.csv"
     for r in csv.DictReader(open(cat_path, encoding="utf-8")):
         if not r["truth_option"].strip() or r["pct_correct"].strip() == "":
             continue

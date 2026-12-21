@@ -24,6 +24,8 @@ The supplement overlaps the runnable release on 23 question groups and 90 questi
 
 ### Rebuild and check offline
 
+Use a full Git clone to reproduce the historical inputs from [the frozen survey sources](../../../data/README.md). Running the published v4 tracks requires only the checked-out files.
+
 ```sh
 python3 scripts/build_v4.py
 python3 -m unittest tests.test_v4

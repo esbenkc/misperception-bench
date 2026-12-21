@@ -7,6 +7,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
+from survey_archive import survey_inputs
 import v2data
 import v3data
 
@@ -20,7 +21,7 @@ def audit():
     totals = Counter()
     missing = set()
     counts = []
-    for path in sorted((ROOT / "data/v3").glob("*/pairs*.csv")):
+    for path in sorted((survey_inputs() / "v3").glob("*/pairs*.csv")):
         sid = path.parent.name
         cat = path.name == "pairs_categorical.csv"
         item_path = path.parent / "items.yaml"

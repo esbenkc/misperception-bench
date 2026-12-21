@@ -1,4 +1,0 @@
-check,file,records_in_file,records_matched_by_DataId,identical,different
-refetch_national_csv,dhs_api_knowledge_national_2020plus_refetch.csv,250,250,250,0
-refetch_subnational_csv,dhs_api_knowledge_subnational_2020plus_refetch.csv,841,841,841,0
-lane3_national_csv,lane3_dhs_knowledge_national_2020plus.csv,294,218,218,0

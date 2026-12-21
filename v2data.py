@@ -27,9 +27,9 @@ import glob
 import json
 import os
 import re
+from survey_archive import survey_inputs
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-V2_DIR = os.path.join(ROOT, "data", "v2")
 V2_PROMPTS = os.path.join(ROOT, "prompts", "v2")
 CAT_PROMPTS = os.path.join(ROOT, "prompts", "categorical")
 SOURCES_JSON = os.path.join(V2_PROMPTS, "sources_v2.json")
@@ -137,9 +137,10 @@ def _float(v):
         return None
 
 
-def load_numeric(v2_dir=V2_DIR):
+def load_numeric(v2_dir=None):
     """Rows of every data/v2/<source>/pairs.csv as pairs for run.py (track 'numeric', dataset 'v2')."""
     out = []
+    v2_dir = v2_dir or survey_inputs() / "v2"
     for path in sorted(glob.glob(os.path.join(v2_dir, "*", "pairs.csv"))):
         sid = os.path.basename(os.path.dirname(path))
         items = read_items_yaml(os.path.join(os.path.dirname(path), "items.yaml"))
@@ -167,10 +168,11 @@ def load_numeric(v2_dir=V2_DIR):
     return out
 
 
-def load_categorical(v2_dir=V2_DIR, overrides=None, *, historical_oecd=False):
+def load_categorical(v2_dir=None, overrides=None, *, historical_oecd=False):
     """Rows of every data/v2/<source>/pairs_categorical.csv in the shape run.py's categorical track uses."""
     overrides = overrides or {}
     out = []
+    v2_dir = v2_dir or survey_inputs() / "v2"
     for path in sorted(glob.glob(os.path.join(v2_dir, "*", "pairs_categorical.csv"))):
         sid = os.path.basename(os.path.dirname(path))
         items = read_items_yaml(os.path.join(os.path.dirname(path), "items.yaml"))

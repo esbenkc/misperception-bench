@@ -4,6 +4,8 @@ Use Python 3.10 or newer from the repository root. The [survey inputs](results/v
 
 ## Preview the prompts
 
+The tests and historical tracks use [local Git history](data/README.md). The two v4 previews also work in a source download.
+
 ```sh
 python3 -m unittest tests.test_v4 tests.test_unified_pilot
 python3 run.py --track v4-numeric --models gpt-oss-20b --n 1 --dry-run
@@ -40,4 +42,4 @@ Use a fresh `--results` path for each v4 or v3 run. The runner replays cached an
 ## Reproduction
 
 - [Cumulative releases](results/v4/dataset/README.md) explains how to rebuild v4 without inference.
-- [The additions guide](data/v3/READINESS.md) describes the 36-group experiment and its scoring.
+- [The additions guide](https://github.com/tanya-bas/misperception-bench/blob/archive/data/v3/READINESS.md) describes the 36-group experiment and its scoring.

@@ -1,9 +1,0 @@
-figure,printed_in,printed_value,recomputed_weighted,agrees_within_0.5,difference,note
-"Pakistan, 15-24, heard: correct",press release 7 Dec 2023,19,19.48,yes,0.48,
-"Sierra Leone, 15-24, heard: correct",press release 7 Dec 2023,26,30.91,NO,4.91,"does not reproduce on the heard base; the printed 26 equals the share of ALL 15-24 respondents choosing option 2 (25.8, see README), so the press release figure seems to use another base for this country"
-"Bangladesh, 15-24, heard: correct",press release 7 Dec 2023,37,36.55,yes,-0.45,
-"median of 55 countries, all ages: heard of climate change",report 2023 p. 2 and p. 10,80,78.69,NO,-1.31,"with DK/Refused dropped from the base the median is 79.83, which rounds to the printed 80"
-"median of 55 countries, heard: seasonal option",report 2023 p. 2 and p. 10,48,48.22,yes,0.22,
-"median of 55 countries, heard: correct option",report 2023 p. 2 and p. 10,45,44.68,yes,-0.32,
-"median of 55 countries, 15-24: heard of climate change",press release 7 Dec 2023,85,84.96,yes,-0.04,
-"median of 55 countries, 15-24, heard: correct option",report 2023 p. 3 and Figure 1,50,49.54,yes,-0.46,

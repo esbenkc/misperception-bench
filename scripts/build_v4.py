@@ -11,6 +11,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
+from survey_archive import survey_inputs
 import v2data
 from scripts import build_v3, v3_public_guess
 from scripts.verify_baseline import DATA, V4_DATASET, key, rows, verify
@@ -94,7 +95,7 @@ def runnable(inputs, matched_path):
 
 
 def source_records():
-    data = ROOT / "data"
+    data = survey_inputs()
     paths = [data / "pairs.csv", data / "pairs_categorical.csv", data / "categorical/pairs_categorical_v1.csv"]
     for path in paths + sorted(data.glob("v[23]/*/pairs*.csv")):
         version = "v3" if path.parent.parent.name == "v3" else "v2.1"

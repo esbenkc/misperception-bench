@@ -7,15 +7,18 @@ plan=${2:-pilot}
 case "$plan" in pilot|v2|v2.1) ;; *) echo "Choose pilot, v2 or v2.1" >&2; exit 2;; esac
 base=/workspace/misperception
 run_dir="$base/runs/$plan"
-bundle() {
+bundle() (
+    tmp=$(mktemp -d)
+    trap 'rm -f "$tmp/survey-inputs.zip"; rmdir "$tmp"' EXIT
+    python3 survey_archive.py > "$tmp/survey-inputs.zip"
     COPYFILE_DISABLE=1 tar -czf - run.py parse.py providers.py distributions.py v2data.py \
       metrics.py metrics_v2.py metrics_categorical.py models_runpod.yaml \
       scripts/runpod_job.py scripts/runpod_setup.sh scripts/runpod_server.py \
       scripts/run_gguf.py scripts/gguf_single.py models_gguf.json \
-      data/pairs.csv data/items.yaml data/pairs_categorical.csv data/categorical/pairs_categorical_v1.csv \
+      survey_archive.py prompts/items.yaml perspective.py v3data.py scripts/v3_reference_groups.py \
       prompts/*.txt prompts/v2/*.txt prompts/v2/*.json prompts/categorical/*.txt prompts/categorical/*.json \
-      data/v2/*/pairs.csv data/v2/*/pairs_categorical.csv data/v2/*/items.yaml
-}
+      -C "$tmp" survey-inputs.zip
+)
 case "$cmd" in
     plan) exec python3 scripts/runpod_job.py "$plan" ;;
     bundle) bundle; exit ;;

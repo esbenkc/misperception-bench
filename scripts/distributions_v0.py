@@ -22,12 +22,12 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 import distributions  # noqa: E402
 import providers  # noqa: E402
+from survey_archive import survey_inputs
 import run as runner  # noqa: E402
 
 V0 = os.path.join(ROOT, "results", "v0", "results.jsonl")
 OUT = os.path.join(ROOT, "results", "v0", "distributions.jsonl")
 SUMMARY = os.path.join(ROOT, "results", "v0", "distributions_summary.md")
-PAIRS = os.path.join(ROOT, "data", "pairs.csv")
 MASS_MIN = 0.15
 WINDOW = 5
 GAP = 10
@@ -77,7 +77,7 @@ def compute(models, rows, limit, prune):
 
 
 def summarize(timing):
-    pairs = {(r["item_id"], r["country_iso3"]): (float(r["h_mean"]), float(r["t_value"])) for r in csv.DictReader(open(PAIRS, encoding="utf-8"))
+    pairs = {(r["item_id"], r["country_iso3"]): (float(r["h_mean"]), float(r["t_value"])) for r in csv.DictReader(open(survey_inputs() / "pairs.csv", encoding="utf-8"))
              if r["wave"] == "ipsos_2024" and r["t_value"] != ""}
     entries = list(distributions.load_entries(OUT).values())
     models = sorted({e["model_id"] for e in entries})
