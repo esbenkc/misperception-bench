@@ -34,7 +34,7 @@ tbody tr:hover{background:#f3f8f7}mark{background:#def3e9;color:#155b48;border-r
 #back{display:inline-block;margin-top:22px}
 #detail h1{margin-top:8px;font-size:clamp(23px,3vw,32px)}
 #detail .frame{max-height:65vh}
-#detail table{border-collapse:separate;border-spacing:0;min-width:900px}
+#detail table{border-collapse:separate;border-spacing:0;min-width:1030px}
 #detail th{position:sticky;top:0;z-index:1}
 #detail td{min-width:0;font-variant-numeric:tabular-nums}
 #detail td:first-child{width:31%;font-weight:500}
@@ -62,7 +62,7 @@ tbody tr:hover{background:#f3f8f7}mark{background:#def3e9;color:#155b48;border-r
 <nav><input type="search" id="find" aria-label="Search questions or sources" placeholder="Search questions or sources">
 <select id="filter" aria-label="Latest reference"><option value="">All questions</option><option value="direct">Direct latest match</option><option value="approximate">Approximate latest match</option><option value="unresolved">Missing latest</option><option value="fixed event">Fixed event</option></select>
 <span id="shown"></span><a id="download" download>Question CSV ↓</a></nav>
-<div class="frame" id="questionFrame"><table><thead><tr><th>Human question</th><th>Average human response<small>Public-guess ground truth</small></th><th>Latest factual ground truth</th><th>Latest source</th><th>Factual ground truth closest to study</th><th>Study-period source</th></tr></thead>
+<div class="frame" id="questionFrame"><table><thead><tr><th>Human question</th><th>Average human response<small>Public-guess ground truth</small></th><th>Latest factual ground truth</th><th>Latest source</th><th>Factual ground truth closest to study</th><th>Study-period source</th><th>Ground truth refreshable?</th></tr></thead>
 <tbody id="questions"></tbody></table></div>
 <p id="caption"></p></section></main>
 <script>
@@ -113,6 +113,7 @@ function showStudy(study){
   const tr=body.insertRow();tr.insertCell().textContent=fullQuestion(item.question);
   tr.insertCell().textContent=item.human_mean_pct?item.human_mean_pct+'%':'Unavailable';
   reference(tr,item,'latest');reference(tr,item,'fieldwork');
+  tr.insertCell().textContent=({true:'Yes',false:'No'})[item.ground_truth_refreshable] ?? 'N/A';
  }
  el('shown').textContent=body.rows.length+' of '+study.questions.length;
 }
