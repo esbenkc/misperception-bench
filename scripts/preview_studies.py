@@ -205,7 +205,15 @@ function questionRow(body,study,group){
   add(human,'div',london.human_response_pct+'%').className='regional';
   add(human,'small',london.population);
  }
- if(item.survey_answer)reference(tr,item,'survey');else reference(tr,item,'latest');
+ if(item.survey_answer){
+  reference(tr,item,'survey');
+ }else if(item.latest_answer||item.latest_pct){
+  reference(tr,item,'latest');
+ }else{
+  reference(tr,item,'fieldwork');
+  const label=item.latest_status==='unresolved'?'Study reference only · latest unavailable':item.wave?'Latest wave answer key':'Study reference';
+  add(tr.cells[4],'small',label);
+ }
  tr.insertCell().textContent=({true:'Yes',false:'No'})[item.ground_truth_refreshable] ?? 'N/A';
  const panel=body.insertRow();panel.hidden=true;panel.className='history';
  const cell=panel.insertCell();cell.colSpan=7;
@@ -222,8 +230,8 @@ function showStudy(study){
  el('metric').textContent=study.parent?study.human_ground_truth_metric:'Average human response';
  const survey=study.question_type==='Second-order belief';
  const headings=el('questionFrame').querySelectorAll('th');
- headings[4].textContent=survey?'Measured survey response':'Latest factual ground truth';
- headings[5].textContent=survey?'Survey source':'Latest source';
+ headings[4].textContent=survey?'Measured survey response':'Factual ground truth';
+ headings[5].textContent=survey?'Survey source':'Ground truth source';
  el('filter').hidden=survey||study.latest_coverage==='N/A';
  questionDownload(study);
  el('studyInfo').textContent=[study.country,study.fieldwork_dates,study.questions.length+' questions','References reviewed '+study.as_of].join('  ·  ');
