@@ -74,6 +74,9 @@ tbody tr:hover{background:#f3f8f7}mark{background:#def3e9;color:#155b48;border-r
 #detail .waves td{font-size:13px;font-weight:400;width:auto;border-left:0;background:white}
 #detail .waves th:nth-child(3){width:30%}
 #detail .waves th:nth-child(6){width:18%}
+#detail .waves td:nth-child(5){background:#edf7f1;border-left:3px solid #7ebca3}
+#detail .waves td strong{display:block;color:#104f41;font-size:15px}
+#detail .waves .answer-label{margin:0 0 4px;color:#365d51;font-weight:600}
 </style>
 <main><header><strong>LOST IN AVERAGE &nbsp; / &nbsp; SURVEY INVENTORY</strong><span id="status">Saved snapshot</span></header>
 <section id="inventory"><h1>Studies</h1>
@@ -101,7 +104,7 @@ function fullQuestion(text){
 function publisher(url){
  if(!url)return '';
  const host=new URL(url).hostname;if(host==='www.kcl.ac.uk')return 'KCL · p. '+url.split('page=').pop();
- const labels={'www2.census.gov':'Census Bureau · ACS','www.census.gov':'Census Bureau','news.gallup.com':'Gallup','www.pewresearch.org':'Pew Research Center','docs.cdn.yougov.com':'YouGov','today.yougov.com':'YouGov chart','www.bls.gov':'Bureau of Labor Statistics','www.airlines.org':'A4A / Ipsos','www.fhwa.dot.gov':'FHWA','www.cdc.gov':'CDC','data.cdc.gov':'CDC'};
+ const labels={'www.annenbergpublicpolicycenter.org':'Annenberg Public Policy Center','www2.census.gov':'Census Bureau · ACS','www.census.gov':'Census Bureau','news.gallup.com':'Gallup','www.pewresearch.org':'Pew Research Center','docs.cdn.yougov.com':'YouGov','today.yougov.com':'YouGov chart','www.bls.gov':'Bureau of Labor Statistics','www.airlines.org':'A4A / Ipsos','www.fhwa.dot.gov':'FHWA','www.cdc.gov':'CDC','data.cdc.gov':'CDC'};
  return labels[host]||host;
 }
 function reference(tr,item,period){
@@ -112,7 +115,11 @@ function reference(tr,item,period){
  const fixed=period==='latest'&&item.latest_status==='fixed event';
  const answer=item[period+'_answer'] || (pct?pct+'%':'');
  if(fixed&&!answer){value.textContent='Fixed period';source.textContent='Expand question';return}
- value.textContent=answer||'Unavailable';
+ if(period==='fieldwork'&&answer){
+  const label=item.response_options?'Correct answer':'Reference value';
+  add(value,'small',label).className='answer-label';
+  add(value,'strong',answer);
+ }else value.textContent=answer||'Unavailable';
  if(answer){
   const match=period==='latest'?item.latest_status:item.fieldwork_match;
   const tag=fixed?'Fixed event':match==='unknown'?'Publication year':match==='approximate'?'Approximate':'';
@@ -147,7 +154,7 @@ function sampleLabel(r,study){
 function showHistory(cell,samples,study){
  const table=add(cell,'table','');table.className='waves';
  const head=table.createTHead().insertRow();
- for(const name of ['Wave / mode','Country / region','Question wording','Human response','Study-period GT','Source'])add(head,'th',name);
+ for(const name of ['Wave / mode','Country / region','Question wording','Human response','Ground truth for this wave','Reference source'])add(head,'th',name);
  const body=table.createTBody();
  for(const r of samples){
   const tr=body.insertRow(),date=tr.insertCell();
@@ -174,7 +181,9 @@ function showHistory(cell,samples,study){
   }
   if(r.survey_answer){
    reference(tr,r,'survey');
-   tr.cells[4].prepend('N/A · Survey comparison ');
+   const cell=tr.cells[4];
+   cell.prepend('Survey comparison · ');
+   const na=document.createElement('strong');na.textContent='N/A';cell.prepend(na);
    if(r.fieldwork_notes)add(q,'small',r.fieldwork_notes);
   }else reference(tr,r,'fieldwork');
  }
