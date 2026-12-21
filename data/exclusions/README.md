@@ -54,6 +54,7 @@ The 27 questions count the runnable records only. The supplement also retains EI
 | 2026-12-20 | KCL — Mistaken Britain | [Historical trends, 15 questions and 45 results](kcl_2026_historical_trends.csv) | Change questions are hard to measure consistently across time periods and response scales. |
 | 2026-12-20 | Gapminder — Refugees | [UNHCR funding in 1990 and 2022](gapminder_unhcr_funding.csv) | Choices measure relative change over time. All seven countries are retained here. |
 | 2026-12-20 | OECD/INFE — Financial Literacy | [Jointly scored interest results](oecd_infe_combined_interest.csv) | The score required two correct answers. Nine active results and Italy’s superseded 2020 result are archived. The 39 independently scored compound-interest results remain active. |
+| 2026-12-20 | KCL — Mistaken Britain | [Full rankings, 4 questions and 6 results](kcl_2026_rankings.csv) | The survey asked for a full ranking but only reported first-place shares. Seven separate first-choice questions remain active. |
 
 The Gapminder file can be appended to the remaining eight questions. It retains the original options, response shares, keys and source references. The original v4 records remain unchanged.
 
