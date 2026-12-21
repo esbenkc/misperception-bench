@@ -211,6 +211,9 @@ class InventoryColumns(unittest.TestCase):
                 self.assertTrue(r['fieldwork_source'] and r['study_source'])
                 self.assertTrue(bool(r['fieldwork_pct']) != bool(r['fieldwork_answer']))
                 self.assertEqual(r['analysis_role'], 'main')
+                self.assertRegex(r['fieldwork_year'], r'^(?:[0-9]{4}(?:–[0-9]{4})?|Not known)$')
+                present = bool(r['latest_pct']) or r['latest_status'] == 'study_recent'
+                self.assertEqual(r['recent_gt_present'], 'Yes' if present else 'No')
                 if r['latest_pct']:
                     self.assertTrue(0 <= float(r['latest_pct']) <= 100)
                     self.assertGreater(int(r['latest_year']), int(r['fieldwork_year']))

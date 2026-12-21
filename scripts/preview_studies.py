@@ -220,10 +220,11 @@ function hasComparison(r){
         r.latest_year!==r.fieldwork_year || r.latest_source!==r.fieldwork_source;
 
 }
-function pairedHeaders(head){
+function pairedHeaders(head,statistics=false){
+ if(statistics)add(head,'th','Recent GT present?').className='recent';
  head.cells[5].textContent='Study-period GT';
  head.cells[6].textContent='Recent GT';
- head.cells[7].textContent='Study GT date';
+ head.cells[7].textContent='Study GT year';
  head.cells[8].textContent='Study GT source';
  for(const label of ['Recent GT source','Recent GT date']){
   const th=add(head,'th',label);
@@ -244,7 +245,7 @@ function showWaves(cell,samples,study){
  if(samples[0].question_template&&samples[0].survey_answer)head.cells[5].textContent='Survey comparison';
  const paired=!!samples[0].analysis_role;
  if(paired){
-  pairedHeaders(head);
+  pairedHeaders(head,true);
   head.cells[0].textContent='Fieldwork';
   table.classList.add('statistical');
  }
@@ -271,6 +272,7 @@ function showWaves(cell,samples,study){
  }
 }
 function inlineComparison(tr,r){
+ if(r.analysis_role)tr.insertCell().textContent=r.recent_gt_present;
  const value=tr.cells[6],date=tr.insertCell(9),source=tr.insertCell(10);
  if(r.latest_status==='study_recent'){
   value.textContent='Use study GT';
@@ -299,6 +301,8 @@ function statisticalSummary(tr,samples,study){
  const item=samples[0],recent=samples.filter(hasComparison);
  const answer=item.fieldwork_answer?(unique('fieldwork_answer').length===1?item.fieldwork_answer:'Varies by country'):percentRange(samples,'fieldwork_pct');
  const summary={...item,fieldwork_year:unique('fieldwork_year').join(', '),latest_pct:'',latest_answer:'',latest_year:'',latest_source:'',latest_notes:'',source_table:''};
+ const present=samples.filter(r=>r.recent_gt_present==='Yes').length;
+ summary.recent_gt_present=present===samples.length?'Yes':present?'Partial ('+present+'/'+samples.length+')':'No';
  if(recent.length){
   Object.assign(summary,{latest_pct:percentRange(recent,'latest_pct').slice(0,-1),latest_year:recent[0].latest_year,latest_source:recent[0].latest_source,latest_source_type:recent[0].latest_source_type,latest_status:'range'});
  }
@@ -471,7 +475,7 @@ function showStudy(study){
  headings[6].textContent='Ground truth timing';
  headings[7].textContent='Reference date';
  if(paired){
-  pairedHeaders(head);
+  pairedHeaders(head,statistics);
  }
  el('filter').querySelector('[value="study_recent"]').hidden=!statistics;
  el('filter').hidden=survey||study.latest_coverage==='N/A';

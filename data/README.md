@@ -115,3 +115,5 @@ The six source extracts below cover 16 question groups and 484 results. The two 
 | [Women in politics](references/burden_ono_2020.csv) | Congress and state legislature seats in 2019 | CAWP 2026 snapshot. Congress excludes non-voting delegates. Numerators and denominators appear in the notes. |
 | [Immigration](references/eb_sp519_immigrant_share.csv) | Eurostat 1 January 2022, nearest to late 2021 fieldwork. | Eurostat 1 January 2025 for non-EU birthplace, using the same population denominator. |
 | [Homicide trends](references/ipsos_homicide_2024.csv) | UNODC and World Bank rates per 100,000. A change of at least 10% counts as higher or lower. Ten countries have substitute dates. | 23 series end in 2024 and seven need newer values. |
+
+For the six statistical belief extracts with `recent_gt_present`, `fieldwork_year` gives the study-period reference year or trend interval. “Not known” means a value exists but its measurement year is undocumented. The survey dates are recorded separately. “Yes” indicates a separate recent reference or an accepted 2024 study reference (`study_recent`). “No” means no recent comparison is recorded.
