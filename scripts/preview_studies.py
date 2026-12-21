@@ -143,7 +143,7 @@ function waveReference(tr,item,expanded=false){
 let csvURL;
 function questionDownload(study){
  if(csvURL)URL.revokeObjectURL(csvURL);
- if(!study.parent){el('download').href=study.references_file;el('download').download='';return}
+ if(!study.parent && study.survey_id!=='oecd_infe'){el('download').href=study.references_file;el('download').download='';return}
  const records=study.questions.flatMap(group=>group.samples);
  const quote=v=>'"'+v.replaceAll('"','""')+'"';
  const csv=[Object.keys(records[0]),...records.map(Object.values)].map(line=>line.map(quote).join(',')).join('\\r\\n');
@@ -253,8 +253,8 @@ function questionRow(body,study,group){
  const geo=tr.insertCell();geo.textContent=item.market_code?new Set(samples.map(r=>r.market_code)).size:london?'2':'1';
  add(geo,'small',item.market_code?'Markets':london?'UK + London':item.population?'UK':study.country);
  const waveCell=tr.insertCell();
- waveCell.textContent=waves.size>1?waves.size:'—';
- waveCell.title=waves.size>1?'Repeated survey results':'No repeat results available';
+ waveCell.textContent=!item.topic&&waves.size>1?waves.size:'—';
+ waveCell.title=item.topic?'Latest result per market':waves.size>1?'Repeated survey results':'No repeat results available';
  const metrics=[...new Set(samples.map(r=>r.human_statistic))];
  if(item.topic){
   const human=tr.insertCell(),answer=tr.insertCell(),source=tr.insertCell();
@@ -329,7 +329,7 @@ function showStudy(study){
  const mic=study.survey_id==='moreincommon';
  const survey=study.question_type==='Second-order belief';
  const headings=el('questionFrame').querySelectorAll('th');
- headings[2].textContent=financial?'Releases':inflation?'Surveys':'Waves';
+ headings[2].textContent=inflation?'Surveys':'Waves';
  headings[0].textContent=financial?'OECD question':inflation?'Example question':mic?'Statement':'Human question';
  headings[3].firstChild.textContent=financial?'Human response range':inflation?'Perceived inflation':mic?'Average guess':'Latest human response';
  headings[5].textContent=mic?'Reported by target group':survey?'Measured survey response':'Ground truth for this wave';
@@ -349,8 +349,8 @@ function showStudy(study){
   el('caption').textContent='Nine markets appear in two surveys. The ranges summarize the displayed results. Each median is paired with inflation for the listed reference month. The UK survey uses percentage bands.';
  }
  if(financial){
-  el('studyInfo').textContent='2020–2023 · 7 questions · 48 markets · 3 releases · 339 results';
-  el('caption').textContent='Ranges cover the displayed country results. Compound interest required both calculations in 2020 and 2021. The 2023 release scores the five-year answer alone. Wording follows OECD English templates. Expand for fieldwork dates, scoring and sample notes.';
+  el('studyInfo').textContent='2020–2023 · 7 questions · 48 markets · 332 results';
+  el('caption').textContent='Each question uses the latest available fieldwork per market. Compound interest required both calculations in 2020 and 2021. The 2023 release scores the five-year answer alone. Wording follows OECD English templates. Expand for fieldwork dates, scoring and sample notes.';
  }
  if(study.london_count)el('studyInfo').textContent+=' · London residents are a subgroup of the UK sample ('+study.london_count+' of '+study.unique_questions+' questions).';
  const query=el('find').value.trim().toLowerCase(),filter=el('filter').value;
@@ -421,7 +421,7 @@ function refresh(){
   tr.insertCell().textContent=fullQuestion(r.example_question);
   for(const key of ['question_type','ground_truth_data_type','output_data_type','human_ground_truth_metric'])add(tr.insertCell(),'mark',r[key]);
   const sources=tr.insertCell();sources.textContent=r.ground_truth_source;
-  if(r.references_file&&!r.parent){const link=add(sources,'a',r.children?'All responses ↓':'Compare references ↓');link.href=r.references_file;link.download='';link.style.display='block'}
+  if(r.references_file&&!r.parent){const link=add(sources,'a',r.survey_id==='oecd_infe'?'All years CSV ↓':r.children?'All responses ↓':'Compare references ↓');link.href=r.references_file;link.download='';link.style.display='block'}
   if(r.source_url.startsWith('https://'))add(sources,'a','Archive ↗').href=r.source_url;
  }
  }
@@ -542,6 +542,15 @@ def validate_wave_references(study, questions):
             raise ValueError(f'{key}: party control must match the survey year')
 
 
+def latest_oecd_results(rows):
+    latest = {}
+    for row in rows:
+        key = row['question_id'], row['market_code']
+        if key not in latest or row['fieldwork_end'] > latest[key]['fieldwork_end']:
+            latest[key] = row
+    return list(latest.values())
+
+
 def inventory():
     raw = CSV.read_bytes()
     rows = list(csv.DictReader(io.StringIO(raw.decode('utf-8')), strict=True))
@@ -565,6 +574,8 @@ def inventory():
         if any(not q['ground_truth_data_type'].strip() for q in questions):
             raise ValueError(f'{path.name} missing ground truth type')
         validate_wave_references(study, questions)
+        if study['survey_id'] == 'oecd_infe':
+            questions = latest_oecd_results(questions)
         if study['survey_id'] == 'kcl_mistaken_britain_2026':
             study['children'] = substudies(study, questions)
         elif study['survey_id'] == 'annenberg_civics':

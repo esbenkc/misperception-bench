@@ -117,10 +117,12 @@ class InventoryColumns(unittest.TestCase):
         study = next(s for s in studies if s['survey_id'] == 'oecd_infe')
         self.assertEqual(len(study['questions']), 7)
         rows = [r for group in study['questions'] for r in group['samples']]
-        self.assertEqual(len(rows), 339)
+        self.assertEqual(len(rows), 332)
+        self.assertEqual(len({(r['market_code'], r['question_id']) for r in rows}), 332)
+        self.assertEqual({r['publication_year'] for r in rows if r['market_code'] == 'ITA'}, {'2023'})
         self.assertEqual(len({r['market_code'] for r in rows}), 48)
-        self.assertEqual(len({(r['market_code'], r['wave'], r['question_id']) for r in rows}), 339)
-        for code, count in [('ITA', 14), ('MLT', 4), ('IDN', 6)]:
+        self.assertEqual(len({(r['market_code'], r['wave'], r['question_id']) for r in rows}), 332)
+        for code, count in [('ITA', 7), ('MLT', 4), ('IDN', 6)]:
             self.assertEqual(sum(r['market_code'] == code for r in rows), count)
         for r in rows:
             self.assertTrue(0 <= float(r['human_response_pct']) <= 100)
