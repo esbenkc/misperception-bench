@@ -225,3 +225,16 @@ class InventoryColumns(unittest.TestCase):
         self.assertEqual(record['fieldwork_year'], '2022')
         with self.assertRaises(ValueError):
             validate_wave_references(eb, [dict(record, fieldwork_year='2025')])
+
+    def test_recent_study_references(self):
+        studies = {s['survey_id']: s for s in inventory()[0]}
+        for sid, count in [('ipsos_homicide_2024', 23), ('ipsos_perils_2024_report', 60)]:
+            study = studies[sid]
+            rows = [r for g in study['questions'] for r in g['samples']]
+            self.assertEqual(study['latest_coverage'], f'{count}/{len(rows)}')
+            self.assertEqual(sum(r['latest_status'] == 'study_recent' for r in rows), count)
+            for r in rows:
+                self.assertEqual(r['latest_status'] == 'study_recent', r['fieldwork_year'].endswith('2024'))
+                if r['question_id'] == 'muslim_share':
+                    self.assertIn('Ipsos reported', r['fieldwork_notes'])
+                    self.assertEqual(r['fieldwork_year'], '2020')

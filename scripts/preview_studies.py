@@ -106,7 +106,7 @@ tbody tr:hover{background:#f3f8f7}mark{background:#def3e9;color:#155b48;border-r
 <a id="back" href="#studies">← All studies</a>
 <h1 id="studyTitle"></h1><p id="studyInfo"></p>
 <nav><input type="search" id="find" aria-label="Search questions or sources" placeholder="Search questions or sources">
-<select id="filter" aria-label="Latest reference"><option value="">All questions</option><option value="direct">Direct latest match</option><option value="approximate">Approximate latest match</option><option value="unresolved">Missing latest</option><option value="fixed event">Fixed period or event</option></select>
+<select id="filter" aria-label="Latest reference"><option value="">All questions</option><option value="direct">Direct latest match</option><option value="approximate">Approximate latest match</option><option value="study_recent">Study GT recent enough</option><option value="unresolved">Missing latest</option><option value="fixed event">Fixed period or event</option></select>
 <span id="shown"></span><a id="download" download>Question CSV ↓</a></nav>
 <div class="frame" id="questionFrame"><table><thead><tr><th>Human question</th><th>Countries / regions</th><th>Waves</th><th>Latest human response</th><th>Human ground truth metric</th><th>Ground truth for this wave</th><th>Ground truth timing</th><th>Reference date</th><th>Ground truth source</th><th>Ground truth data type</th><th>Ground truth refreshable?</th></tr></thead>
 <tbody id="questions"></tbody></table></div>
@@ -272,6 +272,12 @@ function showWaves(cell,samples,study){
 }
 function inlineComparison(tr,r){
  const value=tr.cells[6],date=tr.insertCell(9),source=tr.insertCell(10);
+ if(r.latest_status==='study_recent'){
+  value.textContent='Use study GT';
+  date.textContent='2024';
+  source.textContent='Same source';
+  return;
+ }
  if(!hasComparison(r)){
   value.textContent=r.latest_status==='fixed event'?'N/A':r.latest_year?'Same reference':r.analysis_role?'Missing':'—';
   date.textContent=source.textContent='—';
@@ -296,6 +302,8 @@ function statisticalSummary(tr,samples,study){
  if(recent.length){
   Object.assign(summary,{latest_pct:percentRange(recent,'latest_pct').slice(0,-1),latest_year:recent[0].latest_year,latest_source:recent[0].latest_source,latest_source_type:recent[0].latest_source_type,latest_status:'range'});
  }
+ const covered=samples.filter(r=>r.latest_status==='study_recent').length;
+ if(covered && covered<samples.length)summary.latest_status='partial';
  const human=tr.insertCell();human.textContent=percentRange(samples,'human_response_pct');
  const ref=tr.insertCell();ref.textContent=answer;
  const source=tr.insertCell();
@@ -305,6 +313,12 @@ function statisticalSummary(tr,samples,study){
  }
  completeColumns(tr,summary,study);
  inlineComparison(tr,summary);
+ if(summary.latest_status==='partial'){
+  tr.cells[6].textContent=covered+' of '+samples.length+' use study GT';
+  add(tr.cells[6],'small','Missing for '+(samples.length-covered));
+  tr.cells[9].textContent='2024';
+  tr.cells[10].textContent='Same source where covered';
+ }
  if(recent.length&&recent.length<samples.length)add(tr.cells[6],'small','Missing in '+samples.filter(r=>!hasComparison(r)).map(r=>r.country).join(', '));
 }
 function questionRow(body,study,group){
@@ -459,6 +473,7 @@ function showStudy(study){
  if(paired){
   pairedHeaders(head);
  }
+ el('filter').querySelector('[value="study_recent"]').hidden=!statistics;
  el('filter').hidden=survey||study.latest_coverage==='N/A';
  questionDownload(study);
  el('studyInfo').textContent=[study.country,study.fieldwork_dates,study.questions.length+' questions','References reviewed '+study.as_of].join('  ·  ');
@@ -472,13 +487,13 @@ function showStudy(study){
   const notes={
    ipsos_perils_2020_causes_of_death_deck:'WHO death shares are for 2019 and 2023. Hong Kong has separate references. Five of its six measurement dates are unknown.',
    ipsos_ageing_2025:'UN projections use 1 January of each year. The older age bands are 65+ and 75+. The younger band includes age 18.',
-   ipsos_perils_2024_report:'Reference years differ by question. Wealth measures personal wealth as a proxy for household wealth.',
+   ipsos_perils_2024_report:'Ipsos published rounded Muslim shares on page 20. Source notes show them alongside the consistent 2020 Pew benchmark. Wealth uses personal wealth as a proxy for household wealth.',
    burden_ono_2020:'The federal question has one US response. The state question has a separate response from each of the 50 states.',
    eb_sp519_immigrant_share:'The non-EU-born share uses 1 January 2022, the closest measurement to late 2021 fieldwork.',
    ipsos_homicide_2024:'The benchmark uses a 10% change threshold. Some countries lack 2000 or 2024 data. Each row shows the actual years used.'
   };
-  el('studyInfo').textContent=study.fieldwork_dates+' · '+study.unique_questions+(study.unique_questions==='1'?' question · ':' questions · ')+study.latest_coverage+' statistical references with newer values';
-  el('caption').textContent='Ranges cover the displayed places. “Missing” means no later comparable value has been verified. '+notes[study.survey_id];
+  el('studyInfo').textContent=study.fieldwork_dates+' · '+study.unique_questions+(study.unique_questions==='1'?' question · ':' questions · ')+study.latest_coverage+' records with recent GT';
+  el('caption').textContent='Ranges cover the displayed places. Study references from 2024 onward count as recent. “Missing” means no newer comparison was verified. '+notes[study.survey_id];
  }
  if(beliefs){
   const notes={
