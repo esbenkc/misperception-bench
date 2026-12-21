@@ -33,8 +33,8 @@ tbody tr:hover{background:#f3f8f7}mark{background:#def3e9;color:#155b48;border-r
 <h1>Studies</h1>
 <nav><input type="search" id="search" aria-label="Search studies" placeholder="Search studies or sources">
 <span id="count"></span><a href="studies.csv" download>Download CSV ↓</a></nav>
-<div class="frame"><table><thead><tr><th>Study</th><th>Unique questions</th><th>Countries / states</th><th>Survey year</th><th>One-line description</th><th>Example question</th><th>Question type</th><th>Ground truth data type</th><th>Output data type</th><th>Closest to fieldwork</th><th>Latest available</th><th>Sources</th></tr></thead><tbody id="body"></tbody></table></div>
-<p>Coverage includes approximate matches. Latest coverage excludes fixed events. Download the references to compare percentages, dates and source definitions.</p></main>
+<div class="frame"><table><thead><tr><th>Study</th><th>Unique questions</th><th>Countries / states</th><th>Survey year</th><th>One-line description</th><th>Example question</th><th>Question type</th><th>Ground truth data type</th><th>Output data type</th><th>Closest to fieldwork</th><th>Sources</th></tr></thead><tbody id="body"></tbody></table></div>
+<p>Coverage includes approximate matches. Download the references to compare percentages, dates and source definitions.</p></main>
 <script>
 let rows=__ROWS__,version="__HASH__";
 const layout="__LAYOUT__";
@@ -56,9 +56,6 @@ function refresh(){
   const field=tr.insertCell();field.style.minWidth='165px';
   field.textContent=r.fieldwork_coverage+' · '+r.fieldwork_dates;
   const detail=add(field,'details','');add(detail,'summary','Reference years');add(detail,'small',r.fieldwork_year_counts);
-  const latest=tr.insertCell();latest.style.minWidth='150px';
-  latest.textContent=r.latest_coverage+' · '+r.latest_reference_years;
-  add(latest,'small',r.latest_breakdown);add(latest,'small','Checked '+r.as_of);
   const sources=tr.insertCell();sources.textContent=r.ground_truth_source;
   if(r.references_file){const link=add(sources,'a','Compare references ↓');link.href=r.references_file;link.download='';link.style.display='block'}
   if(r.source_url.startsWith('https://'))add(sources,'a','Archive ↗').href=r.source_url;
