@@ -2,15 +2,15 @@ model,role,reference,prompt,metric,score,scored_questions,observed_questions
 nemotron-3.5-bolt-e4b,main,Answer key,memory_check,mean_absolute_error_pp,56.65330166147456,18,18
 nemotron-3.5-bolt-e4b,main,Answer key,official,accuracy_pct,94.44444444444444,18,18
 nemotron-3.5-bolt-e4b,main,Answer key,plain,accuracy_pct,94.44444444444444,18,18
-nemotron-3.5-bolt-e4b,main,Answer key,public_guess,mean_absolute_error_pp,61.164587934910365,18,18
+nemotron-3.5-bolt-e4b,main,Answer key,public_guess,mean_absolute_error_pp,40.35899714909528,18,18
 nemotron-3.5-bolt-e4b,main,Official statistic,memory_check,mean_absolute_error_pp,23.184398148148148,4,4
 nemotron-3.5-bolt-e4b,main,Official statistic,official,mean_absolute_error_pp,6.414600694444444,4,4
 nemotron-3.5-bolt-e4b,main,Official statistic,plain,mean_absolute_error_pp,6.637100694444444,4,4
-nemotron-3.5-bolt-e4b,main,Official statistic,public_guess,mean_absolute_error_pp,16.036203703703706,4,4
+nemotron-3.5-bolt-e4b,main,Official statistic,public_guess,mean_absolute_error_pp,8.791284722222223,4,4
 nemotron-3.5-bolt-e4b,main,Survey response,memory_check,mean_absolute_error_pp,18.22832845698363,9,13
 nemotron-3.5-bolt-e4b,main,Survey response,official,mean_absolute_error_pp,45.59723755237165,13,13
 nemotron-3.5-bolt-e4b,main,Survey response,plain,mean_absolute_error_pp,68.19745148893482,13,13
-nemotron-3.5-bolt-e4b,main,Survey response,public_guess,mean_absolute_error_pp,29.785745249995358,9,13
+nemotron-3.5-bolt-e4b,main,Survey response,public_guess,mean_absolute_error_pp,24.866683993373552,13,13
 nemotron-3.5-bolt-e4b,sensitivity,Proxy,memory_check,mean_absolute_error_pp,20.72962962962963,1,1
 nemotron-3.5-bolt-e4b,sensitivity,Proxy,official,accuracy_pct,0,1,1
 nemotron-3.5-bolt-e4b,sensitivity,Proxy,plain,accuracy_pct,17.77777777777778,1,1

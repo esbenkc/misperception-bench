@@ -1,9 +1,0 @@
-{
-  "records": 53780,
-  "strict_original": 49339,
-  "usable": 49822,
-  "retried_records": 607,
-  "recovered_records": 483,
-  "distinct_retried": 338,
-  "distinct_recovered": 236
-}

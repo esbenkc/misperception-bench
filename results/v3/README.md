@@ -1,6 +1,6 @@
 # Pilot results and survey data
 
-Use [pilot.csv](pilot.csv) for the **eight-model pilot**. Its 2,488 rows cover 311 selected survey observations, one per question group, paired with each model. There are 29 columns. The [full benchmark](dataset/README.md) has 4,853 observations and retains the other countries, populations and survey waves.
+Use [pilot.csv](pilot.csv) for the **eight-model pilot**. Its 2,488 rows cover 311 selected survey observations, one per question group, paired with each model. There are 30 columns. The [full benchmark](dataset/README.md) has 4,853 observations and retains the other countries, populations and survey waves.
 
 ## Reading a row
 
@@ -15,6 +15,7 @@ Use [pilot.csv](pilot.csv) for the **eight-model pilot**. Its 2,488 rows cover 3
 | `ground_truth`, `ground_truth_source` | Reference value or accepted answer and its evidence. This can be a statistic, a survey measurement, a key or a proxy. |
 | `model` | Model identifier. The pair of `question_id` and `model` uniquely identifies a pilot row. |
 | Seven pairs of `*_prompt` and `*_response` | Logged prompt or conversation and the selected parsed answer. A numeric zero is a valid response. A blank means no usable value. |
+| `retry_used` | Pipe-separated conditions with a recovered answer, including retries of the original prompt with a higher token limit. Blank means no selected answer came from a retry. |
 | `followup_used` | Pipe-separated conditions whose selected response came from a follow-up. An empty field means none. |
 
 ### Seven conditions
@@ -30,7 +31,7 @@ Use [pilot.csv](pilot.csv) for the **eight-model pilot**. Its 2,488 rows cover 3
 | `group_prediction` | Predict a response for the group using the shared introduction. | 6 |
 | **Total** | **17,416 prompt slots** | **94** |
 
-The file contains 434 follow-up answers across 360 rows. Of those prompts, 427 are JSON arrays of messages and seven are plain text with additional instructions. Use the flag to identify them. A follow-up can result from a refusal, a format issue or a cutoff.
+Use `retry_used` for the broad recovery flag. It identifies **503 answers across 398 rows**, including 69 recovered by rerunning the original prompt with more tokens. The remaining 434 used a follow-up or a fresh request for an estimate across 360 rows. Of those prompts, 427 are JSON arrays of messages and seven are plain text with additional instructions. Use the flag to identify them. A follow-up can result from a refusal, a format issue or a cutoff.
 
 ### Choosing the comparison value
 
@@ -42,13 +43,13 @@ The immigration-status question `immigrants_more_legal_or_illegal` has an indire
 
 ## Finding the original files
 
-The [archive branch](https://github.com/tanya-bas/misperception-bench/tree/archive/results/) preserves the original result folders and preliminary reports at commit `285d12c`. Its `results/v3/` contains just the 36 additions. On this branch [dataset/](dataset/) includes all 311 groups. The `raw_runs/` folder retains baseline, retry, perspective and cumulative scoring records. The 86,560 public-guess rerun records live on the archive branch.
+The [archive branch](https://github.com/tanya-bas/misperception-bench/tree/archive/results/) preserves the original result folders and preliminary reports at commit `285d12c`. Its `results/v3/` contains just the 36 additions. On this branch [dataset/](dataset/) includes all 311 groups. The active baseline includes the 86,560 corrected public-guess records in place of the superseded records. The historical comparison and previously tracked retry logs remain on the archive branch.
 
 | Need | Location |
 |---|---|
 | Current inputs and survey coverage | [Cumulative v3](dataset/) and [counting rules](dataset/README.md) |
-| Original four conditions, five samples per model and observation | [Baseline archives](raw_runs/baseline/README.md) · [Observation coverage](raw_runs/baseline/by_observation.csv) |
-| Matched public-guess wording for the 36 additions | [Rerun and paired comparisons](https://github.com/tanya-bas/misperception-bench/tree/archive/results/v3-public-guess-v21) |
+| Corrected four conditions, five samples per model and observation | [Baseline archives](raw_runs/baseline/README.md) · [Observation coverage](raw_runs/baseline/by_observation.csv) |
+| Historical wording comparison for the 36 additions | [Rerun and paired comparisons](https://github.com/tanya-bas/misperception-bench/tree/archive/results/v3-public-guess-v21) |
 | Three perspective conditions and earlier results | [Perspective experiment](raw_runs/perspective/README.md) · [Selected survey inputs](raw_runs/perspective/pilot.csv) |
 | Earlier inputs for the 36 groups alone | [v3 additions](https://github.com/tanya-bas/misperception-bench/tree/archive/results/v3) · [Dated and undated prompts](https://github.com/tanya-bas/misperception-bench/tree/archive/results/v3-perspective) |
 | Older releases and scoring | [v0](https://github.com/tanya-bas/misperception-bench/tree/archive/results/v0) · [v1](https://github.com/tanya-bas/misperception-bench/tree/archive/results/v1) · [v2](https://github.com/tanya-bas/misperception-bench/tree/archive/results/v2) · [Cumulative v2 and v2.1](dataset/README.md#historical-v21-and-v2) |

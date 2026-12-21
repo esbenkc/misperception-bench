@@ -35,14 +35,20 @@ class UnifiedPilot(unittest.TestCase):
 
     def test_conditions_and_followups(self):
         missing = Counter()
+        retries = Counter()
         for row in self.pilot:
             used = row["followup_used"].split("|") if row["followup_used"] else []
-            self.assertTrue(set(used).issubset(CONDITIONS))
+            retried = row["retry_used"].split("|") if row["retry_used"] else []
+            self.assertTrue(set(used) <= set(retried) <= set(CONDITIONS))
+            self.assertEqual(retried, [mode for mode in CONDITIONS if mode in retried])
+            retries.update(retried)
             for condition in CONDITIONS:
                 self.assertTrue(row[condition + "_prompt"].strip())
                 if not row[condition + "_response"].strip():
-                    self.assertNotIn(condition, used)
+                    self.assertNotIn(condition, retried)
                     missing[condition] += 1
+        self.assertEqual(retries, dict(plain=83, official=109, public_guess=14, memory_check=248,
+                                       imagine_dated=9, imagine_undated=14, group_prediction=26))
         self.assertEqual(missing, dict(plain=28, official=40, public_guess=5, memory_check=12,
                                        imagine_dated=2, imagine_undated=1, group_prediction=6))
 

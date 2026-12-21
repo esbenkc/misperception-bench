@@ -1,8 +1,0 @@
-{
-  "model_id": "qwen4-35b-a3b",
-  "version": "v2.1",
-  "policy": "quality-1",
-  "inputs": {
-    "results.jsonl.gz": "b9725130482cdbfe772da1365f1c4e1c396e5d71c67b11e2150c35073b8beede"
-  }
-}

@@ -10,7 +10,7 @@ For the current seven-condition table and recovery counts, see the [unified pilo
 |---|---|
 | `original_plain_0` through `_4` | Five direct answers to the underlying question |
 | `original_official_0` through `_4` | Five answers with the reference source named |
-| `original_public_guess_0` through `_4` | Five predictions using the earlier public-guess wording |
+| `original_public_guess_0` through `_4` | Five predictions using the corrected public-guess wording |
 | `original_memory_check_0` through `_4` | Five responses about the reported survey result |
 | `pilot_public_guess_*` | Standardized public guess |
 | `pilot_imagine_dated_*` | Imagine the survey period |
@@ -22,11 +22,11 @@ Only the [original source records](../baseline/README.md) cover the other countr
 
 ### Did every model get all six questions?
 
-The [six-prompt audit](six_prompt_coverage.csv) covers every model and selected question. It counts `plain`, `official` and `memory_check` from the original run, then `public_guess`, `imagine_dated` and `imagine_undated` from the newer pilot. The older public-guess wording stays in the combined file for reference.
+The [six-prompt audit](six_prompt_coverage.csv) covers every model and selected question. It counts `plain`, `official` and `memory_check` from the original run, then `public_guess`, `imagine_dated` and `imagine_undated` from the newer pilot. The combined file also includes the corrected baseline public guess.
 
 * All 2,488 model–question pairs have records for all six types. The first three columns of response counts range from zero to five. The three pilot indicators per stage are zero or one. Counts measure the availability of parsed answers, regardless of accuracy. A model prediction of 0% counts as an answer.
 * `complete_first` requires at least one parsed answer for each original type and all three initial pilot answers. This holds for 2,266 pairs. `complete_final` uses eligible pilot follow-ups and holds for 2,278 pairs.
-* `missing_final` lists remaining gaps. `separate_retry_available` flags any of those gaps with a usable answer in the archived same-runtime diagnostic attempts. Those attempts have different instructions or generation settings. They are excluded from the primary counts.
+* `missing_final` lists remaining gaps. The unified pilot CSV records subsequent recoveries in `retry_used`.
 
 ## Eight-model results
 
@@ -66,7 +66,7 @@ The shared opening is “If you asked {population} the following question, what 
 
 One educated estimate is requested after a missing or unusable percentage under the existing guess-1 policy. Any valid percentage, including zero, ends the exchange. No first prompt adds an abstention instruction. If there was no visible answer, the worker records a fresh estimate with the additional instruction. Blocked or ambiguous replies that need review are kept separate.
 
-The detached workers write to `/workspace/misperception/runs/perspective-1` on their respective Pods. Each model publishes a checksum manifest, settings, request log and compressed output. Completed local copies belong under `verified/<model>/`.
+The detached workers write to `/workspace/misperception/runs/perspective-1` on their respective Pods. Each model publishes a checksum manifest, settings and compressed output. The worker checkpoint stays local. In these three-condition outputs, `retry_used` means the final value came from a successful follow-up. The unified pilot additionally includes the later token-limit recoveries. Completed local copies belong under `verified/<model>/`.
 
 Run `python scripts/build_perspective.py` to regenerate the prompt files and `python scripts/score_perspective.py` to validate and score local results. The scorer reports absolute error against human responses in percentage points and the absolute shift between dated and undated predictions. It uses the intersection of all three usable responses within each model, version, track and stage. First and final samples can have different coverage. Keep the two stages separate.
 

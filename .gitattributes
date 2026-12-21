@@ -2,7 +2,5 @@
 results/v3/raw_runs/baseline/v*/*/* -text
 results/v3/raw_runs/baseline/v*/*/*.csv whitespace=cr-at-eol
 results/v3/raw_runs/baseline/v*/*/metrics*.md whitespace=-blank-at-eof
-results/v3/raw_runs/baseline/retries/** -text
-results/v3/raw_runs/baseline/retries/**/quality.csv whitespace=cr-at-eol
 results/v3/raw_runs/perspective/verified/** -text
 results/v3/pilot.csv -text

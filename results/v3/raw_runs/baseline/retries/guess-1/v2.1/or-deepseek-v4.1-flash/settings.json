@@ -1,8 +1,0 @@
-{
-  "model_id": "or-deepseek-v4.1-flash",
-  "version": "v2.1",
-  "policy": "guess-1",
-  "inputs": {
-    "results.jsonl.gz": "cdda59bacfabcf0573e08e8c2e85fde335f1e0dd7881d9d48cde9bf44161c6cb"
-  }
-}

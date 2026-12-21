@@ -7,7 +7,7 @@
 | Analyze the pilot | [Pilot CSV](results/v3/pilot.csv) · [Column guide](results/v3/README.md) | 311 question groups × 8 models, 7 prompt conditions |
 | Work with the full benchmark | [Cumulative v3 inputs](results/v3/dataset/pairs.jsonl.gz) · [Manifest](results/v3/dataset/manifest.json) | 4,853 observations from 35 survey series or releases |
 | Inspect records held out of inference | [Supplement](results/v3/dataset/supplement.jsonl.gz) · [Inclusion rules](results/v3/dataset/README.md) | 6,361 records with reasons for exclusion |
-| Find responses across all populations | [Original four-prompt results](results/v3/raw_runs/baseline/README.md) · [Public-guess rerun](https://github.com/tanya-bas/misperception-bench/tree/archive/results/v3-public-guess-v21) | Multiple samples across the two source releases |
+| Find responses across all populations | [Corrected four-prompt results](results/v3/raw_runs/baseline/README.md) · [Historical comparison](https://github.com/tanya-bas/misperception-bench/tree/archive/results/v3-public-guess-v21) | Multiple samples across the two source releases |
 
 **Cumulative v3 already includes v2.1.** It combines the 275 earlier question groups with 36 additions. Of the 4,853 observations, 4,826 enter the main analysis and 27 use an immigration-status proxy for sensitivity analysis. The pilot selects one observation per group. Multiple groups can share a survey question.
 

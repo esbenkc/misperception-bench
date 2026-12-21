@@ -60,7 +60,8 @@
   },
   "engine": "llama.cpp-b13526",
   "samples": 5,
-  "manifest": {
+  "public_guess_variant": "v3-public-guess-v21",
+  "source_manifest": {
     "version": "v3",
     "scope": "new questions only",
     "tracks": {
@@ -94,6 +95,24 @@
       "prompts.jsonl.gz": "8f5d983c72f3ea1f4dfce886df108e54d388f679c4aa801fc4b3182a19cb014f",
       "questions.csv": "5e1ad1459a9e36b78de717468347f7a0bb1bc6f9edf92fae0bf86926881b9dbe",
       "questions.jsonl": "9cd534f8ef5b8efaea1498cd880c008cdcb79e08f5e7d92432945477fa15678b"
+    }
+  },
+  "public_guess_manifest": {
+    "variant": "v3-public-guess-v21",
+    "observation_count": 2164,
+    "question_groups": 36,
+    "seeds": [
+      1000,
+      1001,
+      1002,
+      1003,
+      1004
+    ],
+    "records_per_model": 10820,
+    "distinct_calls_per_model": 9745,
+    "sha256": {
+      "prompts.jsonl.gz": "51437233bb7a265f9a925d5f79dc1f8e897b55020f6fae9005fccebee073ac85",
+      "examples.csv": "0114c4763dc75de5285b0ae8be2c9138edf8860f5faa84f47a911525b9bddc13"
     }
   }
 }
