@@ -92,6 +92,9 @@ function publisher(url){
 }
 function reference(tr,item,period){
  const value=tr.insertCell(),source=tr.insertCell(),pct=item[period+'_pct'],url=item[period+'_source'];
+ if(period==='latest'&&item.latest_status==='N/A'){
+  value.textContent='N/A';source.textContent='N/A';return
+ }
  const fixed=period==='latest'&&item.latest_status==='fixed event';
  const answer=item[period+'_answer'] || (pct?pct+'%':'');
  if(fixed&&!answer){value.textContent='Fixed period';source.textContent='See original source →';return}
@@ -158,17 +161,17 @@ function showStudy(study){
  headings[2].textContent=survey?'Measured survey response':'Latest factual ground truth';
  headings[3].textContent=survey?'Survey source':'Latest source';
  headings[4].textContent=study.parent?'Original factual ground truth':'Factual ground truth closest to study';
- el('filter').hidden=survey;
+ el('filter').hidden=survey||study.latest_coverage==='N/A';
  headings[5].textContent=study.parent?'Original source':'Study-period source';
  questionDownload(study);
  el('studyInfo').textContent=[study.country,study.fieldwork_dates,study.questions.length+' questions','References reviewed '+study.as_of].join('  ·  ');
  el('caption').textContent='Score the model’s public-guess prediction against the average percentage estimated by respondents. The two factual references measure the actual group share. Questions join the published stem and chart label. The CSV retains the original punctuation. Publication year indicates an unknown measurement date.';
- if(study.parent)el('caption').textContent=survey?'The median is the public prediction target. The separate survey measures the attitude or intention itself. Factual ground truth is inapplicable.':'The first response shown is for the named sample. Expand response details for available subgroups. Original answers follow KCL’s report, including fixed dates and combined measures.';
+ if(study.parent)el('caption').textContent=survey?'The median is the public prediction target. The separate survey measures the attitude or intention itself. Factual ground truth is inapplicable.':'For the 2026 study we use KCL’s original references. A separate latest comparison is N/A. Expand response details for available subgroups. Original answers follow KCL’s report, including fixed dates and combined measures.';
  const query=el('find').value.trim().toLowerCase(),filter=el('filter').value;
  const body=el('questions');body.replaceChildren();
  for(const group of study.questions){
   const item=group.samples?group.samples[0]:group;
-  if(filter&&item.latest_status!==filter)continue;
+  if(!el('filter').hidden&&filter&&item.latest_status!==filter)continue;
   if(query&&!JSON.stringify(group).toLowerCase().includes(query)&&![fullQuestion(item.question),...Object.values(item),publisher(item.fieldwork_source),publisher(item.latest_source)].join(' ').toLowerCase().includes(query))continue;
   const tr=body.insertRow();tr.insertCell().textContent=fullQuestion(item.question);
   if(group.samples)showKCL(tr,group);else{

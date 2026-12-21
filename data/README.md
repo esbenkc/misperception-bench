@@ -47,4 +47,4 @@ The [KCL table](references/kcl_mistaken_britain_2026.csv) contains 315 reported 
 
 Use `human_response_pct` together with `human_statistic`. For the five second-order items, `survey_answer` records the independently measured attitude or intention and the factual fields are empty. For the other 85, `fieldwork_answer` records KCL’s original key. Some sources appeared after fieldwork. The linked report pages document the figures and source notes identify underlying providers.
 
-The latest review covers 15 refreshable items, including two approximate matches and one unresolved regional ranking. Fixed periods retain only the original key. Substudy downloads include every sample in the selected substudy.
+For the 2026 study, we use KCL’s original references and mark a separate latest comparison as N/A. Individual reference years vary. The 15 refreshable questions remain flagged for future reviews. Substudy downloads include every sample in the selected substudy.
