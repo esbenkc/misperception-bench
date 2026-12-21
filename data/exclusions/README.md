@@ -3,6 +3,7 @@
 | Date | Study | Questions | Reason |
 |---|---|---:|---|
 | 2026-12-20 | [Douenne et al. — Inequality](douenne_2023_netherlands.csv) | 2 | Too few questions for this study to remain in the active inventory. |
+| 2026-12-20 | Fetzer et al. — COVID-19 Beliefs | 4 | Excluded during review before inclusion in the rebuilt inventory. |
 
 [Study metadata](studies.csv) retains the inventory entry for restoration.
 
@@ -13,3 +14,7 @@
 If reinstated, revisit the following research task.
 
 - Douenne — Look for a newer individual top-decile income share after taxes and transfers. Check for individual wealth shares excluding pensions and updates to the 2023 CBS household comparison.
+
+## Fetzer et al. — COVID-19 Beliefs
+
+The [v4 dataset](../../results/v4/dataset/pairs.jsonl.gz) retains all 232 records. Filter by `source_id = fetzer_2020_covid_beliefs` to recover the four questions across 58 countries. The exclusion applies only to this source.
