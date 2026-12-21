@@ -56,11 +56,11 @@ For the original extraction scripts, survey-specific instructions and validation
 
 ## KCL — Mistaken Britain
 
-The [KCL table](references/kcl_mistaken_britain_2026.csv) contains 270 reported results for 75 question groups across eight substudies. Count distinct `question_id` values for question coverage. Wording variants and two derived measures count separately. The explorer shows UK results and any comparable London resident results together. It counts respondent geographies, while unit_id identifies the subject of the question. London residents are a subgroup of the UK sample. Of 75 questions, 16 have a London breakdown (10 medians, four shares correct and two correct first choices). The population field identifies who answered.
+The [KCL table](references/kcl_mistaken_britain_2026.csv) contains 264 reported results for 71 question groups across eight substudies. Count distinct `question_id` values for question coverage. Wording variants and two derived measures count separately. The explorer shows UK results and any comparable London resident results together. It counts respondent geographies, while unit_id identifies the subject of the question. London residents are a subgroup of the UK sample. Of 71 questions, 14 have a London breakdown (10 medians and four shares correct). The population field identifies who answered.
 
-Use `human_response_pct` together with `human_statistic`. For the five second-order items, `survey_answer` records the independently measured attitude or intention and the factual fields are empty. For the other 70, `fieldwork_answer` records KCL’s original key. Some sources appeared after fieldwork. The linked report pages document the figures and source notes identify underlying providers.
+Use `human_response_pct` together with `human_statistic`. For the five second-order items, `survey_answer` records the independently measured attitude or intention and the factual fields are empty. For the other 66, `fieldwork_answer` records KCL’s original key. Some sources appeared after fieldwork. The linked report pages document the figures and source notes identify underlying providers.
 
-For the 2026 study, we use KCL’s original references and mark a separate latest comparison as N/A. Individual reference years vary. The 15 refreshable questions remain flagged for future reviews. The unified download includes every sample across substudies.
+For the 2026 study, we use KCL’s original references and mark a separate latest comparison as N/A. Individual reference years vary. The 14 refreshable questions remain flagged for future reviews. The unified download includes every sample across substudies.
 
 ## Annenberg — Constitution Day Civics Survey
 

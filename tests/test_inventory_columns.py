@@ -40,9 +40,16 @@ class InventoryColumns(unittest.TestCase):
             kept = list(csv.DictReader(f))
         self.assertEqual({r['substudy'] for r in removed}, {'trends'})
         self.assertNotIn('trends', {r['substudy'] for r in kept})
-        self.assertEqual((len(removed), len(kept)), (45, 270))
+        self.assertEqual((len(removed), len(kept)), (45, 264))
         self.assertEqual(len({r['question_id'] for r in removed}), 15)
-        self.assertEqual(len({r['question_id'] for r in kept}), 75)
+        self.assertEqual(len({r['question_id'] for r in kept}), 71)
+        with (DATA / 'exclusions/kcl_2026_rankings.csv').open() as f:
+            rankings = list(csv.DictReader(f))
+        self.assertEqual(list(rankings[0]), list(kept[0]))
+        self.assertEqual(len(rankings), 6)
+        self.assertEqual(len({r['question_id'] for r in rankings}), 4)
+        self.assertEqual({r['output_data_type'] for r in rankings}, {'Ranking'})
+        self.assertNotIn('Ranking', {r['output_data_type'] for r in kept})
 
     @unittest.skipUnless(shutil.which('node'), 'Node required to run the browser CSV formatter')
     def test_full_inventory_csv(self):
@@ -191,7 +198,8 @@ class InventoryColumns(unittest.TestCase):
         kcl = next(s for s in studies if s['survey_id'] == 'kcl_mistaken_britain_2026')
         rankings = [r for child in kcl['children'] for g in child['questions']
                     for r in g['samples'] if r['human_statistic'] == 'Correct first choice']
-        self.assertEqual((len(rankings), len({r['question_id'] for r in rankings})), (13, 11))
+        self.assertEqual((len(rankings), len({r['question_id'] for r in rankings})), (7, 7))
+        self.assertEqual({r['output_data_type'] for r in rankings}, {'First choice'})
         self.assertFalse(any(r['response_format'] == 'True / false' for r in rows))
         for r in rows:
             self.assertTrue(0 <= float(r['human_response_pct']) <= 100)
