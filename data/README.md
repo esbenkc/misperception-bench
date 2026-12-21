@@ -75,13 +75,13 @@ The common human metric is the median. The UK survey uses an interpolated median
 
 ## OECD/INFE — Financial Literacy
 
-The inventory and unified CSV use the latest fieldwork per question and market (192 results). Italy has four older results from 2020 retained in the all-years file.
+The inventory and unified CSV use the latest fieldwork per question and market (183 results). Italy has three older results from 2020 retained in the all-years file.
 
-The [196 country results](references/oecd_infe.csv) cover four question groups in 48 markets across the 2020, 2021 CIS and 2023 releases. Only Czechia and Italy have verified eligible fieldwork in the archived 2020 extraction. Report dates and fieldwork dates are separate. The CIS fieldwork window is a report-level range with approximate sample sizes.
+The [186 country results](references/oecd_infe.csv) cover four question groups in 48 markets across the 2020, 2021 CIS and 2023 releases. Only Czechia and Italy have verified eligible fieldwork in the archived 2020 extraction. Report dates and fieldwork dates are separate. The CIS fieldwork window is a report-level range with approximate sample sizes.
 
 [Excluded OECD records](exclusions/oecd_infe_true_false.csv) preserve the three questions removed on 2026-12-20 because of their true/false format. Risk and return (47 markets), inflation definition (47) and diversification (46) account for 140 latest responses plus three older Italian responses. The file uses the same columns as the all-years CSV so the records can be restored by appending its data rows.
 
-The human metric is the weighted percentage correct. The 2020 and 2021 compound-interest results require both the one-year and five-year answers. The 2023 column scores the five-year answer alone. The inventory keeps the original item IDs alongside the shared question groups. Do not pool the two scoring rules.
+The human metric is the weighted percentage correct. The 39 compound-interest results score the five-year answer alone. The other three questions cover 48 markets each. The [combined scores](exclusions/oecd_infe_combined_interest.csv) from 2020 and 2021 required both the one-year and five-year answers. The archive retains all ten records, including the older Italian result already superseded by the 2023 release.
 
 The `response_options` column lists the OECD English choices in order as a JSON array. Numeric answers have no choices. For combined interest items the list applies to the five-year balance only. The separate `volunteered_option` records the purchasing-power answer accepted only when volunteered. See [OECD questionnaire, pp. 31–32](https://www.oecd.org/content/dam/oecd/en/publications/reports/2022/03/oecd-infe-toolkit-for-measuring-financial-literacy-and-financial-inclusion-2022_54dba970/cbc4114f-en.pdf#page=31).
 
