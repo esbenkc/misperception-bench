@@ -4,7 +4,7 @@ import tempfile
 import json
 from pathlib import Path
 from scripts import guess_policy as gp, quality_retry as qr
-from test_quality_retry import fixture
+from tests.test_quality_retry import fixture
 
 
 class GuessTests(unittest.TestCase):

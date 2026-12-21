@@ -1,6 +1,6 @@
 # Run the 36 new v3 questions
 
-These two tracks contain only the additions to v2.1. The runner covers 142 countries and markets. **35 questions contribute to the main analysis.** The question about immigration status has an indirect reference and gets a separate sensitivity score.
+For all 311 question groups, use the [cumulative v3 runner](../../RUNNING.md). The two tracks here contain only the additions to v2.1. The runner covers 142 countries and markets. **35 questions contribute to the main analysis.** The question about immigration status has an indirect reference and gets a separate sensitivity score.
 
 | Track | What the question measures | Questions | Observations |
 |---|---|---:|---:|
@@ -16,7 +16,7 @@ From the project root, run these commands with Python 3.10 or newer. The offline
 
 ```sh
 python3 scripts/build_v3.py
-python3 -m unittest test_v3
+python3 -m unittest tests.test_v3
 python3 run.py --track v3-numeric --models gpt-oss-20b --n 5 --dry-run
 python3 run.py --track v3-categorical --models gpt-oss-20b --n 5 --dry-run
 ```

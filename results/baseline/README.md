@@ -1,6 +1,6 @@
 # Original four-prompt benchmark
 
-For a single table with all prompt types on the selected survey observations, use [combined results by question](../perspective/combined_questions.csv).
+For a single table with all prompt types on the selected survey observations, use the [unified pilot CSV](../unified/pilot.csv). The [results guide](../README.md) explains how it relates to the earlier archives.
 
 The [observation audit](by_observation.csv) lists all 38,824 model–observation pairs. Every prompt was attempted five times. Columns ending in `_parsed` count how many of those five original responses yielded a value, including valid zero answers. The [six-prompt audit](../perspective/six_prompt_coverage.csv) covers the smaller selection with the additional prompts.
 

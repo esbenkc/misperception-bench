@@ -1,4 +1,15 @@
-# misperception-bench data, v1
+# Survey sources
+
+The [cumulative v3 release](../results/cumulative/README.md) combines the eligible observations across versions. Use its [manifest](../results/cumulative/v3/manifest.json) for current coverage.
+
+| Source files | Scope |
+|---|---|
+| [Ipsos](pairs.csv) and [categorical sources](categorical/) | Original v0 and v1 tables |
+| [v2](v2/) | Additional surveys used in v2.1, including the corrected OECD scoring in the release |
+| [v3](v3/) | New extractions, including regional breakdowns and records held out of inference |
+| [Candidates](candidates/) | Leads and verification notes |
+
+## Ipsos source notes for v1
 
 Human estimates (H), truth values (T) and country covariates for the paper
 *Lost in Average: How LLMs Erase Differences in What the World Believes*.

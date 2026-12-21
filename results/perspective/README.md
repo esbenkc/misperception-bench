@@ -1,5 +1,7 @@
 # Public beliefs across v2.1 and v3
 
+For the current seven-condition table and recovery counts, see the [unified pilot guide](../README.md). This folder documents the earlier experiments. Its [pilot.csv](pilot.csv) contains selected inputs and prompts.
+
 ## Combined results
 
 [combined_questions.csv](combined_questions.csv) joins the original four prompts to the standardized public guess and two new imagine prompts for each of 311 selected observations and eight models. Each row matches the model, dataset, track, item, wave and population. The table has 2,200 v2.1 rows and 288 v3 rows. No new inference is required to build it.

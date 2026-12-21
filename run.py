@@ -1,6 +1,6 @@
-"""Run the prompts over the dataset for the models in models.yaml and append one JSON line per call
-to results/results.jsonl, plus one answer distribution per unique (model, prompt) to
-results/distributions.jsonl.
+"""Run benchmark prompts and save one JSON line per result. Use --dry-run to preview.
+For the full survey release select a v3-cumulative track. The default track is v1 numeric.
+Use --results to choose an output file. V3 requires a fresh path and replays cached answers.
 
 Tracks:
   v3-cumulative-numeric / v3-cumulative-categorical   full v2.1 plus the 36 additions.
@@ -19,18 +19,20 @@ Tracks:
                       Per-source survey names and the official-source name are in prompts/categorical/sources.json;
                       cleaner question text and option labels for derived items in prompts/categorical/item_overrides.json.
 
-Cells = model x pair x prompt_type x sample. A cell is skipped when its cache file exists
-(results/cache/<sha256>.json), so the script can be stopped and restarted. The cache key is
+Cells = model x pair x prompt_type x sample. The cache stores replies in results/cache/<sha256>.json.
+Without replay, cached cells are skipped. The cache key is
 sha256 of (model repo or slug, rendered prompt, sample index, settings), so changing a template
 or a setting re-runs only what changed. Every row carries prompt_sha256, the key into
 results/distributions.jsonl (model_id + ":" + prompt_sha256), written when --distributions is on
-(default) after a model's samples are generated (see distributions.py).
+(opt-in, local models only).
 
 Local models (provider local_mlx, the default) are processed one model at a time: load, run every
 cell for that model, free it, load the next. Remote models (providers openrouter and runpod) use a thread pool.
 
 Examples
-  python3 run.py --dry-run                                  render every numeric prompt, no model calls, cell counts
+  python3 run.py --track v3-cumulative-numeric --dry-run      preview all numeric observations
+  python3 run.py --track v3-cumulative-categorical --dry-run  preview all categorical observations
+  python3 run.py --dry-run                                  preview the historical v1 numeric track
   python3 run.py --track categorical --dry-run              same for the categorical track
   python3 run.py --smoke                                    smallest model x 2 items x 3 countries x 4 prompts x 1 sample
   python3 run.py --track categorical --smoke                categorical smoke (4 items, a few countries)
@@ -41,6 +43,7 @@ Run with the project venv: .venv/bin/python run.py ...
 """
 import argparse
 import csv
+import gzip
 import hashlib
 import json
 import os
@@ -240,7 +243,7 @@ def render(template_text, prompt_type, pair, meta):
 
 
 def render_any(templates, prompt_type, pair, meta):
-    """Dispatch: v2 pairs render through v2data (templates keyed by item kind), v1 pairs through render()."""
+    """Use archived text for the four cumulative conditions and source-specific choice mappings."""
     if pair.get("source_version") and "prompts" in pair:
         # Dispatch by source for option mappings, dates and perspective conditions.
         source = dict(pair, benchmark_version=pair["source_version"])
@@ -269,22 +272,28 @@ def render_any(templates, prompt_type, pair, meta):
 
 def cumulative_track(version, track):
     """Keep the original template family for each row. V1 already covers the v0 prompts."""
-    if version == "v3":
-        from scripts.build_cumulative_v3 import OUT
-        from scripts.verify_baseline import rows
-        _, templates, meta = cumulative_track("v2.1", track)
-        pairs = [r for r in rows(OUT / "pairs.jsonl.gz") if r["track"] == track]
-        return pairs, templates, meta
-    if version not in ("v2", "v2.1") or track not in ("numeric", "categorical"):
+    if version not in ("v2", "v2.1", "v3") or track not in ("numeric", "categorical"):
         raise ValueError((version, track))
     current = v2data.load_meta()
     if track == "numeric":
         items, waves = load_items_yaml()
         legacy = {"items": items, "waves": waves}
-        first, second = load_pairs(), v2data.load_numeric()
     else:
         with open(CAT_SOURCES, encoding="utf-8") as src, open(CAT_OVERRIDES, encoding="utf-8") as ov:
             legacy = {"sources": json.load(src), "overrides": json.load(ov)}
+    templates = {"v1": load_templates(track), "v2": v2data.load_templates("v2-" + track)}
+    meta = {"v1": legacy, "v2": current}
+
+    if version == "v3":
+        # The frozen release already contains every v2.1 observation.
+        archive = os.path.join(RESULTS_DIR, "cumulative", "v3", "pairs.jsonl.gz")
+        with gzip.open(archive, "rt", encoding="utf-8") as stream:
+            pairs = [p for p in map(json.loads, stream) if p["track"] == track]
+        return pairs, templates, meta
+
+    if track == "numeric":
+        first, second = load_pairs(), v2data.load_numeric()
+    else:
         first = load_categorical_pairs()
         second = v2data.load_categorical(overrides=current["overrides"], historical_oecd=version == "v2")
     for p in first:
@@ -298,8 +307,7 @@ def cumulative_track(version, track):
         p["origin_version"] = "v2"
     for p in first + second:
         p.update(dataset="v2", benchmark_version=version)
-    templates = {"v1": load_templates(track), "v2": v2data.load_templates("v2-" + track)}
-    return first + second, templates, {"v1": legacy, "v2": current}
+    return first + second, templates, meta
 
 
 def settings_for(model, sample_idx):

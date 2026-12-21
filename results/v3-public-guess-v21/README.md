@@ -1,6 +1,6 @@
 # What would people guess?
 
-This v3 run uses the hypothetical wording of the original v2.1 public-guess condition. The earlier [four-prompt results](../baseline/README.md) and the [one-observation pilot](../perspective/README.md) remain separate. Only `public_guess` changes. The other original prompts, survey data and scoring targets are unchanged.
+This run covers the 36 v3 additions. The [cumulative release](../cumulative/README.md) incorporates the prompts from this rerun alongside the original v2.1 prompts. This run uses the hypothetical wording of the original v2.1 public-guess condition. The earlier [four-prompt results](../baseline/README.md) and the [one-observation pilot](../perspective/README.md) remain separate. Only `public_guess` changes. The other original prompts, survey data and scoring targets are unchanged.
 
 ## Results
 
