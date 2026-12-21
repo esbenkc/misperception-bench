@@ -37,6 +37,7 @@ tbody tr:hover{background:#f3f8f7}mark{background:#def3e9;color:#155b48;border-r
 <p>Coverage includes approximate matches. Latest coverage excludes fixed events. Download the references to compare percentages, dates and source definitions.</p></main>
 <script>
 let rows=__ROWS__,version="__HASH__";
+const layout="__LAYOUT__";
 const el=id=>document.getElementById(id);
 function refresh(){
  const body=el('body'),q=el('search').value.trim().toLowerCase();
@@ -54,7 +55,6 @@ function refresh(){
   for(const key of ['question_type','ground_truth_data_type','output_data_type'])add(tr.insertCell(),'mark',r[key]);
   const field=tr.insertCell();field.style.minWidth='165px';
   field.textContent=r.fieldwork_coverage+' · '+r.fieldwork_dates;
-  add(field,'small',r.definition_match);
   const detail=add(field,'details','');add(detail,'summary','Reference years');add(detail,'small',r.fieldwork_year_counts);
   const latest=tr.insertCell();latest.style.minWidth='150px';
   latest.textContent=r.latest_coverage+' · '+r.latest_reference_years;
@@ -70,7 +70,7 @@ if(location.protocol==='http:'){
  async function poll(){
   try{
    const res=await fetch('/updates?v='+version,{cache:'no-store'});
-   if(res.status===200){const data=await res.json();rows=data.rows;version=data.version;refresh()}
+   if(res.status===200){const data=await res.json();if(data.layout!==layout){location.reload();return}rows=data.rows;version=data.version;refresh()}
    else if(res.status!==204)throw Error();
    el('status').textContent='● Live · checks every 2 seconds';
   }catch{el('status').textContent='Disconnected · showing last saved data'}
@@ -80,17 +80,24 @@ if(location.protocol==='http:'){
 </script></html>"""
 
 
+LAYOUT = sha256(PAGE.encode()).hexdigest()
+
+
+def revision(raw):
+    return sha256(LAYOUT.encode() + raw).hexdigest()
+
+
 def render():
     raw = CSV.read_bytes()
-    version = sha256(raw).hexdigest()
+    version = revision(raw)
     rows = list(csv.DictReader(io.StringIO(raw.decode('utf-8')), strict=True))
     if not rows or any(None in r or None in r.values() or not r.get('survey_id') for r in rows):
         raise ValueError('Incomplete CSV')
     if len({r['survey_id'] for r in rows}) != len(rows):
         raise ValueError('Expected one row per study')
-    page = PAGE.replace('__HASH__', version).replace('__ROWS__', json.dumps(rows).replace('<', r'\u003c'))
+    page = PAGE.replace('__LAYOUT__', LAYOUT).replace('__HASH__', version).replace('__ROWS__', json.dumps(rows).replace('<', r'\u003c'))
     HTML.write_text(page, encoding='utf-8')
-    return {'version': version, 'rows': rows}
+    return {'version': version, 'layout': LAYOUT, 'rows': rows}
 
 
 class Handler(BaseHTTPRequestHandler):
@@ -103,7 +110,7 @@ class Handler(BaseHTTPRequestHandler):
             elif self.path == '/studies.csv':
                 payload, mime = CSV.read_bytes(), 'text/csv'
             elif self.path.startswith('/updates?v='):
-                if self.path.split('=', 1)[1] == sha256(CSV.read_bytes()).hexdigest():
+                if self.path.split('=', 1)[1] == revision(CSV.read_bytes()):
                     self.send_response(204)
                     self.end_headers()
                     return
