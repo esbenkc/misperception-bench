@@ -3,8 +3,9 @@ to results/results.jsonl, plus one answer distribution per unique (model, prompt
 results/distributions.jsonl.
 
 Tracks:
+  v3-cumulative-numeric / v3-cumulative-categorical   full v2.1 plus the 36 additions.
   v3-numeric / v3-categorical       36 additional question groups. See data/v3/READINESS.md.
-  v2.1-numeric / v2.1-categorical   cumulative v1 + v2 sources, corrected OECD keys (recommended).
+  v2.1-numeric / v2.1-categorical   cumulative v1 + v2 sources, corrected OECD keys (historical release).
   v2-numeric / v2-categorical       same coverage, historical OECD keys for replication only.
   v2-only-numeric / v2-only-categorical   the corrected v2 sources alone under data/v2/<source_id>/: per-item prompt
                       metadata in prompts/v2/sources_v2.json and item_overrides_v2.json; templates in
@@ -240,6 +241,14 @@ def render(template_text, prompt_type, pair, meta):
 
 def render_any(templates, prompt_type, pair, meta):
     """Dispatch: v2 pairs render through v2data (templates keyed by item kind), v1 pairs through render()."""
+    if pair.get("source_version") and "prompts" in pair:
+        # Dispatch by source for option mappings, dates and perspective conditions.
+        source = dict(pair, benchmark_version=pair["source_version"])
+        del source["source_version"]
+        text, extras = render_any(templates, prompt_type, source, meta)
+        if not (prompt_type == "public_guess" and meta.get("matched_perspective")):
+            text = pair["prompts"].get(prompt_type, text)
+        return text, extras
     if pair.get("benchmark_version") in ("v2.1","v3") and (
             prompt_type in ("imagine_dated","imagine_undated") or
             (prompt_type=="public_guess" and meta.get("matched_perspective"))):
@@ -260,6 +269,12 @@ def render_any(templates, prompt_type, pair, meta):
 
 def cumulative_track(version, track):
     """Keep the original template family for each row. V1 already covers the v0 prompts."""
+    if version == "v3":
+        from scripts.build_cumulative_v3 import OUT
+        from scripts.verify_baseline import rows
+        _, templates, meta = cumulative_track("v2.1", track)
+        pairs = [r for r in rows(OUT / "pairs.jsonl.gz") if r["track"] == track]
+        return pairs, templates, meta
     if version not in ("v2", "v2.1") or track not in ("numeric", "categorical"):
         raise ValueError((version, track))
     current = v2data.load_meta()
@@ -377,6 +392,8 @@ def row_for(cell, resp):
             row.update(parsed_value=None, parse_status="truncated", parse_note="Output limit")
             if "is_correct" in row:
                 row["is_correct"] = None
+    if "source_version" in p:
+        row.update({k: p[k] for k in ("source_version", "question_group", "reference_kind", "analysis_role")})
     if "benchmark_version" in p:
         row.update(benchmark_version=p["benchmark_version"], origin_version=p["origin_version"],
                    analysis_included=p.get("analysis_role") != "sensitivity")
@@ -518,7 +535,7 @@ def run_remote(cells, writer, workers):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--track", choices=[prefix + track for prefix in ("", "v2-", "v2.1-", "v2-only-", "v3-")
+    ap.add_argument("--track", choices=[prefix + track for prefix in ("", "v2-", "v2.1-", "v2-only-", "v3-", "v3-cumulative-")
                                         for track in ("numeric", "categorical")], default="numeric")
     ap.add_argument("--models-file", default=MODELS)
     ap.add_argument("--models", help="comma-separated model_id list (default: all in the models file)")
@@ -556,7 +573,10 @@ def main():
     if args.track.startswith("v3-"):
         import v3data
         args.replay_cached = True
-        args.results = args.results or os.path.join(RESULTS_DIR, "v3", args.track[3:] + ".jsonl")
+        if args.track.startswith("v3-cumulative-"):
+            args.results = args.results or os.path.join(RESULTS_DIR, args.track + ".jsonl")
+        else:
+            args.results = args.results or os.path.join(RESULTS_DIR, "v3", args.track[3:] + ".jsonl")
         if not args.dry_run:
             if os.path.isfile(args.results) and os.path.getsize(args.results):
                 ap.error("Use a fresh --results path. V3 rebuilds all available rows from the cache.")
@@ -570,9 +590,12 @@ def main():
     if args.track.startswith("v3-"):
         if args.prompt_variant != "v1":
             ap.error("v3 uses fixed prompts")
-        track = args.track.split("-")[1]
-        pairs = list(v3data.rows(track))
-        templates, meta = {}, {}
+        track = args.track.rsplit("-", 1)[1]
+        if args.track.startswith("v3-cumulative-"):
+            pairs, templates, meta = cumulative_track("v3", track)
+        else:
+            pairs = list(v3data.rows(track))
+            templates, meta = {}, {}
         if args.questions:
             groups = set(args.questions.split(","))
             missing = groups - {p["question_group"] for p in pairs}
@@ -663,7 +686,7 @@ def main():
                 if k in seen:
                     continue
                 seen.add(k)
-                tags = {k: p[k] for k in ("question_group", "reference_kind", "analysis_role") if k in p}
+                tags = {k: p[k] for k in ("source_version", "unit_id", "question_group", "reference_kind", "analysis_role") if k in p}
                 f.write(json.dumps({**tags, "track": c["pair"]["track"], "dataset": c["pair"].get("dataset", "v1"), "source_id": c["pair"].get("source_id", ""),
                                     "benchmark_version": p.get("benchmark_version"), "origin_version": p.get("origin_version"),
                                     "wave": c["pair"]["wave"], "item_id": k[0], "country_iso3": k[1], "country": c["pair"]["country"],

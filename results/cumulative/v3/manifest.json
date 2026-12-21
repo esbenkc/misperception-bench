@@ -1,0 +1,78 @@
+{
+  "version": "v3",
+  "scope": "Cumulative survey inputs, no model outputs",
+  "all_records": {
+    "records": 11214,
+    "questions": 314,
+    "sources": 33,
+    "surveys": 37,
+    "waves": 72,
+    "places": 999,
+    "question_places": 8029
+  },
+  "runnable": {
+    "records": 4853,
+    "questions": 311,
+    "sources": 31,
+    "surveys": 35,
+    "waves": 69,
+    "places": 201,
+    "question_places": 4121
+  },
+  "inputs": {
+    "v2.1": {
+      "records": 2689,
+      "questions": 275,
+      "sources": 21,
+      "surveys": 25,
+      "waves": 31,
+      "places": 180,
+      "question_places": 2356
+    },
+    "v3": {
+      "records": 2164,
+      "questions": 36,
+      "sources": 10,
+      "surveys": 10,
+      "waves": 38,
+      "places": 142,
+      "question_places": 1765
+    }
+  },
+  "tracks": {
+    "numeric": {
+      "records": 2340,
+      "questions": 161,
+      "sources": 19,
+      "surveys": 24,
+      "waves": 25,
+      "places": 197,
+      "question_places": 2058
+    },
+    "categorical": {
+      "records": 2513,
+      "questions": 150,
+      "sources": 15,
+      "surveys": 15,
+      "waves": 48,
+      "places": 135,
+      "question_places": 2063
+    }
+  },
+  "roles": {
+    "main": 4826,
+    "sensitivity": 27
+  },
+  "supplement": {
+    "source_exclusion": 2000,
+    "regional_breakdown": 4264,
+    "alternate_encoding": 27,
+    "additional_oecd_wave": 70
+  },
+  "public_guess": "v2.1 original and v3-public-guess-v21 rerun",
+  "matched_archive_sha256": "51437233bb7a265f9a925d5f79dc1f8e897b55020f6fae9005fccebee073ac85",
+  "sha256": {
+    "pairs.jsonl.gz": "19c6fc2fb34498c5cb3cadf4270596e99562703353e6b85b8ac2358d9ed3a536",
+    "supplement.jsonl.gz": "5b76884f8f01f3e2ad8a754ff54310da774dcbb2fb377d191e36af8a10d0d5ec"
+  }
+}

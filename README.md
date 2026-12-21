@@ -9,9 +9,11 @@ misperception and the truth yet reports something else.
 
 ## Benchmark releases
 
+**[Cumulative v3](results/cumulative/README.md)** combines all 2,689 v2.1 observations and 2,164 additional observations. The full [inventory](results/cumulative/v3/manifest.json) also accounts for 6,361 source records held outside the runner.
+
 ### Open-source pilot
 
-**Start with [the combined results by question](results/perspective/combined_questions.csv).** Each of the 2,488 rows pairs one model with one selected survey observation. It brings together the original four prompts and the two additional prompts, and preserves both versions of the public-guess wording. See the [column guide](results/perspective/README.md#combined-results).
+**Start with [the unified pilot CSV](results/unified/pilot.csv).** Each of the 2,488 rows pairs one model with one selected survey observation. It contains paired prompt and response columns for seven conditions, including both versions of the public-guess wording. The [earlier combined results](results/perspective/README.md#combined-results) use a separate layout.
 
 The [eight-model public-belief pilot](results/perspective/README.md) covers 275 v2.1 items and 36 v3 question groups. It selects one observation per question and uses three prompt formats. Of the 7,464 answers requested, 7,429 yielded a usable number after eligible follow-ups.
 
@@ -28,7 +30,7 @@ The [eight-model public-belief pilot](results/perspective/README.md) covers 275 
 
 ### Dataset versions
 
-[**Cumulative v2.1**](results/cumulative/README.md) includes 2,689 survey rows and corrected OECD scoring. [**V3 additions**](data/v3/READINESS.md) covers 36 new question groups with separate numeric and categorical tracks. See the [question catalogue](results/v3/questions.csv).
+[**Cumulative v2.1**](results/cumulative/v2.1/manifest.json) includes 2,689 survey rows and corrected OECD scoring. [**V3 additions**](data/v3/READINESS.md) covers 36 new question groups with separate numeric and categorical tracks. See the [question catalogue](results/v3/questions.csv).
 
 ## Research questions and hypotheses
 
