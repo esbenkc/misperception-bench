@@ -105,7 +105,7 @@ Run `python3 scripts/export_inventory.py /path/to/inventory.html` to create a st
 
 ## Statistical beliefs by geography
 
-The six source extracts below cover 16 question groups and 484 results. The two 2024 Ipsos extracts use the same fieldwork. The main human score is a percentage. The homicide question uses the share correct. A missing newer comparison means we have not verified a later comparable observation. For these extracts, `study_recent` counts a 2024 study reference or trend endpoint as recent without fabricating a second measurement. Source dates are measurement years, independent of the publication year.
+The five source extracts below cover 15 question groups and 454 results. The main human score is a percentage. A missing newer comparison means we have not verified a later comparable observation. For these extracts, `study_recent` counts a 2024 study reference as recent without fabricating a second measurement. Source dates are measurement years, independent of the publication year.
 
 | Extract | Study reference | Later comparison |
 |---|---|---|
@@ -114,6 +114,5 @@ The six source extracts below cover 16 question groups and 484 results. The two 
 | [Perils of Perception](references/ipsos_perils_2024_report.csv) | World Bank migrant stock 2024, Pew 2020 and WID 2024 | The two 2024 references are recent enough. [Ipsos p. 20](https://www.ipsos.com/sites/default/files/ct/publication/documents/2025-01/ipsos-the-perils-of-perception-2024.pdf#page=20) prints rounded Muslim shares without measurement dates. The notes retain these alongside the numeric 2020 benchmarks. WID measures personal wealth and the question refers to households. |
 | [Women in politics](references/burden_ono_2020.csv) | Congress and state legislature seats in 2019 | CAWP 2026 snapshot. Congress excludes non-voting delegates. Numerators and denominators appear in the notes. |
 | [Immigration](references/eb_sp519_immigrant_share.csv) | Eurostat 1 January 2022, nearest to late 2021 fieldwork. | Eurostat 1 January 2025 for non-EU birthplace, using the same population denominator. |
-| [Homicide trends](references/ipsos_homicide_2024.csv) | UNODC and World Bank rates per 100,000. A change of at least 10% counts as higher or lower. Ten countries have substitute dates. | 23 series end in 2024 and seven need newer values. |
 
-For the six statistical belief extracts, `fieldwork_year` gives the study-period reference year or trend interval. “Not known” means a value exists but its measurement year is undocumented. The survey dates are recorded separately. The inventory repeats the study value in Recent GT when `latest_status` is `study_recent` (accepted 2024 reference). “Missing” means no recent comparison is recorded.
+For the five statistical belief extracts, `fieldwork_year` gives the study-period reference year. “Not known” means a value exists but its measurement year is undocumented. The survey dates are recorded separately. The inventory repeats the study value in Recent GT when `latest_status` is `study_recent` (accepted 2024 reference). “Missing” means no recent comparison is recorded.

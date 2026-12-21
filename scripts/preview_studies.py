@@ -492,7 +492,6 @@ function showStudy(study){
    ipsos_perils_2024_report:'Ipsos published rounded Muslim shares on page 20. Source notes show them alongside the consistent 2020 Pew benchmark. Wealth uses personal wealth as a proxy for household wealth.',
    burden_ono_2020:'The federal question has one US response. The state question has a separate response from each of the 50 states.',
    eb_sp519_immigrant_share:'The non-EU-born share uses 1 January 2022, the closest measurement to late 2021 fieldwork.',
-   ipsos_homicide_2024:'The benchmark uses a 10% change threshold. Some countries lack 2000 or 2024 data. Each row shows the actual years used.'
   };
   el('studyInfo').textContent=study.fieldwork_dates+' · '+study.unique_questions+(study.unique_questions==='1'?' question · ':' questions · ')+study.latest_coverage+' records with recent GT';
   el('caption').textContent='Ranges cover the displayed places. Study references from 2024 onward count as recent. “Missing” means no newer comparison was verified. '+notes[study.survey_id];

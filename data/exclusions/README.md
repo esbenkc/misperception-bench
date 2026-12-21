@@ -5,6 +5,7 @@
 | 2026-12-20 | [Douenne et al. — Inequality](douenne_2023_netherlands.csv) | 2 | Too few questions for this study to remain in the active inventory. |
 | 2026-12-20 | Fetzer et al. — COVID-19 Beliefs | 4 | Excluded during review before inclusion in the rebuilt inventory. |
 | 2026-12-20 | Moehring et al. — COVID-19 Vaccine Acceptance | 1 | Excluded alongside Fetzer during review of COVID-19 studies. |
+| 2026-12-20 | [Ipsos — Homicide Trends](ipsos_homicide_2024.csv) | 1 | Change questions are hard to measure consistently across countries. |
 
 [Study metadata](studies.csv) retains the inventory entry for restoration.
 
@@ -23,6 +24,10 @@ The [v4 dataset](../../results/v4/dataset/pairs.jsonl.gz) retains all 232 record
 ## Moehring et al. — COVID-19 Vaccine Acceptance
 
 The [v4 dataset](../../results/v4/dataset/pairs.jsonl.gz) retains all 23 country results for one question. Filter by `source_id = moehring_2023_vaccine` to recover the estimates and same-survey comparisons.
+
+## Ipsos — Homicide Trends
+
+The [30 country records](ipsos_homicide_2024.csv) retain the survey responses, comparison rates, years and sources. Ten countries needed substitute dates for the 2000–2024 comparison. The scoring rule used a 10% threshold for higher or lower. If restored, check the dates, especially Thailand’s 2011 endpoint and the six other series ending before 2024.
 
 ## Removed questions
 

@@ -22,4 +22,3 @@ The historical Jewish identity figure comes from Pew’s 2020 survey. The other 
 
 - Check Hong Kong death shares for all six categories, including the five missing historical measurement years. Keep the denominator and cause definitions consistent.
 - Look for newer measured Muslim shares for the 30 Ipsos markets. Keep the 2024 migrant stock and wealth figures unless a comparable update is readily available.
-- Check for homicide series with exact baseline and end years, especially Thailand (2011 end year). Prioritise the seven series ending before 2024.

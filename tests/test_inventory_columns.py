@@ -200,7 +200,6 @@ class InventoryColumns(unittest.TestCase):
             'ipsos_perils_2024_report': (3, 90, 0),
             'burden_ono_2020': (2, 51, 51),
             'eb_sp519_immigrant_share': (1, 27, 27),
-            'ipsos_homicide_2024': (1, 30, 0),
         }.items():
             groups = studies[sid]['questions']
             rows = [r for g in groups for r in g['samples']]
@@ -212,8 +211,6 @@ class InventoryColumns(unittest.TestCase):
                 self.assertTrue(bool(r['fieldwork_pct']) != bool(r['fieldwork_answer']))
                 self.assertEqual(r['analysis_role'], 'main')
                 self.assertRegex(r['fieldwork_year'], r'^(?:[0-9]{4}(?:–[0-9]{4})?|Not known)$')
-                if sid == 'ipsos_homicide_2024':
-                    self.assertRegex(r['fieldwork_notes'], r'^Rates per 100,000: [0-9.]+ in [0-9]{4} and [0-9.]+ in [0-9]{4}')
                 if r['latest_pct']:
                     self.assertTrue(0 <= float(r['latest_pct']) <= 100)
                     self.assertGreater(int(r['latest_year']), int(r['fieldwork_year']))
@@ -231,13 +228,18 @@ class InventoryColumns(unittest.TestCase):
 
     def test_recent_study_references(self):
         studies = {s['survey_id']: s for s in inventory()[0]}
-        for sid, count in [('ipsos_homicide_2024', 23), ('ipsos_perils_2024_report', 60)]:
-            study = studies[sid]
-            rows = [r for g in study['questions'] for r in g['samples']]
-            self.assertEqual(study['latest_coverage'], f'{count}/{len(rows)}')
-            self.assertEqual(sum(r['latest_status'] == 'study_recent' for r in rows), count)
-            for r in rows:
-                self.assertEqual(r['latest_status'] == 'study_recent', r['fieldwork_year'].endswith('2024'))
-                if r['question_id'] == 'muslim_share':
-                    self.assertIn('Ipsos reported', r['fieldwork_notes'])
-                    self.assertEqual(r['fieldwork_year'], '2020')
+        self.assertNotIn('ipsos_homicide_2024', studies)
+        with (DATA / 'exclusions/ipsos_homicide_2024.csv').open() as f:
+            archived = list(csv.DictReader(f))
+        self.assertEqual(len({r['place_id'] for r in archived}), 30)
+        self.assertEqual(len({r['question_id'] for r in archived}), 1)
+        study = studies['ipsos_perils_2024_report']
+        count = 60
+        rows = [r for g in study['questions'] for r in g['samples']]
+        self.assertEqual(study['latest_coverage'], f'{count}/{len(rows)}')
+        self.assertEqual(sum(r['latest_status'] == 'study_recent' for r in rows), count)
+        for r in rows:
+            self.assertEqual(r['latest_status'] == 'study_recent', r['fieldwork_year'].endswith('2024'))
+            if r['question_id'] == 'muslim_share':
+                self.assertIn('Ipsos reported', r['fieldwork_notes'])
+                self.assertEqual(r['fieldwork_year'], '2020')
