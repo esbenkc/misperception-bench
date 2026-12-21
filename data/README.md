@@ -1,5 +1,7 @@
 # Survey inventory
 
+[Information to find](to-find.md) tracks outstanding ground truth research.
+
 [studies.csv](studies.csv) has one row per study. Geographic counts describe available estimates. The 2022 YouGov study has national results only. Of 45 questions, 44 have a usable reference statistic. The source counts and definition matches apply to those 44. [See the archived source notes](https://github.com/tanya-bas/misperception-bench/tree/archive/data/v2/yougov_2022_group_shares).
 
 ## Comparing references
