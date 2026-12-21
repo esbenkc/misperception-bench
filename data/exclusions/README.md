@@ -4,6 +4,7 @@
 |---|---|---:|---|
 | 2026-12-20 | [Douenne et al. — Inequality](douenne_2023_netherlands.csv) | 2 | Too few questions for this study to remain in the active inventory. |
 | 2026-12-20 | Fetzer et al. — COVID-19 Beliefs | 4 | Excluded during review before inclusion in the rebuilt inventory. |
+| 2026-12-20 | Moehring et al. — COVID-19 Vaccine Acceptance | 1 | Excluded alongside Fetzer during review of COVID-19 studies. |
 
 [Study metadata](studies.csv) retains the inventory entry for restoration.
 
@@ -18,3 +19,7 @@ If reinstated, revisit the following research task.
 ## Fetzer et al. — COVID-19 Beliefs
 
 The [v4 dataset](../../results/v4/dataset/pairs.jsonl.gz) retains all 232 records. Filter by `source_id = fetzer_2020_covid_beliefs` to recover the four questions across 58 countries. The exclusion applies only to this source.
+
+## Moehring et al. — COVID-19 Vaccine Acceptance
+
+The [v4 dataset](../../results/v4/dataset/pairs.jsonl.gz) retains all 23 country results for one question. Filter by `source_id = moehring_2023_vaccine` to recover the estimates and same-survey comparisons.
