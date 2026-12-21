@@ -110,3 +110,20 @@ class InventoryColumns(unittest.TestCase):
             self.assertEqual(row['human_statistic'], 'Median')
             self.assertTrue(row['human_response_pct'] and row['survey_url'])
             self.assertEqual(row['index_type'], 'HICP' if row['survey_name'] == 'ECB' else 'CPI')
+
+    def test_oecd_release_coverage_and_keys(self):
+        studies, _ = inventory()
+        study = next(s for s in studies if s['survey_id'] == 'oecd_infe')
+        self.assertEqual(len(study['questions']), 7)
+        rows = [r for group in study['questions'] for r in group['samples']]
+        self.assertEqual(len(rows), 339)
+        self.assertEqual(len({r['market_code'] for r in rows}), 48)
+        self.assertEqual(len({(r['market_code'], r['wave'], r['question_id']) for r in rows}), 339)
+        for code, count in [('ITA', 14), ('MLT', 4), ('IDN', 6)]:
+            self.assertEqual(sum(r['market_code'] == code for r in rows), count)
+        for r in rows:
+            self.assertTrue(0 <= float(r['human_response_pct']) <= 100)
+            self.assertNotIn(r['fieldwork_answer'], ('', 'correct', 'not_correct'))
+            joint = r['topic'] == 'Compound interest' and r['publication_year'] != '2023'
+            self.assertEqual(r['human_statistic'] == 'Share correct on both items', joint)
+            self.assertEqual('both answers correct' in r['fieldwork_answer'], joint)

@@ -68,3 +68,11 @@ The wave labels identify report series. Dates bound the surveys described in the
 The [45 survey results](references/inflation_perceived_2025.csv) cover one question about price changes over 12 months across 36 markets. Nine markets have a second survey. Keep each market and wave together. The summary gives ranges across the visible results, with no pooled average.
 
 The common human metric is the median. The UK survey uses an interpolated median of response bands. The reference month is March for BIS, November for the three national surveys and December for the ECB. The ECB comparison uses HICP and the others use national CPI. The Bank of Japan row uses the [original November 2025 release](https://www.stat.go.jp/info/mail/pdf/20251219_no1820.pdf#page=1) of 2.9%. The historical benchmark retains the BIS figure of 2.75%.
+
+## OECD/INFE — Financial Literacy
+
+The [339 country results](references/oecd_infe.csv) cover seven question groups in 48 markets across the 2020, 2021 CIS and 2023 releases. Only Czechia and Italy have verified eligible fieldwork in the archived 2020 extraction. The 2023 release omits three items for Malta and one for Indonesia. Report dates and fieldwork dates are separate. The CIS fieldwork window is a report-level range with approximate sample sizes.
+
+The human metric is the weighted percentage correct. The 2020 and 2021 compound-interest results require both the one-year and five-year answers. The 2023 column scores the five-year answer alone. The inventory keeps the original item IDs alongside the shared question groups. Do not pool the two scoring rules.
+
+English prompts are templates. Four alternative items in Croatia and Yemen are marked as paraphrases from the [OECD 2022 toolkit](https://www.oecd.org/content/dam/oecd/en/publications/reports/2022/03/oecd-infe-toolkit-for-measuring-financial-literacy-and-financial-inclusion-2022_54dba970/cbc4114f-en.pdf#page=32). The survey link and table identify the human result. The reference link identifies the scoring key. Item-level response distributions are unavailable.

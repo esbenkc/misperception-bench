@@ -181,6 +181,7 @@ function showHistory(cell,samples,study){
    date.replaceChildren();
    const link=add(date,'a',r.survey_name+' ↗');link.href=r.survey_url;link.target='_blank';link.rel='noopener';
    add(date,'small',[...new Set([r.fieldwork_start,r.fieldwork_end])].join(' – '));
+   if(r.fieldwork_precision==='Report window only')add(date,'small','Report window only');
    if(r.n)add(date,'small','n = '+r.n);
   }
   if(r.mode)add(date,'small',r.mode+' · n = '+r.n);
@@ -233,9 +234,10 @@ function questionRow(body,study,group){
  const london=samples.find(r=>r.population==='London residents');
  const waves=new Set(samples.map(r=>r.wave||r.fieldwork_start||study.fieldwork_dates));
  const tr=body.insertRow(),q=tr.insertCell();
- const button=add(q,'button',item.market_code?study.example_question:fullQuestion(item.statement||item.question));
+ const button=add(q,'button',item.topic?item.question:item.market_code?study.example_question:fullQuestion(item.statement||item.question));
  button.type='button';button.setAttribute('aria-expanded','false');
- const prompt=item.market_code?'View '+samples.length+' survey results and original wording':item.respondent_group?'View '+samples.length+' group estimate'+(samples.length>1?'s':'')+' and wording':'View responses and sources';
+ if(item.topic)add(q,'small',item.topic);
+ const prompt=item.topic?'View '+samples.length+' results and wording notes':item.market_code?'View '+samples.length+' survey results and original wording':item.respondent_group?'View '+samples.length+' group estimate'+(samples.length>1?'s':'')+' and wording':'View responses and sources';
  const hint=add(q,'small',prompt);
  if(item.respondent_group){
   if(item.wording_status.startsWith('Reconstructed'))add(q,'small','Estimation prompt reconstructed');
@@ -245,7 +247,25 @@ function questionRow(body,study,group){
  const waveCell=tr.insertCell();
  waveCell.textContent=waves.size>1?waves.size:'—';
  waveCell.title=waves.size>1?'Repeated survey results':'No repeat results available';
- if(item.market_code){
+ const metrics=[...new Set(samples.map(r=>r.human_statistic))];
+ if(item.topic){
+  const human=tr.insertCell(),answer=tr.insertCell(),source=tr.insertCell();
+  for(const metric of metrics){
+   const subset=samples.filter(r=>r.human_statistic===metric);
+   const rates=subset.map(r=>Number(r.human_response_pct));
+   const lo=Math.min(...rates),hi=Math.max(...rates);
+   add(human,'div',lo===hi?lo+'%':lo+'% to '+hi+'%');
+   add(answer,'div',subset[0].fieldwork_answer);
+   if(metrics.length>1){
+    const years=[...new Set(subset.map(r=>r.publication_year))].sort().join(' / ');
+    add(human,'small',years);add(answer,'small',years);
+   }
+  }
+  for(const url of new Set(samples.map(r=>r.fieldwork_source))){
+   const link=add(source,'a',url.includes('web.archive')?'2018 Toolkit ↗':'2023 Annex C ↗');
+   link.href=url;link.target='_blank';link.rel='noopener';link.style.display='block';
+  }
+ }else if(item.market_code){
   const range=key=>{
    const values=samples.map(r=>Number(r[key]));
    const low=Math.min(...values),high=Math.max(...values);
@@ -282,6 +302,7 @@ function questionRow(body,study,group){
  }
  const dates=item.market_code?[...new Set(samples.map(r=>r.fieldwork_year))].sort():[];
  completeColumns(tr,item,study,dates.join(', '));
+ if(item.topic&&metrics.length>1)tr.cells[4].textContent='2023 · Share correct. 2020–21 · Share correct on both items.';
  const panel=body.insertRow();panel.hidden=true;panel.className='history';
  const cell=panel.insertCell();cell.colSpan=tr.cells.length;
  button.onclick=()=>{
@@ -295,13 +316,14 @@ function questionRow(body,study,group){
 function showStudy(study){
  el('studyTitle').textContent=(study.parent?study.parent+' / ':'')+study.study;
 
+ const financial=study.survey_id==='oecd_infe';
  const inflation=study.survey_id==='inflation_perceived_2025';
  const mic=study.survey_id==='moreincommon';
  const survey=study.question_type==='Second-order belief';
  const headings=el('questionFrame').querySelectorAll('th');
- headings[2].textContent=inflation?'Surveys':'Waves';
- headings[0].textContent=inflation?'Example question':mic?'Statement':'Human question';
- headings[3].firstChild.textContent=inflation?'Perceived inflation':mic?'Average guess':'Latest human response';
+ headings[2].textContent=financial?'Releases':inflation?'Surveys':'Waves';
+ headings[0].textContent=financial?'OECD question':inflation?'Example question':mic?'Statement':'Human question';
+ headings[3].firstChild.textContent=financial?'Human response range':inflation?'Perceived inflation':mic?'Average guess':'Latest human response';
  headings[5].textContent=mic?'Reported by target group':survey?'Measured survey response':'Ground truth for this wave';
  headings[8].textContent=survey?'Survey source':'Ground truth source';
  el('filter').hidden=survey||study.latest_coverage==='N/A';
@@ -318,10 +340,22 @@ function showStudy(study){
   el('studyInfo').textContent='2025 · 1 question · 36 markets · 5 surveys · 45 results';
   el('caption').textContent='Nine markets appear in two surveys. The ranges summarize the displayed results. Each median is paired with inflation for the listed reference month. The UK survey uses percentage bands.';
  }
+ if(financial){
+  el('studyInfo').textContent='2020–2023 · 7 questions · 48 markets · 3 releases · 339 results';
+  el('caption').textContent='Ranges cover the displayed country results. Compound interest required both calculations in 2020 and 2021. The 2023 release scores the five-year answer alone. Wording follows OECD English templates. Expand for fieldwork dates, scoring and sample notes.';
+ }
  if(study.london_count)el('studyInfo').textContent+=' · London residents are a subgroup of the UK sample ('+study.london_count+' of '+study.unique_questions+' questions).';
  const query=el('find').value.trim().toLowerCase(),filter=el('filter').value;
  const body=el('questions');body.replaceChildren();
  for(const group of study.questions){
+  if(financial){
+   const samples=group.samples.filter(r=>[r.country,r.market_code,r.survey_name,r.question,r.topic,r.response_format,r.publication_year].join(' ').toLowerCase().includes(query));
+   if(samples.length){
+    questionRow(body,study,{samples});
+    if(query)body.rows[body.rows.length-2].querySelector('button').click();
+   }
+   continue;
+  }
   if(inflation){
    const samples=group.samples.filter(r=>[r.country,r.market_code,r.survey_name,r.question,r.fieldwork_source_detail,r.index_type,publisher(r.fieldwork_source)].join(' ').toLowerCase().includes(query));
    if(samples.length){
@@ -529,13 +563,13 @@ def inventory():
             study['children'] = annenberg_children(study, questions)
         elif study['survey_id'] == 'inflation_perceived_2025':
             study['questions'] = [{'samples': questions}]
-        elif study['survey_id'] == 'moreincommon':
+        elif study['survey_id'] in ('moreincommon', 'oecd_infe'):
             groups = {}
             for sample in questions:
                 groups.setdefault(sample['question_id'], []).append(sample)
             study['questions'] = [{'samples': group} for group in groups.values()]
             if len(groups) != int(study['unique_questions']):
-                raise ValueError('Unexpected More in Common question count')
+                raise ValueError(f'Unexpected question count for {path.name}')
         else:
             study['questions'] = questions
     return rows, digest.hexdigest()
@@ -557,7 +591,7 @@ class Handler(BaseHTTPRequestHandler):
         try:
             if self.path == '/':
                 payload, mime = HTML.read_bytes(), 'text/html'
-            elif self.path in ('/references/inflation_perceived_2025.csv', '/references/moreincommon.csv', '/references/annenberg_civics.csv', '/references/yougov_2022_group_shares.csv', '/references/kcl_mistaken_britain_2026.csv'):
+            elif self.path in ('/references/oecd_infe.csv', '/references/inflation_perceived_2025.csv', '/references/moreincommon.csv', '/references/annenberg_civics.csv', '/references/yougov_2022_group_shares.csv', '/references/kcl_mistaken_britain_2026.csv'):
                 payload, mime = (DATA / self.path[1:]).read_bytes(), 'text/csv'
             elif self.path == '/studies.csv':
                 payload, mime = CSV.read_bytes(), 'text/csv'
