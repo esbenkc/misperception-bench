@@ -90,3 +90,15 @@ English prompts are templates. Four alternative items in Croatia and Yemen are m
 ## Removed studies
 
 [Exclusion log](exclusions/README.md) · [Study metadata](exclusions/studies.csv)
+
+## Second-order belief studies
+
+The human prediction target is the mean estimate (`human_response_pct`). The separate `survey_answer` describes the comparison group’s attitudes or stated intentions. Factual ground truth and its refreshability are inapplicable. Dates in `survey_year` refer to the comparison, while fieldwork dates refer to the estimation question. Check `wording_status` before treating any text as verbatim.
+
+- [Sparkman](references/sparkman_2022_climate.csv) covers five national targets and two state targets. Geography describes the respondents. Estimates about the US can come from different states or political groups. State comparisons use modelled Yale estimates with an inferred 2020 vintage.
+- [Bursztyn](references/bursztyn_2024_gender_norms.csv) asks two questions separately about men and women. Comparisons are sex-specific agreement shares.
+- [Meta](references/meta_gender_equality_2020_2021.csv) preserves the raw average out of ten. The comparison uses online respondents in the country as a proxy for neighbours.
+- [André](references/andre_2024_climate_wtp.csv) compares estimated willingness with self-reported willingness in the same sample.
+- [Geiger](references/geiger_2025_pluralistic_ignorance.csv) has one question with five options per country. The estimates were gathered in 2022 and the comparison survey in 2020.
+
+Run `python3 scripts/export_inventory.py /path/to/inventory.html` to create a standalone snapshot with embedded downloads.

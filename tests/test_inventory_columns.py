@@ -168,3 +168,26 @@ class InventoryColumns(unittest.TestCase):
         self.assertEqual({r['question_id']: (r['human_response_pct'], r['fieldwork_pct'], r['latest_pct'])
                           for r in dutch}, {'income_top10_share': ('46.4', '26', ''),
                                             'wealth_top10_share': ('49.8', '62', '56')})
+
+    def test_multicountry_beliefs(self):
+        studies = {s['survey_id']: s for s in inventory()[0]}
+        for sid, counts in {
+            'sparkman_2022_climate': (7, 52, 377),
+            'bursztyn_2024_gender_norms': (4, 60, 240),
+            'meta_gender_equality_2020_2021': (4, 125, 452),
+            'andre_2024_climate_wtp': (1, 125, 125),
+            'geiger_2025_pluralistic_ignorance': (1, 11, 55),
+        }.items():
+            groups = studies[sid]['questions']
+            rows = [row for group in groups for row in group['samples']]
+            self.assertEqual((len(groups), len({r['place_id'] for r in rows}), len(rows)), counts)
+            self.assertEqual(len({(r['unit_id'], r['item_id']) for r in rows}), len(rows))
+            for r in rows:
+                self.assertEqual(r['ground_truth_data_type'], 'N/A')
+                self.assertFalse(r['fieldwork_source'] or r['latest_source'])
+                self.assertTrue(0 <= float(r['human_response_pct']) <= 100)
+                self.assertTrue(0 <= float(r['survey_answer'].rstrip('%')) <= 100)
+                self.assertTrue(r['survey_source'] and r['survey_year'] and r['wording_status'])
+                if sid.startswith('geiger'):
+                    self.assertTrue(r['response_option'])
+                    self.assertEqual(r['survey_year'], '2020')
