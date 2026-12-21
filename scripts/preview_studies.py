@@ -33,8 +33,8 @@ tbody tr:hover{background:#f3f8f7}mark{background:#def3e9;color:#155b48;border-r
 <h1>Studies</h1>
 <nav><input type="search" id="search" aria-label="Search studies" placeholder="Search studies or sources">
 <span id="count"></span><a href="studies.csv" download>Download CSV ↓</a></nav>
-<div class="frame"><table><thead><tr><th>Study</th><th>Unique questions</th><th>Geographic coverage</th><th>Survey year</th><th>Summary</th><th>Question type</th><th>Ground truth data type</th><th>Output data type</th><th>Ground truth years</th><th>Ground truth sources</th></tr></thead><tbody id="body"></tbody></table></div>
-<p>Geography counts separate national and subnational estimates. Definition match describes how closely each statistic fits the survey question.</p></main>
+<div class="frame"><table><thead><tr><th>Study</th><th>Unique questions</th><th>Geographic coverage</th><th>Survey year</th><th>Summary</th><th>Question type</th><th>Ground truth data type</th><th>Output data type</th><th>Closest to fieldwork</th><th>Latest available</th><th>Sources</th></tr></thead><tbody id="body"></tbody></table></div>
+<p>Coverage includes approximate matches. Latest coverage excludes fixed events. Download the references to compare percentages, dates and source definitions.</p></main>
 <script>
 let rows=__ROWS__,version="__HASH__";
 const el=id=>document.getElementById(id);
@@ -51,13 +51,16 @@ function refresh(){
   add(geo,'small',r.countries+(r.countries==='1'?' country':' countries')+' · '+r.states_or_regions+' states/regions');
   tr.insertCell().textContent=r.survey_year;tr.insertCell().textContent=r.summary;
   for(const key of ['question_type','ground_truth_data_type','output_data_type'])add(tr.insertCell(),'mark',r[key]);
-  const years=tr.insertCell();years.style.minWidth='160px';
-  years.textContent=r.ground_truth_year+' · '+r.ground_truth_year_coverage;
-  add(years,'small',r.ground_truth_year_basis);
-  const detail=add(years,'details','');add(detail,'summary','Year counts');add(detail,'small',r.ground_truth_year_counts);
+  const field=tr.insertCell();field.style.minWidth='165px';
+  field.textContent=r.fieldwork_coverage+' · '+r.fieldwork_dates;
+  add(field,'small',r.definition_match);
+  const detail=add(field,'details','');add(detail,'summary','Reference years');add(detail,'small',r.fieldwork_year_counts);
+  const latest=tr.insertCell();latest.style.minWidth='150px';
+  latest.textContent=r.latest_coverage+' · '+r.latest_reference_years;
+  add(latest,'small',r.latest_breakdown);add(latest,'small','Checked '+r.as_of);
   const sources=tr.insertCell();sources.textContent=r.ground_truth_source;
-  add(sources,'small','Definition match · '+r.definition_match);
-  if(r.source_url.startsWith('https://'))add(sources,'a','Item-level sources ↗').href=r.source_url;
+  if(r.references_file){const link=add(sources,'a','Compare references ↓');link.href=r.references_file;link.download='';link.style.display='block'}
+  if(r.source_url.startsWith('https://'))add(sources,'a','Archive ↗').href=r.source_url;
  }
  el('count').textContent=body.rows.length+(body.rows.length===1?' study':' studies');
 }
@@ -94,6 +97,8 @@ class Handler(BaseHTTPRequestHandler):
         try:
             if self.path == '/':
                 payload, mime = HTML.read_bytes(), 'text/html'
+            elif self.path == '/references/yougov_2022_group_shares.csv':
+                payload, mime = (DATA / self.path[1:]).read_bytes(), 'text/csv'
             elif self.path == '/studies.csv':
                 payload, mime = CSV.read_bytes(), 'text/csv'
             elif self.path.startswith('/updates?v='):

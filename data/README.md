@@ -2,7 +2,14 @@
 
 [studies.csv](studies.csv) has one row per study. Geographic counts describe available estimates. The 2022 YouGov study has national results only. Of 45 questions, 44 have a usable reference statistic. The source counts and definition matches apply to those 44. [See the archived source notes](https://github.com/tanya-bas/misperception-bench/tree/archive/data/v2/yougov_2022_group_shares).
 
-For the 10 items sourced only from YouGov’s chart (`t_flag=yougov_stated`), the inventory assigns the study publication year, 2022. The underlying measurement years are unknown. All other items retain their recorded reference years. The year counts include 11 items for 2022, one dated by the source and ten by this convention.
+## Comparing references
+
+[YouGov reference pairs](references/yougov_2022_group_shares.csv) holds the supporting percentages, reference dates, source links and limitations by question. The inventory stays at one row per study. Wording combines YouGov’s question stem with the chart label. All numeric values are percentages on a 0–100 scale.
+
+- **Fieldwork** uses the closest comparable measurement to January 14–20, 2022. When fieldwork dates are unavailable, target the year before publication. A multiyear survey can span fieldwork. The eight remaining chart-only figures use YouGov’s publication year (2022) by convention. The archived ten also included marriage and foreign birth, now estimated using the 2021 American Community Survey.
+- **Latest** uses the most recent comparable observation located by the review date. Some series have stopped. A blank means no suitable update was verified. The 2020 election has one fixed reference and is excluded from the latest coverage fraction. Coverage counts include proxies. Filter both match columns to `yes` for direct comparisons.
+- **Comparability** takes priority over recency. The 2021 and 2025 ACS one-year tables use the same methods for 18 items. Age 18+ totals come from B01001 (subtract cells 3–6 and 27–30 from the total). For race and ethnicity subtract cells 3–6 and 18–21 in the corresponding B01001 series. B15001 sums the educational categories across ages and sexes. Income and homeownership measure households or occupied units. Each calculated rate includes its numerator and denominator in the notes. Reference years reflect measurement, including when reports were published later.
+- Use the fieldwork column to compare historical estimates with contemporaneous statistics. The latest column supports present-day factual evaluation. The original human estimates and the frozen v4 benchmark remain unchanged.
 
 Run `python3 scripts/preview_studies.py --live` from the repository root to open the [live inventory](http://127.0.0.1:8764/). The table checks for updates every two seconds. Without `--live`, the command writes a standalone copy to `data/index.html`.
 
