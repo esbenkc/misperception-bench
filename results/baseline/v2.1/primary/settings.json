@@ -1,0 +1,63 @@
+{
+  "engine": "llama.cpp-b13526",
+  "models": [
+    {
+      "model_id": "sea-lion-v5-9b",
+      "provider": "runpod",
+      "repo": "aisingapore/Qwen-SEA-LION-v5-9B-GGUF",
+      "revision": "6f9870153062fd342795e235ea4ab1e4ece13833",
+      "temperature": 0.7,
+      "top_p": 0.8,
+      "max_tokens": 64,
+      "slots": 32,
+      "files": [
+        {
+          "repo": "aisingapore/Qwen-SEA-LION-v5-9B-GGUF",
+          "revision": "6f9870153062fd342795e235ea4ab1e4ece13833",
+          "file": "Qwen-SEA-LION-v5-9B-Q4_K_M.gguf",
+          "bytes": 5780092064,
+          "sha256": "3195c10774580dc2ae8f0135b94bfefb0f4d0866d0aed797ad7837437783c107"
+        }
+      ],
+      "dtype": "Q4_K_M",
+      "thinking_kwargs": "{\"enable_thinking\":false}",
+      "reasoning_budget": null
+    },
+    {
+      "model_id": "lfm2.5-24b-a2b",
+      "provider": "runpod",
+      "repo": "LiquidAI/LFM2.5-24B-A2B-GGUF",
+      "revision": "d790f111166905bfb36a81e12a403701ac23a1ca",
+      "temperature": 0.7,
+      "top_p": 0.8,
+      "max_tokens": 64,
+      "slots": 32,
+      "files": [
+        {
+          "repo": "LiquidAI/LFM2.5-24B-A2B-GGUF",
+          "revision": "d790f111166905bfb36a81e12a403701ac23a1ca",
+          "file": "LFM2.5-24B-A2B-Q4_K_M.gguf",
+          "bytes": 14526258464,
+          "sha256": "d3334405b96228eb9908cdebb5c6194908f2da64282bda852afc3a3910c64e7d"
+        }
+      ],
+      "dtype": "Q4_K_M",
+      "thinking_kwargs": "{}",
+      "reasoning_budget": 0
+    }
+  ],
+  "version": "v2.1",
+  "samples": 5,
+  "tracks": {
+    "numeric": [
+      24760,
+      19970
+    ],
+    "categorical": [
+      29020,
+      15825
+    ]
+  },
+  "reasoning": "off, Liquid uses zero reasoning budget",
+  "script_hash": "61499250c1180893b383884fff5a16662d7a2f699ab8e09ed6d25a61e28795be"
+}

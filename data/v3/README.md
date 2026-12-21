@@ -1,6 +1,8 @@
 # data/v3: new source extractions (2026-12-18)
 
-Thirteen new sources, one folder each. Nothing outside `data/v3/` is changed, and nothing here is merged into
+See [the run guide](READINESS.md) for the 36 new question groups and the country-level filters.
+
+The original extraction contains thirteen source folders. These tables remain separate from
 `data/pairs.csv`, `data/pairs_categorical.csv` or the v2 tracks. The columns start with the v2 core columns in the
 same order; extra columns per source come after them.
 
@@ -17,7 +19,7 @@ option shares that sum to about 100, fieldwork year, missing files).
 | `bursztyn_2024_gender_norms` | 240 | 4 | 60 countries | same survey (second-order) | Gallup World Poll, representative |
 | `meta_gender_equality_2020_2021` | 452 | 4 | 125 countries | same survey (second-order) | NOT representative (Facebook users) |
 | `fetzer_2020_covid_beliefs` | 232 | 4 | 58 countries | same survey (second-order) | NOT representative (snowball) |
-| `geiger_2025_pluralistic_ignorance` | 55 | 5 | 11 countries | same survey (second-order) | NOT a probability sample (access panel) |
+| `geiger_2025_pluralistic_ignorance` | 55 | 5 | 11 countries | YouGov Globalism 2020 (external survey) | NOT a probability sample (access panel) |
 | `ipsos_ageing_2025` | 96 | 3 | 32 countries | UN WPP 2024 | online adults 16-74 |
 | `eb_sp519_immigrant_share` | 27 | 1 | 27 EU countries | Eurostat | probability sample |
 
@@ -36,7 +38,8 @@ option shares that sum to about 100, fieldwork year, missing files).
 ## Read this before you use the rows
 
 * **Most numeric rows are second-order beliefs** (what share of people in my country agree), with the truth taken
-  from the same survey. Only `ipsos_ageing_2025` and `eb_sp519_immigrant_share` have an external truth.
+  from the same survey (924 rows). Geiger uses an earlier external survey (55 rows). Ipsos ageing and
+  EB 519 use official population statistics (123 rows). See [the readiness audit](READINESS.md).
 * **Four sources are not nationally representative** (see the tables). The `sample_note` column says so per row.
   They need a methodology decision before they go into a headline number.
 * **Sub-national rows:** EIB and DHS have region rows (`unit_type = region`). Filter on `unit_type = country` for
@@ -48,7 +51,7 @@ option shares that sum to about 100, fieldwork year, missing files).
   are in that folder's `unverified.csv` and are not in the pairs files.
 * **Documentation is uneven.** Six folders have no `README.md` yet (bursztyn, fetzer, geiger, meta_gender, eb_sp519,
   eib); their method notes are in the `build.py` docstring and in the `definition_note` / `truth_note` columns.
-  Three of them (bursztyn, fetzer, geiger) also have no `sources.csv`.
+  Four of them (bursztyn, fetzer, geiger, meta_gender) also have no `sources.csv`.
 
 ## Checked, no rows
 

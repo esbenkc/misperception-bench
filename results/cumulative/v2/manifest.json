@@ -1,0 +1,17 @@
+{
+  "version": "v2",
+  "survey_rows": 2689,
+  "archived_responses": 166740,
+  "analysis_responses": 161340,
+  "by_origin": {
+    "v0": 5400,
+    "v1": 75120,
+    "v2": 86220
+  },
+  "filter": "analysis_included == true",
+  "oecd_scoring": "historical, for replication only",
+  "sha256": {
+    "pairs.jsonl.gz": "016e22c05c86a51165195ecc5bd89b5a924f91130c8619f27c7791e6efa9ec60",
+    "results.jsonl.gz": "4f2afc2016ce90d5b39102d659c3f00f298299bd3e412783c1ac7f6f419ee01d"
+  }
+}

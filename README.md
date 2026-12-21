@@ -7,6 +7,31 @@ countries, or collapse them into one answer. It asks whether a model's errors tr
 figure or the public's misperception of it. And it asks whether a model knows both the
 misperception and the truth yet reports something else.
 
+## Benchmark releases
+
+**[Cumulative v3](results/cumulative/README.md)** combines all 2,689 v2.1 observations and 2,164 additional observations. The full [inventory](results/cumulative/v3/manifest.json) also accounts for 6,361 source records held outside the runner.
+
+### Open-source pilot
+
+**Start with [the unified pilot CSV](results/unified/pilot.csv).** Each of the 2,488 rows pairs one model with one selected survey observation. It contains paired prompt and response columns for seven conditions, including both versions of the public-guess wording. The [earlier combined results](results/perspective/README.md#combined-results) use a separate layout.
+
+The [eight-model public-belief pilot](results/perspective/README.md) covers 275 v2.1 items and 36 v3 question groups. It selects one observation per question and uses three prompt formats. Of the 7,464 answers requested, 7,429 yielded a usable number after eligible follow-ups.
+
+| What to inspect | Files |
+|---|---|
+| v2.1 survey data | [2,689 observations](results/cumulative/v2.1/pairs.jsonl.gz) · [manifest](results/cumulative/v2.1/manifest.json) |
+| v3 additions | [2,164 observations](results/v3/pairs.jsonl.gz) · [36 question groups](results/v3/questions.csv) |
+| Full v3 rerun with the v2.1 public-guess wording | [Matched results by question](results/v3-public-guess-v21/paired_questions.csv) · [By model](results/v3-public-guess-v21/paired_models.csv) · [Prompts and methods](results/v3-public-guess-v21/README.md) |
+| Pilot inputs and human responses | [Question text and targets](results/perspective/pilot.csv) |
+| Pilot answers | [By question](results/perspective/by_question.csv) · [coverage](results/perspective/coverage.csv) · [missing answers](results/perspective/missing_answers.csv) |
+| Model comparisons | [Matched first answers](results/perspective/latest_matched_pilot.csv) · [per-model summaries](results/perspective/summary.csv) |
+| Coverage checks | [Six prompt types by question](results/perspective/six_prompt_coverage.csv) · [Four original prompts by observation](results/baseline/by_observation.csv) |
+| Source records | [Full observation coverage and result archives](results/baseline/README.md) |
+
+### Dataset versions
+
+[**Cumulative v2.1**](results/cumulative/v2.1/manifest.json) includes 2,689 survey rows and corrected OECD scoring. [**V3 additions**](data/v3/READINESS.md) covers 36 new question groups with separate numeric and categorical tracks. See the [question catalogue](results/v3/questions.csv).
+
 ## Research questions and hypotheses
 
 RQ1, homogenization. When asked what the public believes, do models preserve how beliefs vary

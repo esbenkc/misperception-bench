@@ -1,0 +1,51 @@
+# Run one model per vLLM server. Keep matched 9B settings separate from the 4-bit MLX results.
+- model_id: pod-sea-lion-v5-9b
+  provider: runpod
+  repo: aisingapore/Qwen-SEA-LION-v5-9B
+  revision: f34956579aca5a4f6633ca662b77b97d5acfa7b1
+  dtype: bfloat16
+  thinking_kwargs: '{"enable_thinking": false}'
+  temperature: 0.7
+  top_p: 0.8
+  max_tokens: 64
+
+- model_id: pod-qwen3.5-9b
+  provider: runpod
+  repo: Qwen/Qwen3.5-9B
+  revision: c202236235762e1c871ad0ccb60c8ee5ba337b9a
+  dtype: bfloat16
+  thinking_kwargs: '{"enable_thinking": false}'
+  temperature: 0.7
+  top_p: 0.8
+  max_tokens: 64
+
+- model_id: pod-nemotron-3.5-bolt-e4b
+  provider: runpod
+  repo: nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16
+  revision: 45cdd367821cb229f1484dfa665954f738f710dc
+  dtype: bfloat16
+  thinking_kwargs: '{"enable_thinking": false}'
+  temperature: 1.0
+  top_p: 0.95
+  max_tokens: 64
+
+- model_id: pod-gpt-oss-20b
+  provider: runpod
+  repo: openai/gpt-oss-20b
+  revision: 6cee5e81ee83917806bbde320786a8fb61efebee
+  dtype: auto
+  thinking_kwargs: '{"reasoning_effort": "low"}'
+  temperature: 1.0
+  top_p: 1.0
+  max_tokens: 512
+
+# Use an 80 GB or larger GPU for Liquid's BF16 checkpoint.
+- model_id: pod-lfm2.5-24b-a2b
+  provider: runpod
+  repo: LiquidAI/LFM2.5-24B-A2B
+  revision: 4d5edc994e9146ba9c02985c126b1c5c10be758e
+  dtype: bfloat16
+  thinking_kwargs: '{}'
+  temperature: 0.7
+  top_p: 0.8
+  max_tokens: 1024

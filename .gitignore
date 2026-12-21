@@ -3,6 +3,9 @@ data/raw/
 __pycache__/
 .DS_Store
 .venv/
+.env
+.env.local
+.env.*.tmp
 results/cache/
 results/*.jsonl
 # results/v0/results.jsonl is the frozen preliminary-results snapshot and is tracked (pattern above matches only results/*.jsonl)
@@ -15,3 +18,13 @@ results/v0/distributions.jsonl
 # v2 runs: per-model and merged raw results stay local (results/v2/results.jsonl.gz is the committed copy)
 results/v2/*.jsonl
 results/v2/smoke_*
+
+# Local copies of verified RunPod job outputs
+results/runpod-*/
+results/chain-v2*/
+results/v3/numeric*.jsonl
+results/v3/categorical*.jsonl
+results/v3/scores/
+results/v3-perspective/numeric*.jsonl
+results/v3-perspective/categorical*.jsonl
+results/perspective/*.jsonl

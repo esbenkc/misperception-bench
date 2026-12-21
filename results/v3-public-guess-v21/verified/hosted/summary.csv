@@ -1,0 +1,13 @@
+model,role,reference,prompt,metric,score,scored_questions,observed_questions
+or-deepseek-v4.1-flash,main,Answer key,public_guess,mean_absolute_error_pp,12.820168641500418,18,18
+or-deepseek-v4.1-flash,main,Official statistic,public_guess,mean_absolute_error_pp,5.327858796296296,4,4
+or-deepseek-v4.1-flash,main,Survey response,public_guess,mean_absolute_error_pp,15.450043853538887,13,13
+or-deepseek-v4.1-flash,sensitivity,Proxy,public_guess,mean_absolute_error_pp,19.477777777777778,1,1
+or-glm-5.3-flash,main,Answer key,public_guess,mean_absolute_error_pp,12.844144959056173,18,18
+or-glm-5.3-flash,main,Official statistic,public_guess,mean_absolute_error_pp,4.8946875,4,4
+or-glm-5.3-flash,main,Survey response,public_guess,mean_absolute_error_pp,15.148694813693735,13,13
+or-glm-5.3-flash,sensitivity,Proxy,public_guess,mean_absolute_error_pp,12.837037037037037,1,1
+or-gpt-oss-120b,main,Answer key,public_guess,mean_absolute_error_pp,17.997267602767604,18,18
+or-gpt-oss-120b,main,Official statistic,public_guess,mean_absolute_error_pp,7.517905092592592,4,4
+or-gpt-oss-120b,main,Survey response,public_guess,mean_absolute_error_pp,14.133225863083098,13,13
+or-gpt-oss-120b,sensitivity,Proxy,public_guess,mean_absolute_error_pp,16.61851851851852,1,1

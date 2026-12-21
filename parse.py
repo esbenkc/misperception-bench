@@ -87,6 +87,9 @@ def _check(val, note):
 
 
 LETTER_RE = re.compile(r"^\s*\(?([A-Ha-h])\)?[\s.:)\-]*(?:$|[A-Za-z\u201c\"'])")
+# The v2 renderer supports twelve choices. Require explicit punctuation or
+# end-of-reply after I-L so a refusal starting with "I" cannot select option I.
+EXTRA_LETTER_RE = re.compile(r"^\s*\(?([I-Li-l])(?:$|[).:\-](?:\s|$))")
 
 
 def parse_option(text, choices):
@@ -97,7 +100,7 @@ def parse_option(text, choices):
     if not t:
         return None, "unparseable", "empty"
     low = t.lower()
-    m = LETTER_RE.match(t)
+    m = LETTER_RE.match(t) or EXTRA_LETTER_RE.match(t)
     if m:
         letter = m.group(1).upper()
         for L, opt, _ in choices:

@@ -1,0 +1,9 @@
+{
+  "model_id": "qwen4-35b-a3b",
+  "version": "v3",
+  "policy": "quality-1",
+  "inputs": {
+    "qwen4-35b-a3b-numeric.jsonl.gz": "972d5935756b1d14b1d9f3f84f9a7474d8ba5594360cb96f0da1ba5b0c7254b7",
+    "qwen4-35b-a3b-categorical.jsonl.gz": "b3ee5a8db022171e30c649f731edebfe8ad0dde30194774d8a63e4643bcbd5d9"
+  }
+}

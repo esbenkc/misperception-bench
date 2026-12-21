@@ -18,6 +18,7 @@ with x floored at -0.99. H and T are read from the results rows themselves (h_va
 self-contained. Run: python3 metrics_v2.py [--results results/v2/results.jsonl] [--out results/v2/metrics.md]
 """
 import argparse
+import gzip
 import json
 import os
 from collections import defaultdict
@@ -42,10 +43,13 @@ def load(path, variant="v1"):
     cells = defaultdict(list)        # (model, source, item, unit, prompt) -> parsed values
     pairs = {}                       # (source, item, unit) -> info
     status = defaultdict(lambda: defaultdict(int))  # (model, source, prompt) -> status -> n
-    for line in open(path, encoding="utf-8"):
+    reader = gzip.open if str(path).endswith(".gz") else open
+    for line in reader(path, "rt", encoding="utf-8"):
         try:
             r = json.loads(line)
         except ValueError:
+            continue
+        if not r.get("analysis_included", True):
             continue
         if r.get("dataset") != "v2" or r.get("track") != "numeric" or r.get("prompt_variant", "v1") != variant:
             continue

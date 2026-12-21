@@ -1,0 +1,18 @@
+{
+  "variant": "v3-public-guess-v21",
+  "observation_count": 2164,
+  "question_groups": 36,
+  "seeds": [
+    1000,
+    1001,
+    1002,
+    1003,
+    1004
+  ],
+  "records_per_model": 10820,
+  "distinct_calls_per_model": 9745,
+  "sha256": {
+    "prompts.jsonl.gz": "51437233bb7a265f9a925d5f79dc1f8e897b55020f6fae9005fccebee073ac85",
+    "examples.csv": "0114c4763dc75de5285b0ae8be2c9138edf8860f5faa84f47a911525b9bddc13"
+  }
+}

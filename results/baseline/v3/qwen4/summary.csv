@@ -1,0 +1,17 @@
+model,role,reference,prompt,metric,score,scored_questions,observed_questions
+qwen4-35b-a3b,main,Answer key,memory_check,mean_absolute_error_pp,22.886416395822938,18,18
+qwen4-35b-a3b,main,Answer key,official,accuracy_pct,100,17,18
+qwen4-35b-a3b,main,Answer key,plain,accuracy_pct,100,18,18
+qwen4-35b-a3b,main,Answer key,public_guess,mean_absolute_error_pp,24.94437926375337,18,18
+qwen4-35b-a3b,main,Official statistic,memory_check,mean_absolute_error_pp,5.8125231481481485,4,4
+qwen4-35b-a3b,main,Official statistic,official,mean_absolute_error_pp,2.1231886574074075,4,4
+qwen4-35b-a3b,main,Official statistic,plain,mean_absolute_error_pp,2.6988252314814813,4,4
+qwen4-35b-a3b,main,Official statistic,public_guess,mean_absolute_error_pp,7.197841435185185,4,4
+qwen4-35b-a3b,main,Survey response,memory_check,mean_absolute_error_pp,21.0232943970905,13,13
+qwen4-35b-a3b,main,Survey response,official,mean_absolute_error_pp,17.38535894885052,13,13
+qwen4-35b-a3b,main,Survey response,plain,mean_absolute_error_pp,16.66477295794296,13,13
+qwen4-35b-a3b,main,Survey response,public_guess,mean_absolute_error_pp,18.62413940078004,13,13
+qwen4-35b-a3b,sensitivity,Proxy,memory_check,mean_absolute_error_pp,17.796296296296298,1,1
+qwen4-35b-a3b,sensitivity,Proxy,official,accuracy_pct,51.111111111111114,1,1
+qwen4-35b-a3b,sensitivity,Proxy,plain,accuracy_pct,100,1,1
+qwen4-35b-a3b,sensitivity,Proxy,public_guess,mean_absolute_error_pp,16.07037037037037,1,1

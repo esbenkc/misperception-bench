@@ -1,0 +1,36 @@
+{
+  "version": "v3",
+  "scope": "new questions only",
+  "tracks": {
+    "numeric": {
+      "questions": 17,
+      "observations": 1102,
+      "items": 21,
+      "distinct_prompts": 4408,
+      "calls_at_five_samples": 22040,
+      "result_rows_at_five_samples": 22040
+    },
+    "categorical": {
+      "questions": 19,
+      "observations": 1062,
+      "items": 23,
+      "distinct_prompts": 2224,
+      "calls_at_five_samples": 11120,
+      "result_rows_at_five_samples": 21240
+    }
+  },
+  "questions": 36,
+  "markets": 142,
+  "reference_counts": {
+    "Survey response": 13,
+    "Official statistic": 4,
+    "Proxy": 1,
+    "Answer key": 18
+  },
+  "sha256": {
+    "pairs.jsonl.gz": "7408dc13090fdb31a7c7eea128f6478993f8847f1b6831bd05363ebc8f51281b",
+    "prompts.jsonl.gz": "8f5d983c72f3ea1f4dfce886df108e54d388f679c4aa801fc4b3182a19cb014f",
+    "questions.csv": "5e1ad1459a9e36b78de717468347f7a0bb1bc6f9edf92fae0bf86926881b9dbe",
+    "questions.jsonl": "9cd534f8ef5b8efaea1498cd880c008cdcb79e08f5e7d92432945477fa15678b"
+  }
+}

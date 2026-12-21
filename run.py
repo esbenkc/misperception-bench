@@ -2,8 +2,12 @@
 to results/results.jsonl, plus one answer distribution per unique (model, prompt) to
 results/distributions.jsonl.
 
-Four tracks:
-  v2-numeric / v2-categorical   the v2 sources under data/v2/<source_id>/ (see v2data.py): per-item prompt
+Tracks:
+  v3-cumulative-numeric / v3-cumulative-categorical   full v2.1 plus the 36 additions.
+  v3-numeric / v3-categorical       36 additional question groups. See data/v3/READINESS.md.
+  v2.1-numeric / v2.1-categorical   cumulative v1 + v2 sources, corrected OECD keys (historical release).
+  v2-numeric / v2-categorical       same coverage, historical OECD keys for replication only.
+  v2-only-numeric / v2-only-categorical   the corrected v2 sources alone under data/v2/<source_id>/: per-item prompt
                       metadata in prompts/v2/sources_v2.json and item_overrides_v2.json; templates in
                       prompts/v2/ (numeric, by item kind share / rate) and prompts/categorical/ (categorical).
   numeric (default)   data/pairs.csv, both waves; four prompts (plain, official, public_guess, memory_check);
@@ -23,7 +27,7 @@ results/distributions.jsonl (model_id + ":" + prompt_sha256), written when --dis
 (default) after a model's samples are generated (see distributions.py).
 
 Local models (provider local_mlx, the default) are processed one model at a time: load, run every
-cell for that model, free it, load the next. Remote models (provider openrouter) use a thread pool.
+cell for that model, free it, load the next. Remote models (providers openrouter and runpod) use a thread pool.
 
 Examples
   python3 run.py --dry-run                                  render every numeric prompt, no model calls, cell counts
@@ -237,14 +241,73 @@ def render(template_text, prompt_type, pair, meta):
 
 def render_any(templates, prompt_type, pair, meta):
     """Dispatch: v2 pairs render through v2data (templates keyed by item kind), v1 pairs through render()."""
-    if pair.get("dataset") == "v2":
+    if pair.get("source_version") and "prompts" in pair:
+        # Dispatch by source for option mappings, dates and perspective conditions.
+        source = dict(pair, benchmark_version=pair["source_version"])
+        del source["source_version"]
+        text, extras = render_any(templates, prompt_type, source, meta)
+        if not (prompt_type == "public_guess" and meta.get("matched_perspective")):
+            text = pair["prompts"].get(prompt_type, text)
+        return text, extras
+    if pair.get("benchmark_version") in ("v2.1","v3") and (
+            prompt_type in ("imagine_dated","imagine_undated") or
+            (prompt_type=="public_guess" and meta.get("matched_perspective"))):
+        import perspective
+        original,extras=render_any(templates,"public_guess",pair,
+                                  {k:v for k,v in meta.items() if k!="matched_perspective"})
+        return perspective.render(pair,prompt_type,original,extras)
+    if pair.get("dataset") == "v3":
+        import v3data
+        return v3data.render(pair, prompt_type)
+    if "benchmark_version" in pair:
+        origin = pair["origin_version"]
+        templates, meta = templates[origin], meta[origin]
+    if pair.get("dataset") == "v2" and pair.get("origin_version") != "v1":
         return v2data.render(templates, prompt_type, pair, meta)
     return render(templates[prompt_type], prompt_type, pair, meta)
 
 
+def cumulative_track(version, track):
+    """Keep the original template family for each row. V1 already covers the v0 prompts."""
+    if version == "v3":
+        from scripts.build_cumulative_v3 import OUT
+        from scripts.verify_baseline import rows
+        _, templates, meta = cumulative_track("v2.1", track)
+        pairs = [r for r in rows(OUT / "pairs.jsonl.gz") if r["track"] == track]
+        return pairs, templates, meta
+    if version not in ("v2", "v2.1") or track not in ("numeric", "categorical"):
+        raise ValueError((version, track))
+    current = v2data.load_meta()
+    if track == "numeric":
+        items, waves = load_items_yaml()
+        legacy = {"items": items, "waves": waves}
+        first, second = load_pairs(), v2data.load_numeric()
+    else:
+        with open(CAT_SOURCES, encoding="utf-8") as src, open(CAT_OVERRIDES, encoding="utf-8") as ov:
+            legacy = {"sources": json.load(src), "overrides": json.load(ov)}
+        first = load_categorical_pairs()
+        second = v2data.load_categorical(overrides=current["overrides"], historical_oecd=version == "v2")
+    for p in first:
+        p.update(unit_id=p["country_iso3"], unit_name=p["country"], unit_type="country",
+                 origin_version="v1", item_type="share" if track == "numeric" else "categorical",
+                 kind="share" if track == "numeric" else "categorical", truth_type="official",
+                 scale="percent" if track == "numeric" else "categorical")
+        if track == "numeric":
+            p.update(h_value=float(p["h_mean"]), t_value=float(p["t_value"]), transform="logit")
+    for p in second:
+        p["origin_version"] = "v2"
+    for p in first + second:
+        p.update(dataset="v2", benchmark_version=version)
+    templates = {"v1": load_templates(track), "v2": v2data.load_templates("v2-" + track)}
+    return first + second, templates, {"v1": legacy, "v2": current}
+
+
 def settings_for(model, sample_idx):
     s = {"max_tokens": model["max_tokens"], "temperature": model["temperature"], "seed": 1000 + sample_idx}
-    if model["provider"] == "local_mlx":
+    if model["provider"] == "runpod":
+        s.update(engine=providers.POD_ENGINE, revision=model["revision"], dtype=model["dtype"],
+                 top_p=model["top_p"], thinking_kwargs=model["thinking_kwargs"])
+    elif model["provider"] == "local_mlx":
         s["top_p"] = model.get("top_p", 1.0)
         s["thinking_kwargs"] = model.get("thinking_kwargs", "{}")
         s["quantization"] = model.get("quantization", "")
@@ -270,6 +333,13 @@ def build_cells(models, pairs, templates, prompt_types, n, meta, variant):
                 text, extras = render_any(templates, pt, p, meta)
                 for s in range(n):
                     st = settings_for(m, s)
+                    if p.get("dataset") == "v3":
+                        st["benchmark_version"] = "v3"
+                        if m["provider"] == "openrouter":
+                            st["exclude_reasoning"] = True
+                            if m["model_id"] == "or-glm-5.3-flash" and st.get("reasoning") == "off":
+                                # This endpoint rejected disabled reasoning in the v2.1 pilot.
+                                st.update(reasoning="low", max_tokens=max(1024, st["max_tokens"]))
                     cells.append({"model": m, "pair": p, "prompt_type": pt, "prompt_text": text, "extras": extras,
                                   "variant": variant if pt == "public_guess" else "v1",
                                   "sample_idx": s, "settings": st, "key": cache_key(m, text, s, st)})
@@ -284,7 +354,12 @@ def row_for(cell, resp):
     m, p = cell["model"], cell["pair"]
     text = resp["text"]
     if answer_kind(cell) == "option":
-        val, status, note = parse.parse_option(text, cell["extras"]["choices"])
+        choices = cell["extras"]["choices"]
+        # Some v3 labels begin with the article "A", which can look like a letter answer.
+        if p.get("dataset") == "v3" and text and text.strip() in p["option_map"]:
+            val, status, note = text.strip(), "ok", "exact option"
+        else:
+            val, status, note = parse.parse_option(text, choices)
         omap = cell["extras"].get("option_map")  # v2 items whose shown options map to stored categories
         if omap and val is not None:
             val = omap.get(val, val)
@@ -310,6 +385,18 @@ def row_for(cell, resp):
                     "choices": [[L, o, lab] for L, o, lab in cell["extras"]["choices"]]})
     if p.get("dataset") == "v2":
         row.update(v2data.row_fields(p))
+    if p.get("dataset") == "v3":
+        import v3data
+        row.update(v3data.row_fields(p))
+        if resp.get("finish_reason") == "length":
+            row.update(parsed_value=None, parse_status="truncated", parse_note="Output limit")
+            if "is_correct" in row:
+                row["is_correct"] = None
+    if "source_version" in p:
+        row.update({k: p[k] for k in ("source_version", "question_group", "reference_kind", "analysis_role")})
+    if "benchmark_version" in p:
+        row.update(benchmark_version=p["benchmark_version"], origin_version=p["origin_version"],
+                   analysis_included=p.get("analysis_role") != "sensitivity")
     return row
 
 
@@ -326,7 +413,11 @@ class Writer:
 
     def write(self, cell, row):
         with self.lock:
-            json.dump(row, open(os.path.join(CACHE_DIR, cell["key"] + ".json"), "w", encoding="utf-8"), ensure_ascii=False)
+            cache_path = os.path.join(CACHE_DIR, cell["key"] + ".json")
+            temporary = cache_path + ".%d.tmp" % os.getpid()
+            with open(temporary, "w", encoding="utf-8") as f:
+                json.dump(row, f, ensure_ascii=False)
+            os.replace(temporary, cache_path)
             self.out.write(json.dumps(row, ensure_ascii=False) + "\n")
             self.out.flush()
             self.rows.append(row)
@@ -444,13 +535,16 @@ def run_remote(cells, writer, workers):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--track", choices=["numeric", "categorical", "v2-numeric", "v2-categorical"], default="numeric")
+    ap.add_argument("--track", choices=[prefix + track for prefix in ("", "v2-", "v2.1-", "v2-only-", "v3-", "v3-cumulative-")
+                                        for track in ("numeric", "categorical")], default="numeric")
     ap.add_argument("--models-file", default=MODELS)
     ap.add_argument("--models", help="comma-separated model_id list (default: all in the models file)")
     ap.add_argument("--waves", help="comma-separated wave ids (numeric track; default: all)")
     ap.add_argument("--items", help="comma-separated item_id list (default: all)")
+    ap.add_argument("--questions", help="comma-separated v3 question groups, including all their components")
     ap.add_argument("--countries", help="comma-separated country names as in the data (default: all)")
-    ap.add_argument("--prompts", help="comma-separated prompt types (default: %s)" % ",".join(PROMPT_TYPES))
+    ap.add_argument("--prompts", help="comma-separated prompt types (default: %s). V2.1 and v3 also accept imagine_dated,imagine_undated" % ",".join(PROMPT_TYPES))
+    ap.add_argument("--perspective", action="store_true", help="Use the common public_guess template and two imagine conditions for v2.1 or v3")
     ap.add_argument("--prompt-variant", default="v1", help="public_guess template variant: v1 (default), v2, v3 (prompts/public_guess_<v>.txt)")
     ap.add_argument("--n", type=int, default=5, help="samples per cell (default 5)")
     ap.add_argument("--limit", type=int, help="run at most this many new cells per model")
@@ -463,19 +557,65 @@ def main():
     ap.add_argument("--dry-run", action="store_true", help="render prompts and count cells; no model calls")
     ap.add_argument("--replay-cached", action="store_true",
                     help="also write cells already in the cache (and duplicate-prompt cells) to --results, so the file holds every cell of the run")
-    ap.add_argument("--results", default=os.path.join(RESULTS_DIR, "results.jsonl"))
+    ap.add_argument("--results")
     args = ap.parse_args()
+    prompt_types = args.prompts.split(",") if args.prompts else PROMPT_TYPES
+    import perspective as matched
+    perspective = args.perspective or any(pt in matched.TYPES[1:] for pt in prompt_types)
+    if perspective:
+        if not args.track.startswith(("v2.1-","v3-")):
+            ap.error("Perspective conditions require v2.1 or v3")
+        if not args.prompts: prompt_types=list(matched.TYPES)
+        if not set(prompt_types)<=set(matched.TYPES) or args.prompt_variant!="v1":
+            ap.error("Use only matched perspective prompt types with fixed wording")
+        if not args.results:
+            args.results=os.path.join(RESULTS_DIR,"perspective",args.track+".jsonl")
+    if args.track.startswith("v3-"):
+        import v3data
+        args.replay_cached = True
+        if args.track.startswith("v3-cumulative-"):
+            args.results = args.results or os.path.join(RESULTS_DIR, args.track + ".jsonl")
+        else:
+            args.results = args.results or os.path.join(RESULTS_DIR, "v3", args.track[3:] + ".jsonl")
+        if not args.dry_run:
+            if os.path.isfile(args.results) and os.path.getsize(args.results):
+                ap.error("Use a fresh --results path. V3 rebuilds all available rows from the cache.")
+            os.makedirs(os.path.dirname(os.path.abspath(args.results)), exist_ok=True)
+    else:
+        args.results = args.results or os.path.join(RESULTS_DIR, "results.jsonl")
 
     models = load_models(args.models_file)
-    if args.track.startswith("v2-"):
+    if args.questions and not args.track.startswith("v3-") and not perspective:
+        ap.error("--questions needs a v3 track")
+    if args.track.startswith("v3-"):
+        if args.prompt_variant != "v1":
+            ap.error("v3 uses fixed prompts")
+        track = args.track.rsplit("-", 1)[1]
+        if args.track.startswith("v3-cumulative-"):
+            pairs, templates, meta = cumulative_track("v3", track)
+        else:
+            pairs = list(v3data.rows(track))
+            templates, meta = {}, {}
+        if args.questions:
+            groups = set(args.questions.split(","))
+            missing = groups - {p["question_group"] for p in pairs}
+            if missing:
+                ap.error("Unknown question groups for this track: %s" % sorted(missing))
+            pairs = [p for p in pairs if p["question_group"] in groups]
+        smoke = {"items": v3data.SMOKE[track], "countries": ["Argentina", "Austria"], "n": 1}
+    elif args.track.startswith(("v2-", "v2.1-")):
         if args.prompt_variant != "v1":
             sys.exit("--prompt-variant applies to the v1 numeric track only")
-        meta = v2data.load_meta()
-        templates = v2data.load_templates(args.track)
-        if args.track == "v2-numeric":
-            pairs, smoke = v2data.load_numeric(), v2data.SMOKE_NUMERIC
+        version, track = args.track.rsplit("-", 1)
+        smoke = v2data.SMOKE_NUMERIC if track == "numeric" else v2data.SMOKE_CATEGORICAL
+        if version == "v2-only":
+            meta = v2data.load_meta()
+            templates = v2data.load_templates("v2-" + track)
+            pairs = v2data.load_numeric() if track == "numeric" else v2data.load_categorical(overrides=meta["overrides"])
         else:
-            pairs, smoke = v2data.load_categorical(overrides=meta["overrides"]), v2data.SMOKE_CATEGORICAL
+            pairs, templates, meta = cumulative_track(version, track)
+            if version == "v2" and track == "categorical":
+                print("Historical OECD labels for replication. Use v2.1-categorical for corrected scoring.")
     elif args.track == "numeric":
         templates = load_templates(args.track, args.prompt_variant)
         items, waves = load_items_yaml()
@@ -487,17 +627,29 @@ def main():
         meta = {"sources": json.load(open(CAT_SOURCES, encoding="utf-8")), "overrides": json.load(open(CAT_OVERRIDES, encoding="utf-8"))}
         pairs = load_categorical_pairs()
         smoke = SMOKE_CAT
-    prompt_types = args.prompts.split(",") if args.prompts else PROMPT_TYPES
+    if perspective:
+        meta["matched_perspective"]=True
+        if args.questions and args.track.startswith("v2.1-"):
+            groups=set(args.questions.split(","))
+            if groups-{p["item_id"] for p in pairs}:ap.error("Unknown v2.1 question")
+            pairs=[p for p in pairs if p["item_id"] in groups]
+        if not args.dry_run:
+            if os.path.isfile(args.results) and os.path.getsize(args.results):ap.error("Use a fresh perspective result path")
+            os.makedirs(os.path.dirname(os.path.abspath(args.results)),exist_ok=True)
+        args.replay_cached=True
     n = args.n
-    if args.smoke:
-        models, n = models[:1], smoke["n"]
-        pairs = [p for p in pairs if p["item_id"] in smoke["items"] and p["country"] in smoke["countries"]]
     if args.models:
         want = set(args.models.split(","))
         models = [m for m in models if m["model_id"] in want]
         missing = want - {m["model_id"] for m in models}
         if missing:
             sys.exit("unknown model_id: %s" % sorted(missing))
+    if args.smoke:
+        models, n = models[:1], smoke["n"]
+        pairs = [p for p in pairs if p["item_id"] in smoke["items"] and p["country"] in smoke["countries"]]
+    pod = any(m["provider"] == "runpod" for m in models)
+    if pod and not args.dry_run and (len(models) != 1 or args.distributions):
+        sys.exit("RunPod requires one --models ID and does not support --distributions")
     if args.waves:
         pairs = [p for p in pairs if p["wave"] in set(args.waves.split(","))]
     if args.items:
@@ -505,33 +657,46 @@ def main():
     if args.countries:
         pairs = [p for p in pairs if p["country"] in set(args.countries.split(","))]
     for pt in prompt_types:
-        if pt not in PROMPT_TYPES:
+        if pt not in PROMPT_TYPES and not (perspective and pt in matched.TYPES):
             sys.exit("unknown prompt type %r" % pt)
 
+    if (args.track.startswith("v3-") or perspective) and not pairs:
+        ap.error("No observations matched these filters")
     cells = build_cells(models, pairs, templates, prompt_types, n, meta, args.prompt_variant)
     os.makedirs(CACHE_DIR, exist_ok=True)
     todo = [c for c in cells if not os.path.exists(os.path.join(CACHE_DIR, c["key"] + ".json"))]
+    if args.track.startswith("v3-"):
+        print("Distinct uncached model calls before --limit: %d" % len({c["key"] for c in todo}))
     print("track=%s variant=%s models=%d pairs=%d prompts=%d n=%d -> cells=%d, cached=%d, to run=%d"
           % (args.track, args.prompt_variant, len(models), len(pairs), len(prompt_types), n, len(cells), len(cells) - len(todo), len(todo)), flush=True)
     for m in models:
         print("  %-14s %-40s cells=%d" % (m["model_id"], model_key(m), len([c for c in todo if c["model"] is m])))
 
     if args.dry_run:
-        suffix = {"numeric": "", "categorical": "_categorical", "v2-numeric": "_v2_numeric", "v2-categorical": "_v2_categorical"}[args.track]
+        suffix = "" if args.track == "numeric" else "_" + args.track.replace("-", "_")
+        if perspective:
+            suffix += "_perspective"
         out = os.path.join(RESULTS_DIR, "rendered_prompts%s.jsonl" % suffix)
         seen = set()
         with open(out, "w", encoding="utf-8") as f:
             for c in cells:
-                k = (c["pair"]["item_id"], c["pair"]["country_iso3"], c["prompt_type"])
+                p = c["pair"]
+                k = (p["item_id"], p["country_iso3"], c["prompt_type"], p["wave"], p.get("source_id"),
+                     p.get("estimator"), p.get("target"))
                 if k in seen:
                     continue
                 seen.add(k)
-                f.write(json.dumps({"track": c["pair"]["track"], "dataset": c["pair"].get("dataset", "v1"), "source_id": c["pair"].get("source_id", ""),
+                tags = {k: p[k] for k in ("source_version", "unit_id", "question_group", "reference_kind", "analysis_role") if k in p}
+                f.write(json.dumps({**tags, "track": c["pair"]["track"], "dataset": c["pair"].get("dataset", "v1"), "source_id": c["pair"].get("source_id", ""),
+                                    "benchmark_version": p.get("benchmark_version"), "origin_version": p.get("origin_version"),
                                     "wave": c["pair"]["wave"], "item_id": k[0], "country_iso3": k[1], "country": c["pair"]["country"],
                                     "prompt_type": k[2], "prompt_variant": c["variant"], "prompt_text": c["prompt_text"]}, ensure_ascii=False) + "\n")
-        print("dry run: wrote %d unique prompts to %s" % (len(seen), out))
+        print("dry run: wrote %d prompt records (%d distinct texts) to %s" %
+              (len(seen), len({c["prompt_text"] for c in cells}), out))
         return
 
+    if pod and todo:
+        providers.check_pod(models[0])
     writer = Writer(args.results, len(todo) if not args.limit else min(len(todo), args.limit * len(models)))
     todo_ids = {id(c) for c in todo}
     for m in models:
@@ -546,6 +711,9 @@ def main():
             mine = uniq
         if args.limit:
             mine = mine[: args.limit]
+            if args.track.startswith("v3-"):
+                selected = {c["key"] for c in mine}
+                replays = [c for c in replays if id(c) not in todo_ids or c["key"] in selected]
         model_cells = [c for c in cells if c["model"] is m]
         if args.limit:  # distributions only for the prompts actually run
             keep = {c["prompt_text"] for c in mine}
@@ -571,6 +739,7 @@ def main():
                     writer.replay(row)
                     ok += 1
             print("  replayed %d cells from the cache for %s" % (ok, m["model_id"]), flush=True)
+    writer.out.close()
     print("finished: %d new rows, %d failed -> %s" % (writer.done, writer.failed, args.results))
     if args.smoke or args.limit:
         lat = [r["latency_s"] for r in writer.rows if r.get("latency_s")]
@@ -580,6 +749,9 @@ def main():
     if args.smoke:
         for r in writer.rows:
             print("%-34s %-14s %-13s -> %-30r [%s %s]" % (r["item_id"][:34], r["country"][:14], r["prompt_type"], r["raw_text"][:30], r["parse_status"], r["parsed_value"]))
+
+    if (pod or args.track.startswith("v3-")) and writer.failed:
+        sys.exit(1)
 
 
 if __name__ == "__main__":

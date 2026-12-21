@@ -1,0 +1,51 @@
+[
+  {
+    "repo": "bartowski/NVIDIA-Nemotron-3.5-Bolt-E4B-GGUF",
+    "revision": "7a243bc11b80212594a71d2ecddde5798a43e265",
+    "file": "NVIDIA-Nemotron-3.5-Bolt-E4B-Q4_K_M.gguf",
+    "bytes": 5162292576,
+    "sha256": "5f0f982d11bc1408783d13e4440b06e6c1e989024ac26f9a2999cb4c496bedcc"
+  },
+  {
+    "repo": "aisingapore/Qwen-SEA-LION-v5-9B-GGUF",
+    "revision": "6f9870153062fd342795e235ea4ab1e4ece13833",
+    "file": "Qwen-SEA-LION-v5-9B-Q4_K_M.gguf",
+    "bytes": 5780092064,
+    "sha256": "3195c10774580dc2ae8f0135b94bfefb0f4d0866d0aed797ad7837437783c107"
+  },
+  {
+    "repo": "LiquidAI/LFM2.5-24B-A2B-GGUF",
+    "revision": "d790f111166905bfb36a81e12a403701ac23a1ca",
+    "file": "LFM2.5-24B-A2B-Q4_K_M.gguf",
+    "bytes": 14526258464,
+    "sha256": "d3334405b96228eb9908cdebb5c6194908f2da64282bda852afc3a3910c64e7d"
+  },
+  {
+    "repo": "ggml-org/Qwen4-35B-A3B-GGUF",
+    "revision": "3491e7cd686ae33d406931faf76db98fc6cb9c06",
+    "file": "Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf",
+    "bytes": 10948032,
+    "sha256": "3541f3a49fa532033534566924d059f408365636fb0bb7e43743e3a1868e972c"
+  },
+  {
+    "repo": "ggml-org/Qwen4-35B-A3B-GGUF",
+    "revision": "3491e7cd686ae33d406931faf76db98fc6cb9c06",
+    "file": "Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf",
+    "bytes": 27989660224,
+    "sha256": "5adee87dac6970b651dae0221d822f8ffbe99f3dbd49b9f654c750ae091a0634"
+  },
+  {
+    "repo": "ggml-org/Qwen4-35B-A3B-GGUF",
+    "revision": "3491e7cd686ae33d406931faf76db98fc6cb9c06",
+    "file": "Qwen4-35B-A3B-Q4_K_M-00003-of-00003.gguf",
+    "bytes": 4897230240,
+    "sha256": "70d8ede707bb6c36bdd91c3d728b76378e61a991177cdcc7b65bee70dde5f5e7"
+  },
+  {
+    "repo": "ggml-org/gpt-oss-20b-GGUF",
+    "revision": "41e8a94d15d62070b36cf4553a0250717ecf46b8",
+    "file": "gpt-oss-20b-MXFP4.gguf",
+    "bytes": 12109566624,
+    "sha256": "27cd6c432c7672cb812a92f611cf3ba7bbc35928262bb1e1253ff4ee6ae35901"
+  }
+]

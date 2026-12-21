@@ -1,0 +1,5 @@
+model,role,reference,prompt,metric,score,scored_questions,observed_questions
+gpt-oss-20b,main,Answer key,public_guess,mean_absolute_error_pp,16.471249972768664,18,18
+gpt-oss-20b,main,Official statistic,public_guess,mean_absolute_error_pp,7.532094907407407,4,4
+gpt-oss-20b,main,Survey response,public_guess,mean_absolute_error_pp,18.61193562773544,13,13
+gpt-oss-20b,sensitivity,Proxy,public_guess,mean_absolute_error_pp,15.611111111111112,1,1

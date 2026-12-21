@@ -1,0 +1,28 @@
+{
+  "model": {
+    "model_id": "lfm2.5-24b-a2b",
+    "provider": "runpod",
+    "repo": "LiquidAI/LFM2.5-24B-A2B-GGUF",
+    "revision": "d790f111166905bfb36a81e12a403701ac23a1ca",
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "max_tokens": 64,
+    "slots": 32,
+    "files": [
+      {
+        "repo": "LiquidAI/LFM2.5-24B-A2B-GGUF",
+        "revision": "d790f111166905bfb36a81e12a403701ac23a1ca",
+        "file": "LFM2.5-24B-A2B-Q4_K_M.gguf",
+        "bytes": 14526258464,
+        "sha256": "d3334405b96228eb9908cdebb5c6194908f2da64282bda852afc3a3910c64e7d"
+      }
+    ],
+    "dtype": "Q4_K_M",
+    "thinking_kwargs": "{}",
+    "reasoning_budget": 0,
+    "context": 2048
+  },
+  "input_sha": "af594316209e981863b2a4b051ca31b11bda1adc94b2c22ceadc7c3469449bac",
+  "policy": "guess-1",
+  "seed": 1000
+}
