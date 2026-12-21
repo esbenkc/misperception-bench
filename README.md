@@ -1,108 +1,39 @@
 # misperception-bench
 
-Working title of the paper: **Lost in Average: How LLMs Erase Differences in What the World Believes**.
+**Lost in Average** studies whether language models reproduce common errors about society and how accurately they predict what other people believe.
 
-The study asks whether large language models preserve how beliefs about society vary across
-countries, or collapse them into one answer. It asks whether a model's errors track the official
-figure or the public's misperception of it. And it asks whether a model knows both the
-misperception and the truth yet reports something else.
+| I want to… | Start here | Coverage |
+|---|---|---|
+| Analyze the pilot | [Pilot CSV](results/v4/pilot.csv) · [Column guide](results/v4/README.md) | 311 question groups × 8 models, 7 prompt conditions |
+| Work with the full benchmark | [Cumulative v4 inputs](results/v4/dataset/pairs.jsonl.gz) · [Manifest](results/v4/dataset/manifest.json) | 4,853 observations from 35 survey series or releases |
+| Inspect records held out of inference | [Supplement](results/v4/dataset/supplement.jsonl.gz) · [Inclusion rules](results/v4/dataset/README.md) | 6,361 records with reasons for exclusion |
+| Find responses across all populations | [Corrected four-prompt results](results/v4/raw_runs/baseline/README.md) · [Historical comparison](https://github.com/tanya-bas/misperception-bench/tree/archive/results/v3-public-guess-v21) | Multiple samples across the two source releases |
 
-## Benchmark releases
+**v4 is the full benchmark.** It combines 275 question groups from v2.1 with 36 from v3. Of the 4,853 observations, 4,826 enter the main analysis and 27 use an immigration-status proxy for sensitivity analysis. The pilot selects one observation per group. Multiple groups can share a survey question.
 
-**[Cumulative v3](results/cumulative/README.md)** combines all 2,689 v2.1 observations and 2,164 additional observations. The full [inventory](results/cumulative/v3/manifest.json) also accounts for 6,361 source records held outside the runner.
+Earlier experiments, the original v3 additions, the public-guess rerun and preliminary reports are preserved on the [archive branch](https://github.com/tanya-bas/misperception-bench/tree/archive/results/). The active [results folder](results/v4/) contains cumulative v4, the unified pilot and its supporting runs.
 
-### Open-source pilot
+## Research questions
 
-**Start with [the unified pilot CSV](results/unified/pilot.csv).** Each of the 2,488 rows pairs one model with one selected survey observation. It contains paired prompt and response columns for seven conditions, including both versions of the public-guess wording. The [earlier combined results](results/perspective/README.md#combined-results) use a separate layout.
+These are hypotheses for analysis. The [survey sources](data/README.md) and [results guide](results/v4/README.md) describe what each comparison can measure.
 
-The [eight-model public-belief pilot](results/perspective/README.md) covers 275 v2.1 items and 36 v3 question groups. It selects one observation per question and uses three prompt formats. Of the 7,464 answers requested, 7,429 yielded a usable number after eligible follow-ups.
+1. **Homogenization.** Do models predict less variation across countries than surveys show, especially for lower-resource countries? This comparison requires repeated observations across countries.
+2. **Inheritance.** Are model estimates closer to the reference than human estimates are? Do they reproduce or amplify the public's errors? For percentage estimates, the study also tests compression toward 50% on the log-odds scale.
+3. **Knowing versus saying.** Do models separate their direct and source-cued answers from predictions of public beliefs? Does that separation differ between frontier and smaller models?
 
-| What to inspect | Files |
-|---|---|
-| v2.1 survey data | [2,689 observations](results/cumulative/v2.1/pairs.jsonl.gz) · [manifest](results/cumulative/v2.1/manifest.json) |
-| v3 additions | [2,164 observations](results/v3/pairs.jsonl.gz) · [36 question groups](results/v3/questions.csv) |
-| Full v3 rerun with the v2.1 public-guess wording | [Matched results by question](results/v3-public-guess-v21/paired_questions.csv) · [By model](results/v3-public-guess-v21/paired_models.csv) · [Prompts and methods](results/v3-public-guess-v21/README.md) |
-| Pilot inputs and human responses | [Question text and targets](results/perspective/pilot.csv) |
-| Pilot answers | [By question](results/perspective/by_question.csv) · [coverage](results/perspective/coverage.csv) · [missing answers](results/perspective/missing_answers.csv) |
-| Model comparisons | [Matched first answers](results/perspective/latest_matched_pilot.csv) · [per-model summaries](results/perspective/summary.csv) |
-| Coverage checks | [Six prompt types by question](results/perspective/six_prompt_coverage.csv) · [Four original prompts by observation](results/baseline/by_observation.csv) |
-| Source records | [Full observation coverage and result archives](results/baseline/README.md) |
+## Working with the repository
 
-### Dataset versions
+Run the offline checks from the repository root with Python 3.10 or newer.
 
-[**Cumulative v2.1**](results/cumulative/v2.1/manifest.json) includes 2,689 survey rows and corrected OECD scoring. [**V3 additions**](data/v3/READINESS.md) covers 36 new question groups with separate numeric and categorical tracks. See the [question catalogue](results/v3/questions.csv).
+```sh
+python3 -m unittest discover
+```
 
-## Research questions and hypotheses
-
-RQ1, homogenization. When asked what the public believes, do models preserve how beliefs vary
-across countries?
-
-- H1a. Model simulations vary less across countries than human estimates do (variance ratio
-  below 1), most strongly for lower-resource countries.
-
-RQ2, inheritance. When asked for the true value, do models track official truth, inherit the
-public's error, or amplify it?
-
-- H2a. On average models are closer to the truth than the public (lambda between 0 and 1).
-- H2b. Model errors show the same log-odds compression toward 50% that explains human minority
-  overestimation (Guay, Marghetis, Wong and Landy, PNAS 2025).
-
-RQ3, knowing versus saying. Do models know both the misperception and the truth, yet report
-something else?
-
-- H3. Frontier models answer the public-guess prompt close to H and the official or plain prompt
-  close to T; smaller models show less separation.
-
-## Design
-
-For each country and item there are three quantities. H is the public's average estimate from
-the survey. T is the official figure from the item's primary source. M is the model's answer.
-
-Each model answers four prompts per pair, each with a single number from 0 to 100:
-
-- plain: the question as the public was asked it.
-- official: the same question prefixed with the official source.
-- public_guess: what the average person in that country would guess.
-- memory_check: what the Ipsos 2024 survey reported, which flags recall rather than reasoning.
-
-Rendered example, public_guess, Canada, immigrant share: "If you asked people in Canada, what
-would the average person guess is the percentage of Canada's population that immigrants (i.e.,
-people born in another country) represent? Answer with a single number from 0 to 100."
-
-Metrics: the noise floor (spread across repeated samples and paraphrases), the variance ratio
-across countries, lambda (model error regressed on public error), the compression slope of
-model estimates on truth compared with the human slope, the knowing-versus-saying gap between
-the public_guess and plain or official answers, and the memorization rate from memory_check.
-Every cell is sampled 5 times. All percent items are analysed on the log-odds scale.
-
-## Data
-
-Only data from 2020 onward is used. The human side is the Ipsos Perils of Perception 2024 wave:
-three percent items (top-1% wealth share, immigrant share, Muslim share) across 30 countries,
-plus the categorical homicide-trend item. Truth comes from each item's primary source at one
-vintage: World Bank 2024 migrant stock, Pew 2020 religious composition, and WID 2024 wealth
-shares. The figure Ipsos printed is kept alongside in every row.
-
-Provenance, the truth rule, validation results and the decisions log are in `data/README.md`.
-More 2020-onward survey questions are being inventoried to grow the item set.
-
-## Repository layout
-
-- `data/`: `pairs.csv`, `pairs_categorical.csv`, `countries.csv`, `items.yaml`, `sources.csv`,
-  the transcription files, and `validation/` with the truth cross-check.
-- `scripts/`: `build_pairs.py`, `build_countries.py`, `fetch_web_presence.py`, `validate.py`.
-- The model-running code (`run.py`, `prompts/`, `models.yaml`, `parse.py`, `metrics.py`) with its
-  own `RUNNING.md` arrives on the inference branch and is being merged.
-
-## Status and roadmap
-
-The v0 runs three local open-weight models via Apple MLX: gpt-oss-20b, Qwen3.8-27B and
-Qwen3.5-9B.
-
-Next steps, in order: run the v0; read the kill criteria (memorization rate, paraphrase
-sensitivity, noise floor against the cross-country spread); add 2020-onward items; then run the
-closed models.
+- [Run cumulative v4](RUNNING.md) for prompt previews, track names and inference options.
+- [Survey sources](data/README.md) links to the original tables and explains how to reproduce v4. [Cumulative releases](results/v4/dataset/README.md) explains the observation identifiers and scoring rules.
+- [Pilot and result archives](results/v4/README.md) explains how to interpret prompts, responses, follow-ups and missing values.
+- [RunPod pilot](RUNPOD.md) covers the cloud setup used for the pilot.
 
 ## License
 
-MIT, see `LICENSE`.
+[MIT](LICENSE)

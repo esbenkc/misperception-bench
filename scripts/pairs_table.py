@@ -3,10 +3,12 @@ parsed answer for each prompt type. Writes results/<model_id>_pairs.md for every
 results file (or those given with --models). Medians are over the parsed ("ok") samples of a cell.
 Run: python3 scripts/pairs_table.py [--results results/results.jsonl] [--models a,b]
 """
-import argparse, csv, json, os, statistics
+import argparse, csv, json, os, statistics, sys
 from collections import defaultdict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+from survey_archive import survey_inputs
 PROMPTS = ["plain", "official", "public_guess", "memory_check"]
 LABEL = {"immigrant_share": "Immigrants", "muslim_share": "Muslims", "wealth_top1": "Wealth top 1%"}
 
@@ -20,10 +22,10 @@ def fmt(x):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--results", default=os.path.join(ROOT, "results", "results.jsonl"))
-    ap.add_argument("--pairs", default=os.path.join(ROOT, "data", "pairs.csv"))
+    ap.add_argument("--pairs", default=None)
     ap.add_argument("--models", help="comma-separated model_id list (default: all in the results file)")
     args = ap.parse_args()
-    pairs = {(r["item_id"], r["country_iso3"]): r for r in csv.DictReader(open(args.pairs, encoding="utf-8"))}
+    pairs = {(r["item_id"], r["country_iso3"]): r for r in csv.DictReader(open(args.pairs or survey_inputs() / "pairs.csv", encoding="utf-8"))}
     cells = defaultdict(list)
     for line in open(args.results, encoding="utf-8"):
         line = line.strip()

@@ -1,8 +1,0 @@
-{
-  "model_id": "sea-lion-v5-9b",
-  "version": "v2.1",
-  "policy": "guess-1",
-  "inputs": {
-    "results.jsonl.gz": "bd012f41647e9c0549dff5735956bfed3bdc983d76f14239903ef39e21458fe6"
-  }
-}

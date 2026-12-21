@@ -8,7 +8,7 @@ from statistics import mean,median
 import numpy as np
 
 ROOT=Path(__file__).resolve().parents[1]
-D=ROOT/"results/perspective"
+D=ROOT/"results/v4/raw_runs/perspective"
 P=["public_guess","imagine_dated","imagine_undated"]
 
 
@@ -64,13 +64,12 @@ def nemotron():
     path=ROOT/"results/runpod-quality/guess-1/nemotron-numeric.json.gz"
     if not path.exists():return
     pairs={}
-    for version,folder in [("v2.1","cumulative/v2.1"),("v3","v3")]:
-        with gzip.open(ROOT/"results"/folder/"pairs.jsonl.gz","rt") as f:
-            for r in map(json.loads,f):
-                if r["track"]=="numeric":
-                    k=(version,r["item_id"],r["wave"],r["unit_id"])
-                    assert k not in pairs
-                    pairs[k]=r
+    with gzip.open(ROOT/"results/v4/dataset/pairs.jsonl.gz","rt") as f:
+        for r in map(json.loads,f):
+            if r["track"]=="numeric":
+                k=(r["source_version"],r["item_id"],r["wave"],r["unit_id"])
+                assert k not in pairs
+                pairs[k]=r
     assert len(pairs)==2340
     preds=defaultdict(dict)
     for v,item,wave,unit,prompt,seed,first,final,asked in json.load(gzip.open(path)):

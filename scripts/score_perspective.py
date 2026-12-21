@@ -7,7 +7,7 @@ import json
 from pathlib import Path
 from statistics import mean
 
-ROOT=Path(__file__).resolve().parents[1]/"results/perspective"
+ROOT=Path(__file__).resolve().parents[1]/"results/v4/raw_runs/perspective"
 MODES=("public_guess","imagine_dated","imagine_undated")
 
 
@@ -31,6 +31,7 @@ def score(path,bench):
             assert all(p[field]==r[field] for field in ("unit","wave","item")) and r["seed"]==1000
             assert (*key,mode) not in answers
             assert not r["followup"] or r["first_value"] is None
+            assert r["retry_used"] == (r["followup"] and r["final_value"] is not None)
             answers[(*key,mode)]=r
     assert len(answers)==len(bench)*len(MODES)
     assert len({r["model_id"] for r in answers.values()})==1
@@ -63,7 +64,7 @@ def score(path,bench):
 def verify(folder):
     files = {name:digest for digest,name in
              (line.split() for line in (folder/"SHA256SUMS").read_text().splitlines())}
-    if set(files) != {"settings.json","responses.jsonl","results.jsonl.gz"}:
+    if set(files) != {"settings.json","results.jsonl.gz"}:
         raise ValueError(f"Unexpected manifest in {folder}")
     for name,digest in files.items():
         if hashlib.sha256((folder/name).read_bytes()).hexdigest() != digest:

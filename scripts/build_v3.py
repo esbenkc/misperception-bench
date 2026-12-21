@@ -10,10 +10,11 @@ import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
+from survey_archive import survey_inputs
 import run
 import v3data
 
-DEST = ROOT / "results/v3"
+DEST = ROOT / "results/local/v3"
 TITLES = {
     "perceived_share_cc": "How do people think their fellow citizens divide across five views on climate change?",
     "eib_q10": "Which actions help mitigate climate change? Five retained actions are scored separately.",
@@ -50,7 +51,7 @@ def build(dest=DEST):
                     questions=len({r["question_group"] for r in rows}), observations=len(rows),
                     items=len({r["item_id"] for r in rows}), distinct_prompts=len(seen),
                     calls_at_five_samples=len(seen)*5, result_rows_at_five_samples=len(rows)*20)
-        with (v3data.DATA / "question_references.csv").open(encoding="utf-8") as src:
+        with (survey_inputs() / "v3" / "question_references.csv").open(encoding="utf-8") as src:
             expected = {r["question_group"]: int(r["country_rows"]) for r in csv.DictReader(src)
                         if r["new_vs_v21"] == "True" and int(r["country_rows"])}
         expected["immigrant_share_non_eu_born"] -= 27

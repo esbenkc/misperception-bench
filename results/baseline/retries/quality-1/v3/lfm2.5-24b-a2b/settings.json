@@ -1,9 +1,0 @@
-{
-  "model_id": "lfm2.5-24b-a2b",
-  "version": "v3",
-  "policy": "quality-1",
-  "inputs": {
-    "lfm2.5-24b-a2b-numeric.jsonl.gz": "88264b6ddbb9cd7fa08eddba14021c81906485b55692576d20a9b207af39859d",
-    "lfm2.5-24b-a2b-categorical.jsonl.gz": "aef43ef12e9bd56068dda3a37e126b2ebd516625e333420af9b4e991d4395e71"
-  }
-}

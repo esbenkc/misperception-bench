@@ -16,7 +16,7 @@ FIELDS="cache_key sample_idx model_id model_key settings prompt_text raw_text fi
 
 def export(dest):
     dest.mkdir(parents=True,exist_ok=True)
-    source=ROOT/"results/cumulative/v2.1/results.jsonl.gz"
+    source=ROOT/"results/v4/raw_runs/cumulative/v2.1/results.jsonl.gz"
     digest=qr.digest(source)
     if digest!=json.loads(source.with_name("manifest.json").read_text())["sha256"][source.name]:
         raise ValueError("Unverified archive")

@@ -8,6 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
+from survey_archive import survey_inputs
 import v2data
 
 
@@ -30,12 +31,12 @@ def reference(row):
 
 
 def main():
-    with gzip.open(ROOT / "results/cumulative/v2.1/pairs.jsonl.gz") as f:
+    with gzip.open(ROOT / "results/v4/raw_runs/cumulative/v2.1/pairs.jsonl.gz") as f:
         old = list(map(json.loads, f))
     baseline = {r["item_id"] for r in old}
     markets = {r["country_iso3"] for r in old if len(r["country_iso3"]) == 3} | {"USA", "GBR"}
     groups = defaultdict(list)
-    for path in sorted((ROOT / "data/v3").glob("*/pairs*.csv")):
+    for path in sorted((survey_inputs() / "v3").glob("*/pairs*.csv")):
         dictionary = path.parent / "items.yaml"
         items = v2data.read_items_yaml(dictionary) if dictionary.exists() else {}
         with path.open() as f:

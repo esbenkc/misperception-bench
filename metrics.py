@@ -308,7 +308,7 @@ def model_metrics(model, cells, status, pairs, items, rng, reps, dists=None, dis
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--results", default=os.path.join(ROOT, "results", "results.jsonl"))
-    ap.add_argument("--pairs", default=os.path.join(ROOT, "data", "pairs.csv"))
+    ap.add_argument("--pairs", default=None)
     ap.add_argument("--out", default=os.path.join(ROOT, "results", "metrics.md"))
     ap.add_argument("--distributions", default=os.path.join(ROOT, "results", "distributions.jsonl"))
     ap.add_argument("--variant", default="v1", help="public_guess prompt variant to analyse (v1, v2, v3)")
@@ -316,7 +316,8 @@ def main():
     ap.add_argument("--seed", type=int, default=0)
     args = ap.parse_args()
     rng = np.random.default_rng(args.seed)
-    pairs = load_pairs(args.pairs)
+    from survey_archive import survey_inputs
+    pairs = load_pairs(args.pairs or survey_inputs() / "pairs.csv")
     cells, status, dist_keys = load_results(args.results, args.variant)
     dists = distributions.load_entries(args.distributions)
     present = {k[1] for k in cells}

@@ -6,10 +6,10 @@ import json
 from pathlib import Path
 
 import v2data
+from survey_archive import survey_inputs
 from scripts.v3_reference_groups import group_id, reference
 
 ROOT = Path(__file__).resolve().parent
-DATA = ROOT / "data/v3"
 SOURCES = ROOT / "prompts/v3/sources.json"
 NUMBER = "Reply with a single number from 0 to 100 and nothing else."
 LETTER = "Reply with the letter of the correct option and nothing else."
@@ -27,7 +27,7 @@ def rows(track):
     filename = "pairs.csv" if track == "numeric" else "pairs_categorical.csv"
     seen = set()
     for sid, (survey, default_source, population) in sources.items():
-        folder = DATA / sid
+        folder = survey_inputs() / "v3" / sid
         path = folder / filename
         if not path.exists():
             continue

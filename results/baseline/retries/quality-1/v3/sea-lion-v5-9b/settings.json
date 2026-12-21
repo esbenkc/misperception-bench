@@ -1,9 +1,0 @@
-{
-  "model_id": "sea-lion-v5-9b",
-  "version": "v3",
-  "policy": "quality-1",
-  "inputs": {
-    "sea-lion-v5-9b-numeric.jsonl.gz": "c44d776e2cdfd6ab7002ce89ed8653bc850bdcaa8a0852172cb2170ca5b06c4f",
-    "sea-lion-v5-9b-categorical.jsonl.gz": "09763a88cbc7c4cdf36bd59752253943f2652a332cb5b16898808af889626e7c"
-  }
-}

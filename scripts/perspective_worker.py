@@ -126,12 +126,13 @@ def process(m,key=None,budget=None,workers=4,attached=False):
             final=guess or first
             out=dict(r,model_id=name,seed=1000,replay=k in used,first_value=first["value"],
                      first_status=first["status"],first_text=first["text"],followup=guess is not None,
+                     retry_used=guess is not None and final["value"] is not None,
                      final_status=final["status"],final_value=final["value"],final_text=final["text"])
             print(json.dumps(out,ensure_ascii=False),file=f)
             used.add(k)
     tmp.replace(dest/"results.jsonl.gz")
     temp=dest/"checks.tmp"
-    temp.write_text("".join(w.qr.digest(dest/n)+"  "+n+"\n" for n in ["settings.json","responses.jsonl","results.jsonl.gz"]))
+    temp.write_text("".join(w.qr.digest(dest/n)+"  "+n+"\n" for n in ["settings.json","results.jsonl.gz"]))
     temp.replace(dest/"SHA256SUMS")
     print("VERIFIED",name,len(rows),"records",len(used),"originals",len(seen)-len(used),"estimates",flush=True)
 

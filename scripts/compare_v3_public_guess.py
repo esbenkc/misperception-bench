@@ -8,7 +8,7 @@ from pathlib import Path
 from statistics import mean, median
 
 ROOT = Path(__file__).resolve().parents[1] / "results"
-OUT = ROOT / "v3-public-guess-v21"
+OUT = ROOT / "local/v3-public-guess-v21"
 
 
 def read(path):
@@ -41,7 +41,8 @@ def check_folder(folder):
 
 def compare(folder, prompts):
     check_folder(folder)
-    source = ROOT / "baseline" / "v3" / folder.name
+    # Only the archived baseline has the superseded prompt wording.
+    source = ROOT / "local/baseline/v3" / folder.name
     check_folder(source)
     old = {}
     for path in source.glob("*.jsonl.gz"):
@@ -114,12 +115,12 @@ def compare(folder, prompts):
     return details, summary
 
 
-def load_prompts():
-    manifest = json.loads((OUT / "manifest.json").read_text())
+def load_prompts(folder=OUT):
+    manifest = json.loads((folder / "manifest.json").read_text())
     for name in ("prompts.jsonl.gz", "examples.csv"):
-        if hashlib.sha256((OUT / name).read_bytes()).hexdigest() != manifest["sha256"][name]:
+        if hashlib.sha256((folder / name).read_bytes()).hexdigest() != manifest["sha256"][name]:
             raise ValueError(f"Invalid prompt archive checksum for {name}")
-    prompts = {identity(p):p for p in read(OUT / "prompts.jsonl.gz")}
+    prompts = {identity(p):p for p in read(folder / "prompts.jsonl.gz")}
     if len(prompts) != 2164:
         raise ValueError("Missing prompts")
     for p in prompts.values():
@@ -129,6 +130,8 @@ def load_prompts():
 
 
 def main():
+    if not (OUT / "verified").is_dir() or not (ROOT / "local/baseline/v3").is_dir():
+        raise SystemExit("The public-guess rerun is on the archive branch. Run this comparison there.")
     prompts = load_prompts()
     obs, groups = [], []
     for manifest in sorted((OUT / "verified").glob("*/SHA256SUMS")):

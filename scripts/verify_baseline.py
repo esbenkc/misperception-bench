@@ -1,4 +1,4 @@
-"""Check frozen benchmark files and report original four-prompt coverage offline."""
+"""Check every active baseline sample against the merged survey prompts offline."""
 import csv
 import gzip
 import hashlib
@@ -6,9 +6,10 @@ import json
 from collections import Counter, defaultdict
 from pathlib import Path
 
-RESULTS = Path(__file__).resolve().parents[1] / "results"
+RESULTS = Path(__file__).resolve().parents[1] / "results/v4/raw_runs"
 BASE = RESULTS / "baseline"
-DATA = {"v2.1": RESULTS / "cumulative/v2.1", "v3": RESULTS / "v3"}
+V4_DATASET = RESULTS.parent / "dataset"
+DATA = {"v2.1": RESULTS / "cumulative/v2.1", "v3": V4_DATASET}
 PROMPTS = ("plain", "official", "public_guess", "memory_check")
 ORIGINAL = ("plain", "official", "memory_check")
 PILOT = ("public_guess", "imagine_dated", "imagine_undated")
@@ -28,20 +29,15 @@ def key(r):
     return r["track"], r["wave"], r["item_id"], r["unit_id"]
 
 
-def check_version(version, models, selected, retry_hits, full_coverage):
+def check_version(version, models, selected, full_coverage):
     folder = DATA[version]
     for filename, digest in json.loads((folder / "manifest.json").read_text())["sha256"].items():
         verify(folder / filename, digest)
-    pairs = list(rows(folder / "pairs.jsonl.gz"))
+    pairs = [p for p in rows(folder / "pairs.jsonl.gz") if p.get("source_version", version) == version]
     observations = {key(r): i for i, r in enumerate(pairs)}
     if len(observations) != {"v2.1": 2689, "v3": 2164}[version]:
         raise ValueError(f"Unexpected observation count for {version}")
     files = sorted((BASE / version).glob("*/*.jsonl.gz"))
-    recovered = set()
-    for path in (BASE / "retries").glob(f"*/{version}/*/attempts.jsonl.gz"):
-        for attempt in rows(path):
-            if attempt["status"] == "ok" and attempt["value"] is not None:
-                recovered.add((attempt["model_id"], attempt["cache_key"]))
     archive = DATA["v2.1"] / "results.jsonl.gz"
     if version == "v2.1":
         files.append(archive)
@@ -57,7 +53,13 @@ def check_version(version, models, selected, retry_hits, full_coverage):
             if r["benchmark_version"] != version or sample not in range(5):
                 raise ValueError(f"Invalid version or sample in {path}")
             prompt = r["prompt_type"]
-            index = observations[key(r)] * 20 + PROMPTS.index(prompt) * 5 + sample
+            pair_index = observations[key(r)]
+            expected = pairs[pair_index]["prompts"][prompt]
+            if r["prompt_text"] != expected or r["prompt_sha256"] != hashlib.sha256(expected.encode()).hexdigest():
+                raise ValueError(f"Wrong prompt for {model}, {key(r)}, {prompt}, {sample}")
+            if version == "v3" and prompt == "public_guess" and r["prompt_variant"] != "v3-public-guess-v21":
+                raise ValueError(f"Superseded public guess in {path}")
+            index = pair_index * 20 + PROMPTS.index(prompt) * 5 + sample
             if seen[model][index]:
                 raise ValueError(f"Duplicate {model}, {key(r)}, {prompt}, {sample}")
             seen[model][index] = 1
@@ -66,8 +68,6 @@ def check_version(version, models, selected, retry_hits, full_coverage):
             match = selected.get((model, version, *key(r)))
             if match is not None:
                 match[f"original_{prompt}_{sample}"] = r["parsed_value"]
-                if (model, r["cache_key"]) in recovered:
-                    retry_hits[model, version, match["question"]].add(prompt)
             stat = counts[model, r["track"], prompt, str(path.relative_to(RESULTS))]
             stat["records"] += 1
             stat["included"] += bool(r.get("analysis_included", True))
@@ -108,12 +108,11 @@ def selected_questions(models):
     return selected
 
 
-def write_six_prompt_audit(selected, retry_hits):
+def write_six_prompt_audit(selected):
     audit = []
     for r in selected.values():
         entry = {k: r[k] for k in ("model", "version", "track", "question", "item", "unit", "wave", "role")}
         entry["types_attempted"] = 6
-        recovered = retry_hits[r["model"], r["version"], r["question"]]
         for mode in ORIGINAL:
             entry[mode] = sum(r[f"original_{mode}_{i}"] is not None for i in range(5))
         for stage in ("first", "final"):
@@ -123,11 +122,6 @@ def write_six_prompt_audit(selected, retry_hits):
             missing += [mode for mode in PILOT if not entry[f"{mode}_{stage}"]]
             entry[f"missing_{stage}"] = "|".join(missing)
             entry[f"complete_{stage}"] = int(not missing)
-        # Report whether separate, same-runtime retry files contain answers.
-        # Never substitute them into the six primary conditions.
-        extra = [mode for mode in missing if mode in ORIGINAL and mode in recovered]
-        entry["separate_retry_available"] = "|".join(extra)
-        entry["missing_even_with_retries"] = "|".join(mode for mode in missing if mode not in extra)
         audit.append(entry)
     with (RESULTS / "perspective/six_prompt_coverage.csv").open("w", newline="") as out:
         writer = csv.DictWriter(out, fieldnames=audit[0], lineterminator="\n")
@@ -145,10 +139,9 @@ def main():
     if len(models) != 8:
         raise ValueError("Expected eight pilot models")
     selected = selected_questions(models)
-    retry_hits = defaultdict(set)
     full_coverage = []
     report = [r for version in DATA
-              for r in check_version(version, models, selected, retry_hits, full_coverage)]
+              for r in check_version(version, models, selected, full_coverage)]
     with (BASE / "by_observation.csv").open("w", newline="") as out:
         writer = csv.DictWriter(out, fieldnames=full_coverage[0], lineterminator="\n")
         writer.writeheader()
@@ -159,7 +152,7 @@ def main():
                for mode in ("public_guess", "imagine_dated", "imagine_undated")]
     if any(set(row) != set(fields) for row in selected.values()):
         raise ValueError("Unmatched pilot observation or missing condition")
-    write_six_prompt_audit(selected, retry_hits)
+    write_six_prompt_audit(selected)
     with (RESULTS / "perspective/combined_questions.csv").open("w", newline="") as out:
         writer = csv.DictWriter(out, fieldnames=fields, lineterminator="\n")
         writer.writeheader()
@@ -168,7 +161,7 @@ def main():
         writer = csv.DictWriter(out, fieldnames=report[0], lineterminator="\n")
         writer.writeheader()
         writer.writerows(report)
-    print("Verified", sum(r["records"] for r in report), "original benchmark records")
+    print("Verified", sum(r["records"] for r in report), "benchmark records against the active prompts")
 
 
 if __name__ == "__main__":

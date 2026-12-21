@@ -12,7 +12,7 @@ sys.path.insert(0,str(ROOT))
 import v3data
 
 
-def build(dest=ROOT/"results/v3-perspective"):
+def build(dest=ROOT/"results/local/v3-perspective"):
     dest.mkdir(parents=True,exist_ok=True)
     groups=defaultdict(list)
     prompts={}

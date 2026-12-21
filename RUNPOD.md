@@ -1,5 +1,7 @@
 # Detached RunPod pilot
 
+These instructions document the pilot setup. For the merged survey release, see [Running cumulative v4](RUNNING.md).
+
 Run the study on a single Pod and bring back verified results later. The Mac can disconnect once the Pod has started the job. The Pod must keep running. Stopping it interrupts the job, and terminating it deletes the volume disk.
 
 ## Five models on the volume disk
