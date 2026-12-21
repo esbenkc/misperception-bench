@@ -131,6 +131,8 @@ function waveReference(tr,item,expanded=false){
  const period=survey?'survey':'fieldwork';
  const answer=item[period+'_answer']||item.fieldwork_pct+'%';
  add(value,'strong',answer);
+ const rates=item.fieldwork_notes?.match(/^Rates per 100,000: ([0-9.]+) in ([0-9]{4}) and ([0-9.]+) in ([0-9]{4})/);
+ if(rates)add(value,'small',rates[2]+' · '+rates[1]+' → '+rates[4]+' · '+rates[3]+' per 100,000');
  if(item.index_type)add(source,'small',item.index_type);
  referenceSource(source,item,period);
 }
@@ -220,8 +222,7 @@ function hasComparison(r){
         r.latest_year!==r.fieldwork_year || r.latest_source!==r.fieldwork_source;
 
 }
-function pairedHeaders(head,statistics=false){
- if(statistics)add(head,'th','Recent GT present?').className='recent';
+function pairedHeaders(head){
  head.cells[5].textContent='Study-period GT';
  head.cells[6].textContent='Recent GT';
  head.cells[7].textContent='Study GT year';
@@ -245,7 +246,7 @@ function showWaves(cell,samples,study){
  if(samples[0].question_template&&samples[0].survey_answer)head.cells[5].textContent='Survey comparison';
  const paired=!!samples[0].analysis_role;
  if(paired){
-  pairedHeaders(head,true);
+  pairedHeaders(head);
   head.cells[0].textContent='Fieldwork';
   table.classList.add('statistical');
  }
@@ -272,10 +273,9 @@ function showWaves(cell,samples,study){
  }
 }
 function inlineComparison(tr,r){
- if(r.analysis_role)tr.insertCell().textContent=r.recent_gt_present;
  const value=tr.cells[6],date=tr.insertCell(9),source=tr.insertCell(10);
  if(r.latest_status==='study_recent'){
-  value.textContent='Use study GT';
+  value.replaceChildren(...Array.from(tr.cells[5].childNodes,node=>node.cloneNode(true)));
   date.textContent='2024';
   source.textContent='Same source';
   return;
@@ -301,8 +301,6 @@ function statisticalSummary(tr,samples,study){
  const item=samples[0],recent=samples.filter(hasComparison);
  const answer=item.fieldwork_answer?(unique('fieldwork_answer').length===1?item.fieldwork_answer:'Varies by country'):percentRange(samples,'fieldwork_pct');
  const summary={...item,fieldwork_year:unique('fieldwork_year').join(', '),latest_pct:'',latest_answer:'',latest_year:'',latest_source:'',latest_notes:'',source_table:''};
- const present=samples.filter(r=>r.recent_gt_present==='Yes').length;
- summary.recent_gt_present=present===samples.length?'Yes':present?'Partial ('+present+'/'+samples.length+')':'No';
  if(recent.length){
   Object.assign(summary,{latest_pct:percentRange(recent,'latest_pct').slice(0,-1),latest_year:recent[0].latest_year,latest_source:recent[0].latest_source,latest_source_type:recent[0].latest_source_type,latest_status:'range'});
  }
@@ -318,7 +316,7 @@ function statisticalSummary(tr,samples,study){
  completeColumns(tr,summary,study);
  inlineComparison(tr,summary);
  if(summary.latest_status==='partial'){
-  tr.cells[6].textContent=covered+' of '+samples.length+' use study GT';
+  tr.cells[6].textContent='Varies by country ('+covered+'/'+samples.length+')';
   add(tr.cells[6],'small','Missing for '+(samples.length-covered));
   tr.cells[9].textContent='2024';
   tr.cells[10].textContent='Same source where covered';
@@ -475,7 +473,7 @@ function showStudy(study){
  headings[6].textContent='Ground truth timing';
  headings[7].textContent='Reference date';
  if(paired){
-  pairedHeaders(head,statistics);
+  pairedHeaders(head);
  }
  el('filter').querySelector('[value="study_recent"]').hidden=!statistics;
  el('filter').hidden=survey||study.latest_coverage==='N/A';
