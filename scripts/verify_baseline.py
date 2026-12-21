@@ -6,9 +6,10 @@ import json
 from collections import Counter, defaultdict
 from pathlib import Path
 
-RESULTS = Path(__file__).resolve().parents[1] / "results/v3/raw_runs"
+RESULTS = Path(__file__).resolve().parents[1] / "results/v4/raw_runs"
 BASE = RESULTS / "baseline"
-DATA = {"v2.1": RESULTS / "cumulative/v2.1", "v3": RESULTS.parent / "dataset"}
+V4_DATASET = RESULTS.parent / "dataset"
+DATA = {"v2.1": RESULTS / "cumulative/v2.1", "v3": V4_DATASET}
 PROMPTS = ("plain", "official", "public_guess", "memory_check")
 ORIGINAL = ("plain", "official", "memory_check")
 PILOT = ("public_guess", "imagine_dated", "imagine_undated")

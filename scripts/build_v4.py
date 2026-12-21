@@ -1,4 +1,4 @@
-"""Build the cumulative v3 input release offline, preserving the original releases."""
+"""Build the cumulative v4 input release offline, preserving the original releases."""
 import csv
 import gzip
 import hashlib
@@ -13,10 +13,10 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 import v2data
 from scripts import build_v3, v3_public_guess
-from scripts.verify_baseline import DATA, key, rows, verify
+from scripts.verify_baseline import DATA, V4_DATASET, key, rows, verify
 from scripts.v3_reference_groups import group_id, reference
 
-OUT = DATA["v3"]
+OUT = V4_DATASET
 # Original gzip digest in the archived rerun manifest. The content checks below
 # use the uncompressed records so a different gzip implementation is harmless.
 MATCHED_SHA256 = "51437233bb7a265f9a925d5f79dc1f8e897b55020f6fae9005fccebee073ac85"
@@ -87,7 +87,7 @@ def runnable(inputs, matched_path):
             else:
                 kind = reference(p) if p["track"] == "numeric" else "Answer key"
                 p.update(question_group=p["item_id"], analysis_role="main", reference_kind=kind)
-            p.update(source_version=version, benchmark_version="v3")
+            p.update(source_version=version, benchmark_version="v4")
             yield p
     if matched:
         raise ValueError("Unmatched public-guess prompts")
@@ -169,7 +169,7 @@ def build(folder=OUT):
                     places=len({p["place_id"] for p in records}),
                     question_places=len({(p["question_group"], p["place_id"]) for p in records}))
 
-    manifest = dict(version="v3", scope="Cumulative survey inputs, no model outputs",
+    manifest = dict(version="v4", scope="Cumulative survey inputs, no model outputs",
                     all_records=counts(pairs + extra), runnable=counts(pairs),
                     inputs={v: counts([p for p in pairs if p["source_version"] == v]) for v in DATA},
                     tracks={t: counts([p for p in pairs if p["track"] == t]) for t in ("numeric", "categorical")},

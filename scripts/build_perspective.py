@@ -13,7 +13,7 @@ import perspective as pm
 import run
 import v3data
 
-DEST=ROOT/"results/v3/raw_runs/perspective"
+DEST=ROOT/"results/v4/raw_runs/perspective"
 
 
 def sha(text):

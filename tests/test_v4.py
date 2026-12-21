@@ -1,17 +1,18 @@
-"""Offline checks for the cumulative v3 release."""
+"""Offline checks for the cumulative v4 release."""
 import json
 import unittest
 from collections import Counter
 
 import run
-from scripts.build_cumulative_v3 import OUT, assemble, identity, rows, source_archives, verify
+from scripts.build_v4 import OUT, assemble, identity, rows, source_archives, verify
 
 
-class CumulativeV3(unittest.TestCase):
+class CumulativeV4(unittest.TestCase):
     def test_partition(self):
         runnable, supplement = assemble()
         for name, records in (("pairs.jsonl.gz", runnable), ("supplement.jsonl.gz", supplement)):
             manifest = json.loads((OUT / "manifest.json").read_text())
+            self.assertEqual(manifest["version"], "v4")
             verify(OUT / name, manifest["sha256"][name])
             self.assertEqual(list(rows(OUT / name)), records)
         self.assertEqual(Counter(p["exclusion_reason"] for p in supplement),
@@ -30,9 +31,10 @@ class CumulativeV3(unittest.TestCase):
             originals = {identity(p): p for folder in inputs.values() for p in rows(folder / "pairs.jsonl.gz")}
             matched = {identity(p): p["prompt_text"] for p in rows(path)}
         for track, n in (("numeric", 2340), ("categorical", 2513)):
-            pairs, templates, meta = run.cumulative_track("v3", track)
+            pairs, templates, meta = run.cumulative_track("v4", track)
             self.assertEqual(len(pairs), n)
             for p in pairs:
+                self.assertEqual(p["benchmark_version"], "v4")
                 prior = originals.pop(identity(p))
                 self.assertEqual(p["source_version"], prior["benchmark_version"])
                 for field in (("h_value", "t_value") if track == "numeric" else ("pct_correct", "truth_set")):

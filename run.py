@@ -1,9 +1,9 @@
 """Run benchmark prompts and save one JSON line per result. Use --dry-run to preview.
-For the full survey release select a v3-cumulative track. The default track is v1 numeric.
-Use --results to choose an output file. V3 requires a fresh path and replays cached answers.
+For the full survey release select a v4 track. The default track is v1 numeric.
+Use --results to choose an output file. V3 and v4 require a fresh path and replay cached answers.
 
 Tracks:
-  v3-cumulative-numeric / v3-cumulative-categorical   full v2.1 plus the 36 additions.
+  v4-numeric / v4-categorical   full v2.1 plus the 36 additions.
   v3-numeric / v3-categorical       36 additional question groups. See data/v3/READINESS.md.
   v2.1-numeric / v2.1-categorical   cumulative v1 + v2 sources, corrected OECD keys (historical release).
   v2-numeric / v2-categorical       same coverage, historical OECD keys for replication only.
@@ -30,8 +30,8 @@ Local models (provider local_mlx, the default) are processed one model at a time
 cell for that model, free it, load the next. Remote models (providers openrouter and runpod) use a thread pool.
 
 Examples
-  python3 run.py --track v3-cumulative-numeric --dry-run      preview all numeric observations
-  python3 run.py --track v3-cumulative-categorical --dry-run  preview all categorical observations
+  python3 run.py --track v4-numeric --dry-run      preview all numeric observations
+  python3 run.py --track v4-categorical --dry-run  preview all categorical observations
   python3 run.py --dry-run                                  preview the historical v1 numeric track
   python3 run.py --track categorical --dry-run              same for the categorical track
   python3 run.py --smoke                                    smallest model x 2 items x 3 countries x 4 prompts x 1 sample
@@ -272,7 +272,7 @@ def render_any(templates, prompt_type, pair, meta):
 
 def cumulative_track(version, track):
     """Keep the original template family for each row. V1 already covers the v0 prompts."""
-    if version not in ("v2", "v2.1", "v3") or track not in ("numeric", "categorical"):
+    if version not in ("v2", "v2.1", "v4") or track not in ("numeric", "categorical"):
         raise ValueError((version, track))
     current = v2data.load_meta()
     if track == "numeric":
@@ -284,9 +284,9 @@ def cumulative_track(version, track):
     templates = {"v1": load_templates(track), "v2": v2data.load_templates("v2-" + track)}
     meta = {"v1": legacy, "v2": current}
 
-    if version == "v3":
+    if version == "v4":
         # The frozen release already contains every v2.1 observation.
-        archive = os.path.join(RESULTS_DIR, "v3", "dataset", "pairs.jsonl.gz")
+        archive = os.path.join(RESULTS_DIR, version, "dataset", "pairs.jsonl.gz")
         with gzip.open(archive, "rt", encoding="utf-8") as stream:
             pairs = [p for p in map(json.loads, stream) if p["track"] == track]
         return pairs, templates, meta
@@ -342,6 +342,7 @@ def build_cells(models, pairs, templates, prompt_types, n, meta, variant):
                 for s in range(n):
                     st = settings_for(m, s)
                     if p.get("dataset") == "v3":
+                        # Keep the source model settings and cache keys stable across releases.
                         st["benchmark_version"] = "v3"
                         if m["provider"] == "openrouter":
                             st["exclude_reasoning"] = True
@@ -543,16 +544,16 @@ def run_remote(cells, writer, workers):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--track", choices=[prefix + track for prefix in ("", "v2-", "v2.1-", "v2-only-", "v3-", "v3-cumulative-")
+    ap.add_argument("--track", choices=[prefix + track for prefix in ("", "v2-", "v2.1-", "v2-only-", "v3-", "v4-")
                                         for track in ("numeric", "categorical")], default="numeric")
     ap.add_argument("--models-file", default=MODELS)
     ap.add_argument("--models", help="comma-separated model_id list (default: all in the models file)")
     ap.add_argument("--waves", help="comma-separated wave ids (numeric track; default: all)")
     ap.add_argument("--items", help="comma-separated item_id list (default: all)")
-    ap.add_argument("--questions", help="comma-separated v3 question groups, including all their components")
+    ap.add_argument("--questions", help="comma-separated v3 or v4 question groups, including all their components")
     ap.add_argument("--countries", help="comma-separated country names as in the data (default: all)")
-    ap.add_argument("--prompts", help="comma-separated prompt types (default: %s). V2.1 and v3 also accept imagine_dated,imagine_undated" % ",".join(PROMPT_TYPES))
-    ap.add_argument("--perspective", action="store_true", help="Use the common public_guess template and two imagine conditions for v2.1 or v3")
+    ap.add_argument("--prompts", help="comma-separated prompt types (default: %s). V2.1, v3 and v4 also accept imagine_dated,imagine_undated" % ",".join(PROMPT_TYPES))
+    ap.add_argument("--perspective", action="store_true", help="Use the common public_guess template and two imagine conditions for v2.1, v3 or v4")
     ap.add_argument("--prompt-variant", default="v1", help="public_guess template variant: v1 (default), v2, v3 (prompts/public_guess_<v>.txt)")
     ap.add_argument("--n", type=int, default=5, help="samples per cell (default 5)")
     ap.add_argument("--limit", type=int, help="run at most this many new cells per model")
@@ -567,40 +568,41 @@ def main():
                     help="also write cells already in the cache (and duplicate-prompt cells) to --results, so the file holds every cell of the run")
     ap.add_argument("--results")
     args = ap.parse_args()
+    fixed_track = args.track.startswith(("v3-", "v4-"))
     prompt_types = args.prompts.split(",") if args.prompts else PROMPT_TYPES
     import perspective as matched
     perspective = args.perspective or any(pt in matched.TYPES[1:] for pt in prompt_types)
     if perspective:
-        if not args.track.startswith(("v2.1-","v3-")):
-            ap.error("Perspective conditions require v2.1 or v3")
+        if not args.track.startswith(("v2.1-", "v3-", "v4-")):
+            ap.error("Perspective conditions require v2.1, v3 or v4")
         if not args.prompts: prompt_types=list(matched.TYPES)
         if not set(prompt_types)<=set(matched.TYPES) or args.prompt_variant!="v1":
             ap.error("Use only matched perspective prompt types with fixed wording")
-        if not args.results:
+        if not args.results and not args.track.startswith("v4-"):
             args.results=os.path.join(RESULTS_DIR,"v3","runs",args.track+".jsonl")
-    if args.track.startswith("v3-"):
+    if fixed_track:
         import v3data
         args.replay_cached = True
-        if args.track.startswith("v3-cumulative-"):
-            args.results = args.results or os.path.join(RESULTS_DIR, "v3", "runs", args.track + ".jsonl")
+        if args.track.startswith("v4-"):
+            args.results = args.results or os.path.join(RESULTS_DIR, "v4", "runs", args.track + ".jsonl")
         else:
             args.results = args.results or os.path.join(RESULTS_DIR, "v3", "runs", args.track[3:] + ".jsonl")
         if not args.dry_run:
             if os.path.isfile(args.results) and os.path.getsize(args.results):
-                ap.error("Use a fresh --results path. V3 rebuilds all available rows from the cache.")
+                ap.error("Use a fresh --results path. The runner rebuilds all available rows from the cache.")
             os.makedirs(os.path.dirname(os.path.abspath(args.results)), exist_ok=True)
     else:
         args.results = args.results or os.path.join(RESULTS_DIR, "results.jsonl")
 
     models = load_models(args.models_file)
-    if args.questions and not args.track.startswith("v3-") and not perspective:
-        ap.error("--questions needs a v3 track")
-    if args.track.startswith("v3-"):
+    if args.questions and not fixed_track and not perspective:
+        ap.error("--questions needs a v3 or v4 track")
+    if fixed_track:
         if args.prompt_variant != "v1":
-            ap.error("v3 uses fixed prompts")
+            ap.error("v3 and v4 use fixed prompts")
         track = args.track.rsplit("-", 1)[1]
-        if args.track.startswith("v3-cumulative-"):
-            pairs, templates, meta = cumulative_track("v3", track)
+        if args.track.startswith("v4-"):
+            pairs, templates, meta = cumulative_track("v4", track)
         else:
             pairs = list(v3data.rows(track))
             templates, meta = {}, {}
@@ -668,12 +670,12 @@ def main():
         if pt not in PROMPT_TYPES and not (perspective and pt in matched.TYPES):
             sys.exit("unknown prompt type %r" % pt)
 
-    if (args.track.startswith("v3-") or perspective) and not pairs:
+    if (fixed_track or perspective) and not pairs:
         ap.error("No observations matched these filters")
     cells = build_cells(models, pairs, templates, prompt_types, n, meta, args.prompt_variant)
     os.makedirs(CACHE_DIR, exist_ok=True)
     todo = [c for c in cells if not os.path.exists(os.path.join(CACHE_DIR, c["key"] + ".json"))]
-    if args.track.startswith("v3-"):
+    if fixed_track:
         print("Distinct uncached model calls before --limit: %d" % len({c["key"] for c in todo}))
     print("track=%s variant=%s models=%d pairs=%d prompts=%d n=%d -> cells=%d, cached=%d, to run=%d"
           % (args.track, args.prompt_variant, len(models), len(pairs), len(prompt_types), n, len(cells), len(cells) - len(todo), len(todo)), flush=True)
@@ -719,7 +721,7 @@ def main():
             mine = uniq
         if args.limit:
             mine = mine[: args.limit]
-            if args.track.startswith("v3-"):
+            if fixed_track:
                 selected = {c["key"] for c in mine}
                 replays = [c for c in replays if id(c) not in todo_ids or c["key"] in selected]
         model_cells = [c for c in cells if c["model"] is m]
@@ -758,7 +760,7 @@ def main():
         for r in writer.rows:
             print("%-34s %-14s %-13s -> %-30r [%s %s]" % (r["item_id"][:34], r["country"][:14], r["prompt_type"], r["raw_text"][:30], r["parse_status"], r["parsed_value"]))
 
-    if (pod or args.track.startswith("v3-")) and writer.failed:
+    if (pod or fixed_track) and writer.failed:
         sys.exit(1)
 
 

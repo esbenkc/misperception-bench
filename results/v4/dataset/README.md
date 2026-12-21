@@ -1,14 +1,14 @@
 # Cumulative benchmark releases
 
-## Cumulative v3
+## Cumulative v4
 
-Use **[v3](manifest.json)** for the full survey inventory. The files below are disjoint. Together they cover the paired survey tables in this repository. Candidate studies and unverified leads have no eligible pairs of their own. The [historical results](../raw_runs/baseline/README.md) and [pilot](../pilot.csv) remain separate from these survey inputs.
+Use **[v4](manifest.json)** for the full survey inventory. The files below are disjoint. Together they cover the paired survey tables in this repository. Candidate studies and unverified leads have no eligible pairs of their own. The [historical results](../raw_runs/baseline/README.md) and [pilot](../pilot.csv) remain separate from these survey inputs.
 
 | Coverage | Survey series or releases | Question groups | Place IDs | Question × place | Records |
 |---|---:|---:|---:|---:|---:|
 | v2.1 inherited | 25 | 275 | 180 | 2,356 | 2,689 |
 | v3 additions | 10 | 36 | 142 | 1,765 | 2,164 |
-| [Cumulative runnable v3](pairs.jsonl.gz) | 35 | 311 | 201 | 4,121 | 4,853 |
+| [Cumulative runnable v4](pairs.jsonl.gz) | 35 | 311 | 201 | 4,121 | 4,853 |
 | [Supplement](supplement.jsonl.gz) | 7 | 26 | 856 | 3,998 | 6,361 |
 | All paired data | 37 | 314 | 999 | 8,029 | 11,214 |
 
@@ -18,17 +18,17 @@ The supplement overlaps the runnable release on 23 question groups and 90 questi
 
 - Use `survey_id` for series or releases. The 33 benchmark source IDs split into five inflation surveys and two More in Common studies where data were pooled, and the two Ipsos 2024 extracts combine into one survey. KCL reports and DHS rounds each stay within their respective series. There are 72 distinct wave IDs.
 - Count distinct `question_group` values. These are benchmark targets, and several can share one questionnaire stem. For coverage, count distinct pairs of `question_group` and `place_id`. The place is a geographic code, including survey-defined regions. US and UK demographic groups map to the parent geography. A group result never becomes a national estimate.
-- Identify a record by source ID, track, wave, item ID and unit ID. Use `source_version` to locate its input archive and `origin_version` for its earlier release. For model results also match the actual prompt hash, model, settings and sample. Do not append v2.1 or the historical v3 addition files again.
+- Identify a record by source ID, track, wave, item ID and unit ID. Runnable rows have `benchmark_version` set to `v4`. Use `source_version` (v2.1 or v3) to match the pilot CSV’s `version` and the historical runs. `origin_version` identifies the earlier release. For model results also match the actual prompt hash, model, settings and sample. Do not append v2.1 or the historical v3 addition files again.
 - Filter to `analysis_role == "main"` for 4,826 observations. The other 27 runnable records use a proxy for immigration status. The 107 statistical groups, 54 survey-measured groups and 149 keyed groups use different kinds of evidence. Review `definition_match` for numerical items and the source notes for scoring limitations.
 - Numeric human results and references use `h_value` and `t_value`. Categorical results use `pct_correct` and the accepted options in `truth_set`. A recorded answer key alone does not establish factual certainty.
 
 ### Rebuild and check offline
 
 ```sh
-python3 scripts/build_cumulative_v3.py
-python3 -m unittest tests.test_cumulative_v3
-python3 run.py --track v3-cumulative-numeric --models gpt-oss-20b --n 1 --dry-run
-python3 run.py --track v3-cumulative-categorical --models gpt-oss-20b --n 1 --dry-run
+python3 scripts/build_v4.py
+python3 -m unittest tests.test_v4
+python3 run.py --track v4-numeric --models gpt-oss-20b --n 1 --dry-run
+python3 run.py --track v4-categorical --models gpt-oss-20b --n 1 --dry-run
 ```
 
 These tracks use the archived v2.1 prompts and the [matched public-guess rerun](https://github.com/tanya-bas/misperception-bench/tree/archive/results/v3-public-guess-v21) for the additions. The offline builder regenerates the additions and matched prompts in temporary storage and checks their contents against the archived digests. It requires neither a network connection nor a checkout of the archive branch. Add `--perspective` for the separate three-condition pilot wording. Only send prompt text to a model. Existing `v3-numeric` and `v3-categorical` commands still select the additions for reproducibility.

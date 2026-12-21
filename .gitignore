@@ -10,8 +10,9 @@ results/cache/
 results/*.jsonl
 results/local/
 results/v3/runs/
-results/v3/raw_runs/baseline/retries/
-results/v3/raw_runs/perspective/verified/*/responses.jsonl
+results/v4/runs/
+results/v4/raw_runs/baseline/retries/
+results/v4/raw_runs/perspective/verified/*/responses.jsonl
 results/openrouter_models_all.json
 .claude/
 results/smoke_*
@@ -27,4 +28,4 @@ results/chain-v2*/
 results/v3/numeric*.jsonl
 results/v3/categorical*.jsonl
 results/v3/scores/
-results/v3/raw_runs/perspective/*.jsonl
+results/v4/raw_runs/perspective/*.jsonl

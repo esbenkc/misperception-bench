@@ -1,6 +1,6 @@
 # Run the 36 new v3 questions
 
-For all 311 question groups, use the [cumulative v3 runner](../../RUNNING.md). The two tracks here contain only the additions to v2.1. The runner covers 142 countries and markets. **35 questions contribute to the main analysis.** The question about immigration status has an indirect reference and gets a separate sensitivity score.
+For all 311 question groups, use the [cumulative v4 runner](../../RUNNING.md). The two tracks here contain only the additions to v2.1. The runner covers 142 countries and markets. **35 questions contribute to the main analysis.** The question about immigration status has an indirect reference and gets a separate sensitivity score.
 
 | Track | What the question measures | Questions | Observations |
 |---|---|---:|---:|

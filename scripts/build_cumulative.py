@@ -30,10 +30,10 @@ def encode(row):
 
 
 def build(version):
-    dest = ROOT / "results/v3/raw_runs/cumulative" / version
+    dest = ROOT / "results/v4/raw_runs/cumulative" / version
     if not all((ROOT / "results" / f).is_file() for f in SOURCES.values()):
         raise FileNotFoundError("The v0–v2 source runs are on the archive branch. "
-                                "Use scripts/build_cumulative_v3.py for the active dataset.")
+                                "Use scripts/build_v4.py for the active dataset.")
     dest.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(dir=dest) as tmp:
         stage = Path(tmp)

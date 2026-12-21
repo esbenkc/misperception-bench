@@ -7,7 +7,7 @@ from pathlib import Path
 
 from scripts.verify_baseline import rows
 
-RESULTS = Path(__file__).resolve().parents[1] / "results/v3"
+RESULTS = Path(__file__).resolve().parents[1] / "results/v4"
 CONDITIONS = ("plain", "official", "public_guess", "memory_check",
               "imagine_dated", "imagine_undated", "group_prediction")
 

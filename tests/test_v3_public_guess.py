@@ -1,7 +1,7 @@
 import unittest
 from collections import Counter
 
-from scripts.build_cumulative_v3 import source_archives
+from scripts.build_v4 import source_archives
 from scripts import v3_public_guess as pg
 from scripts import compare_v3_public_guess as paired
 

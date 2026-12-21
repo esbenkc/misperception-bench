@@ -41,7 +41,8 @@ def check_folder(folder):
 
 def compare(folder, prompts):
     check_folder(folder)
-    source = ROOT / "v3/raw_runs/baseline" / "v3" / folder.name
+    # Only the archived baseline has the superseded prompt wording.
+    source = ROOT / "local/baseline/v3" / folder.name
     check_folder(source)
     old = {}
     for path in source.glob("*.jsonl.gz"):
@@ -129,7 +130,7 @@ def load_prompts(folder=OUT):
 
 
 def main():
-    if not (OUT / "verified").is_dir():
+    if not (OUT / "verified").is_dir() or not (ROOT / "local/baseline/v3").is_dir():
         raise SystemExit("The public-guess rerun is on the archive branch. Run this comparison there.")
     prompts = load_prompts()
     obs, groups = [], []

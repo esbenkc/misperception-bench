@@ -8,7 +8,7 @@ from statistics import mean,median
 import numpy as np
 
 ROOT=Path(__file__).resolve().parents[1]
-D=ROOT/"results/v3/raw_runs/perspective"
+D=ROOT/"results/v4/raw_runs/perspective"
 P=["public_guess","imagine_dated","imagine_undated"]
 
 
@@ -64,7 +64,7 @@ def nemotron():
     path=ROOT/"results/runpod-quality/guess-1/nemotron-numeric.json.gz"
     if not path.exists():return
     pairs={}
-    with gzip.open(ROOT/"results/v3/dataset/pairs.jsonl.gz","rt") as f:
+    with gzip.open(ROOT/"results/v4/dataset/pairs.jsonl.gz","rt") as f:
         for r in map(json.loads,f):
             if r["track"]=="numeric":
                 k=(r["source_version"],r["item_id"],r["wave"],r["unit_id"])

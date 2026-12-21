@@ -1,4 +1,4 @@
-# Pilot results and survey data
+# v4 pilot results and survey data
 
 Use [pilot.csv](pilot.csv) for the **eight-model pilot**. Its 2,488 rows cover 311 selected survey observations, one per question group, paired with each model. There are 30 columns. The [full benchmark](dataset/README.md) has 4,853 observations and retains the other countries, populations and survey waves.
 
@@ -6,7 +6,7 @@ Use [pilot.csv](pilot.csv) for the **eight-model pilot**. Its 2,488 rows cover 3
 
 | Columns | Meaning |
 |---|---|
-| `question_id`, `version` | Benchmark question group and source release. Both v2.1 and v3 labels occur in cumulative v3. |
+| `question_id`, `version` | Benchmark question group and source release. In v4, the CSV keeps the original run labels (v2.1 or v3). |
 | `human_question` | Available wording from survey materials. Some entries are partial or use chart labels. Wording is blank for 19 groups. |
 | `country`, `population` | Geographic context and sampled population. A population can be a subgroup. |
 | `question_type`, `human_response_type` | Subject and original human response format. A numeric calculation can be scored as a share correct. |
@@ -47,7 +47,7 @@ The [archive branch](https://github.com/tanya-bas/misperception-bench/tree/archi
 
 | Need | Location |
 |---|---|
-| Current inputs and survey coverage | [Cumulative v3](dataset/) and [counting rules](dataset/README.md) |
+| Current inputs and survey coverage | [Cumulative v4](dataset/) and [counting rules](dataset/README.md) |
 | Corrected four conditions, five samples per model and observation | [Baseline archives](raw_runs/baseline/README.md) · [Observation coverage](raw_runs/baseline/by_observation.csv) |
 | Historical wording comparison for the 36 additions | [Rerun and paired comparisons](https://github.com/tanya-bas/misperception-bench/tree/archive/results/v3-public-guess-v21) |
 | Three perspective conditions and earlier results | [Perspective experiment](raw_runs/perspective/README.md) · [Selected survey inputs](raw_runs/perspective/pilot.csv) |
