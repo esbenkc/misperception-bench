@@ -114,7 +114,10 @@ function waveReference(tr,item,expanded=false){
  const period=survey?'survey':'fieldwork';
  const url=item[period+'_source'];
  const answer=item[period+'_answer']||item.fieldwork_pct+'%';
- if(survey){
+ if(item.respondent_group){
+  add(value,'strong',answer);
+  add(value,'small',item.target_group);
+ }else if(survey){
   if(expanded)add(value,'strong','N/A');
   add(value,'span',(expanded?'Survey comparison · ':'')+answer);
  }else{
@@ -154,10 +157,15 @@ function showHistory(cell,samples,study){
  const table=add(cell,'table','');table.className='waves';
  const head=table.createTHead().insertRow();
  for(const name of ['Wave / mode','Country / region','Question wording','Human response','Ground truth for this wave','Reference source','Ground truth data type'])add(head,'th',name);
+ if(samples[0].respondent_group){
+  head.cells[0].textContent='Fieldwork period';
+  head.cells[3].textContent='Average guess';
+  head.cells[4].textContent='Reported by target group';
+ }
  const body=table.createTBody();
  for(const r of samples){
   const tr=body.insertRow(),date=tr.insertCell();
-  date.textContent=r.fieldwork_window||(r.fieldwork_start?r.fieldwork_start.slice(0,4):study.survey_year);
+  date.textContent=r.fieldwork_window?.split(' · ')[0]||(r.fieldwork_start?r.fieldwork_start.slice(0,4):study.survey_year);
   if(!r.fieldwork_window)add(date,'small',r.fieldwork_start?r.fieldwork_start+' – '+r.fieldwork_end:study.fieldwork_dates);
   if(r.mode)add(date,'small',r.mode+' · n = '+r.n);
   const place=tr.insertCell();
@@ -177,7 +185,7 @@ function showHistory(cell,samples,study){
   }
   const human=tr.insertCell();
   human.textContent=(r.human_response_pct||r.human_mean_pct)+'%';
-  add(human,'small',r.human_statistic||study.human_ground_truth_metric);
+  add(human,'small',r.respondent_group||r.human_statistic||study.human_ground_truth_metric);
   if(r.option_shares_pct){
    const d=add(human,'details','');add(d,'summary','Response shares');
    for(const [k,v] of Object.entries(JSON.parse(r.option_shares_pct)))add(d,'small',k+' · '+v+'%');
@@ -203,12 +211,14 @@ function questionRow(body,study,group){
  }
  const geo=tr.insertCell();geo.textContent=london?'2':'1';
  add(geo,'small',london?'UK + London':item.population?'UK':study.country);
- tr.insertCell().textContent=item.fieldwork_window?'Unconfirmed':waves.size;
+ const waveCell=tr.insertCell();
+ waveCell.textContent=waves.size>1?waves.size:'—';
+ waveCell.title=waves.size>1?'Repeated survey results':'No repeat results available';
  if(item.respondent_group){
   const human=tr.insertCell(),comparison=tr.insertCell(),source=tr.insertCell();
   for(const r of samples){
    add(human,'div',r.human_response_pct+'%');
-   add(human,'small',r.respondent_group+' → '+r.target_group);
+   add(human,'small',r.respondent_group+' estimating '+r.target_group);
   }
   for(const target of new Set(samples.map(r=>r.target_group))){
    const r=samples.find(s=>s.target_group===target);
@@ -258,9 +268,9 @@ function showStudy(study){
  const survey=study.question_type==='Second-order belief';
  const headings=el('questionFrame').querySelectorAll('th');
  headings[0].textContent=mic?'Statement':'Human question';
- headings[3].firstChild.textContent=mic?'Mean estimate':'Latest human response';
- if(mic)el('metric').textContent='Respondents → target group';
- headings[4].textContent=survey?'Measured survey response':'Ground truth for this wave';
+ headings[3].firstChild.textContent=mic?'Average guess':'Latest human response';
+ if(mic)el('metric').textContent='Who estimated whose views';
+ headings[4].textContent=mic?'Reported by target group':survey?'Measured survey response':'Ground truth for this wave';
  headings[5].textContent=survey?'Survey source':'Ground truth source';
  el('filter').hidden=survey||study.latest_coverage==='N/A';
  questionDownload(study);
@@ -270,7 +280,7 @@ function showStudy(study){
  if(study.survey_id.startsWith('annenberg_'))el('caption').textContent='Each wave retains the archived wording and answer key. The 2022 phone and online samples are separate. The latest Court statistic is an approximate comparison.';
  if(mic){
   el('studyInfo').textContent+=' · '+study.questions.reduce((n,g)=>n+g.samples.length,0)+' group estimates';
-  el('caption').textContent='Each estimate is the mean for one respondent group predicting one target group. The comparison is the target group’s own survey response. The reports do not identify the exact wave for every estimate.';
+  el('caption').textContent='A dash means no repeat results are available. Several groups can estimate the same answer. The reports do not identify the exact survey round for every question.';
  }
  if(study.london_count)el('studyInfo').textContent+=' · London residents are a subgroup of the UK sample ('+study.london_count+' of '+study.unique_questions+' questions).';
  const query=el('find').value.trim().toLowerCase(),filter=el('filter').value;
