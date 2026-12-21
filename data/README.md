@@ -56,3 +56,9 @@ The [retained records](references/annenberg_civics.csv) cover 19 questions and 3
 Expand a question to read the wording recorded for each wave, the sample and method, the human result and the answer key for that date. The summary uses the most recent fieldwork end date for that question. Geography counts refer to respondent locations. Additional demographic breakdowns do not increase the wave or geography counts.
 
 The Annenberg source links point to survey results. Source notes identify the basis for the key. The archived numeric distribution uses percentage bands and the published mean. The 2025–26 Supreme Court comparison is a proxy because unanimity can include votes with fewer than nine participating justices. The 2023 study's original approximate answer remains separate.
+
+## More in Common — Second-order beliefs
+
+[Group estimates](references/moreincommon.csv) combines 15 statements from *Defusing the History Wars* (32 estimates) and 12 from *Promising Revelations* (19 estimates). Each row is one respondent group estimating the percentage of one target group agreeing with a statement. The mean estimate is the human prediction target. The target group’s measured share is a separate survey comparison. Factual ground truth is N/A. Both party-affiliation estimates are excluded.
+
+The wave labels identify report series. Dates bound the surveys described in the reports and do not identify the exact fieldwork for each statement. History Wars prints the estimate stem and statements separately. Promising Revelations prints the statements but only paraphrases the estimation prompt, so the reconstructed prompts are flagged.

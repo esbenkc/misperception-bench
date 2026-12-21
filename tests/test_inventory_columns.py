@@ -62,3 +62,20 @@ class InventoryColumns(unittest.TestCase):
                         dict(fieldwork_pct='')):
             with self.assertRaises(ValueError):
                 validate_wave_references(study, [dict(sample, **invalid)])
+
+    def test_more_in_common_group_estimates(self):
+        studies, _ = inventory()
+        study = next(s for s in studies if s['survey_id'] == 'moreincommon')
+        self.assertNotIn('children', study)
+        self.assertEqual(len(study['questions']), 27)
+        records = [r for group in study['questions'] for r in group['samples']]
+        self.assertEqual(len(records), 51)
+        self.assertEqual(len({(r['question_id'], r['respondent_group'], r['target_group'])
+                              for r in records}), len(records))
+        for group in study['questions']:
+            shares = {}
+            for r in group['samples']:
+                self.assertNotEqual(r['question_id'], 'pr_share_republican')
+                self.assertEqual(r['ground_truth_data_type'], 'N/A')
+                self.assertEqual(r['survey_answer'], shares.setdefault(r['target_group'], r['survey_answer']))
+                self.assertIn('#page=', r['survey_source'])
