@@ -23,3 +23,9 @@ The [v4 dataset](../../results/v4/dataset/pairs.jsonl.gz) retains all 232 record
 ## Moehring et al. — COVID-19 Vaccine Acceptance
 
 The [v4 dataset](../../results/v4/dataset/pairs.jsonl.gz) retains all 23 country results for one question. Filter by `source_id = moehring_2023_vaccine` to recover the estimates and same-survey comparisons.
+
+## Removed questions
+
+| Date | Study | Question | Reason |
+|---|---|---|---|
+| 2026-12-20 | Eurobarometer 519 | [Legal versus irregular residence, 27 countries](eb_sp519_legal_status.csv) | Permit counts and detections cannot establish which population is larger. The non-EU-born share remains in the inventory. |

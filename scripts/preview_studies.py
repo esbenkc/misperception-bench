@@ -246,7 +246,6 @@ function showWaves(cell,samples,study){
  if(paired){
   pairedHeaders(head);
   head.cells[0].textContent='Fieldwork';
-  if(samples[0].analysis_role==='sensitivity')head.cells[5].textContent='Proxy only';
   table.classList.add('statistical');
  }
  if(samples[0].market_code)head.cells[0].textContent='Survey / fieldwork';
@@ -272,15 +271,9 @@ function showWaves(cell,samples,study){
  }
 }
 function inlineComparison(tr,r){
- if(r.analysis_role==='sensitivity'){
-  tr.cells[6].textContent='N/A';
-  tr.insertCell(9).textContent='N/A';
-  tr.insertCell(10).textContent='N/A';
-  return;
- }
  const value=tr.cells[6],date=tr.insertCell(9),source=tr.insertCell(10);
  if(!hasComparison(r)){
-  value.textContent=r.latest_status==='fixed event'?'N/A':r.latest_year?'Same reference':'—';
+  value.textContent=r.latest_status==='fixed event'?'N/A':r.latest_year?'Same reference':r.analysis_role?'Missing':'—';
   date.textContent=source.textContent='—';
   return;
  }
@@ -312,7 +305,7 @@ function statisticalSummary(tr,samples,study){
  }
  completeColumns(tr,summary,study);
  inlineComparison(tr,summary);
- if(recent.length&&recent.length<samples.length)add(tr.cells[6],'small',recent.length+' of '+samples.length+' places');
+ if(recent.length&&recent.length<samples.length)add(tr.cells[6],'small','Missing in '+samples.filter(r=>!hasComparison(r)).map(r=>r.country).join(', '));
 }
 function questionRow(body,study,group){
  const samples=group.samples||[group],item=samples[0];
@@ -465,7 +458,6 @@ function showStudy(study){
  headings[7].textContent='Reference date';
  if(paired){
   pairedHeaders(head);
-  if(study.survey_id==='eb_sp519_immigrant_share')headings[5].textContent='Study GT or proxy';
  }
  el('filter').hidden=survey||study.latest_coverage==='N/A';
  questionDownload(study);
@@ -482,11 +474,11 @@ function showStudy(study){
    ipsos_ageing_2025:'UN projections use 1 January of each year. The older age bands are 65+ and 75+. The younger band includes age 18.',
    ipsos_perils_2024_report:'Reference years differ by question. Wealth measures personal wealth as a proxy for household wealth.',
    burden_ono_2020:'The federal question has one US response. The state question has a separate response from each of the 50 states.',
-   eb_sp519_immigrant_share:'The non-EU-born share uses 1 January 2022, the closest measurement to late 2021 fieldwork. The legal-status item uses a proxy and is for sensitivity analysis only.',
+   eb_sp519_immigrant_share:'The non-EU-born share uses 1 January 2022, the closest measurement to late 2021 fieldwork.',
    ipsos_homicide_2024:'The benchmark uses a 10% change threshold. Some countries lack 2000 or 2024 data. Each row shows the actual years used.'
   };
-  el('studyInfo').textContent=study.fieldwork_dates+' · '+study.unique_questions+' question groups · '+study.latest_coverage+' statistical references with newer values';
-  el('caption').textContent='Ranges cover the displayed places. A dash means no later comparison has been verified. '+notes[study.survey_id];
+  el('studyInfo').textContent=study.fieldwork_dates+' · '+study.unique_questions+(study.unique_questions==='1'?' question · ':' questions · ')+study.latest_coverage+' statistical references with newer values';
+  el('caption').textContent='Ranges cover the displayed places. “Missing” means no later comparable value has been verified. '+notes[study.survey_id];
  }
  if(beliefs){
   const notes={

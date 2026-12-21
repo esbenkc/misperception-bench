@@ -23,4 +23,3 @@ The historical Jewish identity figure comes from Pew’s 2020 survey. The other 
 - Check Hong Kong death shares for all six categories, including the five missing historical measurement years. Keep the denominator and cause definitions consistent.
 - Look for later estimates of migrant stock, religious affiliation and top 1% household wealth across the 30 Ipsos markets.
 - Check for homicide series with exact baseline and end years, especially Thailand (2011 end year). Look for later trends separately.
-- Keep the Eurobarometer legal-status proxy out of primary scoring. Permit counts and detections do not establish the relative population sizes.
