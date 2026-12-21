@@ -1,6 +1,9 @@
 """Keep the study, question and wave views in sync with the inventory schema."""
 import ast
 import csv
+import io
+import shutil
+import subprocess
 import json
 import re
 import unittest
@@ -19,6 +22,30 @@ class InventoryColumns(unittest.TestCase):
         self.assertEqual((len(removed), len(kept)), (45, 270))
         self.assertEqual(len({r['question_id'] for r in removed}), 15)
         self.assertEqual(len({r['question_id'] for r in kept}), 75)
+
+    @unittest.skipUnless(shutil.which('node'), 'Node required to run the browser CSV formatter')
+    def test_full_inventory_csv(self):
+        self.assertEqual(PAGE.count(' download='), 1)
+        studies, _ = inventory()
+        js = PAGE[PAGE.index('function fullQuestion'):PAGE.index('function publisher')]
+        js += PAGE[PAGE.index('function inventoryCSV'):PAGE.index('function updateDownload')]
+        js += "process.stdout.write(inventoryCSV(JSON.parse(require('fs').readFileSync(0,'utf8'))));"
+        result = subprocess.run(['node', '-e', js], input=json.dumps(studies),
+                                text=True, capture_output=True, check=True)
+        records = list(csv.DictReader(io.StringIO(result.stdout)))
+        expected = [(study, sample) for study in studies
+                    for view in study.get('children', [study])
+                    for group in view['questions']
+                    for sample in group.get('samples', [group])]
+        self.assertEqual(len(records), len(expected))
+        for row, (study, sample) in zip(records, expected):
+            self.assertEqual(row['survey_id'], study['survey_id'])
+            self.assertEqual(row['question_id'], sample['question_id'])
+            self.assertEqual(row['human_response_pct'],
+                             sample.get('human_response_pct') or sample.get('human_mean_pct'))
+            if sample['latest_status'] == 'study_recent':
+                for field in ('pct', 'year', 'source', 'source_type'):
+                    self.assertEqual(row['latest_' + field], sample['fieldwork_' + field])
 
     def test_inventory_headers(self):
         tables = re.findall(r'<thead><tr>(.*?)</tr></thead>', PAGE)

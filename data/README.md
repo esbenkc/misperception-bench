@@ -4,6 +4,10 @@
 
 [studies.csv](studies.csv) has one row per study. The `human_ground_truth_metric` column identifies the survey statistic used to score public predictions. For YouGov, `mean` is the survey-weighted mean of respondents’ percentage estimates. The country/state count refers to distinct geographies with published estimates. The example question comes from the linked reference table. The 2022 YouGov study has national results only. Of 45 questions, 44 have a usable reference statistic. The separate reference file retains the human estimates and definition checks for those 44 questions. [See the archived source notes](https://github.com/tanya-bas/misperception-bench/tree/archive/data/v2/yougov_2022_group_shares).
 
+## Download CSV
+
+The single Download CSV button exports all active results as `survey-inventory.csv`, including all studies when search filters are active. Each row represents a displayed survey result. Expandable groups are flattened without duplicating summary rows. Study-specific columns remain blank where they do not apply. Use `human_response_pct` and `human_statistic` for the human result. Comparisons with measured attitudes use `survey_answer`. When `latest_status` is `study_recent`, the export repeats the study-period value, year and source in the recent fields. The raw source files remain unchanged.
+
 ## Comparing references
 
 [YouGov reference pairs](references/yougov_2022_group_shares.csv) holds the supporting percentages, reference dates, source links and limitations by question. The inventory stays at one row per study. Wording combines YouGov’s question stem with the chart label. All numeric values are percentages on a 0–100 scale.
@@ -18,7 +22,7 @@ Run `python3 scripts/preview_studies.py --live` from the repository root to open
 
 ### Ground truth source types
 
-The question CSV records `fieldwork_source_type` and `latest_source_type` separately. These describe how the reference percentage was obtained. The match fields separately describe how closely its definition fits the question.
+The unified CSV records `fieldwork_source_type` and `latest_source_type` separately. These describe how the reference percentage was obtained. The match fields separately describe how closely its definition fits the question.
 
 | Type | Meaning |
 |---|---|
@@ -47,7 +51,7 @@ The [KCL table](references/kcl_mistaken_britain_2026.csv) contains 270 reported 
 
 Use `human_response_pct` together with `human_statistic`. For the five second-order items, `survey_answer` records the independently measured attitude or intention and the factual fields are empty. For the other 70, `fieldwork_answer` records KCL’s original key. Some sources appeared after fieldwork. The linked report pages document the figures and source notes identify underlying providers.
 
-For the 2026 study, we use KCL’s original references and mark a separate latest comparison as N/A. Individual reference years vary. The 15 refreshable questions remain flagged for future reviews. Substudy downloads include every sample in the selected substudy.
+For the 2026 study, we use KCL’s original references and mark a separate latest comparison as N/A. Individual reference years vary. The 15 refreshable questions remain flagged for future reviews. The unified download includes every sample across substudies.
 
 ## Annenberg — Constitution Day Civics Survey
 
@@ -71,7 +75,7 @@ The common human metric is the median. The UK survey uses an interpolated median
 
 ## OECD/INFE — Financial Literacy
 
-The inventory and question CSV use the latest fieldwork per question and market (192 results). Italy has four older results from 2020 retained in the all-years file.
+The inventory and unified CSV use the latest fieldwork per question and market (192 results). Italy has four older results from 2020 retained in the all-years file.
 
 The [196 country results](references/oecd_infe.csv) cover four question groups in 48 markets across the 2020, 2021 CIS and 2023 releases. Only Czechia and Italy have verified eligible fieldwork in the archived 2020 extraction. Report dates and fieldwork dates are separate. The CIS fieldwork window is a report-level range with approximate sample sizes.
 
@@ -101,7 +105,7 @@ The human prediction target is the mean estimate (`human_response_pct`). The sep
 - [André](references/andre_2024_climate_wtp.csv) compares estimated willingness with self-reported willingness in the same sample.
 - [Geiger](references/geiger_2025_pluralistic_ignorance.csv) has one question with five options per country. The estimates were gathered in 2022 and the comparison survey in 2020.
 
-Run `python3 scripts/export_inventory.py /path/to/inventory.html` to create a standalone snapshot with embedded downloads.
+Run `python3 scripts/export_inventory.py /path/to/inventory.html` to create a standalone snapshot with the same single CSV download.
 
 ## Statistical beliefs by geography
 

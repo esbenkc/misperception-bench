@@ -99,7 +99,7 @@ tbody tr:hover{background:#f3f8f7}mark{background:#def3e9;color:#155b48;border-r
 <main><header><strong>LOST IN AVERAGE &nbsp; / &nbsp; SURVEY INVENTORY</strong><span id="status">Saved snapshot</span></header>
 <section id="inventory"><h1>Studies</h1>
 <nav><input type="search" id="search" aria-label="Search studies" placeholder="Search studies or sources">
-<span id="count"></span><a href="studies.csv" download>Download CSV ↓</a></nav>
+<span id="count"></span><a id="download" download="survey-inventory.csv" title="All results across all studies, regardless of search filters">Download CSV ↓</a></nav>
 <div class="frame"><table><thead><tr><th>Study</th><th>Unique questions</th><th>Countries / regions</th><th>Survey year</th><th>One-line description</th><th>Example question</th><th>Question type</th><th>Ground truth data type</th><th>Output data type</th><th>Human ground truth metric</th><th>Sources</th></tr></thead><tbody id="body"></tbody></table></div>
 <p>Select a study or expand a collection to explore questions, survey responses and sources.</p></section>
 <section id="detail" hidden>
@@ -107,7 +107,7 @@ tbody tr:hover{background:#f3f8f7}mark{background:#def3e9;color:#155b48;border-r
 <h1 id="studyTitle"></h1><p id="studyInfo"></p>
 <nav><input type="search" id="find" aria-label="Search questions or sources" placeholder="Search questions or sources">
 <select id="filter" aria-label="Latest reference"><option value="">All questions</option><option value="direct">Direct latest match</option><option value="approximate">Approximate latest match</option><option value="study_recent">Study GT recent enough</option><option value="unresolved">Missing latest</option><option value="fixed event">Fixed period or event</option></select>
-<span id="shown"></span><a id="download" download>Question CSV ↓</a></nav>
+<span id="shown"></span></nav>
 <div class="frame" id="questionFrame"><table><thead><tr><th>Human question</th><th>Countries / regions</th><th>Waves</th><th>Latest human response</th><th>Human ground truth metric</th><th>Ground truth for this wave</th><th>Ground truth timing</th><th>Reference date</th><th>Ground truth source</th><th>Ground truth data type</th><th>Ground truth refreshable?</th></tr></thead>
 <tbody id="questions"></tbody></table></div>
 <p id="caption"></p></section></main>
@@ -157,14 +157,58 @@ function referenceSource(source,item,period){
  }
 }
 let csvURL;
-function questionDownload(study){
+function inventoryCSV(studies){
+ const results=[];
+ for(const study of studies){
+  for(const view of study.children||[study]){
+   for(const group of view.questions||[]){
+    for(const sample of group.samples||[group]){
+     const row={
+      study:study.study,survey_id:study.survey_id,substudy:sample.substudy||'',
+      question_id:sample.question_id,question:fullQuestion(sample.question),
+      country:sample.country||(sample.population?'United Kingdom':study.country),
+      population:sample.population||'',wave:sample.wave||'',
+      survey_year:sample.survey_year||study.survey_year,
+      fieldwork_start:sample.fieldwork_start,fieldwork_end:sample.fieldwork_end,
+      question_type:sample.question_type||view.question_type,
+      output_data_type:sample.output_data_type||view.output_data_type,
+      response_format:sample.response_format||view.output_data_type,
+      human_response_pct:sample.human_response_pct||sample.human_mean_pct,
+      human_statistic:sample.human_statistic||view.human_ground_truth_metric,
+      ground_truth_data_type:sample.ground_truth_data_type,
+      fieldwork_answer:sample.fieldwork_answer,fieldwork_pct:sample.fieldwork_pct,
+      fieldwork_year:sample.fieldwork_year,fieldwork_source:sample.fieldwork_source,
+      latest_answer:sample.latest_answer,latest_pct:sample.latest_pct,
+      latest_year:sample.latest_year,latest_source:sample.latest_source,
+      survey_answer:sample.survey_answer,survey_source:sample.survey_source
+     };
+     // Keep study-specific details, including response distributions and source notes.
+     for(const [key,value] of Object.entries(sample)){
+      if(!(key in row))row[key]=value;
+     }
+     if(row.latest_status==='study_recent'){
+      for(const key of ['pct','answer','year','source','source_type','match']){
+       row['latest_'+key]=row['fieldwork_'+key];
+      }
+     }
+     for(const key of ['fieldwork_dates','source_url','one_line_description','unique_questions',
+         'number_of_countries_states','countries','states_or_regions','example_question',
+         'ground_truth_source','publication_date','as_of']){
+      row[key]=study[key];
+     }
+     results.push(row);
+    }
+   }
+  }
+ }
+ const fields=[...new Set(results.flatMap(Object.keys))];
+ const quote=value=>'"'+String(value??'').replaceAll('"','""')+'"';
+ return [fields.join(','),...results.map(row=>fields.map(key=>quote(row[key])).join(','))].join('\\r\\n');
+}
+function updateDownload(){
  if(csvURL)URL.revokeObjectURL(csvURL);
- if(!study.parent && study.survey_id!=='oecd_infe'){el('download').href=study.references_file;el('download').download='';return}
- const records=study.questions.flatMap(group=>group.samples);
- const quote=v=>'"'+v.replaceAll('"','""')+'"';
- const csv=[Object.keys(records[0]),...records.map(Object.values)].map(line=>line.map(quote).join(',')).join('\\r\\n');
- csvURL=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));
- el('download').href=csvURL;el('download').download=study.survey_id+'.csv';
+ csvURL=URL.createObjectURL(new Blob(['\\uFEFF',inventoryCSV(rows)],{type:'text/csv;charset=utf-8'}));
+ el('download').href=csvURL;
 }
 function sampleLabel(r,study){
  return r.population||r.country||study.country;
@@ -493,7 +537,6 @@ function showStudy(study){
  }
  el('filter').querySelector('[value="study_recent"]').hidden=!statistics;
  el('filter').hidden=groupedResponses(study)||survey||study.latest_coverage==='N/A';
- questionDownload(study);
  el('studyInfo').textContent=[study.country,study.fieldwork_dates,study.questions.length+' questions','References reviewed '+study.as_of].join('  ·  ');
  el('caption').textContent='Score the model’s public-guess prediction against the average percentage estimated by respondents. The main reference is the closest available to fieldwork. Recent GT shows a later reference where available. Questions join the published stem and chart label. The CSV retains the original punctuation. Publication year indicates an unknown measurement date.';
  if(study.parent)el('caption').textContent=survey?'The median is the public prediction target. The separate survey measures the attitude or intention itself. Factual ground truth is inapplicable.':'For the 2026 study we use KCL’s original references. A separate latest comparison is N/A. Expand response details for available subgroups. Original answers follow KCL’s report, including fixed dates and combined measures.';
@@ -615,7 +658,6 @@ function refresh(){
   tr.insertCell().textContent=fullQuestion(r.example_question);
   for(const key of ['question_type','ground_truth_data_type','output_data_type','human_ground_truth_metric'])add(tr.insertCell(),'mark',r[key]);
   const sources=tr.insertCell();sources.textContent=r.ground_truth_source;
-  if(r.references_file&&!r.parent){const link=add(sources,'a',r.survey_id==='oecd_infe'?'All years CSV ↓':r.children?'All responses ↓':'Compare references ↓');link.href=r.references_file;link.download='';link.style.display='block'}
   if(r.source_url.startsWith('https://'))add(sources,'a',r.source_url.includes('github.com/')?'Archive ↗':'Study ↗').href=r.source_url;
  }
  }
@@ -624,12 +666,13 @@ function refresh(){
 el('search').oninput=refresh;
 el('find').oninput=el('filter').onchange=()=>{el('questionFrame').scrollTop=0;refresh()};
 window.onhashchange=()=>{el('find').value='';el('filter').value='';el('questionFrame').scrollTop=0;refresh();window.scrollTo(0,0)};
+updateDownload();
 refresh();
 if(location.protocol==='http:'){
  async function poll(){
   try{
    const res=await fetch('/updates?v='+version,{cache:'no-store'});
-   if(res.status===200){const data=await res.json();if(data.layout!==layout){location.reload();return}rows=data.rows;version=data.version;refresh()}
+   if(res.status===200){const data=await res.json();if(data.layout!==layout){location.reload();return}rows=data.rows;version=data.version;updateDownload();refresh()}
    else if(res.status!==204)throw Error();
    el('status').textContent='● Live · checks every 2 seconds';
   }catch{el('status').textContent='Disconnected · showing last saved data'}
@@ -796,7 +839,7 @@ def inventory():
     return rows, digest.hexdigest()
 
 
-def render():
+def render(*, return_page=False):
     rows, version = inventory()
     if not rows or any(None in r or None in r.values() or not r.get('survey_id') for r in rows):
         raise ValueError('Incomplete CSV')
@@ -804,6 +847,8 @@ def render():
         raise ValueError('Expected one row per study')
     page = PAGE.replace('__LAYOUT__', LAYOUT).replace('__HASH__', version).replace('__ROWS__', json.dumps(rows).replace('<', r'\u003c'))
     HTML.write_text(page, encoding='utf-8')
+    if return_page:
+        return page
     return {'version': version, 'layout': LAYOUT, 'rows': rows}
 
 
