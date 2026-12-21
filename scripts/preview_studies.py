@@ -158,7 +158,7 @@ function completeColumns(tr,r,study,date){
  tr.insertCell(4).textContent=r.human_statistic||study.human_ground_truth_metric;
  tr.insertCell(6).textContent=survey?'N/A':'Study period';
  const year=tr.insertCell(7);
- year.textContent=date||(survey?r.survey_year:r.fieldwork_year)||'Unknown';
+ year.textContent=study.survey_id==='oecd_infe'?'N/A':date||(survey?r.survey_year:r.fieldwork_year)||'Unknown';
  if(r.fieldwork_match==='unknown')add(year,'small','Publication year only');
  if(r.fieldwork_match==='approximate')add(tr.cells[8],'small','Approximate');
  tr.insertCell().textContent=r.ground_truth_data_type;
@@ -308,7 +308,7 @@ function questionRow(body,study,group){
  }
  waveReference(tr,item);
  }
- const dates=item.market_code?[...new Set(samples.map(r=>r.fieldwork_year))].sort():[];
+ const dates=study.survey_id==='inflation_perceived_2025'?[...new Set(samples.map(r=>r.fieldwork_year))].sort():[];
  completeColumns(tr,item,study,dates.join(', '));
  if(item.topic&&metrics.length>1)tr.cells[4].textContent='2023 · Share correct. 2020–21 · Share correct on both items.';
  const panel=body.insertRow();panel.hidden=true;panel.className='history';
