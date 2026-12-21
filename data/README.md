@@ -40,3 +40,11 @@ For the existing benchmark use the [v4 inputs and supplement](../results/v4/data
 Historical tracks and the v4 rebuild read their source tables from local Git history at `7c45e6b`. That commit has the same survey files as the archive. The loader extracts the required tables to a temporary directory and removes them on exit. Use a full Git clone for these commands.
 
 For the original extraction scripts, survey-specific instructions and validation workflows, use the [archive branch](https://github.com/tanya-bas/misperception-bench/tree/archive) in a separate checkout.
+
+## KCL — Mistaken Britain
+
+The [KCL table](references/kcl_mistaken_britain_2026.csv) contains 315 reported results for 90 question groups across nine substudies. Count distinct `question_id` values for question coverage. Wording variants and two derived measures count separately. The explorer shows the first named sample with other available samples underneath. The geography identifies the question's coverage. The population field identifies who answered.
+
+Use `human_response_pct` together with `human_statistic`. For the five second-order items, `survey_answer` records the independently measured attitude or intention and the factual fields are empty. For the other 85, `fieldwork_answer` records KCL’s original key. Some sources appeared after fieldwork. The linked report pages document the figures and source notes identify underlying providers.
+
+The latest review covers 15 refreshable items, including two approximate matches and one unresolved regional ranking. Fixed periods retain only the original key. Substudy downloads include every sample in the selected substudy.

@@ -49,20 +49,31 @@ tbody tr:hover{background:#f3f8f7}mark{background:#def3e9;color:#155b48;border-r
 #detail .source-type{display:block;width:fit-content;background:#e4f1ec;color:#145844;border-radius:4px;font-weight:550;padding:3px 7px;margin:6px 0}
 #detail .source-type[data-kind="Survey estimate"]{background:#ebeffa;color:#344e83}
 #detail .source-type[data-kind="YouGov chart only"]{background:#fdf0d9;color:#825310}
+#body button{font:inherit;color:#006958;border:0;background:none;padding:0;text-align:left;cursor:pointer}
+#body .child{background:#f6faf9}
+#body .child td:first-child{padding-left:26px;border-left:4px solid #92cabb}
+#body tr[data-group]{cursor:pointer;background:#eff7f4}
+#body mark{display:inline-block}
+#body small{line-height:1.4}
+#detail td{overflow-wrap:anywhere}
+#detail td:last-child,#detail th:last-child{width:10%}
+#detail td details{font-size:13px;font-weight:400;overflow-wrap:anywhere}
+#detail summary{color:#006958;font-weight:600}
+#detail details small{border-top:1px solid #d6dfdb;padding:4px 0}
 </style>
 <main><header><strong>LOST IN AVERAGE &nbsp; / &nbsp; SURVEY INVENTORY</strong><span id="status">Saved snapshot</span></header>
 <section id="inventory"><h1>Studies</h1>
 <nav><input type="search" id="search" aria-label="Search studies" placeholder="Search studies or sources">
 <span id="count"></span><a href="studies.csv" download>Download CSV ↓</a></nav>
 <div class="frame"><table><thead><tr><th>Study</th><th>Unique questions</th><th>Countries / states</th><th>Survey year</th><th>One-line description</th><th>Example question</th><th>Question type</th><th>Ground truth data type</th><th>Output data type</th><th>Human ground truth metric</th><th>Sources</th></tr></thead><tbody id="body"></tbody></table></div>
-<p>Select a study to compare average human responses with factual references for each question.</p></section>
+<p>Select a study or expand a collection to explore questions, survey responses and sources.</p></section>
 <section id="detail" hidden>
 <a id="back" href="#studies">← All studies</a>
 <h1 id="studyTitle"></h1><p id="studyInfo"></p>
 <nav><input type="search" id="find" aria-label="Search questions or sources" placeholder="Search questions or sources">
-<select id="filter" aria-label="Latest reference"><option value="">All questions</option><option value="direct">Direct latest match</option><option value="approximate">Approximate latest match</option><option value="unresolved">Missing latest</option><option value="fixed event">Fixed event</option></select>
+<select id="filter" aria-label="Latest reference"><option value="">All questions</option><option value="direct">Direct latest match</option><option value="approximate">Approximate latest match</option><option value="unresolved">Missing latest</option><option value="fixed event">Fixed period or event</option></select>
 <span id="shown"></span><a id="download" download>Question CSV ↓</a></nav>
-<div class="frame" id="questionFrame"><table><thead><tr><th>Human question</th><th>Average human response<small>Public-guess ground truth</small></th><th>Latest factual ground truth</th><th>Latest source</th><th>Factual ground truth closest to study</th><th>Study-period source</th><th>Ground truth refreshable?</th></tr></thead>
+<div class="frame" id="questionFrame"><table><thead><tr><th>Human question</th><th><span id="metric"></span><small>Public-guess ground truth</small></th><th>Latest factual ground truth</th><th>Latest source</th><th>Factual ground truth closest to study</th><th>Study-period source</th><th>Ground truth refreshable?</th></tr></thead>
 <tbody id="questions"></tbody></table></div>
 <p id="caption"></p></section></main>
 <script>
@@ -75,16 +86,18 @@ function fullQuestion(text){
 }
 function publisher(url){
  if(!url)return '';
- const host=new URL(url).hostname;
+ const host=new URL(url).hostname;if(host==='www.kcl.ac.uk')return 'KCL · p. '+url.split('page=').pop();
  const labels={'www2.census.gov':'Census Bureau · ACS','www.census.gov':'Census Bureau','news.gallup.com':'Gallup','www.pewresearch.org':'Pew Research Center','docs.cdn.yougov.com':'YouGov','today.yougov.com':'YouGov chart','www.bls.gov':'Bureau of Labor Statistics','www.airlines.org':'A4A / Ipsos','www.fhwa.dot.gov':'FHWA','www.cdc.gov':'CDC','data.cdc.gov':'CDC'};
  return labels[host]||host;
 }
 function reference(tr,item,period){
  const value=tr.insertCell(),source=tr.insertCell(),pct=item[period+'_pct'],url=item[period+'_source'];
  const fixed=period==='latest'&&item.latest_status==='fixed event';
- value.textContent=pct?pct+'%':'Unavailable';
- if(pct){
-  const match=item[period+'_match'];
+ const answer=item[period+'_answer'] || (pct?pct+'%':'');
+ if(fixed&&!answer){value.textContent='Fixed period';source.textContent='See original source →';return}
+ value.textContent=answer||'Unavailable';
+ if(answer){
+  const match=period==='latest'?item.latest_status:item.fieldwork_match;
   const tag=fixed?'Fixed event':match==='unknown'?'Publication year':match==='approximate'?'Approximate':'';
   add(value,'small',[item[period+'_year'],tag].filter(Boolean).join(' · '));
  }
@@ -96,53 +109,121 @@ function reference(tr,item,period){
    badge.className='source-type';badge.dataset.kind=kind;
   }
  }else source.textContent='No verified source';
- if(item[period+'_notes']){
-  const d=add(source,'details','');add(d,'summary',pct?'Source notes':'Why missing?');add(d,'small',item[period+'_notes']);
+ const notes=[item[period+'_source_detail'],item[period+'_notes']].filter(Boolean).join(' ');
+ if(notes){
+  const d=add(source,'details','');add(d,'summary',answer?'Source notes':'Why missing?');add(d,'small',notes);
+ }
+}
+let csvURL;
+function questionDownload(study){
+ if(csvURL)URL.revokeObjectURL(csvURL);
+ if(!study.parent){el('download').href=study.references_file;el('download').download='';return}
+ const records=study.questions.flatMap(group=>group.samples);
+ const quote=v=>'"'+v.replaceAll('"','""')+'"';
+ const csv=[Object.keys(records[0]),...records.map(Object.values)].map(line=>line.map(quote).join(',')).join('\\r\\n');
+ csvURL=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));
+ el('download').href=csvURL;el('download').download=study.survey_id+'.csv';
+}
+function showKCL(tr,group){
+ const item=group.samples[0],q=tr.cells[0],human=tr.insertCell();
+ if(item.derived_group==='yes')add(q,'small','Combined measure derived from survey items');
+ if(item.response_options){
+  const d=add(q,'details','');add(d,'summary','Response options');
+  for(const option of JSON.parse(item.response_options))add(d,'small',option);
+ }
+ human.textContent=item.human_response_pct+'%';
+ add(human,'small',item.population);
+ if(group.samples.length>1){
+  const d=add(human,'details','');add(d,'summary','All samples ('+group.samples.length+')');
+  for(const r of group.samples)add(d,'small',r.population+' · '+r.human_response_pct+'%');
+ }
+ if(item.option_shares_pct){
+  const d=add(human,'details','');add(d,'summary','Response shares');
+  for(const [key,v] of Object.entries(JSON.parse(item.option_shares_pct)))add(d,'small',key+' · '+v+'%');
+ }
+ if(item.survey_answer){
+
+  reference(tr,item,'survey');
+  tr.insertCell().textContent='N/A';tr.insertCell().textContent='N/A';
+  if(item.fieldwork_notes)add(q,'small',item.fieldwork_notes);
+ }else{
+  reference(tr,item,'latest');reference(tr,item,'fieldwork');
  }
 }
 function showStudy(study){
- el('studyTitle').textContent=study.study;
+ el('studyTitle').textContent=(study.parent?study.parent+' / ':'')+study.study;
+ el('metric').textContent=study.parent?study.human_ground_truth_metric:'Average human response';
+ const survey=study.question_type==='Second-order belief';
+ const headings=el('questionFrame').querySelectorAll('th');
+ headings[2].textContent=survey?'Measured survey response':'Latest factual ground truth';
+ headings[3].textContent=survey?'Survey source':'Latest source';
+ headings[4].textContent=study.parent?'Original factual ground truth':'Factual ground truth closest to study';
+ el('filter').hidden=survey;
+ headings[5].textContent=study.parent?'Original source':'Study-period source';
+ questionDownload(study);
  el('studyInfo').textContent=[study.country,study.fieldwork_dates,study.questions.length+' questions','References reviewed '+study.as_of].join('  ·  ');
- el('download').href=study.references_file;
  el('caption').textContent='Score the model’s public-guess prediction against the average percentage estimated by respondents. The two factual references measure the actual group share. Questions join the published stem and chart label. The CSV retains the original punctuation. Publication year indicates an unknown measurement date.';
+ if(study.parent)el('caption').textContent=survey?'The median is the public prediction target. The separate survey measures the attitude or intention itself. Factual ground truth is inapplicable.':'The first response shown is for the named sample. Expand response details for available subgroups. Original answers follow KCL’s report, including fixed dates and combined measures.';
  const query=el('find').value.trim().toLowerCase(),filter=el('filter').value;
  const body=el('questions');body.replaceChildren();
- for(const item of study.questions){
+ for(const group of study.questions){
+  const item=group.samples?group.samples[0]:group;
   if(filter&&item.latest_status!==filter)continue;
-  if(query&&![fullQuestion(item.question),...Object.values(item),publisher(item.fieldwork_source),publisher(item.latest_source)].join(' ').toLowerCase().includes(query))continue;
+  if(query&&!JSON.stringify(group).toLowerCase().includes(query)&&![fullQuestion(item.question),...Object.values(item),publisher(item.fieldwork_source),publisher(item.latest_source)].join(' ').toLowerCase().includes(query))continue;
   const tr=body.insertRow();tr.insertCell().textContent=fullQuestion(item.question);
+  if(group.samples)showKCL(tr,group);else{
   tr.insertCell().textContent=item.human_mean_pct?item.human_mean_pct+'%':'Unavailable';
   reference(tr,item,'latest');reference(tr,item,'fieldwork');
+  }
   tr.insertCell().textContent=({true:'Yes',false:'No'})[item.ground_truth_refreshable] ?? 'N/A';
  }
  el('shown').textContent=body.rows.length+' of '+study.questions.length;
 }
+const expanded=new Set();
 function refresh(){
- const selected=rows.find(r=>r.questions&&location.hash==='#study/'+encodeURIComponent(r.survey_id));
+ const selected=rows.flatMap(r=>r.children||[r]).find(r=>r.questions&&location.hash==='#study/'+encodeURIComponent(r.survey_id));
  el('inventory').hidden=!!selected;el('detail').hidden=!selected;
- if(selected){showStudy(selected);return}
+ if(selected){if(selected.parent)expanded.add(selected.parent);showStudy(selected);return}
  const body=el('body'),q=el('search').value.trim().toLowerCase();
  body.replaceChildren();
- for(const r of rows){
-  if(![fullQuestion(r.example_question),...Object.values(r)].join(' ').toLowerCase().includes(q))continue;
+ let total=0;
+ for(const root of rows){
+  const matches=r=>Object.values(r).some(v=>typeof v==='string'&&v.toLowerCase().includes(q));
+  const children=root.children||[];
+  if(!matches(root)&&!children.some(matches))continue;
+  total++;
+  const open=expanded.has(root.study);
+  for(const r of [root,...(open?children:[])]){
   const tr=body.insertRow();
   const name=tr.insertCell();
-  if(r.questions){
+  if(r.parent)tr.className='child';
+  if(r.children){
+   tr.dataset.group=r.survey_id;
+   const button=add(name,'button',(open?'▾ ':'▸ ')+r.study);
+   button.setAttribute('aria-expanded',String(open));
+   add(name,'small',r.children.length+' substudies · '+(open?'Collapse':'Expand'));
+   tr.onclick=e=>{
+    if(e.target.closest('a'))return;
+    if(open)expanded.delete(r.study);else expanded.add(r.study);
+    refresh();body.querySelector('[data-group="'+r.survey_id+'"] button').focus({preventScroll:true});
+   };
+  }else if(r.questions){
    const link=add(name,'a',r.study);link.href='#study/'+encodeURIComponent(r.survey_id);
    add(name,'small','View questions →');tr.dataset.link=link.hash;
    tr.onclick=e=>{if(!e.target.closest('a,button,details')&&!window.getSelection().toString())location.hash=link.hash};
   }else name.textContent=r.study;
   tr.insertCell().textContent=r.unique_questions;
   const geo=tr.insertCell();geo.textContent=r.number_of_countries_states;
-  add(geo,'small',r.country+' · '+r.countries+(r.countries==='1'?' country':' countries')+' · '+r.states_or_regions+' states/regions');
+  add(geo,'small',r.parent?r.country:r.country+' · '+r.countries+(r.countries==='1'?' country':' countries')+' · '+r.states_or_regions+' states/regions');
   tr.insertCell().textContent=r.survey_year;tr.insertCell().textContent=r.one_line_description;
   tr.insertCell().textContent=fullQuestion(r.example_question);
   for(const key of ['question_type','ground_truth_data_type','output_data_type','human_ground_truth_metric'])add(tr.insertCell(),'mark',r[key]);
   const sources=tr.insertCell();sources.textContent=r.ground_truth_source;
-  if(r.references_file){const link=add(sources,'a','Compare references ↓');link.href=r.references_file;link.download='';link.style.display='block'}
+  if(r.references_file&&!r.parent){const link=add(sources,'a',r.children?'All responses ↓':'Compare references ↓');link.href=r.references_file;link.download='';link.style.display='block'}
   if(r.source_url.startsWith('https://'))add(sources,'a','Archive ↗').href=r.source_url;
  }
- el('count').textContent=body.rows.length+(body.rows.length===1?' study':' studies');
+ }
+ el('count').textContent=total+(total===1?' study':' studies');
 }
 el('search').oninput=refresh;
 el('find').oninput=el('filter').onchange=()=>{el('questionFrame').scrollTop=0;refresh()};
@@ -165,6 +246,50 @@ if(location.protocol==='http:'){
 LAYOUT = sha256(PAGE.encode()).hexdigest()
 
 
+SUBSTUDIES = {
+    'estimates': ('Statistical beliefs', 'Respondents estimated population shares as percentages.'),
+    'allocation': ('Statistical beliefs · allocation', 'Respondents divided 100% among groups.'),
+    'bands': ('Statistical beliefs · bands', 'Respondents selected a percentage band for births to foreign-born parents.'),
+    'second-order': ('Second-order beliefs', 'Respondents estimated other people’s attitudes and intentions.'),
+    'trends': ('Historical trends', 'Respondents identified changes over time.'),
+    'ranking': ('Ranking', 'Respondents identified which place, group or period ranked first.'),
+    'comparisons': ('Comparisons', 'Respondents compared representation or relative group sizes.'),
+    'claims': ('Factual claims', 'Respondents judged statements about London finances and UK asylum policy.'),
+    'closest': ('Numerical knowledge', 'Respondents chose the closest value for a London statistic.'),
+}
+
+
+def substudies(study, records):
+    result = []
+    for key, (title, description) in SUBSTUDIES.items():
+        groups = {}
+        for r in records:
+            if r['substudy'] == key:
+                groups.setdefault(r['question_id'], []).append(r)
+        questions = [{'samples': group} for group in groups.values()]
+        items = [g[0] for g in groups.values()]
+        first = items[0]
+        def labels(field):
+            return ' / '.join(dict.fromkeys(item[field] for item in items))
+        places = {item['unit_id'].split(':')[0] for item in items}
+        london = 'GB-LND' in places
+        national = 'GBR' in places
+        dates = sorted({(i['fieldwork_start'], i['fieldwork_end']) for i in items})
+        result.append(dict(study, study=title, parent=study['study'],
+            survey_id=study['survey_id']+'-'+key, questions=questions,
+            unique_questions=len(groups), example_question=first['question'],
+            one_line_description=description, question_type=labels('question_type'),
+            ground_truth_data_type=labels('ground_truth_data_type'),
+            human_ground_truth_metric=labels('human_statistic'), output_data_type=labels('output_data_type'),
+            country=' + '.join(p for p, include in [('UK', national), ('London', london)] if include),
+            countries=str(int(national)), states_or_regions=str(int(london)),
+            number_of_countries_states=len(places),
+            fieldwork_dates=', '.join(a+' – '+b for a,b in dates)))
+    if sum(c['unique_questions'] for c in result) != int(study['unique_questions']):
+        raise ValueError('Unexpected KCL question count')
+    return result
+
+
 def inventory():
     raw = CSV.read_bytes()
     rows = list(csv.DictReader(io.StringIO(raw.decode('utf-8')), strict=True))
@@ -180,7 +305,10 @@ def inventory():
         questions = list(csv.DictReader(io.StringIO(content.decode('utf-8')), strict=True))
         if not questions or any(None in q or None in q.values() for q in questions):
             raise ValueError('Incomplete question data')
-        study['questions'] = questions
+        if study['survey_id'] == 'kcl_mistaken_britain_2026':
+            study['children'] = substudies(study, questions)
+        else:
+            study['questions'] = questions
     return rows, digest.hexdigest()
 
 
@@ -200,7 +328,7 @@ class Handler(BaseHTTPRequestHandler):
         try:
             if self.path == '/':
                 payload, mime = HTML.read_bytes(), 'text/html'
-            elif self.path == '/references/yougov_2022_group_shares.csv':
+            elif self.path in ('/references/yougov_2022_group_shares.csv', '/references/kcl_mistaken_britain_2026.csv'):
                 payload, mime = (DATA / self.path[1:]).read_bytes(), 'text/csv'
             elif self.path == '/studies.csv':
                 payload, mime = CSV.read_bytes(), 'text/csv'
