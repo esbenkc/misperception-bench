@@ -45,6 +45,7 @@ tbody tr:hover{background:#f3f8f7}mark{background:#def3e9;color:#155b48;border-r
 #detail summary{color:#526d6a;cursor:pointer;font-size:12px;margin-top:5px}
 #detail select{background:white;border:1px solid #c4d2d0;border-radius:7px;padding:10px;font:inherit}
 #detail input{min-width:150px}
+#detail .regional{border-top:1px solid #bcd9ca;padding-top:6px;margin-top:8px}
 #detail td a{font-weight:550}
 #detail .source-type{display:block;width:fit-content;background:#e4f1ec;color:#145844;border-radius:4px;font-weight:550;padding:3px 7px;margin:6px 0}
 #detail .source-type[data-kind="Survey estimate"]{background:#ebeffa;color:#344e83}
@@ -65,7 +66,7 @@ tbody tr:hover{background:#f3f8f7}mark{background:#def3e9;color:#155b48;border-r
 <section id="inventory"><h1>Studies</h1>
 <nav><input type="search" id="search" aria-label="Search studies" placeholder="Search studies or sources">
 <span id="count"></span><a href="studies.csv" download>Download CSV ↓</a></nav>
-<div class="frame"><table><thead><tr><th>Study</th><th>Unique questions</th><th>Countries / states</th><th>Survey year</th><th>One-line description</th><th>Example question</th><th>Question type</th><th>Ground truth data type</th><th>Output data type</th><th>Human ground truth metric</th><th>Sources</th></tr></thead><tbody id="body"></tbody></table></div>
+<div class="frame"><table><thead><tr><th>Study</th><th>Unique questions</th><th>Countries / regions</th><th>Survey year</th><th>One-line description</th><th>Example question</th><th>Question type</th><th>Ground truth data type</th><th>Output data type</th><th>Human ground truth metric</th><th>Sources</th></tr></thead><tbody id="body"></tbody></table></div>
 <p>Select a study or expand a collection to explore questions, survey responses and sources.</p></section>
 <section id="detail" hidden>
 <a id="back" href="#studies">← All studies</a>
@@ -136,12 +137,18 @@ function showKCL(tr,group){
  }
  human.textContent=item.human_response_pct+'%';
  add(human,'small',item.population);
- if(group.samples.length>1){
-  const d=add(human,'details','');add(d,'summary','All samples ('+group.samples.length+')');
-  for(const r of group.samples)add(d,'small',r.population+' · '+r.human_response_pct+'%');
+ const london=group.samples.find(r=>r.population==='London residents');
+ if(london){
+  add(human,'div',london.human_response_pct+'%').className='regional';
+  add(human,'small',london.population);
+ }
+ const others=group.samples.slice(1).filter(r=>r!==london);
+ if(others.length){
+  const d=add(human,'details','');add(d,'summary','Other samples ('+others.length+')');
+  for(const r of others)add(d,'small',r.population+' · '+r.human_response_pct+'%');
  }
  if(item.option_shares_pct){
-  const d=add(human,'details','');add(d,'summary','Response shares');
+  const d=add(human,'details','');add(d,'summary',london?'UK response shares':'Response shares');
   for(const [key,v] of Object.entries(JSON.parse(item.option_shares_pct)))add(d,'small',key+' · '+v+'%');
  }
  if(item.survey_answer){
@@ -167,6 +174,7 @@ function showStudy(study){
  el('studyInfo').textContent=[study.country,study.fieldwork_dates,study.questions.length+' questions','References reviewed '+study.as_of].join('  ·  ');
  el('caption').textContent='Score the model’s public-guess prediction against the average percentage estimated by respondents. The two factual references measure the actual group share. Questions join the published stem and chart label. The CSV retains the original punctuation. Publication year indicates an unknown measurement date.';
  if(study.parent)el('caption').textContent=survey?'The median is the public prediction target. The separate survey measures the attitude or intention itself. Factual ground truth is inapplicable.':'For the 2026 study we use KCL’s original references. A separate latest comparison is N/A. Expand response details for available subgroups. Original answers follow KCL’s report, including fixed dates and combined measures.';
+ if(study.london_count)el('studyInfo').textContent+=' · London residents are a subgroup of the UK sample ('+study.london_count+' of '+study.unique_questions+' questions).';
  const query=el('find').value.trim().toLowerCase(),filter=el('filter').value;
  const body=el('questions');body.replaceChildren();
  for(const group of study.questions){
@@ -218,6 +226,7 @@ function refresh(){
   tr.insertCell().textContent=r.unique_questions;
   const geo=tr.insertCell();geo.textContent=r.number_of_countries_states;
   add(geo,'small',r.parent?r.country:r.country+' · '+r.countries+(r.countries==='1'?' country':' countries')+' · '+r.states_or_regions+' states/regions');
+  if(r.london_count)add(geo,'small','London breakdown for '+r.london_count+' of '+r.unique_questions);
   tr.insertCell().textContent=r.survey_year;tr.insertCell().textContent=r.one_line_description;
   tr.insertCell().textContent=fullQuestion(r.example_question);
   for(const key of ['question_type','ground_truth_data_type','output_data_type','human_ground_truth_metric'])add(tr.insertCell(),'mark',r[key]);
@@ -274,9 +283,9 @@ def substudies(study, records):
         first = items[0]
         def labels(field):
             return ' / '.join(dict.fromkeys(item[field] for item in items))
-        places = {item['unit_id'].split(':')[0] for item in items}
-        london = 'GB-LND' in places
-        national = 'GBR' in places
+        # unit_id describes the subject of the question, not where respondents live.
+        london_count = sum(any(r['population'] == 'London residents' for r in group)
+                           for group in groups.values())
         dates = sorted({(i['fieldwork_start'], i['fieldwork_end']) for i in items})
         result.append(dict(study, study=title, parent=study['study'],
             survey_id=study['survey_id']+'-'+key, questions=questions,
@@ -284,12 +293,13 @@ def substudies(study, records):
             one_line_description=description, question_type=labels('question_type'),
             ground_truth_data_type=labels('ground_truth_data_type'),
             human_ground_truth_metric=labels('human_statistic'), output_data_type=labels('output_data_type'),
-            country=' + '.join(p for p, include in [('UK', national), ('London', london)] if include),
-            countries=str(int(national)), states_or_regions=str(int(london)),
-            number_of_countries_states=len(places),
+            country='UK + London' if london_count else 'UK', london_count=london_count,
+            countries='1', states_or_regions=str(int(bool(london_count))),
+            number_of_countries_states=2 if london_count else 1,
             fieldwork_dates=', '.join(a+' – '+b for a,b in dates)))
     if sum(c['unique_questions'] for c in result) != int(study['unique_questions']):
         raise ValueError('Unexpected KCL question count')
+    study['london_count'] = sum(child['london_count'] for child in result)
     return result
 
 
