@@ -3,7 +3,7 @@ import ast
 import re
 import unittest
 
-from scripts.preview_studies import PAGE, inventory
+from scripts.preview_studies import PAGE, inventory, validate_wave_references
 
 
 class InventoryColumns(unittest.TestCase):
@@ -44,6 +44,21 @@ class InventoryColumns(unittest.TestCase):
             'appc_house_control_party': ('2024', 'Republican'),
             'appc_senate_control_party': ('2024', 'Democratic'),
         })
-        summary = PAGE.split('function questionRow(')[1].split('function showStudy(')[0]
-        self.assertIn("reference(tr,item,item.survey_answer?'survey':'fieldwork')", summary)
-        self.assertNotIn("reference(tr,item,'latest')", summary)
+        for year in ('2023', '2026'):
+            with self.assertRaises(ValueError):
+                validate_wave_references(appc, [dict(rows[0], fieldwork_year=year)])
+
+    def test_wave_reference_never_uses_latest_comparison(self):
+        renderer = PAGE.split('function waveReference(')[1].split('let csvURL')[0]
+        self.assertNotIn('latest', renderer)
+        self.assertIn('waveReference(tr,item);', PAGE)
+        self.assertIn('waveReference(tr,r,true);', PAGE)
+
+    def test_no_fallback_to_latest_when_wave_data_missing(self):
+        studies, _ = inventory()
+        study = next(s for s in studies if s['survey_id'] == 'yougov_2022_group_shares')
+        sample = study['questions'][0]
+        for invalid in (dict(fieldwork_year='2026'), dict(fieldwork_source=''),
+                        dict(fieldwork_pct='')):
+            with self.assertRaises(ValueError):
+                validate_wave_references(study, [dict(sample, **invalid)])

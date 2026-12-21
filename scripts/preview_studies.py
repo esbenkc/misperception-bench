@@ -5,6 +5,7 @@ from hashlib import sha256
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import io
 import json
+import re
 from pathlib import Path
 
 DATA = Path(__file__).resolve().parents[1] / 'data'
@@ -107,24 +108,22 @@ function publisher(url){
  const labels={'www.annenbergpublicpolicycenter.org':'Annenberg Public Policy Center','www2.census.gov':'Census Bureau · ACS','www.census.gov':'Census Bureau','news.gallup.com':'Gallup','www.pewresearch.org':'Pew Research Center','docs.cdn.yougov.com':'YouGov','today.yougov.com':'YouGov chart','www.bls.gov':'Bureau of Labor Statistics','www.airlines.org':'A4A / Ipsos','www.fhwa.dot.gov':'FHWA','www.cdc.gov':'CDC','data.cdc.gov':'CDC'};
  return labels[host]||host;
 }
-function reference(tr,item,period){
- const value=tr.insertCell(),source=tr.insertCell(),pct=item[period+'_pct'],url=item[period+'_source'];
- if(period==='latest'&&item.latest_status==='N/A'){
-  value.textContent='N/A';source.textContent='N/A';return
- }
- const fixed=period==='latest'&&item.latest_status==='fixed event';
- const answer=item[period+'_answer'] || (pct?pct+'%':'');
- if(fixed&&!answer){value.textContent='Fixed period';source.textContent='Expand question';return}
- if(period==='fieldwork'&&answer){
-  const label=item.response_options?'Correct answer':'Reference value';
-  add(value,'small',label).className='answer-label';
+function waveReference(tr,item,expanded=false){
+ const value=tr.insertCell(),source=tr.insertCell();
+ const survey=!!item.survey_answer;
+ const period=survey?'survey':'fieldwork';
+ const url=item[period+'_source'];
+ const answer=item[period+'_answer']||item.fieldwork_pct+'%';
+ if(survey){
+  if(expanded)add(value,'strong','N/A');
+  add(value,'span',(expanded?'Survey comparison · ':'')+answer);
+ }else{
+  add(value,'small',item.response_options?'Correct answer':'Reference value').className='answer-label';
   add(value,'strong',answer);
- }else value.textContent=answer||'Unavailable';
- if(answer){
-  const match=period==='latest'?item.latest_status:item.fieldwork_match;
-  const tag=fixed?'Fixed event':match==='unknown'?'Publication year':match==='approximate'?'Approximate':'';
-  add(value,'small',[item[period+'_year'],tag].filter(Boolean).join(' · '));
  }
+ const tag=item.fieldwork_match==='unknown'?'Publication year only · measurement year unknown':item.fieldwork_match==='approximate'?'Approximate':'';
+ const year=item[period+'_year']||'Measurement year unknown';
+ add(value,'small',[year,tag].filter(Boolean).join(' · '));
  if(url.startsWith('https://')){
   const link=add(source,'a',publisher(url)+' ↗');link.href=url;link.target='_blank';link.rel='noopener noreferrer';
   const kind=item[period+'_source_type'];
@@ -179,13 +178,8 @@ function showHistory(cell,samples,study){
    for(const [k,v] of Object.entries(JSON.parse(r.option_shares_pct)))add(d,'small',k+' · '+v+'%');
    if(r.pct_dk)add(d,'small','Unsure / no answer · '+(r.pct_dk==='*'?'<1':r.pct_dk)+'%');
   }
-  if(r.survey_answer){
-   reference(tr,r,'survey');
-   const cell=tr.cells[4];
-   cell.prepend('Survey comparison · ');
-   const na=document.createElement('strong');na.textContent='N/A';cell.prepend(na);
-   if(r.fieldwork_notes)add(q,'small',r.fieldwork_notes);
-  }else reference(tr,r,'fieldwork');
+  waveReference(tr,r,true);
+  if(r.survey_answer&&r.fieldwork_notes)add(q,'small',r.fieldwork_notes);
   tr.insertCell().textContent=r.ground_truth_data_type;
  }
 }
@@ -206,7 +200,7 @@ function questionRow(body,study,group){
   add(human,'div',london.human_response_pct+'%').className='regional';
   add(human,'small',london.population);
  }
- reference(tr,item,item.survey_answer?'survey':'fieldwork');
+ waveReference(tr,item);
  if(!item.survey_answer&&(item.latest_answer||item.latest_pct)&&item.latest_status!=='fixed event'){
   const comparison=add(tr.cells[5],'details','');
   add(comparison,'summary','Separate latest comparison');
@@ -396,6 +390,27 @@ def annenberg_children(study, records):
     return children
 
 
+def validate_wave_references(study, questions):
+    """Reject missing references and future-dated replacements before rendering."""
+    for row in questions:
+        key = f"{study['survey_id']}/{row['question_id']}"
+        survey = row['ground_truth_data_type'] == 'N/A'
+        prefix = 'survey' if survey else 'fieldwork'
+        if survey != bool(row.get('survey_answer')):
+            raise ValueError(f'{key}: inconsistent survey comparison')
+        value = row.get(prefix + '_answer') or (not survey and row.get('fieldwork_pct'))
+        if not value or not row.get(prefix + '_source'):
+            raise ValueError(f'{key}: missing wave answer or source')
+        # Earlier historical targets and ranges spanning fieldwork are valid.
+        year = row.get(prefix + '_year', '')
+        first = re.search(r'\b(?:19|20)\d{2}\b', year)
+        end = row.get('fieldwork_end') or study['survey_year']
+        if first and int(first[0]) > int(end[:4]):
+            raise ValueError(f'{key}: reference {year} starts after fieldwork {end}')
+        if row.get('wave') and row.get('substudy') == 'political' and year != end[:4]:
+            raise ValueError(f'{key}: party control must match the survey year')
+
+
 def inventory():
     raw = CSV.read_bytes()
     rows = list(csv.DictReader(io.StringIO(raw.decode('utf-8')), strict=True))
@@ -418,6 +433,7 @@ def inventory():
             raise ValueError(f'{path.name} missing columns {sorted(missing)}')
         if any(not q['ground_truth_data_type'].strip() for q in questions):
             raise ValueError(f'{path.name} missing ground truth type')
+        validate_wave_references(study, questions)
         if study['survey_id'] == 'kcl_mistaken_britain_2026':
             study['children'] = substudies(study, questions)
         elif study['survey_id'] == 'annenberg_civics':
