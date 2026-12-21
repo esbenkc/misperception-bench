@@ -41,7 +41,7 @@ tbody tr:hover{background:#f3f8f7}mark{background:#def3e9;color:#155b48;border-r
 #detail td:nth-child(2),#detail td:nth-child(3),#detail td:nth-child(5){width:12%;font-weight:650;font-size:16px}
 #detail td:nth-child(3),#detail th:nth-child(3),#detail td:nth-child(5),#detail th:nth-child(5){border-left:1px solid #d6dfdb}
 #detail td:nth-child(2){background:#eef6f1}
-#detail td small{font-size:12px}
+#detail th small{color:#cef2e5;font-weight:500}#detail td small{font-size:12px}
 #detail summary{color:#526d6a;cursor:pointer;font-size:12px;margin-top:5px}
 #detail select{background:white;border:1px solid #c4d2d0;border-radius:7px;padding:10px;font:inherit}
 #detail input{min-width:150px}
@@ -52,14 +52,14 @@ tbody tr:hover{background:#f3f8f7}mark{background:#def3e9;color:#155b48;border-r
 <nav><input type="search" id="search" aria-label="Search studies" placeholder="Search studies or sources">
 <span id="count"></span><a href="studies.csv" download>Download CSV ↓</a></nav>
 <div class="frame"><table><thead><tr><th>Study</th><th>Unique questions</th><th>Countries / states</th><th>Survey year</th><th>One-line description</th><th>Example question</th><th>Question type</th><th>Ground truth data type</th><th>Output data type</th><th>Sources</th></tr></thead><tbody id="body"></tbody></table></div>
-<p>Select a study to compare human estimates and ground truth for each question.</p></section>
+<p>Select a study to compare average human responses with factual references for each question.</p></section>
 <section id="detail" hidden>
 <a id="back" href="#studies">← All studies</a>
 <h1 id="studyTitle"></h1><p id="studyInfo"></p>
 <nav><input type="search" id="find" aria-label="Search questions or sources" placeholder="Search questions or sources">
 <select id="filter" aria-label="Latest reference"><option value="">All questions</option><option value="direct">Direct latest match</option><option value="approximate">Approximate latest match</option><option value="unresolved">Missing latest</option><option value="fixed event">Fixed event</option></select>
 <span id="shown"></span><a id="download" download>Question CSV ↓</a></nav>
-<div class="frame" id="questionFrame"><table><thead><tr><th>Human question</th><th>Human mean</th><th>Latest ground truth</th><th>Latest source</th><th>Ground truth closest to study</th><th>Study-period source</th></tr></thead>
+<div class="frame" id="questionFrame"><table><thead><tr><th>Human question</th><th>Average human response<small>Public-guess ground truth</small></th><th>Latest factual ground truth</th><th>Latest source</th><th>Factual ground truth closest to study</th><th>Study-period source</th></tr></thead>
 <tbody id="questions"></tbody></table></div>
 <p id="caption"></p></section></main>
 <script>
@@ -93,7 +93,7 @@ function showStudy(study){
  el('studyTitle').textContent=study.study;
  el('studyInfo').textContent=[study.country,study.fieldwork_dates,study.questions.length+' questions','References reviewed '+study.as_of].join('  ·  ');
  el('download').href=study.references_file;
- el('caption').textContent='Human mean is the average percentage estimated by respondents. Wording combines the published question stem and chart label. Publication year indicates an unknown measurement date.';
+ el('caption').textContent='Score the model’s public-guess prediction against the average percentage estimated by respondents. The two factual references measure the actual group share. Wording combines the published question stem and chart label. Publication year indicates an unknown measurement date.';
  const query=el('find').value.trim().toLowerCase(),filter=el('filter').value;
  const body=el('questions');body.replaceChildren();
  for(const item of study.questions){
