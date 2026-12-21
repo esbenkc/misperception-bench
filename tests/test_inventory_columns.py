@@ -1,5 +1,6 @@
 """Keep the study, question and wave views in sync with the inventory schema."""
 import ast
+import json
 import re
 import unittest
 
@@ -127,3 +128,24 @@ class InventoryColumns(unittest.TestCase):
             joint = r['topic'] == 'Compound interest' and r['publication_year'] != '2023'
             self.assertEqual(r['human_statistic'] == 'Share correct on both items', joint)
             self.assertEqual('both answers correct' in r['fieldwork_answer'], joint)
+
+    def test_oecd_respondent_choices(self):
+        studies, _ = inventory()
+        study = next(s for s in studies if s['survey_id'] == 'oecd_infe')
+        for group in study['questions']:
+            for row in group['samples']:
+                options = json.loads(row['response_options'] or '[]')
+                purchasing_power = row['question_id'] == 'oecd_qk3_time_value_money'
+                self.assertEqual(bool(row['volunteered_option']), purchasing_power)
+                if purchasing_power:
+                    self.assertEqual(len(options), 3)
+                    self.assertTrue(row['volunteered_option'].startswith('It depends'))
+                    self.assertNotIn(row['volunteered_option'], options)
+                    self.assertEqual(options[-1], 'Less than they could buy today')
+                elif 'choice' in row['response_format'].lower():
+                    self.assertEqual(options, ['More than $110', 'Exactly $110', 'Less than $110',
+                                               'Impossible to tell from the information given'])
+                elif row['response_format'] == 'True / false':
+                    self.assertEqual(options, ['True', 'False'])
+                else:
+                    self.assertFalse(options)

@@ -74,6 +74,9 @@ tbody tr:hover{background:#f3f8f7}mark{background:#def3e9;color:#155b48;border-r
 #detail .waves th{position:static;background:#365d5e;width:auto}
 #detail .waves td{font-size:13px;font-weight:400;width:auto;border-left:0;background:white}
 #detail .waves th:nth-child(3){width:22%}
+#detail .waves:has(.choices) th:nth-child(6){width:13%}
+#detail .waves .choices{margin:6px 0;padding-left:1.6em}
+#detail .waves .choices li{padding:2px 0}
 #detail .waves th:nth-child(9){width:13%}
 #detail .waves td:nth-child(6){background:#edf7f1;border-left:3px solid #7ebca3}
 #detail .waves td strong{display:block;color:#104f41;font-size:15px}
@@ -196,7 +199,12 @@ function showHistory(cell,samples,study){
   if(r.wording_status)add(q,'small',r.wording_status);
   if(r.derived_group==='yes')add(q,'small','Derived measure');
   if(r.response_format)add(q,'small',r.response_format);
-  if(r.response_options){
+  if(r.response_options && study.survey_id==='oecd_infe'){
+   if(r.response_format==='Number and multiple choice')add(q,'small','Choices for the five-year balance');
+   const list=add(q,'ol','');list.type='A';list.className='choices';
+   for(const opt of JSON.parse(r.response_options))add(list,'li',opt);
+   if(r.volunteered_option)add(q,'small','Accepted only if volunteered — '+r.volunteered_option);
+  }else if(r.response_options){
    const d=add(q,'details','');add(d,'summary','Response options');
    for(const opt of JSON.parse(r.response_options))add(d,'small',opt);
   }
