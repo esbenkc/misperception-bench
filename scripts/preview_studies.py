@@ -33,7 +33,7 @@ tbody tr:hover{background:#f3f8f7}mark{background:#def3e9;color:#155b48;border-r
 <h1>Studies</h1>
 <nav><input type="search" id="search" aria-label="Search studies" placeholder="Search studies or sources">
 <span id="count"></span><a href="studies.csv" download>Download CSV ↓</a></nav>
-<div class="frame"><table><thead><tr><th>Study</th><th>Unique questions</th><th>Geographic coverage</th><th>Year</th><th>Summary</th><th>Question type</th><th>Ground truth data type</th><th>Output data type</th><th>Ground truth sources</th></tr></thead><tbody id="body"></tbody></table></div>
+<div class="frame"><table><thead><tr><th>Study</th><th>Unique questions</th><th>Geographic coverage</th><th>Survey year</th><th>Summary</th><th>Question type</th><th>Ground truth data type</th><th>Output data type</th><th>Ground truth years</th><th>Ground truth sources</th></tr></thead><tbody id="body"></tbody></table></div>
 <p>Geography counts separate national and subnational estimates. Definition match describes how closely each statistic fits the survey question.</p></main>
 <script>
 let rows=__ROWS__,version="__HASH__";
@@ -51,6 +51,10 @@ function refresh(){
   add(geo,'small',r.countries+(r.countries==='1'?' country':' countries')+' · '+r.states_or_regions+' states/regions');
   tr.insertCell().textContent=r.survey_year;tr.insertCell().textContent=r.summary;
   for(const key of ['question_type','ground_truth_data_type','output_data_type'])add(tr.insertCell(),'mark',r[key]);
+  const years=tr.insertCell();years.style.minWidth='160px';
+  years.textContent=r.ground_truth_year+' · '+r.ground_truth_year_coverage;
+  add(years,'small',r.ground_truth_year_basis);
+  const detail=add(years,'details','');add(detail,'summary','Year counts');add(detail,'small',r.ground_truth_year_counts);
   const sources=tr.insertCell();sources.textContent=r.ground_truth_source;
   add(sources,'small','Definition match · '+r.definition_match);
   if(r.source_url.startsWith('https://'))add(sources,'a','Item-level sources ↗').href=r.source_url;
