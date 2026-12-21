@@ -1,4 +1,5 @@
 """Keep the study, question and wave views in sync with the inventory schema."""
+from collections import Counter
 import ast
 import csv
 import io
@@ -8,7 +9,7 @@ import json
 import re
 import unittest
 
-from scripts.preview_studies import DATA, PAGE, inventory, validate_wave_references
+from scripts.preview_studies import DATA, OUTPUT_TYPES, PAGE, inventory, validate_wave_references
 
 
 class InventoryColumns(unittest.TestCase):
@@ -69,11 +70,31 @@ class InventoryColumns(unittest.TestCase):
         for row, (study, sample) in zip(records, expected):
             self.assertEqual(row['survey_id'], study['survey_id'])
             self.assertEqual(row['question_id'], sample['question_id'])
+            self.assertEqual(row['output_data_type'], sample['output_data_type'])
             self.assertEqual(row['human_response_pct'],
                              sample.get('human_response_pct') or sample.get('human_mean_pct'))
             if sample['latest_status'] == 'study_recent':
                 for field in ('pct', 'year', 'source', 'source_type'):
                     self.assertEqual(row['latest_' + field], sample['fieldwork_' + field])
+
+    def test_output_types(self):
+        with (DATA / 'v4.csv').open(encoding='utf-8-sig', newline='') as f:
+            rows = list(csv.DictReader(f))
+        self.assertEqual(set(OUTPUT_TYPES), {
+            'Percentage', 'Count out of N', 'Percentage allocation', 'Number', 'Binary',
+            'Multiple choice', 'Ranking', 'Ordinal scale', 'Percentage bands',
+        })
+        self.assertEqual({r['output_data_type'] for r in rows}, set(OUTPUT_TYPES) - {'Ranking'})
+        counts = Counter(r['response_format'] for r in rows if r['output_data_type'] == 'Count out of N')
+        self.assertEqual(counts, {'Count out of 10': 452, 'Count out of 100': 688})
+        for study in inventory()[0]:
+            observed = {r['output_data_type'] for r in rows if r['survey_id'] == study['survey_id']}
+            self.assertEqual(set(study['output_data_type'].split(' / ')), observed)
+        for row in rows:
+            if row['response_format'] in ('Percentage bands', 'Multiple choice', 'Number'):
+                self.assertEqual(row['output_data_type'], row['response_format'])
+            if row['response_format'] == 'Integer':
+                self.assertEqual(row['output_data_type'], 'Number')
 
     def test_inventory_headers(self):
         tables = re.findall(r'<thead><tr>(.*?)</tr></thead>', PAGE)
@@ -199,7 +220,7 @@ class InventoryColumns(unittest.TestCase):
         rankings = [r for child in kcl['children'] for g in child['questions']
                     for r in g['samples'] if r['human_statistic'] == 'Correct first choice']
         self.assertEqual((len(rankings), len({r['question_id'] for r in rankings})), (7, 7))
-        self.assertEqual({r['output_data_type'] for r in rankings}, {'First choice'})
+        self.assertEqual({r['output_data_type'] for r in rankings}, {'Multiple choice'})
         self.assertFalse(any(r['response_format'] == 'True / false' for r in rows))
         for r in rows:
             self.assertTrue(0 <= float(r['human_response_pct']) <= 100)

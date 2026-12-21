@@ -13,6 +13,22 @@ Each question has one type across all countries, groups and waves. The response 
 - **Second-order belief** covers estimates of what other people believe, support or intend.
 - **Conspiracy belief** covers endorsement of conspiracy claims. Items scored for factual correctness remain factual knowledge.
 
+## Output data types
+
+Each row has one `output_data_type` describing what respondents were asked to give. The inventory lists every type used by each study. The human scoring metric and original response options remain separate.
+
+| Output data type | Meaning |
+|---|---|
+| Percentage | A directly reported percent, including inflation rates |
+| Count out of N | A count with a denominator of 10 or 100 recorded in `response_format`. Human estimates in `human_response_pct` already use the percentage scale. |
+| Percentage allocation | Shares constrained to total 100% across categories |
+| Number | An absolute amount or duration, including monetary amounts and years |
+| Binary | Yes/no or true/false, with any uncertainty option preserved |
+| Multiple choice | A named alternative, closest value or first choice. DHS linked items use the final choice. |
+| Ranking | A full ordering. The four KCL items are [archived](exclusions/kcl_2026_rankings.csv). |
+| Ordinal scale | Ordered judgments of accuracy, certainty or relative magnitude |
+| Percentage bands | Selection from predefined percentage ranges |
+
 ## Download CSV
 
 The single Download CSV button exports all active results as `survey-inventory.csv`, including all studies when search filters are active. Each row represents a displayed survey result. Expandable groups are flattened without duplicating summary rows. Study-specific columns remain blank where they do not apply. Use `human_response_pct` and `human_statistic` for the human result. Comparisons with measured attitudes use `survey_answer`. When `latest_status` is `study_recent`, the export repeats the study-period value, year and source in the recent fields. The raw source files remain unchanged.

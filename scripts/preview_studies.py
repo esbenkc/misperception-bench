@@ -11,6 +11,21 @@ from pathlib import Path
 DATA = Path(__file__).resolve().parents[1] / 'data'
 CSV = DATA / 'studies.csv'
 QUESTION_TYPES = {'Statistical belief', 'Factual knowledge', 'Second-order belief', 'Conspiracy belief'}
+OUTPUT_TYPES = (
+    'Percentage', 'Count out of N', 'Percentage allocation', 'Number', 'Binary',
+    'Multiple choice', 'Ranking', 'Ordinal scale', 'Percentage bands',
+)
+FORMAT_TYPES = {
+    **{label: label for label in OUTPUT_TYPES},
+    'Count out of 10': 'Count out of N',
+    'Count out of 100': 'Count out of N',
+    'Integer': 'Number',
+    'Single choice': 'Multiple choice',
+    'Two linked questions': 'Multiple choice',
+    'True / false': 'Binary',
+    'Yes / No / Don’t know': 'Binary',
+    'Four-point accuracy scale': 'Ordinal scale',
+}
 HTML = DATA / 'index.html'
 
 PAGE = """<!doctype html>
@@ -250,6 +265,7 @@ function questionDetails(q,r,study){
   if(r.response_option)add(q,'strong','Option · '+r.response_option).style.display='block';
   if(r.wording_status)add(q,'small',r.wording_status);
   if(r.derived_group==='yes')add(q,'small','Derived measure');
+  if(r.output_data_type && r.output_data_type!==r.response_format)add(q,'small',r.output_data_type);
   if(r.response_format)add(q,'small',r.response_format);
   if(r.response_options && study.survey_id==='oecd_infe'){
    if(r.response_format==='Number and multiple choice')add(q,'small','Choices for the five-year balance');
@@ -390,6 +406,8 @@ function questionRow(body,study,group){
  if(button)button.setAttribute('aria-expanded','false');
  else q.textContent=title;
  if(study.question_type.includes(' / '))add(q,'small',item.question_type);
+ if(!single && study.output_data_type.includes(' / '))
+  add(q,'small',[...new Set(samples.map(r=>r.output_data_type))].join(' / '));
  if(item.topic)add(q,'small',item.topic);
  if(single){
   questionDetails(q,item,study);
@@ -659,7 +677,10 @@ function refresh(){
   tr.insertCell().textContent=fullQuestion(r.example_question);
   const types=tr.insertCell();
   for(const label of r.question_type.split(' / '))add(types,'mark',label);
-  for(const key of ['ground_truth_data_type','output_data_type','human_ground_truth_metric'])add(tr.insertCell(),'mark',r[key]);
+  add(tr.insertCell(),'mark',r.ground_truth_data_type);
+  const outputs=tr.insertCell();
+  for(const label of r.output_data_type.split(' / '))add(outputs,'mark',label);
+  add(tr.insertCell(),'mark',r.human_ground_truth_metric);
   const sources=tr.insertCell();sources.textContent=r.ground_truth_source;
   if(r.source_url.startsWith('https://'))add(sources,'a',r.source_url.includes('github.com/')?'Archive ↗':'Study ↗').href=r.source_url;
  }
@@ -700,6 +721,27 @@ SUBSTUDIES = {
 }
 
 
+def output_labels(records):
+    observed = {r['output_data_type'] for r in records}
+    return ' / '.join(label for label in OUTPUT_TYPES if label in observed)
+
+
+def assign_output_types(study, records):
+    for row in records:
+        # KCL records distinguish several tasks with the same fixed-choice format.
+        label = row.get('output_data_type')
+        if not label:
+            fmt = row.get('response_format') or study['output_data_type']
+            label = FORMAT_TYPES.get(fmt)
+            if study['survey_id'] == 'conspiracy_2020' and fmt == 'Five response options':
+                label = 'Ordinal scale'
+        if label not in OUTPUT_TYPES:
+            raise ValueError(f"Unknown output type for {row['question_id']}")
+        row['output_data_type'] = label
+    if study['output_data_type'] != output_labels(records):
+        raise ValueError(f"Unexpected output types for {study['survey_id']}: {output_labels(records)}")
+
+
 def substudies(study, records):
     result = []
     for key, (title, description) in SUBSTUDIES.items():
@@ -721,7 +763,7 @@ def substudies(study, records):
             unique_questions=len(groups), example_question=first['question'],
             one_line_description=description, question_type=labels('question_type'),
             ground_truth_data_type=labels('ground_truth_data_type'),
-            human_ground_truth_metric=labels('human_statistic'), output_data_type=labels('output_data_type'),
+            human_ground_truth_metric=labels('human_statistic'), output_data_type=output_labels(r for g in groups.values() for r in g),
             country='UK + London' if london_count else 'UK', london_count=london_count,
             countries='1', states_or_regions=str(int(bool(london_count))),
             number_of_countries_states=2 if london_count else 1,
@@ -734,13 +776,13 @@ def substudies(study, records):
 
 def annenberg_children(study, records):
     sections = [
-        ('civic', 'Civic knowledge', 'Constitutional fact', 'Single choice / integer', 'How do US government institutions work?'),
-        ('misconceptions', 'Constitutional misconceptions', 'Legal fact', 'Four-point accuracy scale', 'Respondents rated claims about rights and government powers.'),
-        ('political', 'Political knowledge', 'Government records', 'Single choice', 'Which party controlled each chamber of Congress?'),
-        ('statistic', 'Statistical beliefs', 'Statistic', 'Percentage', 'How often did Supreme Court justices agree or split 8–1?'),
+        ('civic', 'Civic knowledge', 'Constitutional fact', 'How do US government institutions work?'),
+        ('misconceptions', 'Constitutional misconceptions', 'Legal fact', 'Respondents rated claims about rights and government powers.'),
+        ('political', 'Political knowledge', 'Government records', 'Which party controlled each chamber of Congress?'),
+        ('statistic', 'Statistical beliefs', 'Statistic', 'How often did Supreme Court justices agree or split 8–1?'),
     ]
     children = []
-    for key, title, truth, fmt, description in sections:
+    for key, title, truth, description in sections:
         groups = {}
         for r in sorted(records, key=lambda r: r['fieldwork_end'], reverse=True):
             if r['substudy'] == key:
@@ -753,7 +795,7 @@ def annenberg_children(study, records):
             questions=[{'samples': group} for group in groups.values()],
             unique_questions=len(groups), example_question=samples[0]['question'],
             one_line_description=description, question_type=samples[0]['question_type'], ground_truth_data_type=truth,
-            human_ground_truth_metric=samples[0]['human_statistic'], output_data_type=fmt,
+            human_ground_truth_metric=samples[0]['human_statistic'], output_data_type=output_labels(samples),
             latest_coverage='N/A' if key in ('civic', 'misconceptions') else 'Available'))
     if sum(c['unique_questions'] for c in children) != int(study['unique_questions']):
         raise ValueError('Unexpected Annenberg question count')
@@ -828,6 +870,7 @@ def inventory():
         validate_wave_references(study, questions)
         if study['survey_id'] == 'oecd_infe':
             questions = latest_oecd_results(questions)
+        assign_output_types(study, questions)
         if study['survey_id'] == 'kcl_mistaken_britain_2026':
             study['children'] = substudies(study, questions)
         elif study['survey_id'] == 'annenberg_civics':
