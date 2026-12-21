@@ -34,7 +34,7 @@ tbody tr:hover{background:#f3f8f7}mark{background:#def3e9;color:#155b48;border-r
 #back{display:inline-block;margin-top:22px}
 #detail h1{margin-top:8px;font-size:clamp(23px,3vw,32px)}
 #detail .frame{max-height:65vh}
-#detail table{border-collapse:separate;border-spacing:0;min-width:1030px}
+#detail table{border-collapse:separate;border-spacing:0;min-width:1140px}
 #detail th{position:sticky;top:0;z-index:1}
 #detail td{min-width:0;font-variant-numeric:tabular-nums}
 #detail td:first-child{width:31%;font-weight:500}
@@ -72,8 +72,8 @@ tbody tr:hover{background:#f3f8f7}mark{background:#def3e9;color:#155b48;border-r
 #detail .waves{background:white;min-width:0;table-layout:fixed}
 #detail .waves th{position:static;background:#365d5e;width:auto}
 #detail .waves td{font-size:13px;font-weight:400;width:auto;border-left:0;background:white}
-#detail .waves th:nth-child(3){width:30%}
-#detail .waves th:nth-child(6){width:18%}
+#detail .waves th:nth-child(3){width:26%}
+#detail .waves th:nth-child(6){width:16%}
 #detail .waves td:nth-child(5){background:#edf7f1;border-left:3px solid #7ebca3}
 #detail .waves td strong{display:block;color:#104f41;font-size:15px}
 #detail .waves .answer-label{margin:0 0 4px;color:#365d51;font-weight:600}
@@ -90,7 +90,7 @@ tbody tr:hover{background:#f3f8f7}mark{background:#def3e9;color:#155b48;border-r
 <nav><input type="search" id="find" aria-label="Search questions or sources" placeholder="Search questions or sources">
 <select id="filter" aria-label="Latest reference"><option value="">All questions</option><option value="direct">Direct latest match</option><option value="approximate">Approximate latest match</option><option value="unresolved">Missing latest</option><option value="fixed event">Fixed period or event</option></select>
 <span id="shown"></span><a id="download" download>Question CSV ↓</a></nav>
-<div class="frame" id="questionFrame"><table><thead><tr><th>Human question</th><th>Countries / regions</th><th>Waves</th><th>Latest human response<small id="metric"></small></th><th>Latest factual ground truth</th><th>Latest source</th><th>Ground truth refreshable?</th></tr></thead>
+<div class="frame" id="questionFrame"><table><thead><tr><th>Human question</th><th>Countries / regions</th><th>Waves</th><th>Latest human response<small id="metric"></small></th><th>Latest factual ground truth</th><th>Latest source</th><th>Ground truth data type</th><th>Ground truth refreshable?</th></tr></thead>
 <tbody id="questions"></tbody></table></div>
 <p id="caption"></p></section></main>
 <script>
@@ -154,7 +154,7 @@ function sampleLabel(r,study){
 function showHistory(cell,samples,study){
  const table=add(cell,'table','');table.className='waves';
  const head=table.createTHead().insertRow();
- for(const name of ['Wave / mode','Country / region','Question wording','Human response','Ground truth for this wave','Reference source'])add(head,'th',name);
+ for(const name of ['Wave / mode','Country / region','Question wording','Human response','Ground truth for this wave','Reference source','Ground truth data type'])add(head,'th',name);
  const body=table.createTBody();
  for(const r of samples){
   const tr=body.insertRow(),date=tr.insertCell();
@@ -186,6 +186,7 @@ function showHistory(cell,samples,study){
    const na=document.createElement('strong');na.textContent='N/A';cell.prepend(na);
    if(r.fieldwork_notes)add(q,'small',r.fieldwork_notes);
   }else reference(tr,r,'fieldwork');
+  tr.insertCell().textContent=r.ground_truth_data_type;
  }
 }
 function questionRow(body,study,group){
@@ -214,9 +215,10 @@ function questionRow(body,study,group){
   const label=item.latest_status==='unresolved'?'Study reference only · latest unavailable':item.wave?'Latest wave answer key':'Study reference';
   add(tr.cells[4],'small',label);
  }
+ tr.insertCell().textContent=item.ground_truth_data_type;
  tr.insertCell().textContent=({true:'Yes',false:'No'})[item.ground_truth_refreshable] ?? 'N/A';
  const panel=body.insertRow();panel.hidden=true;panel.className='history';
- const cell=panel.insertCell();cell.colSpan=7;
+ const cell=panel.insertCell();cell.colSpan=tr.cells.length;
  button.onclick=()=>{
   if(!cell.children.length)showHistory(cell,samples,study);
   panel.hidden=!panel.hidden;
@@ -405,6 +407,13 @@ def inventory():
         questions = list(csv.DictReader(io.StringIO(content.decode('utf-8')), strict=True))
         if not questions or any(None in q or None in q.values() for q in questions):
             raise ValueError('Incomplete question data')
+        required = {'question_id', 'question', 'ground_truth_data_type', 'ground_truth_refreshable',
+                    'fieldwork_source', 'latest_source', 'latest_status'}
+        missing = required.difference(questions[0])
+        if missing:
+            raise ValueError(f'{path.name} missing columns {sorted(missing)}')
+        if any(not q['ground_truth_data_type'].strip() for q in questions):
+            raise ValueError(f'{path.name} missing ground truth type')
         if study['survey_id'] == 'kcl_mistaken_britain_2026':
             study['children'] = substudies(study, questions)
         elif study['survey_id'] == 'annenberg_civics':
