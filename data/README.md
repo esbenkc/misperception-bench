@@ -48,3 +48,11 @@ The [KCL table](references/kcl_mistaken_britain_2026.csv) contains 315 reported 
 Use `human_response_pct` together with `human_statistic`. For the five second-order items, `survey_answer` records the independently measured attitude or intention and the factual fields are empty. For the other 85, `fieldwork_answer` records KCL’s original key. Some sources appeared after fieldwork. The linked report pages document the figures and source notes identify underlying providers.
 
 For the 2026 study, we use KCL’s original references and mark a separate latest comparison as N/A. Individual reference years vary. The 15 refreshable questions remain flagged for future reviews. Substudy downloads include every sample in the selected substudy.
+
+## Annenberg — Constitution Day Civics Survey
+
+The [retained records](references/annenberg_civics.csv) cover 19 questions and 32 question–wave results in four substudies. Eight open-recall measures are excluded, leaving six waves in 2020–2024. The parallel 2022 phone and online samples count separately. Changes across survey modes may affect comparisons.
+
+Expand a question to read the wording recorded for each wave, the sample and method, the human result and the answer key for that date. The summary uses the most recent fieldwork end date for that question. Geography counts refer to respondent locations. Additional demographic breakdowns do not increase the wave or geography counts.
+
+The Annenberg source links point to survey results. Source notes identify the basis for the key. The archived numeric distribution uses percentage bands and the published mean. The 2025–26 Supreme Court comparison is a proxy because unanimity can include votes with fewer than nine participating justices. The 2023 study's original approximate answer remains separate.
