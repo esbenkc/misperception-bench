@@ -13,7 +13,7 @@
 - **Comparability** takes priority over recency. The 2021 and 2025 ACS one-year tables use the same methods for 18 items. Age 18+ totals come from B01001 (subtract cells 3–6 and 27–30 from the total). For race and ethnicity subtract cells 3–6 and 18–21 in the corresponding B01001 series. B15001 sums the educational categories across ages and sexes. Income and homeownership measure households or occupied units. Each calculated rate includes its numerator and denominator in the notes. Reference years reflect measurement, including when reports were published later.
 - Use the fieldwork column to compare historical estimates with contemporaneous statistics. The latest column supports present-day factual evaluation. The original human estimates and the frozen v4 benchmark remain unchanged.
 
-Run `python3 scripts/preview_studies.py --live` from the repository root to open the [live inventory](http://127.0.0.1:8764/). The table checks for updates every two seconds. Without `--live`, the command writes a standalone copy to `data/index.html`.
+Run `python3 scripts/preview_studies.py --live` from the repository root to open the [live inventory](http://127.0.0.1:8764/). Select a study name to open its questions. Each row shows the human mean and both dated references with source links and expandable notes. The table checks the inventory and question files for updates every two seconds. Without `--live`, the command writes a standalone copy to `data/index.html`.
 
 ## Historical sources
 

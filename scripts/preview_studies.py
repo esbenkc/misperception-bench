@@ -28,25 +28,98 @@ td,th{padding:14px 12px;text-align:left;border-bottom:1px solid #e2e9e6;vertical
 th{background:#193e40;color:white;font-size:12px}td:first-child{min-width:145px;font-weight:650}
 td:nth-child(5),td:nth-child(6){min-width:190px}td:last-child{min-width:210px}small{display:block;color:#526d6a;margin:6px 0;font-weight:400}
 tbody tr:hover{background:#f3f8f7}mark{background:#def3e9;color:#155b48;border-radius:5px;padding:3px 7px}
+[hidden]{display:none!important}
+#body tr[data-link]{cursor:pointer}
+#body tr[data-link]:hover{background:#e6f4ed}
+#back{display:inline-block;margin-top:22px}
+#detail h1{margin-top:8px;font-size:clamp(23px,3vw,32px)}
+#detail .frame{max-height:65vh}
+#detail table{border-collapse:separate;border-spacing:0;min-width:900px}
+#detail th{position:sticky;top:0;z-index:1}
+#detail td{min-width:0;font-variant-numeric:tabular-nums}
+#detail td:first-child{width:31%;font-weight:500}
+#detail td:nth-child(2),#detail td:nth-child(3),#detail td:nth-child(5){width:12%;font-weight:650;font-size:16px}
+#detail td:nth-child(3),#detail th:nth-child(3),#detail td:nth-child(5),#detail th:nth-child(5){border-left:1px solid #d6dfdb}
+#detail td:nth-child(2){background:#eef6f1}
+#detail td small{font-size:12px}
+#detail summary{color:#526d6a;cursor:pointer;font-size:12px;margin-top:5px}
+#detail select{background:white;border:1px solid #c4d2d0;border-radius:7px;padding:10px;font:inherit}
+#detail input{min-width:150px}
+#detail td a{font-weight:550}
 </style>
 <main><header><strong>LOST IN AVERAGE &nbsp; / &nbsp; SURVEY INVENTORY</strong><span id="status">Saved snapshot</span></header>
-<h1>Studies</h1>
+<section id="inventory"><h1>Studies</h1>
 <nav><input type="search" id="search" aria-label="Search studies" placeholder="Search studies or sources">
 <span id="count"></span><a href="studies.csv" download>Download CSV ↓</a></nav>
 <div class="frame"><table><thead><tr><th>Study</th><th>Unique questions</th><th>Countries / states</th><th>Survey year</th><th>One-line description</th><th>Example question</th><th>Question type</th><th>Ground truth data type</th><th>Output data type</th><th>Sources</th></tr></thead><tbody id="body"></tbody></table></div>
-<p>Download the references to compare fieldwork and latest estimates, dates and sources.</p></main>
+<p>Select a study to compare human estimates and ground truth for each question.</p></section>
+<section id="detail" hidden>
+<a id="back" href="#studies">← All studies</a>
+<h1 id="studyTitle"></h1><p id="studyInfo"></p>
+<nav><input type="search" id="find" aria-label="Search questions or sources" placeholder="Search questions or sources">
+<select id="filter" aria-label="Latest reference"><option value="">All questions</option><option value="direct">Direct latest match</option><option value="approximate">Approximate latest match</option><option value="unresolved">Missing latest</option><option value="fixed event">Fixed event</option></select>
+<span id="shown"></span><a id="download" download>Question CSV ↓</a></nav>
+<div class="frame" id="questionFrame"><table><thead><tr><th>Human question</th><th>Human mean</th><th>Latest ground truth</th><th>Latest source</th><th>Ground truth closest to study</th><th>Study-period source</th></tr></thead>
+<tbody id="questions"></tbody></table></div>
+<p id="caption"></p></section></main>
 <script>
 let rows=__ROWS__,version="__HASH__";
 const layout="__LAYOUT__";
 const el=id=>document.getElementById(id);
+const add=(parent,tag,text)=>{const c=document.createElement(tag);c.textContent=text;parent.append(c);return c};
+function publisher(url){
+ if(!url)return '';
+ const host=new URL(url).hostname;
+ const labels={'www2.census.gov':'Census Bureau · ACS','www.census.gov':'Census Bureau','news.gallup.com':'Gallup','www.pewresearch.org':'Pew Research Center','docs.cdn.yougov.com':'YouGov','today.yougov.com':'YouGov chart','www.bls.gov':'Bureau of Labor Statistics','www.airlines.org':'A4A / Ipsos','www.fhwa.dot.gov':'FHWA','www.cdc.gov':'CDC','data.cdc.gov':'CDC'};
+ return labels[host]||host;
+}
+function reference(tr,item,period){
+ const value=tr.insertCell(),source=tr.insertCell(),pct=item[period+'_pct'],url=item[period+'_source'];
+ const fixed=period==='latest'&&item.latest_status==='fixed event';
+ value.textContent=pct?pct+'%':'Unavailable';
+ if(pct){
+  const match=item[period+'_match'];
+  const tag=fixed?'Fixed event':match==='unknown'?'Publication year':match==='approximate'?'Approximate':'';
+  add(value,'small',[item[period+'_year'],tag].filter(Boolean).join(' · '));
+ }
+ if(url.startsWith('https://')){
+  const link=add(source,'a',publisher(url)+' ↗');link.href=url;link.target='_blank';link.rel='noopener noreferrer';
+ }else source.textContent='No verified source';
+ if(item[period+'_notes']){
+  const d=add(source,'details','');add(d,'summary',pct?'Source notes':'Why missing?');add(d,'small',item[period+'_notes']);
+ }
+}
+function showStudy(study){
+ el('studyTitle').textContent=study.study;
+ el('studyInfo').textContent=[study.country,study.fieldwork_dates,study.questions.length+' questions','References reviewed '+study.as_of].join('  ·  ');
+ el('download').href=study.references_file;
+ el('caption').textContent='Human mean is the average percentage estimated by respondents. Wording combines the published question stem and chart label. Publication year indicates an unknown measurement date.';
+ const query=el('find').value.trim().toLowerCase(),filter=el('filter').value;
+ const body=el('questions');body.replaceChildren();
+ for(const item of study.questions){
+  if(filter&&item.latest_status!==filter)continue;
+  if(query&&![...Object.values(item),publisher(item.fieldwork_source),publisher(item.latest_source)].join(' ').toLowerCase().includes(query))continue;
+  const tr=body.insertRow();tr.insertCell().textContent=item.question;
+  tr.insertCell().textContent=item.human_mean_pct?item.human_mean_pct+'%':'Unavailable';
+  reference(tr,item,'latest');reference(tr,item,'fieldwork');
+ }
+ el('shown').textContent=body.rows.length+' of '+study.questions.length;
+}
 function refresh(){
+ const selected=rows.find(r=>r.questions&&location.hash==='#study/'+encodeURIComponent(r.survey_id));
+ el('inventory').hidden=!!selected;el('detail').hidden=!selected;
+ if(selected){showStudy(selected);return}
  const body=el('body'),q=el('search').value.trim().toLowerCase();
  body.replaceChildren();
  for(const r of rows){
   if(!Object.values(r).join(' ').toLowerCase().includes(q))continue;
   const tr=body.insertRow();
-  const add=(parent,tag,text)=>{const c=document.createElement(tag);c.textContent=text;parent.append(c);return c};
-  tr.insertCell().textContent=r.study;
+  const name=tr.insertCell();
+  if(r.questions){
+   const link=add(name,'a',r.study);link.href='#study/'+encodeURIComponent(r.survey_id);
+   add(name,'small','View questions →');tr.dataset.link=link.hash;
+   tr.onclick=e=>{if(!e.target.closest('a,button,details')&&!window.getSelection().toString())location.hash=link.hash};
+  }else name.textContent=r.study;
   tr.insertCell().textContent=r.unique_questions;
   const geo=tr.insertCell();geo.textContent=r.number_of_countries_states;
   add(geo,'small',r.country+' · '+r.countries+(r.countries==='1'?' country':' countries')+' · '+r.states_or_regions+' states/regions');
@@ -59,7 +132,10 @@ function refresh(){
  }
  el('count').textContent=body.rows.length+(body.rows.length===1?' study':' studies');
 }
-el('search').oninput=refresh;refresh();
+el('search').oninput=refresh;
+el('find').oninput=el('filter').onchange=()=>{el('questionFrame').scrollTop=0;refresh()};
+window.onhashchange=()=>{el('find').value='';el('filter').value='';el('questionFrame').scrollTop=0;refresh();window.scrollTo(0,0)};
+refresh();
 if(location.protocol==='http:'){
  async function poll(){
   try{
@@ -77,14 +153,27 @@ if(location.protocol==='http:'){
 LAYOUT = sha256(PAGE.encode()).hexdigest()
 
 
-def revision(raw):
-    return sha256(LAYOUT.encode() + raw).hexdigest()
+def inventory():
+    raw = CSV.read_bytes()
+    rows = list(csv.DictReader(io.StringIO(raw.decode('utf-8')), strict=True))
+    digest = sha256(LAYOUT.encode() + raw)
+    for study in rows:
+        if not study.get('references_file'):
+            continue
+        path = (DATA / study['references_file']).resolve()
+        if path.parent != DATA / 'references' or path.suffix != '.csv':
+            raise ValueError('Invalid reference file')
+        content = path.read_bytes()
+        digest.update(content)
+        questions = list(csv.DictReader(io.StringIO(content.decode('utf-8')), strict=True))
+        if not questions or any(None in q or None in q.values() for q in questions):
+            raise ValueError('Incomplete question data')
+        study['questions'] = questions
+    return rows, digest.hexdigest()
 
 
 def render():
-    raw = CSV.read_bytes()
-    version = revision(raw)
-    rows = list(csv.DictReader(io.StringIO(raw.decode('utf-8')), strict=True))
+    rows, version = inventory()
     if not rows or any(None in r or None in r.values() or not r.get('survey_id') for r in rows):
         raise ValueError('Incomplete CSV')
     if len({r['survey_id'] for r in rows}) != len(rows):
@@ -104,7 +193,7 @@ class Handler(BaseHTTPRequestHandler):
             elif self.path == '/studies.csv':
                 payload, mime = CSV.read_bytes(), 'text/csv'
             elif self.path.startswith('/updates?v='):
-                if self.path.split('=', 1)[1] == revision(CSV.read_bytes()):
+                if self.path.split('=', 1)[1] == inventory()[1]:
                     self.send_response(204)
                     self.end_headers()
                     return
