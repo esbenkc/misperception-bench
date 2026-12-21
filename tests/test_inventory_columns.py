@@ -90,3 +90,23 @@ class InventoryColumns(unittest.TestCase):
             for group in child['questions']:
                 for sample in group['samples']:
                     self.assertEqual(sample['question_type'], expected)
+
+    def test_inflation_market_and_survey_pairs(self):
+        studies, _ = inventory()
+        study = next(s for s in studies if s['survey_id'] == 'inflation_perceived_2025')
+        group, = study['questions']
+        rows = group['samples']
+        self.assertEqual(len(rows), 45)
+        self.assertEqual({r['question_id'] for r in rows}, {'perceived_inflation_12m'})
+        self.assertEqual(len({r['market_code'] for r in rows}), 36)
+        self.assertEqual(len({r['market_code'] for r in rows if r['survey_name'] != 'BIS'}
+                             & {r['market_code'] for r in rows if r['survey_name'] == 'BIS'}), 9)
+        self.assertEqual(len({(r['market_code'], r['wave']) for r in rows}), 45)
+        months = {'BIS': '2025-03', 'ECB': '2025-12', 'Bank of Canada': '2025-11',
+                  'Bank of England': '2025-11', 'Bank of Japan': '2025-11'}
+        self.assertEqual({r['survey_name'] for r in rows}, set(months))
+        for row in rows:
+            self.assertEqual(row['fieldwork_year'], months[row['survey_name']])
+            self.assertEqual(row['human_statistic'], 'Median')
+            self.assertTrue(row['human_response_pct'] and row['survey_url'])
+            self.assertEqual(row['index_type'], 'HICP' if row['survey_name'] == 'ECB' else 'CPI')

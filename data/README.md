@@ -62,3 +62,9 @@ The Annenberg source links point to survey results. Source notes identify the ba
 [Group estimates](references/moreincommon.csv) combines 15 statements from *Defusing the History Wars* (32 estimates) and 12 from *Promising Revelations* (19 estimates). Each row is one respondent group estimating the percentage of one target group agreeing with a statement. The mean estimate is the human prediction target. The target group’s measured share is a separate survey comparison. Factual ground truth is N/A. Both party-affiliation estimates are excluded.
 
 The wave labels identify report series. Dates bound the surveys described in the reports and do not identify the exact fieldwork for each statement. History Wars prints the estimate stem and statements separately. Promising Revelations prints the statements but only paraphrases the estimation prompt, so the reconstructed prompts are flagged.
+
+## Inflation Perceptions
+
+The [45 survey results](references/inflation_perceived_2025.csv) cover one question about price changes over 12 months across 36 markets. Nine markets have a second survey. Keep each market and wave together. The summary gives ranges across the visible results, with no pooled average.
+
+The common human metric is the median. The UK survey uses an interpolated median of response bands. The reference month is March for BIS, November for the three national surveys and December for the ECB. The ECB comparison uses HICP and the others use national CPI. The Bank of Japan row uses the [original November 2025 release](https://www.stat.go.jp/info/mail/pdf/20251219_no1820.pdf#page=1) of 2.9%. The historical benchmark retains the BIS figure of 2.75%.

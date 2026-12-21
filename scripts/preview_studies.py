@@ -162,11 +162,18 @@ function showHistory(cell,samples,study){
   head.cells[3].textContent='Average guess';
   head.cells[4].textContent='Reported by target group';
  }
+ if(samples[0].market_code)head.cells[0].textContent='Survey / fieldwork';
  const body=table.createTBody();
  for(const r of samples){
   const tr=body.insertRow(),date=tr.insertCell();
   date.textContent=r.fieldwork_window?.split(' · ')[0]||(r.fieldwork_start?r.fieldwork_start.slice(0,4):study.survey_year);
   if(!r.fieldwork_window)add(date,'small',r.fieldwork_start?r.fieldwork_start+' – '+r.fieldwork_end:study.fieldwork_dates);
+  if(r.market_code){
+   date.replaceChildren();
+   const link=add(date,'a',r.survey_name+' ↗');link.href=r.survey_url;link.target='_blank';link.rel='noopener';
+   add(date,'small',[...new Set([r.fieldwork_start,r.fieldwork_end])].join(' – '));
+   if(r.n)add(date,'small','n = '+r.n);
+  }
   if(r.mode)add(date,'small',r.mode+' · n = '+r.n);
   const place=tr.insertCell();
   place.textContent=r.population==='London residents'?'London, UK':r.population?'UK':sampleLabel(r,study);
@@ -201,20 +208,30 @@ function questionRow(body,study,group){
  const london=samples.find(r=>r.population==='London residents');
  const waves=new Set(samples.map(r=>r.wave||r.fieldwork_start||study.fieldwork_dates));
  const tr=body.insertRow(),q=tr.insertCell();
- const button=add(q,'button',fullQuestion(item.statement||item.question));
+ const button=add(q,'button',item.market_code?study.example_question:fullQuestion(item.statement||item.question));
  button.type='button';button.setAttribute('aria-expanded','false');
- const prompt=item.respondent_group?'View '+samples.length+' group estimate'+(samples.length>1?'s':'')+' and wording':'View responses and sources';
+ const prompt=item.market_code?'View '+samples.length+' survey results and original wording':item.respondent_group?'View '+samples.length+' group estimate'+(samples.length>1?'s':'')+' and wording':'View responses and sources';
  const hint=add(q,'small',prompt);
  if(item.respondent_group){
-  add(q,'small',item.report+' · '+item.publication_year);
   if(item.wording_status.startsWith('Reconstructed'))add(q,'small','Estimation prompt reconstructed');
  }
- const geo=tr.insertCell();geo.textContent=london?'2':'1';
- add(geo,'small',london?'UK + London':item.population?'UK':study.country);
+ const geo=tr.insertCell();geo.textContent=item.market_code?new Set(samples.map(r=>r.market_code)).size:london?'2':'1';
+ add(geo,'small',item.market_code?'Markets':london?'UK + London':item.population?'UK':study.country);
  const waveCell=tr.insertCell();
  waveCell.textContent=waves.size>1?waves.size:'—';
  waveCell.title=waves.size>1?'Repeated survey results':'No repeat results available';
- if(item.respondent_group){
+ if(item.market_code){
+  const range=key=>{
+   const values=samples.map(r=>Number(r[key]));
+   const low=Math.min(...values),high=Math.max(...values);
+   return low===high?low+'%':low+'% to '+high+'%';
+  };
+  const human=tr.insertCell();human.textContent=range('human_response_pct');
+  add(human,'small','Survey medians');
+  const actual=tr.insertCell();actual.textContent=range('fieldwork_pct');
+  add(actual,'small','Annual CPI or HICP');
+  tr.insertCell().textContent='See each survey result below';
+ }else if(item.respondent_group){
   const human=tr.insertCell(),comparison=tr.insertCell(),source=tr.insertCell();
   for(const r of samples){
    add(human,'div',r.human_response_pct+'%');
@@ -264,11 +281,14 @@ function questionRow(body,study,group){
 function showStudy(study){
  el('studyTitle').textContent=(study.parent?study.parent+' / ':'')+study.study;
  el('metric').textContent=study.parent?study.human_ground_truth_metric:'Average human response';
+ const inflation=study.survey_id==='inflation_perceived_2025';
  const mic=study.survey_id==='moreincommon';
  const survey=study.question_type==='Second-order belief';
  const headings=el('questionFrame').querySelectorAll('th');
- headings[0].textContent=mic?'Statement':'Human question';
- headings[3].firstChild.textContent=mic?'Average guess':'Latest human response';
+ headings[2].textContent=inflation?'Surveys':'Waves';
+ headings[0].textContent=inflation?'Example question':mic?'Statement':'Human question';
+ headings[3].firstChild.textContent=inflation?'Perceived inflation':mic?'Average guess':'Latest human response';
+ if(inflation)el('metric').textContent='Median by market and survey';
  if(mic)el('metric').textContent='Who estimated whose views';
  headings[4].textContent=mic?'Reported by target group':survey?'Measured survey response':'Ground truth for this wave';
  headings[5].textContent=survey?'Survey source':'Ground truth source';
@@ -282,10 +302,23 @@ function showStudy(study){
   el('studyInfo').textContent+=' · '+study.questions.reduce((n,g)=>n+g.samples.length,0)+' group estimates';
   el('caption').textContent='A dash means no repeat results are available. Several groups can estimate the same answer. The reports do not identify the exact survey round for every question.';
  }
+ if(inflation){
+  el('studyInfo').textContent='2025 · 1 question · 36 markets · 5 surveys · 45 results';
+  el('caption').textContent='Nine markets appear in two surveys. The ranges summarize the displayed results. Each median is paired with inflation for the listed reference month. The UK survey uses percentage bands.';
+ }
  if(study.london_count)el('studyInfo').textContent+=' · London residents are a subgroup of the UK sample ('+study.london_count+' of '+study.unique_questions+' questions).';
  const query=el('find').value.trim().toLowerCase(),filter=el('filter').value;
  const body=el('questions');body.replaceChildren();
  for(const group of study.questions){
+  if(inflation){
+   const samples=group.samples.filter(r=>[r.country,r.market_code,r.survey_name,r.question,r.fieldwork_source_detail,r.index_type,publisher(r.fieldwork_source)].join(' ').toLowerCase().includes(query));
+   if(samples.length){
+    questionRow(body,study,{samples});
+    if(query)body.querySelector('button').click();
+   }
+   el('shown').textContent=samples.length+' of '+group.samples.length+' results';
+   return;
+  }
   const item=group.samples?group.samples[0]:group;
   if(!el('filter').hidden&&filter&&item.latest_status!==filter)continue;
   if(query&&!JSON.stringify(group).toLowerCase().includes(query)&&![fullQuestion(item.question),...Object.values(item),publisher(item.fieldwork_source),publisher(item.latest_source)].join(' ').toLowerCase().includes(query))continue;
@@ -482,6 +515,8 @@ def inventory():
             study['children'] = substudies(study, questions)
         elif study['survey_id'] == 'annenberg_civics':
             study['children'] = annenberg_children(study, questions)
+        elif study['survey_id'] == 'inflation_perceived_2025':
+            study['questions'] = [{'samples': questions}]
         elif study['survey_id'] == 'moreincommon':
             groups = {}
             for sample in questions:
@@ -510,7 +545,7 @@ class Handler(BaseHTTPRequestHandler):
         try:
             if self.path == '/':
                 payload, mime = HTML.read_bytes(), 'text/html'
-            elif self.path in ('/references/moreincommon.csv', '/references/annenberg_civics.csv', '/references/yougov_2022_group_shares.csv', '/references/kcl_mistaken_britain_2026.csv'):
+            elif self.path in ('/references/inflation_perceived_2025.csv', '/references/moreincommon.csv', '/references/annenberg_civics.csv', '/references/yougov_2022_group_shares.csv', '/references/kcl_mistaken_britain_2026.csv'):
                 payload, mime = (DATA / self.path[1:]).read_bytes(), 'text/csv'
             elif self.path == '/studies.csv':
                 payload, mime = CSV.read_bytes(), 'text/csv'
