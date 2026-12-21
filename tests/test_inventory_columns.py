@@ -258,11 +258,13 @@ class InventoryColumns(unittest.TestCase):
     def test_final_survey_selection(self):
         studies = {s['survey_id']: s for s in inventory()[0]}
         for sid, count in [('eb516_volume_a', 380), ('eb522_volume_a', 108), ('eb104_volume_a', 111)]:
-            self.assertNotIn(sid, studies)
-            with (DATA / 'exclusions' / (sid + '.csv')).open() as f:
-                records = list(csv.DictReader(f))
+            records = [r for g in studies[sid]['questions'] for r in g['samples']]
             self.assertEqual(len(records), count)
-            self.assertTrue(all(r['response_format'] == 'True / false' for r in records))
+            for r in records:
+                shares = json.loads(r['option_shares_pct'])
+                self.assertEqual(set(shares), {'True', 'False', "Don't know"})
+                self.assertEqual(sum(map(float, shares.values())), 100)
+                self.assertEqual(shares[r['fieldwork_answer']], float(r['human_response_pct']))
 
         def samples(sid):
             return [r for g in studies[sid]['questions'] for r in g['samples']]

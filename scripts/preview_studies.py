@@ -464,7 +464,7 @@ function questionRow(body,study,group){
  return button;
 }
 function groupedResponses(study){
- return ['conspiracy_2020','dhs_knowledge_2020plus','gapminder_refugee_2023_report'].includes(study.survey_id);
+ return ['eb516_volume_a','eb522_volume_a','eb104_volume_a','conspiracy_2020','dhs_knowledge_2020plus','gapminder_refugee_2023_report'].includes(study.survey_id);
 }
 function showStudy(study){
  el('studyTitle').textContent=(study.parent?study.parent+' / ':'')+study.study;
@@ -540,9 +540,10 @@ function showStudy(study){
   const captions={
    conspiracy_2020:'Unweighted share answering probably or definitely true, calculated before rounding. Factual GT is N/A. Five countries per statement, 17 countries across the public subset.',
    gapminder_refugee_2023_report:'Share choosing the published answer from three options. The date describes the reference statistic. The report gives a combined sample of 1,632. No recent comparison has been verified for the undated host-country ranking.',
-   dhs_knowledge_2020plus:'Women aged 15–49 (ever-married women in Jordan). English model forms are linked for each survey. National wording may vary. Kenya has two fertility waves. HIV results provide the share correct only. Sample sizes are weighted bases.'
+   dhs_knowledge_2020plus:'Women aged 15–49 (ever-married women in Jordan). Only English model questionnaires are used. The DHS phase is inferred for each survey. Kenya has two fertility waves. HIV results provide the share correct only. Sample sizes are weighted bases.'
   };
-  el('caption').textContent=captions[study.survey_id];
+  el('caption').textContent=captions[study.survey_id] ||
+   'Share correct includes all respondents in the denominator. Expand a country result to see the true, false and don’t know shares. Answers are keyed to the survey period.';
   el('studyInfo').textContent=[study.fieldwork_dates,study.unique_questions+' questions',study.countries+' countries',study.questions.reduce((n,g)=>n+g.samples.length,0)+' results'].join(' · ');
  }
  if(study.london_count)el('studyInfo').textContent+=' · London residents are a subgroup of the UK sample ('+study.london_count+' of '+study.unique_questions+' questions).';
