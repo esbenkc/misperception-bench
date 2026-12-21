@@ -1,10 +1,11 @@
 """Keep the study, question and wave views in sync with the inventory schema."""
 import ast
+import csv
 import json
 import re
 import unittest
 
-from scripts.preview_studies import PAGE, inventory, validate_wave_references
+from scripts.preview_studies import DATA, PAGE, inventory, validate_wave_references
 
 
 class InventoryColumns(unittest.TestCase):
@@ -153,7 +154,9 @@ class InventoryColumns(unittest.TestCase):
     def test_irish_and_dutch_belief_studies(self):
         studies = {s['survey_id']: s for s in inventory()[0]}
         ireland = studies['esri_2025_ireland']['questions']
-        dutch = studies['douenne_2023_netherlands']['questions']
+        self.assertNotIn('douenne_2023_netherlands', studies)
+        with (DATA / 'exclusions/douenne_2023_netherlands.csv').open() as source:
+            dutch = list(csv.DictReader(source))
         self.assertEqual(len(ireland), 7)
         self.assertEqual(len(dutch), 2)
         self.assertEqual({q['human_statistic'] for q in ireland}, {'Weighted trimmed mean'})

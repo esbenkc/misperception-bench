@@ -390,9 +390,6 @@ function showStudy(study){
  if(study.survey_id==='esri_2025_ireland'){
   el('caption').textContent='Estimates are weighted means after excluding the highest 5% of guesses. Counts out of 100 are shown as percentages. The seven reference statistics are approximate. See the source notes for differences in population and definitions. No newer comparable figures have been verified.';
  }
- if(study.survey_id==='douenne_2023_netherlands'){
-  el('caption').textContent='The study used 2016 income and 2018 wealth statistics. The wealth question asks about individuals, while the benchmark covers households. Recent GT shows the 2023 household comparison. No newer comparable income figure has been verified.';
- }
  if(mic){
   el('studyInfo').textContent+=' · '+study.questions.reduce((n,g)=>n+g.samples.length,0)+' group estimates';
   el('caption').textContent='A dash means no repeat results are available. Several groups can estimate the same answer. The reports do not identify the exact survey round for every question.';
@@ -664,7 +661,7 @@ class Handler(BaseHTTPRequestHandler):
         try:
             if self.path == '/':
                 payload, mime = HTML.read_bytes(), 'text/html'
-            elif self.path in ('/references/esri_2025_ireland.csv', '/references/douenne_2023_netherlands.csv', '/references/oecd_infe.csv', '/references/inflation_perceived_2025.csv', '/references/moreincommon.csv', '/references/annenberg_civics.csv', '/references/yougov_2022_group_shares.csv', '/references/kcl_mistaken_britain_2026.csv'):
+            elif self.path in ('/references/esri_2025_ireland.csv', '/references/oecd_infe.csv', '/references/inflation_perceived_2025.csv', '/references/moreincommon.csv', '/references/annenberg_civics.csv', '/references/yougov_2022_group_shares.csv', '/references/kcl_mistaken_britain_2026.csv'):
                 payload, mime = (DATA / self.path[1:]).read_bytes(), 'text/csv'
             elif self.path == '/studies.csv':
                 payload, mime = CSV.read_bytes(), 'text/csv'
