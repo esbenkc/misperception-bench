@@ -62,7 +62,7 @@ tbody tr:hover{background:#f3f8f7}mark{background:#def3e9;color:#155b48;border-r
 #detail td details{font-size:13px;font-weight:400;overflow-wrap:anywhere}
 #detail summary{color:#006958;font-weight:600}
 #detail details small{border-top:1px solid #d6dfdb;padding:4px 0}
-#questions>tr:not(.history){cursor:pointer}
+#questions>tr:has(button){cursor:pointer}
 #questions>tr:not(.history)>td:nth-child(4){background:#eef6f1;font-weight:650}
 #questions>tr:not(.history)>td:nth-child(2){background:none;width:9%}
 #questions>tr:not(.history)>td:nth-child(3){width:6%}
@@ -164,7 +164,50 @@ function completeColumns(tr,r,study,date){
  tr.insertCell().textContent=r.ground_truth_data_type;
  tr.insertCell().textContent=({true:'Yes',false:'No'})[r.ground_truth_refreshable] ?? 'N/A';
 }
+function surveyDetails(date,r,study){
+  date.textContent=r.fieldwork_window||'';
+  if(!r.fieldwork_window)date.textContent=r.fieldwork_start?r.fieldwork_start+' – '+r.fieldwork_end:study.fieldwork_dates;
+  if(r.market_code||r.sample_basis){
+   date.replaceChildren();
+   const link=add(date,'a',r.survey_name+' ↗');link.href=r.survey_url;link.target='_blank';link.rel='noopener';
+   add(date,'small',[...new Set([r.fieldwork_start,r.fieldwork_end])].join(' – '));
+   if(r.fieldwork_precision==='Report window only')add(date,'small','Report window only');
+   if(r.n)add(date,'small',(r.sample_basis?r.sample_basis+' · ':'')+'n = '+r.n);
+  }
+  if(r.mode)add(date,'small',r.mode+' · n = '+r.n);
+}
+function questionDetails(q,r,study){
+  if(r.wording_status)add(q,'small',r.wording_status);
+  if(r.derived_group==='yes')add(q,'small','Derived measure');
+  if(r.response_format)add(q,'small',r.response_format);
+  if(r.response_options && study.survey_id==='oecd_infe'){
+   if(r.response_format==='Number and multiple choice')add(q,'small','Choices for the five-year balance');
+   const list=add(q,'ol','');list.type='A';list.className='choices';
+   for(const opt of JSON.parse(r.response_options))add(list,'li',opt);
+   if(r.volunteered_option)add(q,'small','Accepted only if volunteered — '+r.volunteered_option);
+  }else if(r.response_options){
+   const d=add(q,'details','');add(d,'summary','Response options');
+   for(const opt of JSON.parse(r.response_options))add(d,'small',opt);
+  }
+  if(r.option_shares_pct){
+   const d=add(q,'details','');add(d,'summary','Response shares');
+   for(const [k,v] of Object.entries(JSON.parse(r.option_shares_pct)))add(d,'small',k+' · '+v+'%');
+   if(r.pct_dk)add(d,'small','Unsure / no answer · '+(r.pct_dk==='*'?'<1':r.pct_dk)+'%');
+  }
+  if(r.survey_answer&&r.fieldwork_notes)add(q,'small',r.fieldwork_notes);
+}
+function hasComparison(r){
+ const latest=r.latest_answer||r.latest_pct;
+ if(r.survey_answer||!latest||r.latest_status==='fixed event')return false;
+ return latest!==(r.fieldwork_answer||r.fieldwork_pct) ||
+        r.latest_year!==r.fieldwork_year || r.latest_source!==r.fieldwork_source;
+
+}
 function showHistory(cell,samples,study){
+ if(samples.length>1)showWaves(cell,samples,study);
+ if(hasComparison(samples[0]))showComparison(cell,samples[0],samples.length>1);
+}
+function showWaves(cell,samples,study){
  const table=add(cell,'table','');table.className='waves';
  const head=table.createTHead().insertRow();
  for(const name of ['Wave / mode','Country / region','Question wording','Human response','Human ground truth metric','Ground truth for this wave','Ground truth timing','Reference date','Reference source','Ground truth data type','Ground truth refreshable?'])add(head,'th',name);
@@ -178,16 +221,7 @@ function showHistory(cell,samples,study){
  const body=table.createTBody();
  for(const r of samples){
   const tr=body.insertRow(),date=tr.insertCell();
-  date.textContent=r.fieldwork_window?.split(' · ')[0]||(r.fieldwork_start?r.fieldwork_start.slice(0,4):study.survey_year);
-  if(!r.fieldwork_window)add(date,'small',r.fieldwork_start?r.fieldwork_start+' – '+r.fieldwork_end:study.fieldwork_dates);
-  if(r.market_code||r.sample_basis){
-   date.replaceChildren();
-   const link=add(date,'a',r.survey_name+' ↗');link.href=r.survey_url;link.target='_blank';link.rel='noopener';
-   add(date,'small',[...new Set([r.fieldwork_start,r.fieldwork_end])].join(' – '));
-   if(r.fieldwork_precision==='Report window only')add(date,'small','Report window only');
-   if(r.n)add(date,'small',(r.sample_basis?r.sample_basis+' · ':'')+'n = '+r.n);
-  }
-  if(r.mode)add(date,'small',r.mode+' · n = '+r.n);
+  surveyDetails(date,r,study);
   const place=tr.insertCell();
   place.textContent=r.population==='London residents'?'London, UK':r.population?'UK':sampleLabel(r,study);
   if(r.population)add(place,'small',r.population);
@@ -196,33 +230,17 @@ function showHistory(cell,samples,study){
    add(place,'small','Target · '+r.target_group);
   }
   const q=tr.insertCell();q.textContent=fullQuestion(r.question);
-  if(r.wording_status)add(q,'small',r.wording_status);
-  if(r.derived_group==='yes')add(q,'small','Derived measure');
-  if(r.response_format)add(q,'small',r.response_format);
-  if(r.response_options && study.survey_id==='oecd_infe'){
-   if(r.response_format==='Number and multiple choice')add(q,'small','Choices for the five-year balance');
-   const list=add(q,'ol','');list.type='A';list.className='choices';
-   for(const opt of JSON.parse(r.response_options))add(list,'li',opt);
-   if(r.volunteered_option)add(q,'small','Accepted only if volunteered — '+r.volunteered_option);
-  }else if(r.response_options){
-   const d=add(q,'details','');add(d,'summary','Response options');
-   for(const opt of JSON.parse(r.response_options))add(d,'small',opt);
-  }
+  questionDetails(q,r,study);
   const human=tr.insertCell();
   human.textContent=(r.human_response_pct||r.human_mean_pct)+'%';
 
-  if(r.option_shares_pct){
-   const d=add(q,'details','');add(d,'summary','Response shares');
-   for(const [k,v] of Object.entries(JSON.parse(r.option_shares_pct)))add(d,'small',k+' · '+v+'%');
-   if(r.pct_dk)add(d,'small','Unsure / no answer · '+(r.pct_dk==='*'?'<1':r.pct_dk)+'%');
-  }
   waveReference(tr,r,true);
-  if(r.survey_answer&&r.fieldwork_notes)add(q,'small',r.fieldwork_notes);
   completeColumns(tr,r,study);
  }
- const r=samples[0];
- if(!r.survey_answer&&(r.latest_answer||r.latest_pct)&&r.latest_status!=='fixed event'){
-  const d=add(cell,'details','');add(d,'summary','Separate latest comparison');
+}
+function showComparison(cell,r,collapsible){
+  const d=collapsible?add(cell,'details',''):cell;
+  if(collapsible)add(d,'summary','Separate latest comparison');
   const extra=add(d,'table','');extra.className='comparison';
   const h=extra.createTHead().insertRow(),line=extra.createTBody().insertRow();
   for(const [label,text] of [['Ground truth',r.latest_answer||r.latest_pct+'%'],['Ground truth timing','Recent'],['Reference date',r.latest_year],['Ground truth data type',r.ground_truth_data_type]]){
@@ -235,29 +253,41 @@ function showHistory(cell,samples,study){
   if(r.latest_source_type)add(source,'small',r.latest_source_type);
   if(r.latest_status==='approximate')add(source,'small','Approximate');
   if(r.latest_notes)add(source,'small',r.latest_notes);
- }
 }
 function questionRow(body,study,group){
  const samples=group.samples||[group],item=samples[0];
  const london=samples.find(r=>r.population==='London residents');
  const waves=new Set(samples.map(r=>r.wave||r.fieldwork_start||study.fieldwork_dates));
  const tr=body.insertRow(),q=tr.insertCell();
- const button=add(q,'button',item.topic?item.question:item.market_code?study.example_question:fullQuestion(item.statement||item.question));
- button.type='button';button.setAttribute('aria-expanded','false');
+ const single=samples.length===1;
+ const expandable=!single||hasComparison(item);
+ const title=single?fullQuestion(item.question):item.topic?item.question:item.market_code?study.example_question:fullQuestion(item.statement||item.question);
+ const button=expandable?add(q,'button',title):null;
+ if(button)button.setAttribute('aria-expanded','false');
+ else q.textContent=title;
  if(item.topic)add(q,'small',item.topic);
- if(item.sample_basis && item.wording_status.startsWith('Reconstructed'))add(q,'small',item.wording_status);
- const prompt=item.topic?'View '+samples.length+' results and wording notes':item.market_code?'View '+samples.length+' survey results and original wording':item.respondent_group?'View '+samples.length+' group estimate'+(samples.length>1?'s':'')+' and wording':'View responses and sources';
- const hint=add(q,'small',prompt);
- if(item.respondent_group){
-  if(item.wording_status.startsWith('Reconstructed'))add(q,'small','Estimation prompt reconstructed');
+ if(single){
+  questionDetails(q,item,study);
+  const info=add(q,'small','');
+  surveyDetails(info,item,study);
+ }else if(item.respondent_group&&item.wording_status.startsWith('Reconstructed')){
+  add(q,'small','Estimation prompt reconstructed');
  }
+ const prompt=single?'View latest comparison':item.market_code?'View '+samples.length+' results and wording':item.respondent_group?'View '+samples.length+' group estimates and wording':'View responses and sources';
+ const hint=expandable?add(q,'small',prompt):null;
  const geo=tr.insertCell();geo.textContent=item.market_code?new Set(samples.map(r=>r.market_code)).size:london?'2':'1';
- add(geo,'small',item.market_code?'Markets':london?'UK + London':item.population?'UK':study.country);
+ add(geo,'small',single?sampleLabel(item,study):item.market_code?'Markets':london?'UK + London':item.population?'UK':study.country);
  const waveCell=tr.insertCell();
  waveCell.textContent=!item.topic&&waves.size>1?waves.size:'—';
  waveCell.title=item.topic?'Latest result per market':waves.size>1?'Repeated survey results':'No repeat results available';
  const metrics=[...new Set(samples.map(r=>r.human_statistic))];
- if(item.topic){
+ if(single){
+  const human=tr.insertCell();
+  human.textContent=(item.human_response_pct||item.human_mean_pct)+'%';
+  if(item.respondent_group)add(human,'small',item.respondent_group+' estimating '+item.target_group);
+  waveReference(tr,item);
+  if(item.target_group)add(tr.cells[4],'small',item.target_group);
+ }else if(item.topic){
   const human=tr.insertCell(),answer=tr.insertCell(),source=tr.insertCell();
   for(const metric of metrics){
    const subset=samples.filter(r=>r.human_statistic===metric);
@@ -312,15 +342,17 @@ function questionRow(body,study,group){
  const dates=study.survey_id==='inflation_perceived_2025'?[...new Set(samples.map(r=>r.fieldwork_year))].sort():[];
  completeColumns(tr,item,study,dates.join(', '));
  if(item.topic&&metrics.length>1)tr.cells[4].textContent='2023 · Share correct. 2020–21 · Share correct on both items.';
+ if(!expandable)return;
  const panel=body.insertRow();panel.hidden=true;panel.className='history';
  const cell=panel.insertCell();cell.colSpan=tr.cells.length;
  button.onclick=()=>{
   if(!cell.children.length)showHistory(cell,samples,study);
   panel.hidden=!panel.hidden;
   button.setAttribute('aria-expanded',String(!panel.hidden));
-  hint.textContent=panel.hidden?prompt:'Hide responses';
+  hint.textContent=panel.hidden?prompt:single?'Hide latest comparison':'Hide responses';
  };
  tr.onclick=e=>{if(!e.target.closest('a,button,details')&&!window.getSelection().toString())button.click()};
+ return button;
 }
 function showStudy(study){
  el('studyTitle').textContent=(study.parent?study.parent+' / ':'')+study.study;
@@ -367,16 +399,16 @@ function showStudy(study){
   if(financial){
    const samples=group.samples.filter(r=>[r.country,r.market_code,r.survey_name,r.question,r.topic,r.response_format,r.publication_year].join(' ').toLowerCase().includes(query));
    if(samples.length){
-    questionRow(body,study,{samples});
-    if(query)body.rows[body.rows.length-2].querySelector('button').click();
+    const toggle=questionRow(body,study,{samples});
+    if(query)toggle?.click();
    }
    continue;
   }
   if(inflation){
    const samples=group.samples.filter(r=>[r.country,r.market_code,r.survey_name,r.question,r.fieldwork_source_detail,r.index_type,publisher(r.fieldwork_source)].join(' ').toLowerCase().includes(query));
    if(samples.length){
-    questionRow(body,study,{samples});
-    if(query)body.querySelector('button').click();
+    const toggle=questionRow(body,study,{samples});
+    if(query)toggle?.click();
    }
    el('shown').textContent=samples.length+' of '+group.samples.length+' results';
    return;
@@ -386,7 +418,7 @@ function showStudy(study){
   if(query&&!JSON.stringify(group).toLowerCase().includes(query)&&![fullQuestion(item.question),...Object.values(item),publisher(item.fieldwork_source),publisher(item.latest_source)].join(' ').toLowerCase().includes(query))continue;
   questionRow(body,study,group);
  }
- el('shown').textContent=(body.rows.length/2)+' of '+study.questions.length;
+ el('shown').textContent=body.querySelectorAll(':scope > tr:not(.history)').length+' of '+study.questions.length;
 }
 const expanded=new Set();
 function refresh(){
