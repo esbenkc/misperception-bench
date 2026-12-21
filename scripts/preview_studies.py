@@ -416,7 +416,7 @@ def annenberg_children(study, records):
             survey_id=study['survey_id']+'-'+key, survey_year=dates, fieldwork_dates=dates,
             questions=[{'samples': group} for group in groups.values()],
             unique_questions=len(groups), example_question=samples[0]['question'],
-            one_line_description=description, question_type=title, ground_truth_data_type=truth,
+            one_line_description=description, question_type=samples[0]['question_type'], ground_truth_data_type=truth,
             human_ground_truth_metric=samples[0]['human_statistic'], output_data_type=fmt,
             latest_coverage='N/A' if key in ('civic', 'misconceptions') else 'Available'))
     if sum(c['unique_questions'] for c in children) != int(study['unique_questions']):

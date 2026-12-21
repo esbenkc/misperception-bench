@@ -79,3 +79,14 @@ class InventoryColumns(unittest.TestCase):
                 self.assertEqual(r['ground_truth_data_type'], 'N/A')
                 self.assertEqual(r['survey_answer'], shares.setdefault(r['target_group'], r['survey_answer']))
                 self.assertIn('#page=', r['survey_source'])
+
+    def test_annenberg_question_types(self):
+        studies, _ = inventory()
+        root = next(s for s in studies if s['survey_id'] == 'annenberg_civics')
+        for child in root['children']:
+            expected = ('Statistical belief' if child['survey_id'].endswith('-statistic')
+                        else 'Factual knowledge')
+            self.assertEqual(child['question_type'], expected)
+            for group in child['questions']:
+                for sample in group['samples']:
+                    self.assertEqual(sample['question_type'], expected)
