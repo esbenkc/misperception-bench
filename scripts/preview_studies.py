@@ -90,7 +90,7 @@ tbody tr:hover{background:#f3f8f7}mark{background:#def3e9;color:#155b48;border-r
 <nav><input type="search" id="find" aria-label="Search questions or sources" placeholder="Search questions or sources">
 <select id="filter" aria-label="Latest reference"><option value="">All questions</option><option value="direct">Direct latest match</option><option value="approximate">Approximate latest match</option><option value="unresolved">Missing latest</option><option value="fixed event">Fixed period or event</option></select>
 <span id="shown"></span><a id="download" download>Question CSV ↓</a></nav>
-<div class="frame" id="questionFrame"><table><thead><tr><th>Human question</th><th>Countries / regions</th><th>Waves</th><th>Latest human response<small id="metric"></small></th><th>Latest factual ground truth</th><th>Latest source</th><th>Ground truth data type</th><th>Ground truth refreshable?</th></tr></thead>
+<div class="frame" id="questionFrame"><table><thead><tr><th>Human question</th><th>Countries / regions</th><th>Waves</th><th>Latest human response<small id="metric"></small></th><th>Ground truth for this wave</th><th>Ground truth source</th><th>Ground truth data type</th><th>Ground truth refreshable?</th></tr></thead>
 <tbody id="questions"></tbody></table></div>
 <p id="caption"></p></section></main>
 <script>
@@ -206,14 +206,18 @@ function questionRow(body,study,group){
   add(human,'div',london.human_response_pct+'%').className='regional';
   add(human,'small',london.population);
  }
- if(item.survey_answer){
-  reference(tr,item,'survey');
- }else if(item.latest_answer||item.latest_pct){
-  reference(tr,item,'latest');
- }else{
-  reference(tr,item,'fieldwork');
-  const label=item.latest_status==='unresolved'?'Study reference only · latest unavailable':item.wave?'Latest wave answer key':'Study reference';
-  add(tr.cells[4],'small',label);
+ reference(tr,item,item.survey_answer?'survey':'fieldwork');
+ if(!item.survey_answer&&(item.latest_answer||item.latest_pct)&&item.latest_status!=='fixed event'){
+  const comparison=add(tr.cells[5],'details','');
+  add(comparison,'summary','Separate latest comparison');
+  const value=item.latest_answer||item.latest_pct+'%';
+  add(comparison,'small',[value,item.latest_year,item.latest_status==='approximate'?'Approximate':''].filter(Boolean).join(' · '));
+  if(item.latest_source){
+   const link=add(comparison,'a',publisher(item.latest_source)+' ↗');
+   link.href=item.latest_source;link.target='_blank';link.rel='noopener noreferrer';
+  }
+  if(item.latest_source_type)add(comparison,'small',item.latest_source_type);
+  if(item.latest_notes)add(comparison,'small',item.latest_notes);
  }
  tr.insertCell().textContent=item.ground_truth_data_type;
  tr.insertCell().textContent=({true:'Yes',false:'No'})[item.ground_truth_refreshable] ?? 'N/A';
@@ -232,12 +236,12 @@ function showStudy(study){
  el('metric').textContent=study.parent?study.human_ground_truth_metric:'Average human response';
  const survey=study.question_type==='Second-order belief';
  const headings=el('questionFrame').querySelectorAll('th');
- headings[4].textContent=survey?'Measured survey response':'Factual ground truth';
+ headings[4].textContent=survey?'Measured survey response':'Ground truth for this wave';
  headings[5].textContent=survey?'Survey source':'Ground truth source';
  el('filter').hidden=survey||study.latest_coverage==='N/A';
  questionDownload(study);
  el('studyInfo').textContent=[study.country,study.fieldwork_dates,study.questions.length+' questions','References reviewed '+study.as_of].join('  ·  ');
- el('caption').textContent='Score the model’s public-guess prediction against the average percentage estimated by respondents. The two factual references measure the actual group share. Questions join the published stem and chart label. The CSV retains the original punctuation. Publication year indicates an unknown measurement date.';
+ el('caption').textContent='Score the model’s public-guess prediction against the average percentage estimated by respondents. The main reference is the closest available to fieldwork. The source cell contains any separate latest comparison. Questions join the published stem and chart label. The CSV retains the original punctuation. Publication year indicates an unknown measurement date.';
  if(study.parent)el('caption').textContent=survey?'The median is the public prediction target. The separate survey measures the attitude or intention itself. Factual ground truth is inapplicable.':'For the 2026 study we use KCL’s original references. A separate latest comparison is N/A. Expand response details for available subgroups. Original answers follow KCL’s report, including fixed dates and combined measures.';
  if(study.survey_id.startsWith('annenberg_'))el('caption').textContent='Each wave retains the archived wording and answer key. The 2022 phone and online samples are separate. The latest Court statistic is an approximate comparison.';
  if(study.london_count)el('studyInfo').textContent+=' · London residents are a subgroup of the UK sample ('+study.london_count+' of '+study.unique_questions+' questions).';

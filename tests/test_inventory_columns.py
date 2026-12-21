@@ -17,7 +17,7 @@ class InventoryColumns(unittest.TestCase):
             'Ground truth data type', 'Output data type', 'Human ground truth metric', 'Sources'])
         self.assertEqual(headers[1], [
             'Human question', 'Countries / regions', 'Waves', 'Latest human response',
-            'Latest factual ground truth', 'Latest source', 'Ground truth data type',
+            'Ground truth for this wave', 'Ground truth source', 'Ground truth data type',
             'Ground truth refreshable?'])
         wave = re.search(r'for\(const name of (\[.*?\])\)add\(head,', PAGE)
         self.assertEqual(ast.literal_eval(wave[1]), [
@@ -33,3 +33,17 @@ class InventoryColumns(unittest.TestCase):
                     samples = group.get('samples', [group])
                     kinds = {sample['ground_truth_data_type'] for sample in samples}
                     self.assertEqual(len(kinds), 1, samples[0]['question_id'])
+
+    def test_political_wave_keys(self):
+        studies, _ = inventory()
+        appc = next(s for s in studies if s['survey_id'] == 'annenberg_civics')
+        section = next(c for c in appc['children'] if c['survey_id'].endswith('-political'))
+        rows = [g['samples'][0] for g in section['questions']]
+        self.assertEqual({r['question_id']: (r['fieldwork_year'], r['fieldwork_answer'])
+                          for r in rows}, {
+            'appc_house_control_party': ('2024', 'Republican'),
+            'appc_senate_control_party': ('2024', 'Democratic'),
+        })
+        summary = PAGE.split('function questionRow(')[1].split('function showStudy(')[0]
+        self.assertIn("reference(tr,item,item.survey_answer?'survey':'fieldwork')", summary)
+        self.assertNotIn("reference(tr,item,'latest')", summary)
