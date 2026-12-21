@@ -71,9 +71,11 @@ The common human metric is the median. The UK survey uses an interpolated median
 
 ## OECD/INFE — Financial Literacy
 
-The inventory and question CSV use the latest fieldwork per question and market (332 results). Italy has seven older results from 2020 retained in the all-years file.
+The inventory and question CSV use the latest fieldwork per question and market (192 results). Italy has four older results from 2020 retained in the all-years file.
 
-The [339 country results](references/oecd_infe.csv) cover seven question groups in 48 markets across the 2020, 2021 CIS and 2023 releases. Only Czechia and Italy have verified eligible fieldwork in the archived 2020 extraction. The 2023 release omits three items for Malta and one for Indonesia. Report dates and fieldwork dates are separate. The CIS fieldwork window is a report-level range with approximate sample sizes.
+The [196 country results](references/oecd_infe.csv) cover four question groups in 48 markets across the 2020, 2021 CIS and 2023 releases. Only Czechia and Italy have verified eligible fieldwork in the archived 2020 extraction. Report dates and fieldwork dates are separate. The CIS fieldwork window is a report-level range with approximate sample sizes.
+
+[Excluded OECD records](exclusions/oecd_infe_true_false.csv) preserve the three questions removed on 2026-12-20 because of their true/false format. Risk and return (47 markets), inflation definition (47) and diversification (46) account for 140 latest responses plus three older Italian responses. The file uses the same columns as the all-years CSV so the records can be restored by appending its data rows.
 
 The human metric is the weighted percentage correct. The 2020 and 2021 compound-interest results require both the one-year and five-year answers. The 2023 column scores the five-year answer alone. The inventory keeps the original item IDs alongside the shared question groups. Do not pool the two scoring rules.
 

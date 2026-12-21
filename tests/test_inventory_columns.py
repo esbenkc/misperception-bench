@@ -115,15 +115,15 @@ class InventoryColumns(unittest.TestCase):
     def test_oecd_release_coverage_and_keys(self):
         studies, _ = inventory()
         study = next(s for s in studies if s['survey_id'] == 'oecd_infe')
-        self.assertEqual(len(study['questions']), 7)
+        self.assertEqual(len(study['questions']), 4)
         rows = [r for group in study['questions'] for r in group['samples']]
-        self.assertEqual(len(rows), 332)
-        self.assertEqual(len({(r['market_code'], r['question_id']) for r in rows}), 332)
+        self.assertEqual(len(rows), 192)
+        self.assertEqual(len({(r['market_code'], r['question_id']) for r in rows}), 192)
         self.assertEqual({r['publication_year'] for r in rows if r['market_code'] == 'ITA'}, {'2023'})
         self.assertEqual(len({r['market_code'] for r in rows}), 48)
-        self.assertEqual(len({(r['market_code'], r['wave'], r['question_id']) for r in rows}), 332)
-        for code, count in [('ITA', 7), ('MLT', 4), ('IDN', 6)]:
-            self.assertEqual(sum(r['market_code'] == code for r in rows), count)
+        self.assertEqual(len({(r['market_code'], r['wave'], r['question_id']) for r in rows}), 192)
+        self.assertTrue(all(len(g['samples']) == 48 for g in study['questions']))
+        self.assertFalse(any(r['response_format'] == 'True / false' for r in rows))
         for r in rows:
             self.assertTrue(0 <= float(r['human_response_pct']) <= 100)
             self.assertNotIn(r['fieldwork_answer'], ('', 'correct', 'not_correct'))
@@ -147,7 +147,5 @@ class InventoryColumns(unittest.TestCase):
                 elif 'choice' in row['response_format'].lower():
                     self.assertEqual(options, ['More than $110', 'Exactly $110', 'Less than $110',
                                                'Impossible to tell from the information given'])
-                elif row['response_format'] == 'True / false':
-                    self.assertEqual(options, ['True', 'False'])
                 else:
                     self.assertFalse(options)

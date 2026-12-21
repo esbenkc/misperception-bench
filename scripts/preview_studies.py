@@ -349,7 +349,8 @@ function showStudy(study){
   el('caption').textContent='Nine markets appear in two surveys. The ranges summarize the displayed results. Each median is paired with inflation for the listed reference month. The UK survey uses percentage bands.';
  }
  if(financial){
-  el('studyInfo').textContent='2020–2023 · 7 questions · 48 markets · 332 results';
+  const count=study.questions.reduce((n,g)=>n+g.samples.length,0);
+  el('studyInfo').textContent=[study.survey_year,study.questions.length+' questions',study.number_of_countries_states+' markets',count+' results'].join(' · ');
   el('caption').textContent='Each question uses the latest available fieldwork per market. Compound interest required both calculations in 2020 and 2021. The 2023 release scores the five-year answer alone. Wording follows OECD English templates. Expand for fieldwork dates, scoring and sample notes.';
  }
  if(study.london_count)el('studyInfo').textContent+=' · London residents are a subgroup of the UK sample ('+study.london_count+' of '+study.unique_questions+' questions).';
