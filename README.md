@@ -30,7 +30,7 @@ python3 -m unittest discover
 - [Run cumulative v3](RUNNING.md) for prompt previews, track names and inference options.
 - [Survey sources](data/README.md) documents the original tables. [Cumulative releases](results/cumulative/README.md) explains the observation identifiers and scoring rules.
 - [Pilot and result archives](results/README.md) explains how to interpret prompts, responses, follow-ups and missing values.
-- [Historical runs](docs/legacy-running.md) and the [RunPod pilot](RUNPOD.md) preserve the earlier workflows.
+- [RunPod pilot](RUNPOD.md) covers the cloud setup used for the pilot.
 
 ## License
 

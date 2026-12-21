@@ -33,12 +33,11 @@ The second command renders the three perspective conditions. In that mode the ru
 
 ## Run inference
 
-Removing `--dry-run` starts inference. Review the selected models and counts first. Local MLX runs can download weights, and hosted providers can incur charges. Set `--models-file` and `--models` explicitly when changing providers. See the [local setup](docs/legacy-running.md#setup-once) and [RunPod configuration](RUNPOD.md) before using those environments.
+Removing `--dry-run` starts inference. Review the selected models and counts first. Local MLX runs can download weights, and hosted providers can incur charges. Set `--models-file` and `--models` explicitly when changing providers. See the [RunPod configuration](RUNPOD.md) for the cloud pilot.
 
 Use a fresh `--results` path for each v3 run. The runner replays cached answers and expands repeated prompts back to their survey observations. Preserve the prompt text, model settings and sample index when comparing results. Filter out sensitivity records for the main analysis.
 
 ## Reproduction
 
 - [Cumulative releases](results/cumulative/README.md) explains how to rebuild v3 without inference.
-- [Historical inference notes](docs/legacy-running.md) cover v0 through v2.1, including distributions and scoring.
 - [The additions guide](data/v3/READINESS.md) describes the 36-group experiment and its scoring.
