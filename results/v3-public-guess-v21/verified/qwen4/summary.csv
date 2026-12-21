@@ -1,5 +1,0 @@
-model,role,reference,prompt,metric,score,scored_questions,observed_questions
-qwen4-35b-a3b,main,Answer key,public_guess,mean_absolute_error_pp,20.36220092005606,18,18
-qwen4-35b-a3b,main,Official statistic,public_guess,mean_absolute_error_pp,6.115891203703704,4,4
-qwen4-35b-a3b,main,Survey response,public_guess,mean_absolute_error_pp,17.88753922969892,13,13
-qwen4-35b-a3b,sensitivity,Proxy,public_guess,mean_absolute_error_pp,16.514814814814816,1,1

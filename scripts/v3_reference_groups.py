@@ -30,7 +30,7 @@ def reference(row):
 
 
 def main():
-    with gzip.open(ROOT / "results/cumulative/v2.1/pairs.jsonl.gz") as f:
+    with gzip.open(ROOT / "results/v3/raw_runs/cumulative/v2.1/pairs.jsonl.gz") as f:
         old = list(map(json.loads, f))
     baseline = {r["item_id"] for r in old}
     markets = {r["country_iso3"] for r in old if len(r["country_iso3"]) == 3} | {"USA", "GBR"}

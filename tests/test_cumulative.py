@@ -28,7 +28,7 @@ class CumulativeTracks(unittest.TestCase):
 
     def test_release_archives(self):
         for version in ("v2", "v2.1"):
-            folder = Path(run.ROOT) / "results/cumulative" / version
+            folder = Path(run.ROOT) / "results/v3/raw_runs/cumulative" / version
             spec = json.loads((folder / "manifest.json").read_text())
             for f, digest in spec["sha256"].items():
                 self.assertEqual(hashlib.sha256((folder / f).read_bytes()).hexdigest(), digest)

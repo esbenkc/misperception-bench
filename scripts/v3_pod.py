@@ -89,7 +89,7 @@ def main():
             time.sleep(10)
         fcntl.flock(device, fcntl.LOCK_EX)
         config = dict(version="v3", models=models, tracks=TRACKS, engine=q.ENGINE, samples=5,
-                      manifest=json.loads((q.ROOT / "results/v3/manifest.json").read_text()))
+                      manifest=json.loads((q.ROOT / "results/local/v3/manifest.json").read_text()))
         settings = q.OUT / "settings.json"
         if settings.exists():
             q.require(json.loads(settings.read_text()) == json.loads(json.dumps(config)), "Incompatible checkpoint settings")

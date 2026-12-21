@@ -286,7 +286,7 @@ def cumulative_track(version, track):
 
     if version == "v3":
         # The frozen release already contains every v2.1 observation.
-        archive = os.path.join(RESULTS_DIR, "cumulative", "v3", "pairs.jsonl.gz")
+        archive = os.path.join(RESULTS_DIR, "v3", "dataset", "pairs.jsonl.gz")
         with gzip.open(archive, "rt", encoding="utf-8") as stream:
             pairs = [p for p in map(json.loads, stream) if p["track"] == track]
         return pairs, templates, meta
@@ -577,14 +577,14 @@ def main():
         if not set(prompt_types)<=set(matched.TYPES) or args.prompt_variant!="v1":
             ap.error("Use only matched perspective prompt types with fixed wording")
         if not args.results:
-            args.results=os.path.join(RESULTS_DIR,"perspective",args.track+".jsonl")
+            args.results=os.path.join(RESULTS_DIR,"v3","runs",args.track+".jsonl")
     if args.track.startswith("v3-"):
         import v3data
         args.replay_cached = True
         if args.track.startswith("v3-cumulative-"):
-            args.results = args.results or os.path.join(RESULTS_DIR, args.track + ".jsonl")
+            args.results = args.results or os.path.join(RESULTS_DIR, "v3", "runs", args.track + ".jsonl")
         else:
-            args.results = args.results or os.path.join(RESULTS_DIR, "v3", args.track[3:] + ".jsonl")
+            args.results = args.results or os.path.join(RESULTS_DIR, "v3", "runs", args.track[3:] + ".jsonl")
         if not args.dry_run:
             if os.path.isfile(args.results) and os.path.getsize(args.results):
                 ap.error("Use a fresh --results path. V3 rebuilds all available rows from the cache.")

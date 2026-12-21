@@ -2,14 +2,14 @@
 
 ## Cumulative v3
 
-Use **[v3](v3/manifest.json)** for the full survey inventory. The files below are disjoint. Together they cover the paired survey tables in this repository. Candidate studies and unverified leads have no eligible pairs of their own. The [historical results](../baseline/README.md) and [pilot](../unified/pilot.csv) remain separate from these survey inputs.
+Use **[v3](manifest.json)** for the full survey inventory. The files below are disjoint. Together they cover the paired survey tables in this repository. Candidate studies and unverified leads have no eligible pairs of their own. The [historical results](../raw_runs/baseline/README.md) and [pilot](../pilot.csv) remain separate from these survey inputs.
 
 | Coverage | Survey series or releases | Question groups | Place IDs | Question × place | Records |
 |---|---:|---:|---:|---:|---:|
 | v2.1 inherited | 25 | 275 | 180 | 2,356 | 2,689 |
 | v3 additions | 10 | 36 | 142 | 1,765 | 2,164 |
-| [Cumulative runnable v3](v3/pairs.jsonl.gz) | 35 | 311 | 201 | 4,121 | 4,853 |
-| [Supplement](v3/supplement.jsonl.gz) | 7 | 26 | 856 | 3,998 | 6,361 |
+| [Cumulative runnable v3](pairs.jsonl.gz) | 35 | 311 | 201 | 4,121 | 4,853 |
+| [Supplement](supplement.jsonl.gz) | 7 | 26 | 856 | 3,998 | 6,361 |
 | All paired data | 37 | 314 | 999 | 8,029 | 11,214 |
 
 The supplement overlaps the runnable release on 23 question groups and 90 question–place pairs. It keeps source exclusions (2,000), additional regional tables (4,264), earlier OECD waves (70) and a second encoding of the immigration bands (27). Source exclusions take precedence over geography. The three extra groups are a contested election claim and EIB questions 9 and 13. Supplement rows retain source-specific fields and have no benchmark prompts.
@@ -31,16 +31,16 @@ python3 run.py --track v3-cumulative-numeric --models gpt-oss-20b --n 1 --dry-ru
 python3 run.py --track v3-cumulative-categorical --models gpt-oss-20b --n 1 --dry-run
 ```
 
-These tracks use the archived v2.1 prompts and the [matched public-guess rerun](../v3-public-guess-v21/README.md) for the additions. The remaining three prompts come from the frozen archives. Add `--perspective` for the separate three-condition pilot wording. Only send prompt text to a model. Existing `v3-numeric` and `v3-categorical` commands still select the additions for reproducibility.
+These tracks use the archived v2.1 prompts and the [matched public-guess rerun](https://github.com/tanya-bas/misperception-bench/tree/archive/results/v3-public-guess-v21) for the additions. The offline builder regenerates the additions and matched prompts in temporary storage and checks their contents against the archived digests. It requires neither a network connection nor a checkout of the archive branch. Add `--perspective` for the separate three-condition pilot wording. Only send prompt text to a model. Existing `v3-numeric` and `v3-categorical` commands still select the additions for reproducibility.
 
 ## Historical v2.1 and v2
 
-Use **[v2.1](v2.1/manifest.json)** for the prior analysis. [V2](v2/manifest.json) reproduces the historical OECD scoring issue for comparison. Both contain the same prompts and model answers. They are alternative scoring versions of one dataset. Combining their rows would double count the experiments.
+Use **[v2.1](../raw_runs/cumulative/v2.1/manifest.json)** for the prior analysis. [V2](../raw_runs/cumulative/v2/manifest.json) reproduces the historical OECD scoring issue for comparison. Both contain the same prompts and model answers. They are alternative scoring versions of one dataset. Combining their rows would double count the experiments.
 
 | Release | Inputs and prompts | Archived responses | Numeric report | Categorical report |
 |---|---|---|---|---|
-| v2.1 | [2,689 rows](v2.1/pairs.jsonl.gz) | [166,740 replies](v2.1/results.jsonl.gz) | [Metrics](v2.1/metrics.md) | [Corrected metrics](v2.1/metrics_categorical.md) |
-| v2 | [2,689 rows](v2/pairs.jsonl.gz) | [166,740 replies](v2/results.jsonl.gz) | [Metrics](v2/metrics.md) | [Historical metrics](v2/metrics_categorical.md) |
+| v2.1 | [2,689 rows](../raw_runs/cumulative/v2.1/pairs.jsonl.gz) | [166,740 replies](../raw_runs/cumulative/v2.1/results.jsonl.gz) | [Metrics](../raw_runs/cumulative/v2.1/metrics.md) | [Corrected metrics](../raw_runs/cumulative/v2.1/metrics_categorical.md) |
+| v2 | [2,689 rows](../raw_runs/cumulative/v2/pairs.jsonl.gz) | [166,740 replies](../raw_runs/cumulative/v2/results.jsonl.gz) | [Metrics](../raw_runs/cumulative/v2/metrics.md) | [Historical metrics](../raw_runs/cumulative/v2/metrics_categorical.md) |
 
 ### Counting rule
 
@@ -57,11 +57,13 @@ The 53,780 analysis records per model cover four prompt types and five samples p
 
 ### Provenance and limitations
 
-The builder reads the frozen [v0](../v0/), [v1](../v1/) and [corrected v2](../v2/) archives. It checks every stored prompt against the renderer and verifies that all v0 cells are covered. For historical v2 it uses the retained `truth_set_original` and OECD answer text. V2.1 normalizes the key to the stored category and recomputes the per-reply correctness flag. The corrected truth set differs on 117 OECD survey rows (7,020 response records). Raw replies and historical parse statuses are preserved.
+The builder reads the frozen [v0](https://github.com/tanya-bas/misperception-bench/tree/archive/results/v0), [v1](https://github.com/tanya-bas/misperception-bench/tree/archive/results/v1) and [corrected v2](https://github.com/tanya-bas/misperception-bench/tree/archive/results/v2) archives. It checks every stored prompt against the renderer and verifies that all v0 cells are covered. For historical v2 it uses the retained `truth_set_original` and OECD answer text. V2.1 normalizes the key to the stored category and recomputes the per-reply correctness flag. The corrected truth set differs on 117 OECD survey rows (7,020 response records). Raw replies and historical parse statuses are preserved.
 
 The old parser rejected 42 bare late-letter replies across 300 option responses on 10 v2 questions with more than eight choices. The new parser handles I through L for future runs. Reparse all compared runs consistently before comparing those questions across parser versions. The reports retain original parsing for replication. The reports weight survey rows and use the repository's existing bootstrap methodology. Repeated prompts limit interpretation as independent observations.
 
-### Rebuild without inference
+### Rebuild historical v2 and v2.1 without inference
+
+Run this block from a separate checkout of the [archive branch](https://github.com/tanya-bas/misperception-bench/tree/archive/results/). The source runs for these historical releases are preserved there.
 
 ```sh
 python3 scripts/build_cumulative.py
@@ -73,4 +75,4 @@ done
 python3 -m unittest tests.test_cumulative
 ```
 
-See [the runner guide](../../RUNNING.md) for new runs. The original archives remain in place.
+See [the runner guide](../../../RUNNING.md) for new runs. The original runs are on the archive branch.

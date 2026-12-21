@@ -7,7 +7,7 @@ import json
 from pathlib import Path
 from statistics import mean
 
-ROOT=Path(__file__).resolve().parents[1]/"results/perspective"
+ROOT=Path(__file__).resolve().parents[1]/"results/v3/raw_runs/perspective"
 MODES=("public_guess","imagine_dated","imagine_undated")
 
 

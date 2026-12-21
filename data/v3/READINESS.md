@@ -21,16 +21,16 @@ python3 run.py --track v3-numeric --models gpt-oss-20b --n 5 --dry-run
 python3 run.py --track v3-categorical --models gpt-oss-20b --n 5 --dry-run
 ```
 
-Review `results/v3/questions.csv` for one example per question, including the model prompt, its reference, the public estimate prompt and the human response. The JSONL catalogue has all four prompts for each component of each example. For an external runner, send only `prompt_text` from `results/v3/prompts.jsonl.gz`. Join predictions back to `pairs.jsonl.gz` by the SHA-256 of each UTF-8 prompt. Keep the catalogue and pairs file out of model inputs because they include reference answers. The built-in runner renders directly from the CSVs and item dictionaries. The manifest records counts and file checksums.
+The [original catalogue](https://github.com/tanya-bas/misperception-bench/tree/archive/results/v3) is on the archive branch. The build command above recreates it under the ignored `results/local/v3/` folder. Review `results/local/v3/questions.csv` for one example per question, including the model prompt, its reference, the public estimate prompt and the human response. The JSONL catalogue has all four prompts for each component of each example. For an external runner, send only `prompt_text` from `results/local/v3/prompts.jsonl.gz`. Join predictions back to `pairs.jsonl.gz` by the SHA-256 of each UTF-8 prompt. Keep the catalogue and pairs file out of model inputs because they include reference answers. The built-in runner renders directly from the CSVs and item dictionaries. The manifest records counts and file checksums.
 
 ## Run and score
 
 The example uses GPT-OSS-20B with MLX on Apple silicon and requires `mlx-lm` and the local model weights. Running it may download weights. To use a configured OpenRouter model instead, replace `--models gpt-oss-20b` with `--models-file models_openrouter.yaml --models or-gpt-oss-120b` and set `OPENROUTER_API_KEY` in the environment. Hosted inference incurs charges. For GLM-5.3 Flash, the v3 adapter uses low reasoning and a 1,024-token limit when the config disables reasoning, since the endpoint rejected that setting in the pilot.
 
 ```sh
-python3 run.py --track v3-numeric --models gpt-oss-20b --n 5 --results results/v3/numeric.jsonl
-python3 run.py --track v3-categorical --models gpt-oss-20b --n 5 --results results/v3/categorical.jsonl
-python3 metrics_v3.py --results results/v3/numeric.jsonl results/v3/categorical.jsonl --out results/v3/scores
+python3 run.py --track v3-numeric --models gpt-oss-20b --n 5 --results results/v3/runs/numeric.jsonl
+python3 run.py --track v3-categorical --models gpt-oss-20b --n 5 --results results/v3/runs/categorical.jsonl
+python3 metrics_v3.py --results results/v3/runs/numeric.jsonl results/v3/runs/categorical.jsonl --out results/v3/scores
 ```
 
 For one question, add `--questions eib_q10` to the categorical command. This includes all five retained actions. Use `--items` for an individual component. Each run needs a fresh result path. To resume, use a new path with the same settings. The runner reuses cached samples and reconstructs the full output. Score only the reconstructed file for that track. Duplicate samples raise an error.

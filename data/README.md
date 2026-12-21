@@ -1,6 +1,6 @@
 # Survey sources
 
-The [cumulative v3 release](../results/cumulative/README.md) combines the eligible observations across versions. Use its [manifest](../results/cumulative/v3/manifest.json) for current coverage.
+The [cumulative v3 release](../results/v3/dataset/README.md) combines the eligible observations across versions. Use its [manifest](../results/v3/dataset/manifest.json) for current coverage.
 
 | Source files | Scope |
 |---|---|

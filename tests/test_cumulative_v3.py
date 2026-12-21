@@ -4,7 +4,7 @@ import unittest
 from collections import Counter
 
 import run
-from scripts.build_cumulative_v3 import DATA, OUT, MATCHED, assemble, identity, rows, verify
+from scripts.build_cumulative_v3 import OUT, assemble, identity, rows, source_archives, verify
 
 
 class CumulativeV3(unittest.TestCase):
@@ -26,8 +26,9 @@ class CumulativeV3(unittest.TestCase):
         self.assertEqual(Counter(p["analysis_role"] for p in runnable), dict(main=4826, sensitivity=27))
 
     def test_inputs_and_prompts(self):
-        originals = {identity(p): p for folder in DATA.values() for p in rows(folder / "pairs.jsonl.gz")}
-        matched = {identity(p): p["prompt_text"] for p in rows(MATCHED)}
+        with source_archives() as (inputs, path):
+            originals = {identity(p): p for folder in inputs.values() for p in rows(folder / "pairs.jsonl.gz")}
+            matched = {identity(p): p["prompt_text"] for p in rows(path)}
         for track, n in (("numeric", 2340), ("categorical", 2513)):
             pairs, templates, meta = run.cumulative_track("v3", track)
             self.assertEqual(len(pairs), n)

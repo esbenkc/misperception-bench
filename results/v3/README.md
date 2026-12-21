@@ -1,6 +1,6 @@
 # Pilot results and survey data
 
-Use [unified/pilot.csv](unified/pilot.csv) for the **eight-model pilot**. Its 2,488 rows cover 311 selected survey observations, one per question group, paired with each model. There are 29 columns. The [full benchmark](cumulative/README.md) has 4,853 observations and retains the other countries, populations and survey waves.
+Use [pilot.csv](pilot.csv) for the **eight-model pilot**. Its 2,488 rows cover 311 selected survey observations, one per question group, paired with each model. There are 29 columns. The [full benchmark](dataset/README.md) has 4,853 observations and retains the other countries, populations and survey waves.
 
 ## Reading a row
 
@@ -36,19 +36,21 @@ The file contains 434 follow-up answers across 360 rows. Of those prompts, 427 a
 
 Use the reference for direct and official answers. For public predictions, check whether the question asks for an average estimate or a response share. For recall, check the statistic named in the prompt.
 
-**French inflation is a special case.** For `perceived_inflation_12m`, the unified pilot records the ECB winsorized mean of 3.8%. The [selected observation](perspective/pilot.csv) and the memory prompt use the median of 2.1%. The official inflation reference is 0.7%. The [source table](../data/v2/inflation_perceived_2025/pairs.csv) retains both survey statistics. The other 310 pilot groups have matching human values across the two CSVs.
+**French inflation is a special case.** For `perceived_inflation_12m`, the unified pilot records the ECB winsorized mean of 3.8%. The [selected observation](raw_runs/perspective/pilot.csv) and the memory prompt use the median of 2.1%. The official inflation reference is 0.7%. The [source table](../../data/v2/inflation_perceived_2025/pairs.csv) retains both survey statistics. The other 310 pilot groups have matching human values across the two CSVs.
 
 The immigration-status question `immigrants_more_legal_or_illegal` has an indirect reference. Keep it separate for sensitivity analysis.
 
 ## Finding the original files
 
+The [archive branch](https://github.com/tanya-bas/misperception-bench/tree/archive/results/) preserves the original result folders and preliminary reports at commit `285d12c`. Its `results/v3/` contains just the 36 additions. On this branch [dataset/](dataset/) includes all 311 groups. The `raw_runs/` folder retains baseline, retry, perspective and cumulative scoring records. The 86,560 public-guess rerun records live on the archive branch.
+
 | Need | Location |
 |---|---|
-| Current inputs and survey coverage | [Cumulative v3](cumulative/v3/) and [counting rules](cumulative/README.md) |
-| Original four conditions, five samples per model and observation | [Baseline archives](baseline/README.md) · [Observation coverage](baseline/by_observation.csv) |
-| Matched public-guess wording for the 36 additions | [Rerun and paired comparisons](v3-public-guess-v21/README.md) |
-| Three perspective conditions and earlier results | [Perspective experiment](perspective/README.md) · [Selected survey inputs](perspective/pilot.csv) |
-| Earlier inputs for the 36 groups alone | [v3 additions](v3/) · [Dated and undated prompts](v3-perspective/README.md) |
-| Older releases and scoring | [v0](v0/) · [v1](v1/) · [v2](v2/) · [Cumulative v2 and v2.1](cumulative/README.md#historical-v21-and-v2) |
+| Current inputs and survey coverage | [Cumulative v3](dataset/) and [counting rules](dataset/README.md) |
+| Original four conditions, five samples per model and observation | [Baseline archives](raw_runs/baseline/README.md) · [Observation coverage](raw_runs/baseline/by_observation.csv) |
+| Matched public-guess wording for the 36 additions | [Rerun and paired comparisons](https://github.com/tanya-bas/misperception-bench/tree/archive/results/v3-public-guess-v21) |
+| Three perspective conditions and earlier results | [Perspective experiment](raw_runs/perspective/README.md) · [Selected survey inputs](raw_runs/perspective/pilot.csv) |
+| Earlier inputs for the 36 groups alone | [v3 additions](https://github.com/tanya-bas/misperception-bench/tree/archive/results/v3) · [Dated and undated prompts](https://github.com/tanya-bas/misperception-bench/tree/archive/results/v3-perspective) |
+| Older releases and scoring | [v0](https://github.com/tanya-bas/misperception-bench/tree/archive/results/v0) · [v1](https://github.com/tanya-bas/misperception-bench/tree/archive/results/v1) · [v2](https://github.com/tanya-bas/misperception-bench/tree/archive/results/v2) · [Cumulative v2 and v2.1](dataset/README.md#historical-v21-and-v2) |
 
 These archives overlap. Appending them to the pilot would double-count observations. The earlier experiments have their own recovery and coverage counts. Run `python3 -m unittest tests.test_unified_pilot` from the repository root to check the current CSV offline.

@@ -7,7 +7,7 @@ from pathlib import Path
 
 from scripts.verify_baseline import rows
 
-RESULTS = Path(__file__).resolve().parents[1] / "results"
+RESULTS = Path(__file__).resolve().parents[1] / "results/v3"
 CONDITIONS = ("plain", "official", "public_guess", "memory_check",
               "imagine_dated", "imagine_undated", "group_prediction")
 
@@ -20,12 +20,12 @@ def read_csv(name):
 class UnifiedPilot(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.pilot = read_csv("unified/pilot.csv")
-        cls.selection = read_csv("perspective/pilot.csv")
+        cls.pilot = read_csv("pilot.csv")
+        cls.selection = read_csv("raw_runs/perspective/pilot.csv")
 
     def test_model_question_grid(self):
         groups = {(p["source_version"], p["question_group"])
-                  for p in rows(RESULTS / "cumulative/v3/pairs.jsonl.gz")}
+                  for p in rows(RESULTS / "dataset/pairs.jsonl.gz")}
         self.assertEqual(len(groups), 311)
         models = {p["model"] for p in self.pilot}
         self.assertEqual(len(models), 8)

@@ -8,16 +8,16 @@ __pycache__/
 .env.*.tmp
 results/cache/
 results/*.jsonl
-# results/v0/results.jsonl is the frozen preliminary-results snapshot and is tracked (pattern above matches only results/*.jsonl)
+results/local/
+results/v3/runs/
 results/openrouter_models_all.json
 .claude/
 results/smoke_*
 results/*_check.md
-# partial v0 distribution pass (stopped; not committed)
-results/v0/distributions.jsonl
-# v2 runs: per-model and merged raw results stay local (results/v2/results.jsonl.gz is the committed copy)
-results/v2/*.jsonl
-results/v2/smoke_*
+# Historical outputs are preserved on the archive branch.
+results/v0/
+results/v1/
+results/v2/
 
 # Local copies of verified RunPod job outputs
 results/runpod-*/
@@ -25,6 +25,4 @@ results/chain-v2*/
 results/v3/numeric*.jsonl
 results/v3/categorical*.jsonl
 results/v3/scores/
-results/v3-perspective/numeric*.jsonl
-results/v3-perspective/categorical*.jsonl
-results/perspective/*.jsonl
+results/v3/raw_runs/perspective/*.jsonl

@@ -1,13 +1,15 @@
 import unittest
 from collections import Counter
 
+from scripts.build_cumulative_v3 import source_archives
 from scripts import v3_public_guess as pg
 from scripts import compare_v3_public_guess as paired
 
 
 class PublicGuessTests(unittest.TestCase):
     def test_archived_prompts_match_rendering(self):
-        prompts = paired.load_prompts()
+        with source_archives() as (_, path):
+            prompts = paired.load_prompts(path.parent)
         for track in pg.TRACKS:
             for pair, text, _ in pg.inputs(track):
                 key = (track, pair["item_id"], pair["unit_id"], pair["wave"])

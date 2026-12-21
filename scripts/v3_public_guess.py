@@ -97,7 +97,7 @@ def export(out):
                     distinct_calls_per_model=SAMPLES*distinct,
                     sha256={p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in (prompts,out/"examples.csv")})
     (out/"manifest.json").write_text(json.dumps(manifest, indent=2)+"\n")
-    print(json.dumps(manifest))
+    return manifest
 
 
 def cells_for(model, track):
@@ -229,7 +229,7 @@ def main():
     if args.part == "prompts":
         if args.start:
             ap.error("Prompt export is offline")
-        export(ROOT / "results" / VARIANT)
+        print(json.dumps(export(ROOT / "results/local" / VARIANT)))
         return
     if not args.start:
         if args.part == "hosted":

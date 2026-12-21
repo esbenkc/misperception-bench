@@ -1,6 +1,6 @@
 # Running cumulative v3
 
-Use Python 3.10 or newer from the repository root. The [survey inputs](results/cumulative/v3/pairs.jsonl.gz) are already built. The checks and previews below use the standard library and make no model calls.
+Use Python 3.10 or newer from the repository root. The [survey inputs](results/v3/dataset/pairs.jsonl.gz) are already built. The checks and previews below use the standard library and make no model calls.
 
 ## Preview the prompts
 
@@ -29,7 +29,7 @@ python3 run.py --track v3-cumulative-numeric --models gpt-oss-20b --n 1 --questi
 python3 run.py --track v3-cumulative-numeric --models gpt-oss-20b --n 1 --questions immigrant_share --perspective --dry-run
 ```
 
-The second command renders the three perspective conditions. In that mode the runner calls the group prediction `public_guess`. The [unified CSV](results/README.md) calls it `group_prediction` to distinguish it from the original condition. These commands cover all matching populations. The pilot used one selected observation per group.
+The second command renders the three perspective conditions. In that mode the runner calls the group prediction `public_guess`. The [unified CSV](results/v3/README.md) calls it `group_prediction` to distinguish it from the original condition. These commands cover all matching populations. The pilot used one selected observation per group.
 
 ## Run inference
 
@@ -39,5 +39,5 @@ Use a fresh `--results` path for each v3 run. The runner replays cached answers 
 
 ## Reproduction
 
-- [Cumulative releases](results/cumulative/README.md) explains how to rebuild v3 without inference.
+- [Cumulative releases](results/v3/dataset/README.md) explains how to rebuild v3 without inference.
 - [The additions guide](data/v3/READINESS.md) describes the 36-group experiment and its scoring.

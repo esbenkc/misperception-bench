@@ -4,17 +4,42 @@ import gzip
 import hashlib
 import json
 import sys
+import tempfile
+from contextlib import contextmanager
 from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 import v2data
-from scripts.verify_baseline import DATA, RESULTS, key, rows, verify
+from scripts import build_v3, v3_public_guess
+from scripts.verify_baseline import DATA, key, rows, verify
 from scripts.v3_reference_groups import group_id, reference
 
-OUT = RESULTS / "cumulative/v3"
-MATCHED = RESULTS / "v3-public-guess-v21/prompts.jsonl.gz"
+OUT = DATA["v3"]
+# Original gzip digest in the archived rerun manifest. The content checks below
+# use the uncompressed records so a different gzip implementation is harmless.
+MATCHED_SHA256 = "51437233bb7a265f9a925d5f79dc1f8e897b55020f6fae9005fccebee073ac85"
+
+
+@contextmanager
+def source_archives():
+    """Regenerate the two archived prompt sets offline, outside the active release."""
+    with tempfile.TemporaryDirectory() as tmp:
+        additions = Path(tmp) / "additions"
+        rerun = Path(tmp) / "rerun"
+        build_v3.build(additions)
+        v3_public_guess.export(rerun)
+        matched = rerun / "prompts.jsonl.gz"
+        expected = {
+            additions / "pairs.jsonl.gz": "867a9f7f54b160aa7eb956550b68b5f6d76ec8ef025cb29dd2d9255676052586",
+            matched: "979e3463f8fd6a58fed727ec8c737db78c2b10f6c1ca92a35f31f9f84777b93b",
+        }
+        for path, sha in expected.items():
+            with gzip.open(path, "rb") as stream:
+                if digest(stream.read()) != sha:
+                    raise ValueError(f"Rebuilt {path.name} differs from the archive branch")
+        yield {"v2.1": DATA["v2.1"], "v3": additions}, matched
 
 
 def digest(data):
@@ -44,11 +69,11 @@ def place_id(r):
     return "USA" if unit == "US" else unit
 
 
-def runnable():
-    matched = {identity(p): p for p in rows(MATCHED)}
+def runnable(inputs, matched_path):
+    matched = {identity(p): p for p in rows(matched_path)}
     if len(matched) != 2164:
         raise ValueError("Incomplete matched prompt archive")
-    for version, folder in DATA.items():
+    for version, folder in inputs.items():
         path = folder / "pairs.jsonl.gz"
         verify(path, json.loads((folder / "manifest.json").read_text())["sha256"][path.name])
         for p in rows(path):
@@ -99,7 +124,8 @@ def source_records():
 
 
 def assemble():
-    pairs = list(runnable())
+    with source_archives() as (inputs, matched):
+        pairs = list(runnable(inputs, matched))
     selected = {identity(p): p for p in pairs}
     extra = []
     for r, reason in source_records():
@@ -150,7 +176,7 @@ def build(folder=OUT):
                     roles=Counter(p["analysis_role"] for p in pairs),
                     supplement=Counter(p["exclusion_reason"] for p in extra),
                     public_guess="v2.1 original and v3-public-guess-v21 rerun",
-                    matched_archive_sha256=digest(MATCHED.read_bytes()), sha256=hashes)
+                    matched_archive_sha256=MATCHED_SHA256, sha256=hashes)
     (folder / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
     return manifest
 

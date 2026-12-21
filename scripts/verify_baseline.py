@@ -6,9 +6,9 @@ import json
 from collections import Counter, defaultdict
 from pathlib import Path
 
-RESULTS = Path(__file__).resolve().parents[1] / "results"
+RESULTS = Path(__file__).resolve().parents[1] / "results/v3/raw_runs"
 BASE = RESULTS / "baseline"
-DATA = {"v2.1": RESULTS / "cumulative/v2.1", "v3": RESULTS / "v3"}
+DATA = {"v2.1": RESULTS / "cumulative/v2.1", "v3": RESULTS.parent / "dataset"}
 PROMPTS = ("plain", "official", "public_guess", "memory_check")
 ORIGINAL = ("plain", "official", "memory_check")
 PILOT = ("public_guess", "imagine_dated", "imagine_undated")
@@ -32,7 +32,7 @@ def check_version(version, models, selected, retry_hits, full_coverage):
     folder = DATA[version]
     for filename, digest in json.loads((folder / "manifest.json").read_text())["sha256"].items():
         verify(folder / filename, digest)
-    pairs = list(rows(folder / "pairs.jsonl.gz"))
+    pairs = [p for p in rows(folder / "pairs.jsonl.gz") if p.get("source_version", version) == version]
     observations = {key(r): i for i, r in enumerate(pairs)}
     if len(observations) != {"v2.1": 2689, "v3": 2164}[version]:
         raise ValueError(f"Unexpected observation count for {version}")

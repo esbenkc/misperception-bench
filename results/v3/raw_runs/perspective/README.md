@@ -1,6 +1,6 @@
 # Public beliefs across v2.1 and v3
 
-For the current seven-condition table and recovery counts, see the [unified pilot guide](../README.md). This folder documents the earlier experiments. Its [pilot.csv](pilot.csv) contains selected inputs and prompts.
+For the current seven-condition table and recovery counts, see the [unified pilot guide](../../README.md). This folder documents the earlier experiments. Its [pilot.csv](pilot.csv) contains selected inputs and prompts.
 
 ## Combined results
 

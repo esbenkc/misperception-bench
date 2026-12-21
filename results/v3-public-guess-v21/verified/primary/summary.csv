@@ -1,9 +1,0 @@
-model,role,reference,prompt,metric,score,scored_questions,observed_questions
-lfm2.5-24b-a2b,main,Answer key,public_guess,mean_absolute_error_pp,50.612907887587475,18,18
-lfm2.5-24b-a2b,main,Official statistic,public_guess,mean_absolute_error_pp,29.033761574074074,4,4
-lfm2.5-24b-a2b,main,Survey response,public_guess,mean_absolute_error_pp,21.21460769181219,13,13
-lfm2.5-24b-a2b,sensitivity,Proxy,public_guess,mean_absolute_error_pp,30.325925925925926,1,1
-sea-lion-v5-9b,main,Answer key,public_guess,mean_absolute_error_pp,17.908892360495162,18,18
-sea-lion-v5-9b,main,Official statistic,public_guess,mean_absolute_error_pp,10.024791666666665,4,4
-sea-lion-v5-9b,main,Survey response,public_guess,mean_absolute_error_pp,17.228841399736705,13,13
-sea-lion-v5-9b,sensitivity,Proxy,public_guess,mean_absolute_error_pp,25.225925925925928,1,1

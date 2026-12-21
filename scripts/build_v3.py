@@ -13,7 +13,7 @@ sys.path.insert(0, str(ROOT))
 import run
 import v3data
 
-DEST = ROOT / "results/v3"
+DEST = ROOT / "results/local/v3"
 TITLES = {
     "perceived_share_cc": "How do people think their fellow citizens divide across five views on climate change?",
     "eib_q10": "Which actions help mitigate climate change? Five retained actions are scored separately.",
