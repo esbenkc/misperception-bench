@@ -149,3 +149,19 @@ class InventoryColumns(unittest.TestCase):
                                                'Impossible to tell from the information given'])
                 else:
                     self.assertFalse(options)
+
+    def test_irish_and_dutch_belief_studies(self):
+        studies = {s['survey_id']: s for s in inventory()[0]}
+        ireland = studies['esri_2025_ireland']['questions']
+        dutch = studies['douenne_2023_netherlands']['questions']
+        self.assertEqual(len(ireland), 7)
+        self.assertEqual(len(dutch), 2)
+        self.assertEqual({q['human_statistic'] for q in ireland}, {'Weighted trimmed mean'})
+        self.assertEqual({q['question_id'] for q in ireland if q['wording_status'].startswith('Reconstructed')},
+                         {'recent_migrants_outside_eu_uk_na_share', 'tertiary_education_born_abroad'})
+        for row in ireland + dutch:
+            self.assertTrue(row['survey_url'] and row['fieldwork_source_type'])
+            self.assertTrue(row['question'] and row['human_response_pct'] and row['fieldwork_pct'])
+        self.assertEqual({r['question_id']: (r['human_response_pct'], r['fieldwork_pct'], r['latest_pct'])
+                          for r in dutch}, {'income_top10_share': ('46.4', '26', ''),
+                                            'wealth_top10_share': ('49.8', '62', '56')})

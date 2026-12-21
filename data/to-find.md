@@ -13,3 +13,8 @@ Find the latest comparable percentage of US adults for each item. Record the mea
 | Car ownership | 88% | Missing | Personal car ownership. Household access to a vehicle is a different measure. |
 
 The historical Jewish identity figure comes from Pew’s 2020 survey. The other four figures use YouGov’s 2022 publication year because the measurement dates are unknown.
+
+## ESRI and Douenne
+
+- ESRI — Obtain the original foreign-born education and outside-region recent migration prompts. Look for newer compatible statistics for all seven items, checking birthplace, age and household definitions.
+- Douenne — Look for a newer individual top-decile income share after taxes and transfers. Check for individual wealth shares excluding pensions and updates to the 2023 CBS household comparison.

@@ -82,3 +82,11 @@ The human metric is the weighted percentage correct. The 2020 and 2021 compound-
 The `response_options` column lists the OECD English choices in order as a JSON array. Numeric answers have no choices. For combined interest items the list applies to the five-year balance only. The separate `volunteered_option` records the purchasing-power answer accepted only when volunteered. See [OECD questionnaire, pp. 31–32](https://www.oecd.org/content/dam/oecd/en/publications/reports/2022/03/oecd-infe-toolkit-for-measuring-financial-literacy-and-financial-inclusion-2022_54dba970/cbc4114f-en.pdf#page=31).
 
 English prompts are templates. Four alternative items in Croatia and Yemen are marked as paraphrases from the [OECD 2022 toolkit](https://www.oecd.org/content/dam/oecd/en/publications/reports/2022/03/oecd-infe-toolkit-for-measuring-financial-literacy-and-financial-inclusion-2022_54dba970/cbc4114f-en.pdf#page=32). The survey link and table identify the human result. The reference link identifies the scoring key. Item-level response distributions are unavailable.
+
+## ESRI — Immigration Misperceptions
+
+[Seven Irish questions](references/esri_2025_ireland.csv) use 2025 fieldwork from the [2026 ESRI report](https://www.esri.ie/system/files/publications/RS225_1.pdf#page=8). Counts out of 100 are expressed as percentages. Means are weighted with the highest 5% of guesses removed. Sample sizes are pre-trim. Appendix II duplicates the inside-region wording for recent migrants and only prints the Ireland-born education variant. The two inferred questions are marked as reconstructed. All seven comparisons have definition limitations detailed in the CSV.
+
+## Douenne et al. — Inequality
+
+[Two Dutch questions](references/douenne_2023_netherlands.csv) use the [paper’s English translations](https://wid.world/wp-content/uploads/2024/05/WorldInequalityLab_WP2024_15_Do-People-Distinguish-Income-from-Wealth-Inequality_Evidence-from-the-Netherlands_Final.pdf#page=37) and Table A.4 means for the separate income and wealth arms. The sample sizes describe treatment arms. The 2023 survey used earlier benchmarks. The wealth measure covers households and excludes pensions, while the question refers to individuals. A 2023 CBS household comparison is stored separately.

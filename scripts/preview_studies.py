@@ -180,12 +180,12 @@ function showHistory(cell,samples,study){
   const tr=body.insertRow(),date=tr.insertCell();
   date.textContent=r.fieldwork_window?.split(' · ')[0]||(r.fieldwork_start?r.fieldwork_start.slice(0,4):study.survey_year);
   if(!r.fieldwork_window)add(date,'small',r.fieldwork_start?r.fieldwork_start+' – '+r.fieldwork_end:study.fieldwork_dates);
-  if(r.market_code){
+  if(r.market_code||r.sample_basis){
    date.replaceChildren();
    const link=add(date,'a',r.survey_name+' ↗');link.href=r.survey_url;link.target='_blank';link.rel='noopener';
    add(date,'small',[...new Set([r.fieldwork_start,r.fieldwork_end])].join(' – '));
    if(r.fieldwork_precision==='Report window only')add(date,'small','Report window only');
-   if(r.n)add(date,'small','n = '+r.n);
+   if(r.n)add(date,'small',(r.sample_basis?r.sample_basis+' · ':'')+'n = '+r.n);
   }
   if(r.mode)add(date,'small',r.mode+' · n = '+r.n);
   const place=tr.insertCell();
@@ -245,6 +245,7 @@ function questionRow(body,study,group){
  const button=add(q,'button',item.topic?item.question:item.market_code?study.example_question:fullQuestion(item.statement||item.question));
  button.type='button';button.setAttribute('aria-expanded','false');
  if(item.topic)add(q,'small',item.topic);
+ if(item.sample_basis && item.wording_status.startsWith('Reconstructed'))add(q,'small',item.wording_status);
  const prompt=item.topic?'View '+samples.length+' results and wording notes':item.market_code?'View '+samples.length+' survey results and original wording':item.respondent_group?'View '+samples.length+' group estimate'+(samples.length>1?'s':'')+' and wording':'View responses and sources';
  const hint=add(q,'small',prompt);
  if(item.respondent_group){
@@ -340,6 +341,12 @@ function showStudy(study){
  el('caption').textContent='Score the model’s public-guess prediction against the average percentage estimated by respondents. The main reference is the closest available to fieldwork. Expand a question for the separate latest comparison where available. Questions join the published stem and chart label. The CSV retains the original punctuation. Publication year indicates an unknown measurement date.';
  if(study.parent)el('caption').textContent=survey?'The median is the public prediction target. The separate survey measures the attitude or intention itself. Factual ground truth is inapplicable.':'For the 2026 study we use KCL’s original references. A separate latest comparison is N/A. Expand response details for available subgroups. Original answers follow KCL’s report, including fixed dates and combined measures.';
  if(study.survey_id.startsWith('annenberg_'))el('caption').textContent='Each wave retains the archived wording and answer key. The 2022 phone and online samples are separate. The latest Court statistic is an approximate comparison.';
+ if(study.survey_id==='esri_2025_ireland'){
+  el('caption').textContent='Estimates are weighted means after excluding the highest 5% of guesses. Counts out of 100 are shown as percentages. The seven reference statistics are approximate. See the source notes for differences in population and definitions. No newer comparable figures have been verified.';
+ }
+ if(study.survey_id==='douenne_2023_netherlands'){
+  el('caption').textContent='The study used 2016 income and 2018 wealth statistics. The wealth question asks about individuals, while the benchmark covers households. Expand the wealth question for a separate 2023 comparison. No newer comparable income figure has been verified.';
+ }
  if(mic){
   el('studyInfo').textContent+=' · '+study.questions.reduce((n,g)=>n+g.samples.length,0)+' group estimates';
   el('caption').textContent='A dash means no repeat results are available. Several groups can estimate the same answer. The reports do not identify the exact survey round for every question.';
@@ -423,7 +430,7 @@ function refresh(){
   for(const key of ['question_type','ground_truth_data_type','output_data_type','human_ground_truth_metric'])add(tr.insertCell(),'mark',r[key]);
   const sources=tr.insertCell();sources.textContent=r.ground_truth_source;
   if(r.references_file&&!r.parent){const link=add(sources,'a',r.survey_id==='oecd_infe'?'All years CSV ↓':r.children?'All responses ↓':'Compare references ↓');link.href=r.references_file;link.download='';link.style.display='block'}
-  if(r.source_url.startsWith('https://'))add(sources,'a','Archive ↗').href=r.source_url;
+  if(r.source_url.startsWith('https://'))add(sources,'a',r.source_url.includes('github.com/')?'Archive ↗':'Study ↗').href=r.source_url;
  }
  }
  el('count').textContent=total+(total===1?' study':' studies');
@@ -611,7 +618,7 @@ class Handler(BaseHTTPRequestHandler):
         try:
             if self.path == '/':
                 payload, mime = HTML.read_bytes(), 'text/html'
-            elif self.path in ('/references/oecd_infe.csv', '/references/inflation_perceived_2025.csv', '/references/moreincommon.csv', '/references/annenberg_civics.csv', '/references/yougov_2022_group_shares.csv', '/references/kcl_mistaken_britain_2026.csv'):
+            elif self.path in ('/references/esri_2025_ireland.csv', '/references/douenne_2023_netherlands.csv', '/references/oecd_infe.csv', '/references/inflation_perceived_2025.csv', '/references/moreincommon.csv', '/references/annenberg_civics.csv', '/references/yougov_2022_group_shares.csv', '/references/kcl_mistaken_britain_2026.csv'):
                 payload, mime = (DATA / self.path[1:]).read_bytes(), 'text/csv'
             elif self.path == '/studies.csv':
                 payload, mime = CSV.read_bytes(), 'text/csv'
