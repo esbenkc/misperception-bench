@@ -29,3 +29,6 @@ results/v3/numeric*.jsonl
 results/v3/categorical*.jsonl
 results/v3/scores/
 results/v4/raw_runs/perspective/*.jsonl
+
+# Generated survey inventory preview
+/data/index.html
