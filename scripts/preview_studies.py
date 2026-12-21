@@ -493,7 +493,6 @@ function questionRow(body,study,group){
  const dates=study.survey_id==='inflation_perceived_2025'?[...new Set(samples.map(r=>r.fieldwork_year))].sort():[];
  if(single||!item.analysis_role)completeColumns(tr,item,study,dates.join(', '));
  if(item.question_template&&metrics.length>1)tr.cells[4].textContent=metrics.join(' / ');
- if(item.topic&&metrics.length>1)tr.cells[4].textContent='2023 · Share correct. 2020–21 · Share correct on both items.';
  if((single||!item.analysis_role)&&body.closest('table').classList.contains('paired'))inlineComparison(tr,item);
  if(!expandable)return;
  const panel=body.insertRow();panel.hidden=true;panel.className='history';
@@ -577,7 +576,7 @@ function showStudy(study){
  if(financial){
   const count=study.questions.reduce((n,g)=>n+g.samples.length,0);
   el('studyInfo').textContent=[study.survey_year,study.questions.length+' questions',study.number_of_countries_states+' markets',count+' results'].join(' · ');
-  el('caption').textContent='Each question uses the latest available fieldwork per market. Compound interest required both calculations in 2020 and 2021. The 2023 release scores the five-year answer alone. Wording follows OECD English templates. Expand for fieldwork dates, scoring and sample notes.';
+  el('caption').textContent='Each question uses the latest available fieldwork per market. Compound interest covers 39 markets where the five-year answer was scored separately. The other questions cover 48 markets each. Wording follows OECD English templates. Expand for fieldwork dates, scoring and sample notes.';
  }
  if(groupedResponses(study)){
   const captions={

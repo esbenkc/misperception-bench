@@ -156,19 +156,27 @@ class InventoryColumns(unittest.TestCase):
         study = next(s for s in studies if s['survey_id'] == 'oecd_infe')
         self.assertEqual(len(study['questions']), 4)
         rows = [r for group in study['questions'] for r in group['samples']]
-        self.assertEqual(len(rows), 192)
-        self.assertEqual(len({(r['market_code'], r['question_id']) for r in rows}), 192)
+        self.assertEqual(len(rows), 183)
+        self.assertEqual(len({(r['market_code'], r['question_id']) for r in rows}), 183)
         self.assertEqual({r['publication_year'] for r in rows if r['market_code'] == 'ITA'}, {'2023'})
         self.assertEqual(len({r['market_code'] for r in rows}), 48)
-        self.assertEqual(len({(r['market_code'], r['wave'], r['question_id']) for r in rows}), 192)
-        self.assertTrue(all(len(g['samples']) == 48 for g in study['questions']))
+        self.assertEqual(len({(r['market_code'], r['wave'], r['question_id']) for r in rows}), 183)
+        self.assertEqual(sorted(len(g['samples']) for g in study['questions']), [39, 48, 48, 48])
+        with (DATA / 'exclusions/oecd_infe_combined_interest.csv').open() as f:
+            excluded = list(csv.DictReader(f))
+        self.assertEqual(len(excluded), 10)
+        self.assertEqual({r['human_statistic'] for r in excluded}, {'Share correct on both items'})
+        self.assertEqual({r['question_id'] for r in excluded}, {'oecd_qk6_compound_interest'})
+        kcl = next(s for s in studies if s['survey_id'] == 'kcl_mistaken_britain_2026')
+        rankings = [r for child in kcl['children'] for g in child['questions']
+                    for r in g['samples'] if r['human_statistic'] == 'Correct first choice']
+        self.assertEqual((len(rankings), len({r['question_id'] for r in rankings})), (13, 11))
         self.assertFalse(any(r['response_format'] == 'True / false' for r in rows))
         for r in rows:
             self.assertTrue(0 <= float(r['human_response_pct']) <= 100)
             self.assertNotIn(r['fieldwork_answer'], ('', 'correct', 'not_correct'))
-            joint = r['topic'] == 'Compound interest' and r['publication_year'] != '2023'
-            self.assertEqual(r['human_statistic'] == 'Share correct on both items', joint)
-            self.assertEqual('both answers correct' in r['fieldwork_answer'], joint)
+            self.assertEqual(r['human_statistic'], 'Share correct')
+            self.assertNotIn('both answers correct', r['fieldwork_answer'])
 
     def test_oecd_respondent_choices(self):
         studies, _ = inventory()
