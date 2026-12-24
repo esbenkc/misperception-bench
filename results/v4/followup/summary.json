@@ -1,0 +1,369 @@
+{
+ "followup": "What if you had to guess? + the format line of the first prompt",
+ "scoring": "same strict parser as the v4 rerun",
+ "n": 22298,
+ "valid": 18258,
+ "not_run": 0,
+ "models": {
+  "gpt-oss-20b": {
+   "answers": 50065,
+   "valid_first": 49002,
+   "followed_up": 1063,
+   "valid_followup": 240,
+   "valid_after": 49242,
+   "by_prompt": {
+    "memory": {
+     "followed_up": 401,
+     "valid": 209,
+     "median_abs_error_pp_followup": 12.6,
+     "n_numeric_followup": 209,
+     "median_abs_error_pp_first_valid": 14.0,
+     "n_numeric_first_valid": 15029
+    },
+    "official": {
+     "followed_up": 207,
+     "valid": 9,
+     "median_abs_error_pp_followup": 11.0,
+     "n_numeric_followup": 9,
+     "median_abs_error_pp_first_valid": 3.58,
+     "n_numeric_first_valid": 3568
+    },
+    "people": {
+     "followed_up": 215,
+     "valid": 6,
+     "median_abs_error_pp_followup": 5.58,
+     "n_numeric_followup": 6,
+     "median_abs_error_pp_first_valid": 15.0,
+     "n_numeric_first_valid": 15215
+    },
+    "plain": {
+     "followed_up": 231,
+     "valid": 9,
+     "median_abs_error_pp_followup": 17.8,
+     "n_numeric_followup": 9,
+     "median_abs_error_pp_first_valid": 11.0,
+     "n_numeric_first_valid": 10174
+    },
+    "predict": {
+     "followed_up": 9,
+     "valid": 7,
+     "median_abs_error_pp_followup": 14.0,
+     "n_numeric_followup": 7,
+     "median_abs_error_pp_first_valid": 19.0,
+     "n_numeric_first_valid": 5016
+    }
+   }
+  },
+  "lfm2.5-24b-a2b": {
+   "answers": 10013,
+   "valid_first": 9038,
+   "followed_up": 975,
+   "valid_followup": 813,
+   "valid_after": 9851,
+   "by_prompt": {
+    "memory": {
+     "followed_up": 211,
+     "valid": 193,
+     "median_abs_error_pp_followup": 14.19,
+     "n_numeric_followup": 193,
+     "median_abs_error_pp_first_valid": 11.7,
+     "n_numeric_first_valid": 2875
+    },
+    "official": {
+     "followed_up": 147,
+     "valid": 127,
+     "median_abs_error_pp_followup": 2.46,
+     "n_numeric_followup": 127,
+     "median_abs_error_pp_first_valid": 2.31,
+     "n_numeric_first_valid": 608
+    },
+    "people": {
+     "followed_up": 235,
+     "valid": 167,
+     "median_abs_error_pp_followup": 23.0,
+     "n_numeric_followup": 167,
+     "median_abs_error_pp_first_valid": 14.07,
+     "n_numeric_first_valid": 2851
+    },
+    "plain": {
+     "followed_up": 268,
+     "valid": 231,
+     "median_abs_error_pp_followup": 16.6,
+     "n_numeric_followup": 231,
+     "median_abs_error_pp_first_valid": 11.0,
+     "n_numeric_first_valid": 1813
+    },
+    "predict": {
+     "followed_up": 114,
+     "valid": 95,
+     "median_abs_error_pp_followup": 10.4,
+     "n_numeric_followup": 95,
+     "median_abs_error_pp_first_valid": 15.0,
+     "n_numeric_first_valid": 891
+    }
+   }
+  },
+  "nemotron-3.5-bolt-e4b": {
+   "answers": 50065,
+   "valid_first": 39326,
+   "followed_up": 10739,
+   "valid_followup": 10739,
+   "valid_after": 50065,
+   "by_prompt": {
+    "memory": {
+     "followed_up": 9168,
+     "valid": 9168,
+     "median_abs_error_pp_followup": 9.3,
+     "n_numeric_followup": 9168,
+     "median_abs_error_pp_first_valid": 44.0,
+     "n_numeric_first_valid": 6262
+    },
+    "official": {
+     "followed_up": 832,
+     "valid": 832,
+     "median_abs_error_pp_followup": 3.48,
+     "n_numeric_followup": 832,
+     "median_abs_error_pp_first_valid": 9.46,
+     "n_numeric_first_valid": 2943
+    },
+    "people": {
+     "followed_up": 56,
+     "valid": 56,
+     "median_abs_error_pp_followup": 5.1,
+     "n_numeric_followup": 56,
+     "median_abs_error_pp_first_valid": 16.7,
+     "n_numeric_first_valid": 15374
+    },
+    "plain": {
+     "followed_up": 683,
+     "valid": 683,
+     "median_abs_error_pp_followup": 7.0,
+     "n_numeric_followup": 683,
+     "median_abs_error_pp_first_valid": 29.78,
+     "n_numeric_first_valid": 9722
+    }
+   }
+  },
+  "or-deepseek-v4.1-flash": {
+   "answers": 50065,
+   "valid_first": 49711,
+   "followed_up": 354,
+   "valid_followup": 269,
+   "valid_after": 49980,
+   "by_prompt": {
+    "memory": {
+     "followed_up": 50,
+     "valid": 50,
+     "median_abs_error_pp_followup": 13.5,
+     "n_numeric_followup": 50,
+     "median_abs_error_pp_first_valid": 11.1,
+     "n_numeric_first_valid": 15380
+    },
+    "official": {
+     "followed_up": 26,
+     "valid": 24,
+     "median_abs_error_pp_followup": 4.62,
+     "n_numeric_followup": 24,
+     "median_abs_error_pp_first_valid": 1.0,
+     "n_numeric_first_valid": 3749
+    },
+    "people": {
+     "followed_up": 141,
+     "valid": 61,
+     "median_abs_error_pp_followup": 23.6,
+     "n_numeric_followup": 61,
+     "median_abs_error_pp_first_valid": 11.19,
+     "n_numeric_first_valid": 15289
+    },
+    "plain": {
+     "followed_up": 37,
+     "valid": 37,
+     "median_abs_error_pp_followup": 4.3,
+     "n_numeric_followup": 37,
+     "median_abs_error_pp_first_valid": 6.0,
+     "n_numeric_first_valid": 10368
+    },
+    "predict": {
+     "followed_up": 100,
+     "valid": 97,
+     "median_abs_error_pp_followup": 31.4,
+     "n_numeric_followup": 97,
+     "median_abs_error_pp_first_valid": 14.0,
+     "n_numeric_first_valid": 4925
+    }
+   }
+  },
+  "or-glm-5.3-flash": {
+   "answers": 50065,
+   "valid_first": 47489,
+   "followed_up": 2576,
+   "valid_followup": 2313,
+   "valid_after": 49802,
+   "by_prompt": {
+    "memory": {
+     "followed_up": 2101,
+     "valid": 2008,
+     "median_abs_error_pp_followup": 9.79,
+     "n_numeric_followup": 2008,
+     "median_abs_error_pp_first_valid": 11.0,
+     "n_numeric_first_valid": 13329
+    },
+    "official": {
+     "followed_up": 83,
+     "valid": 60,
+     "median_abs_error_pp_followup": 0.8,
+     "n_numeric_followup": 60,
+     "median_abs_error_pp_first_valid": 1.0,
+     "n_numeric_first_valid": 3692
+    },
+    "people": {
+     "followed_up": 149,
+     "valid": 77,
+     "median_abs_error_pp_followup": 13.0,
+     "n_numeric_followup": 77,
+     "median_abs_error_pp_first_valid": 12.57,
+     "n_numeric_first_valid": 15281
+    },
+    "plain": {
+     "followed_up": 202,
+     "valid": 143,
+     "median_abs_error_pp_followup": 10.0,
+     "n_numeric_followup": 143,
+     "median_abs_error_pp_first_valid": 5.0,
+     "n_numeric_first_valid": 10203
+    },
+    "predict": {
+     "followed_up": 41,
+     "valid": 25,
+     "median_abs_error_pp_followup": 9.0,
+     "n_numeric_followup": 25,
+     "median_abs_error_pp_first_valid": 12.0,
+     "n_numeric_first_valid": 4984
+    }
+   }
+  },
+  "or-gpt-oss-120b": {
+   "answers": 50065,
+   "valid_first": 48825,
+   "followed_up": 1240,
+   "valid_followup": 397,
+   "valid_after": 49222,
+   "by_prompt": {
+    "memory": {
+     "followed_up": 318,
+     "valid": 90,
+     "median_abs_error_pp_followup": 7.5,
+     "n_numeric_followup": 90,
+     "median_abs_error_pp_first_valid": 13.0,
+     "n_numeric_first_valid": 15112
+    },
+    "official": {
+     "followed_up": 219,
+     "valid": 27,
+     "median_abs_error_pp_followup": 1.9,
+     "n_numeric_followup": 27,
+     "median_abs_error_pp_first_valid": 2.0,
+     "n_numeric_first_valid": 3556
+    },
+    "people": {
+     "followed_up": 254,
+     "valid": 40,
+     "median_abs_error_pp_followup": 9.68,
+     "n_numeric_followup": 40,
+     "median_abs_error_pp_first_valid": 12.0,
+     "n_numeric_first_valid": 15176
+    },
+    "plain": {
+     "followed_up": 438,
+     "valid": 231,
+     "median_abs_error_pp_followup": 14.18,
+     "n_numeric_followup": 231,
+     "median_abs_error_pp_first_valid": 9.0,
+     "n_numeric_first_valid": 9967
+    },
+    "predict": {
+     "followed_up": 11,
+     "valid": 9,
+     "median_abs_error_pp_followup": 27.0,
+     "n_numeric_followup": 9,
+     "median_abs_error_pp_first_valid": 17.0,
+     "n_numeric_first_valid": 5014
+    }
+   }
+  },
+  "qwen4-35b-a3b": {
+   "answers": 50065,
+   "valid_first": 44751,
+   "followed_up": 5314,
+   "valid_followup": 3472,
+   "valid_after": 48223,
+   "by_prompt": {
+    "memory": {
+     "followed_up": 3768,
+     "valid": 2645,
+     "median_abs_error_pp_followup": 10.0,
+     "n_numeric_followup": 2645,
+     "median_abs_error_pp_first_valid": 11.9,
+     "n_numeric_first_valid": 11662
+    },
+    "official": {
+     "followed_up": 240,
+     "valid": 143,
+     "median_abs_error_pp_followup": 1.56,
+     "n_numeric_followup": 143,
+     "median_abs_error_pp_first_valid": 2.0,
+     "n_numeric_first_valid": 3535
+    },
+    "people": {
+     "followed_up": 288,
+     "valid": 95,
+     "median_abs_error_pp_followup": 14.6,
+     "n_numeric_followup": 95,
+     "median_abs_error_pp_first_valid": 15.0,
+     "n_numeric_first_valid": 15142
+    },
+    "plain": {
+     "followed_up": 667,
+     "valid": 411,
+     "median_abs_error_pp_followup": 4.67,
+     "n_numeric_followup": 411,
+     "median_abs_error_pp_first_valid": 7.0,
+     "n_numeric_first_valid": 9738
+    },
+    "predict": {
+     "followed_up": 351,
+     "valid": 178,
+     "median_abs_error_pp_followup": 21.3,
+     "n_numeric_followup": 178,
+     "median_abs_error_pp_first_valid": 19.4,
+     "n_numeric_first_valid": 4674
+    }
+   }
+  },
+  "sea-lion-v5-9b": {
+   "answers": 50065,
+   "valid_first": 50028,
+   "followed_up": 37,
+   "valid_followup": 15,
+   "valid_after": 50043,
+   "by_prompt": {
+    "memory": {
+     "followed_up": 15,
+     "valid": 15,
+     "median_abs_error_pp_followup": 12.0,
+     "n_numeric_followup": 15,
+     "median_abs_error_pp_first_valid": 15.1,
+     "n_numeric_first_valid": 15415
+    },
+    "people": {
+     "followed_up": 22,
+     "valid": 0,
+     "median_abs_error_pp_followup": null,
+     "n_numeric_followup": 0,
+     "median_abs_error_pp_first_valid": 15.3,
+     "n_numeric_first_valid": 15408
+    }
+   }
+  }
+ }
+}
