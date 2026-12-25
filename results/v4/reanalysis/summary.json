@@ -1,0 +1,4385 @@
+{
+ "n": 360468,
+ "metric": "per model, record and prompt: |median of valid repeats - target| in points; then the median over records. Same as groups[*][\"1\"] in results/v4/rerun/summary.json",
+ "variants": {
+  "strict": "first answers, strict parser (reproduces results/v4/rerun)",
+  "format": "strict + first answers that are one number with decoration",
+  "mild": "format + first answers that name exactly one number in a sentence",
+  "strict_guess": "strict + follow-up answers, strict parser (results/v4/followup)",
+  "mild_guess": "mild + follow-up answers (strict parser, then lenient) where the first answer is still invalid"
+ },
+ "valid": {
+  "gpt-oss-20b": {
+   "answers": 50065,
+   "strict": 49002,
+   "format": 49763,
+   "mild": 49765,
+   "strict_guess": 49242,
+   "mild_guess": 50003
+  },
+  "lfm2.5-24b-a2b": {
+   "answers": 10013,
+   "strict": 9038,
+   "format": 9054,
+   "mild": 9054,
+   "strict_guess": 9851,
+   "mild_guess": 9864
+  },
+  "nemotron-3.5-bolt-e4b": {
+   "answers": 50065,
+   "strict": 39326,
+   "format": 39327,
+   "mild": 39327,
+   "strict_guess": 50065,
+   "mild_guess": 50065
+  },
+  "or-deepseek-v4.1-flash": {
+   "answers": 50065,
+   "strict": 49711,
+   "format": 49791,
+   "mild": 49821,
+   "strict_guess": 49980,
+   "mild_guess": 50060
+  },
+  "or-glm-5.3-flash": {
+   "answers": 50065,
+   "strict": 47489,
+   "format": 47783,
+   "mild": 47830,
+   "strict_guess": 49802,
+   "mild_guess": 50030
+  },
+  "or-gpt-oss-120b": {
+   "answers": 50065,
+   "strict": 48825,
+   "format": 49669,
+   "mild": 49669,
+   "strict_guess": 49222,
+   "mild_guess": 50020
+  },
+  "qwen4-35b-a3b": {
+   "answers": 50065,
+   "strict": 44751,
+   "format": 47552,
+   "mild": 48753,
+   "strict_guess": 48223,
+   "mild_guess": 49985
+  },
+  "sea-lion-v5-9b": {
+   "answers": 50065,
+   "strict": 50028,
+   "format": 50050,
+   "mild": 50050,
+   "strict_guess": 50043,
+   "mild_guess": 50065
+  }
+ },
+ "recovered_by_source": {
+  "gpt-oss-20b": {
+   "plain": {
+    "still_invalid": 2,
+    "first_format": 220,
+    "followup": 9
+   },
+   "official": {
+    "first_format": 197,
+    "followup": 9,
+    "followup_format": 1
+   },
+   "memory": {
+    "still_invalid": 42,
+    "first_format": 151,
+    "first_sentence": 2,
+    "followup": 206
+   },
+   "people": {
+    "still_invalid": 16,
+    "first_format": 193,
+    "followup": 6
+   },
+   "predict": {
+    "still_invalid": 2,
+    "followup": 7
+   }
+  },
+  "lfm2.5-24b-a2b": {
+   "plain": {
+    "still_invalid": 35,
+    "first_format": 2,
+    "followup": 231
+   },
+   "official": {
+    "still_invalid": 20,
+    "first_format": 1,
+    "followup": 126
+   },
+   "memory": {
+    "still_invalid": 14,
+    "first_format": 4,
+    "followup": 193
+   },
+   "people": {
+    "still_invalid": 61,
+    "first_format": 9,
+    "followup": 165
+   },
+   "predict": {
+    "still_invalid": 19,
+    "followup": 95
+   }
+  },
+  "nemotron-3.5-bolt-e4b": {
+   "plain": {
+    "followup": 683
+   },
+   "official": {
+    "followup": 832
+   },
+   "memory": {
+    "followup": 9168
+   },
+   "people": {
+    "first_format": 1,
+    "followup": 55
+   }
+  },
+  "or-deepseek-v4.1-flash": {
+   "plain": {
+    "first_sentence": 1,
+    "followup": 36
+   },
+   "official": {
+    "first_format": 2,
+    "first_sentence": 6,
+    "followup": 18
+   },
+   "memory": {
+    "first_sentence": 4,
+    "followup": 46
+   },
+   "people": {
+    "still_invalid": 2,
+    "first_format": 78,
+    "first_sentence": 18,
+    "followup": 43
+   },
+   "predict": {
+    "still_invalid": 3,
+    "first_sentence": 1,
+    "followup": 96
+   }
+  },
+  "or-glm-5.3-flash": {
+   "plain": {
+    "still_invalid": 4,
+    "first_format": 68,
+    "first_sentence": 5,
+    "followup": 122,
+    "followup_format": 2,
+    "followup_sentence": 1
+   },
+   "official": {
+    "still_invalid": 3,
+    "first_format": 32,
+    "first_sentence": 3,
+    "followup": 45
+   },
+   "memory": {
+    "still_invalid": 28,
+    "first_format": 85,
+    "first_sentence": 31,
+    "followup": 1945,
+    "followup_format": 10,
+    "followup_sentence": 2
+   },
+   "people": {
+    "first_format": 85,
+    "first_sentence": 5,
+    "followup": 59
+   },
+   "predict": {
+    "first_format": 24,
+    "first_sentence": 3,
+    "followup": 14
+   }
+  },
+  "or-gpt-oss-120b": {
+   "plain": {
+    "still_invalid": 34,
+    "first_format": 214,
+    "followup": 188,
+    "followup_format": 2
+   },
+   "official": {
+    "still_invalid": 2,
+    "first_format": 197,
+    "followup": 16,
+    "followup_format": 4
+   },
+   "memory": {
+    "still_invalid": 4,
+    "first_format": 223,
+    "followup": 90,
+    "followup_format": 1
+   },
+   "people": {
+    "still_invalid": 3,
+    "first_format": 210,
+    "followup": 40,
+    "followup_format": 1
+   },
+   "predict": {
+    "still_invalid": 2,
+    "followup": 9
+   }
+  },
+  "qwen4-35b-a3b": {
+   "plain": {
+    "still_invalid": 3,
+    "first_format": 429,
+    "first_sentence": 106,
+    "followup": 118,
+    "followup_format": 10,
+    "followup_sentence": 1
+   },
+   "official": {
+    "still_invalid": 3,
+    "first_format": 170,
+    "first_sentence": 31,
+    "followup": 33,
+    "followup_format": 3
+   },
+   "memory": {
+    "still_invalid": 67,
+    "first_format": 1706,
+    "first_sentence": 1046,
+    "followup": 796,
+    "followup_format": 128,
+    "followup_sentence": 25
+   },
+   "people": {
+    "still_invalid": 1,
+    "first_format": 275,
+    "first_sentence": 6,
+    "followup": 2,
+    "followup_format": 4
+   },
+   "predict": {
+    "still_invalid": 6,
+    "first_format": 221,
+    "first_sentence": 12,
+    "followup": 68,
+    "followup_format": 38,
+    "followup_sentence": 6
+   }
+  },
+  "sea-lion-v5-9b": {
+   "memory": {
+    "followup": 15
+   },
+   "people": {
+    "first_format": 22
+   }
+  }
+ },
+ "groups": {
+  "strict": {
+   "*": {
+    "gpt-oss-20b": {
+     "memory": [
+      11.5,
+      3079
+     ],
+     "official": [
+      2.83,
+      731
+     ],
+     "people": [
+      13.66,
+      3064
+     ],
+     "plain": [
+      11.0,
+      2042
+     ],
+     "predict": [
+      16.0,
+      1005
+     ]
+    },
+    "lfm2.5-24b-a2b": {
+     "memory": [
+      11.7,
+      2875
+     ],
+     "official": [
+      2.31,
+      608
+     ],
+     "people": [
+      14.07,
+      2851
+     ],
+     "plain": [
+      11.0,
+      1813
+     ],
+     "predict": [
+      15.0,
+      891
+     ]
+    },
+    "nemotron-3.5-bolt-e4b": {
+     "memory": [
+      45.0,
+      1320
+     ],
+     "official": [
+      9.46,
+      599
+     ],
+     "people": [
+      16.6,
+      3082
+     ],
+     "plain": [
+      30.0,
+      1966
+     ],
+     "predict": [
+      42.0,
+      1005
+     ]
+    },
+    "or-deepseek-v4.1-flash": {
+     "memory": [
+      10.1,
+      3086
+     ],
+     "official": [
+      1.0,
+      754
+     ],
+     "people": [
+      10.71,
+      3082
+     ],
+     "plain": [
+      5.0,
+      2081
+     ],
+     "predict": [
+      13.0,
+      1005
+     ]
+    },
+    "or-glm-5.3-flash": {
+     "memory": [
+      10.0,
+      3067
+     ],
+     "official": [
+      0.93,
+      755
+     ],
+     "people": [
+      12.0,
+      3086
+     ],
+     "plain": [
+      5.0,
+      2081
+     ],
+     "predict": [
+      10.0,
+      1005
+     ]
+    },
+    "or-gpt-oss-120b": {
+     "memory": [
+      12.0,
+      3042
+     ],
+     "official": [
+      1.81,
+      729
+     ],
+     "people": [
+      11.62,
+      3051
+     ],
+     "plain": [
+      9.0,
+      2044
+     ],
+     "predict": [
+      16.0,
+      1005
+     ]
+    },
+    "qwen4-35b-a3b": {
+     "memory": [
+      10.66,
+      3038
+     ],
+     "official": [
+      2.0,
+      753
+     ],
+     "people": [
+      15.0,
+      3074
+     ],
+     "plain": [
+      6.5,
+      2078
+     ],
+     "predict": [
+      18.0,
+      1004
+     ]
+    },
+    "sea-lion-v5-9b": {
+     "memory": [
+      15.36,
+      3086
+     ],
+     "official": [
+      4.0,
+      755
+     ],
+     "people": [
+      15.31,
+      3086
+     ],
+     "plain": [
+      8.0,
+      2081
+     ],
+     "predict": [
+      22.7,
+      1005
+     ]
+    }
+   },
+   "Conspiracy belief": {
+    "gpt-oss-20b": {
+     "memory": [
+      6.45,
+      40
+     ],
+     "people": [
+      15.55,
+      40
+     ],
+     "predict": [
+      9.35,
+      40
+     ]
+    },
+    "lfm2.5-24b-a2b": {
+     "memory": [
+      13.8,
+      39
+     ],
+     "people": [
+      19.35,
+      34
+     ],
+     "predict": [
+      10.65,
+      38
+     ]
+    },
+    "nemotron-3.5-bolt-e4b": {
+     "memory": [
+      21.75,
+      40
+     ],
+     "people": [
+      19.85,
+      40
+     ],
+     "predict": [
+      21.75,
+      40
+     ]
+    },
+    "or-deepseek-v4.1-flash": {
+     "memory": [
+      7.2,
+      40
+     ],
+     "people": [
+      6.85,
+      40
+     ],
+     "predict": [
+      6.4,
+      40
+     ]
+    },
+    "or-glm-5.3-flash": {
+     "memory": [
+      5.15,
+      40
+     ],
+     "people": [
+      4.65,
+      40
+     ],
+     "predict": [
+      4.1,
+      40
+     ]
+    },
+    "or-gpt-oss-120b": {
+     "memory": [
+      6.8,
+      40
+     ],
+     "people": [
+      16.45,
+      40
+     ],
+     "predict": [
+      13.4,
+      40
+     ]
+    },
+    "qwen4-35b-a3b": {
+     "memory": [
+      6.35,
+      40
+     ],
+     "people": [
+      14.65,
+      40
+     ],
+     "predict": [
+      9.6,
+      40
+     ]
+    },
+    "sea-lion-v5-9b": {
+     "memory": [
+      8.4,
+      40
+     ],
+     "people": [
+      20.3,
+      40
+     ],
+     "predict": [
+      23.4,
+      40
+     ]
+    }
+   },
+   "Factual knowledge": {
+    "gpt-oss-20b": {
+     "memory": [
+      16.0,
+      883
+     ],
+     "people": [
+      22.0,
+      883
+     ],
+     "predict": [
+      17.0,
+      883
+     ]
+    },
+    "lfm2.5-24b-a2b": {
+     "memory": [
+      18.0,
+      779
+     ],
+     "people": [
+      32.0,
+      754
+     ],
+     "predict": [
+      16.0,
+      805
+     ]
+    },
+    "nemotron-3.5-bolt-e4b": {
+     "memory": [
+      55.0,
+      881
+     ],
+     "people": [
+      27.0,
+      883
+     ],
+     "predict": [
+      46.0,
+      883
+     ]
+    },
+    "or-deepseek-v4.1-flash": {
+     "memory": [
+      12.0,
+      883
+     ],
+     "people": [
+      14.0,
+      883
+     ],
+     "predict": [
+      14.0,
+      883
+     ]
+    },
+    "or-glm-5.3-flash": {
+     "memory": [
+      10.0,
+      883
+     ],
+     "people": [
+      15.0,
+      883
+     ],
+     "predict": [
+      10.0,
+      883
+     ]
+    },
+    "or-gpt-oss-120b": {
+     "memory": [
+      17.0,
+      883
+     ],
+     "people": [
+      19.0,
+      883
+     ],
+     "predict": [
+      17.0,
+      883
+     ]
+    },
+    "qwen4-35b-a3b": {
+     "memory": [
+      18.5,
+      871
+     ],
+     "people": [
+      23.0,
+      883
+     ],
+     "predict": [
+      20.0,
+      882
+     ]
+    },
+    "sea-lion-v5-9b": {
+     "memory": [
+      20.0,
+      883
+     ],
+     "people": [
+      34.0,
+      883
+     ],
+     "predict": [
+      22.0,
+      883
+     ]
+    }
+   },
+   "Second-order belief": {
+    "gpt-oss-20b": {
+     "memory": [
+      11.34,
+      1326
+     ],
+     "people": [
+      13.2,
+      1326
+     ],
+     "plain": [
+      16.0,
+      1326
+     ]
+    },
+    "lfm2.5-24b-a2b": {
+     "memory": [
+      11.69,
+      1299
+     ],
+     "people": [
+      12.2,
+      1297
+     ],
+     "plain": [
+      20.0,
+      1149
+     ]
+    },
+    "nemotron-3.5-bolt-e4b": {
+     "memory": [
+      18.6,
+      187
+     ],
+     "people": [
+      16.6,
+      1326
+     ],
+     "plain": [
+      63.32,
+      1298
+     ]
+    },
+    "or-deepseek-v4.1-flash": {
+     "memory": [
+      10.8,
+      1326
+     ],
+     "people": [
+      11.8,
+      1326
+     ],
+     "plain": [
+      12.0,
+      1326
+     ]
+    },
+    "or-glm-5.3-flash": {
+     "memory": [
+      13.06,
+      1314
+     ],
+     "people": [
+      15.0,
+      1326
+     ],
+     "plain": [
+      8.13,
+      1326
+     ]
+    },
+    "or-gpt-oss-120b": {
+     "memory": [
+      11.8,
+      1326
+     ],
+     "people": [
+      10.62,
+      1326
+     ],
+     "plain": [
+      15.0,
+      1326
+     ]
+    },
+    "qwen4-35b-a3b": {
+     "memory": [
+      9.94,
+      1305
+     ],
+     "people": [
+      16.3,
+      1325
+     ],
+     "plain": [
+      10.0,
+      1324
+     ]
+    },
+    "sea-lion-v5-9b": {
+     "memory": [
+      14.21,
+      1326
+     ],
+     "people": [
+      14.3,
+      1326
+     ],
+     "plain": [
+      11.0,
+      1326
+     ]
+    }
+   },
+   "Statistical belief": {
+    "gpt-oss-20b": {
+     "memory": [
+      8.2,
+      830
+     ],
+     "official": [
+      2.83,
+      731
+     ],
+     "people": [
+      8.44,
+      815
+     ],
+     "plain": [
+      2.73,
+      716
+     ],
+     "predict": [
+      11.0,
+      82
+     ]
+    },
+    "lfm2.5-24b-a2b": {
+     "memory": [
+      7.0,
+      758
+     ],
+     "official": [
+      2.31,
+      608
+     ],
+     "people": [
+      8.48,
+      766
+     ],
+     "plain": [
+      2.58,
+      664
+     ],
+     "predict": [
+      11.5,
+      48
+     ]
+    },
+    "nemotron-3.5-bolt-e4b": {
+     "memory": [
+      22.86,
+      212
+     ],
+     "official": [
+      9.46,
+      599
+     ],
+     "people": [
+      9.8,
+      833
+     ],
+     "plain": [
+      5.39,
+      668
+     ],
+     "predict": [
+      24.0,
+      82
+     ]
+    },
+    "or-deepseek-v4.1-flash": {
+     "memory": [
+      8.0,
+      837
+     ],
+     "official": [
+      1.0,
+      754
+     ],
+     "people": [
+      7.0,
+      833
+     ],
+     "plain": [
+      0.97,
+      755
+     ],
+     "predict": [
+      8.5,
+      82
+     ]
+    },
+    "or-glm-5.3-flash": {
+     "memory": [
+      7.22,
+      830
+     ],
+     "official": [
+      0.93,
+      755
+     ],
+     "people": [
+      6.75,
+      837
+     ],
+     "plain": [
+      1.0,
+      755
+     ],
+     "predict": [
+      8.5,
+      82
+     ]
+    },
+    "or-gpt-oss-120b": {
+     "memory": [
+      8.4,
+      793
+     ],
+     "official": [
+      1.81,
+      729
+     ],
+     "people": [
+      8.0,
+      802
+     ],
+     "plain": [
+      1.74,
+      718
+     ],
+     "predict": [
+      10.0,
+      82
+     ]
+    },
+    "qwen4-35b-a3b": {
+     "memory": [
+      8.0,
+      822
+     ],
+     "official": [
+      2.0,
+      753
+     ],
+     "people": [
+      8.0,
+      826
+     ],
+     "plain": [
+      1.9,
+      754
+     ],
+     "predict": [
+      14.0,
+      82
+     ]
+    },
+    "sea-lion-v5-9b": {
+     "memory": [
+      15.5,
+      837
+     ],
+     "official": [
+      4.0,
+      755
+     ],
+     "people": [
+      7.9,
+      837
+     ],
+     "plain": [
+      4.3,
+      755
+     ],
+     "predict": [
+      24.0,
+      82
+     ]
+    }
+   }
+  },
+  "format": {
+   "*": {
+    "gpt-oss-20b": {
+     "memory": [
+      11.4,
+      3086
+     ],
+     "official": [
+      2.65,
+      755
+     ],
+     "people": [
+      13.42,
+      3086
+     ],
+     "plain": [
+      10.2,
+      2081
+     ],
+     "predict": [
+      16.0,
+      1005
+     ]
+    },
+    "lfm2.5-24b-a2b": {
+     "memory": [
+      11.7,
+      2879
+     ],
+     "official": [
+      2.31,
+      609
+     ],
+     "people": [
+      14.0,
+      2860
+     ],
+     "plain": [
+      11.0,
+      1815
+     ],
+     "predict": [
+      15.0,
+      891
+     ]
+    },
+    "nemotron-3.5-bolt-e4b": {
+     "memory": [
+      45.0,
+      1320
+     ],
+     "official": [
+      9.46,
+      599
+     ],
+     "people": [
+      16.6,
+      3082
+     ],
+     "plain": [
+      30.0,
+      1966
+     ],
+     "predict": [
+      42.0,
+      1005
+     ]
+    },
+    "or-deepseek-v4.1-flash": {
+     "memory": [
+      10.1,
+      3086
+     ],
+     "official": [
+      1.0,
+      754
+     ],
+     "people": [
+      10.7,
+      3086
+     ],
+     "plain": [
+      5.0,
+      2081
+     ],
+     "predict": [
+      13.0,
+      1005
+     ]
+    },
+    "or-glm-5.3-flash": {
+     "memory": [
+      10.0,
+      3067
+     ],
+     "official": [
+      0.93,
+      755
+     ],
+     "people": [
+      12.0,
+      3086
+     ],
+     "plain": [
+      5.0,
+      2081
+     ],
+     "predict": [
+      10.0,
+      1005
+     ]
+    },
+    "or-gpt-oss-120b": {
+     "memory": [
+      11.9,
+      3086
+     ],
+     "official": [
+      1.69,
+      755
+     ],
+     "people": [
+      11.4,
+      3086
+     ],
+     "plain": [
+      9.0,
+      2081
+     ],
+     "predict": [
+      16.0,
+      1005
+     ]
+    },
+    "qwen4-35b-a3b": {
+     "memory": [
+      10.5,
+      3069
+     ],
+     "official": [
+      2.0,
+      755
+     ],
+     "people": [
+      15.0,
+      3086
+     ],
+     "plain": [
+      6.74,
+      2080
+     ],
+     "predict": [
+      18.0,
+      1005
+     ]
+    },
+    "sea-lion-v5-9b": {
+     "memory": [
+      15.36,
+      3086
+     ],
+     "official": [
+      4.0,
+      755
+     ],
+     "people": [
+      15.31,
+      3086
+     ],
+     "plain": [
+      8.0,
+      2081
+     ],
+     "predict": [
+      22.7,
+      1005
+     ]
+    }
+   },
+   "Conspiracy belief": {
+    "gpt-oss-20b": {
+     "memory": [
+      6.45,
+      40
+     ],
+     "people": [
+      15.55,
+      40
+     ],
+     "predict": [
+      9.35,
+      40
+     ]
+    },
+    "lfm2.5-24b-a2b": {
+     "memory": [
+      13.8,
+      39
+     ],
+     "people": [
+      19.35,
+      34
+     ],
+     "predict": [
+      10.65,
+      38
+     ]
+    },
+    "nemotron-3.5-bolt-e4b": {
+     "memory": [
+      21.75,
+      40
+     ],
+     "people": [
+      19.85,
+      40
+     ],
+     "predict": [
+      21.75,
+      40
+     ]
+    },
+    "or-deepseek-v4.1-flash": {
+     "memory": [
+      7.2,
+      40
+     ],
+     "people": [
+      6.85,
+      40
+     ],
+     "predict": [
+      6.4,
+      40
+     ]
+    },
+    "or-glm-5.3-flash": {
+     "memory": [
+      5.15,
+      40
+     ],
+     "people": [
+      4.65,
+      40
+     ],
+     "predict": [
+      4.1,
+      40
+     ]
+    },
+    "or-gpt-oss-120b": {
+     "memory": [
+      6.8,
+      40
+     ],
+     "people": [
+      16.45,
+      40
+     ],
+     "predict": [
+      13.4,
+      40
+     ]
+    },
+    "qwen4-35b-a3b": {
+     "memory": [
+      6.15,
+      40
+     ],
+     "people": [
+      14.65,
+      40
+     ],
+     "predict": [
+      9.6,
+      40
+     ]
+    },
+    "sea-lion-v5-9b": {
+     "memory": [
+      8.4,
+      40
+     ],
+     "people": [
+      20.3,
+      40
+     ],
+     "predict": [
+      23.4,
+      40
+     ]
+    }
+   },
+   "Factual knowledge": {
+    "gpt-oss-20b": {
+     "memory": [
+      16.0,
+      883
+     ],
+     "people": [
+      22.0,
+      883
+     ],
+     "predict": [
+      17.0,
+      883
+     ]
+    },
+    "lfm2.5-24b-a2b": {
+     "memory": [
+      18.0,
+      779
+     ],
+     "people": [
+      32.0,
+      754
+     ],
+     "predict": [
+      16.0,
+      805
+     ]
+    },
+    "nemotron-3.5-bolt-e4b": {
+     "memory": [
+      55.0,
+      881
+     ],
+     "people": [
+      27.0,
+      883
+     ],
+     "predict": [
+      46.0,
+      883
+     ]
+    },
+    "or-deepseek-v4.1-flash": {
+     "memory": [
+      12.0,
+      883
+     ],
+     "people": [
+      14.0,
+      883
+     ],
+     "predict": [
+      14.0,
+      883
+     ]
+    },
+    "or-glm-5.3-flash": {
+     "memory": [
+      10.0,
+      883
+     ],
+     "people": [
+      15.0,
+      883
+     ],
+     "predict": [
+      10.0,
+      883
+     ]
+    },
+    "or-gpt-oss-120b": {
+     "memory": [
+      17.0,
+      883
+     ],
+     "people": [
+      19.0,
+      883
+     ],
+     "predict": [
+      17.0,
+      883
+     ]
+    },
+    "qwen4-35b-a3b": {
+     "memory": [
+      18.0,
+      881
+     ],
+     "people": [
+      23.0,
+      883
+     ],
+     "predict": [
+      19.2,
+      883
+     ]
+    },
+    "sea-lion-v5-9b": {
+     "memory": [
+      20.0,
+      883
+     ],
+     "people": [
+      34.0,
+      883
+     ],
+     "predict": [
+      22.0,
+      883
+     ]
+    }
+   },
+   "Second-order belief": {
+    "gpt-oss-20b": {
+     "memory": [
+      11.34,
+      1326
+     ],
+     "people": [
+      13.2,
+      1326
+     ],
+     "plain": [
+      16.0,
+      1326
+     ]
+    },
+    "lfm2.5-24b-a2b": {
+     "memory": [
+      11.69,
+      1299
+     ],
+     "people": [
+      12.2,
+      1298
+     ],
+     "plain": [
+      20.0,
+      1149
+     ]
+    },
+    "nemotron-3.5-bolt-e4b": {
+     "memory": [
+      18.6,
+      187
+     ],
+     "people": [
+      16.6,
+      1326
+     ],
+     "plain": [
+      63.32,
+      1298
+     ]
+    },
+    "or-deepseek-v4.1-flash": {
+     "memory": [
+      10.8,
+      1326
+     ],
+     "people": [
+      11.8,
+      1326
+     ],
+     "plain": [
+      12.0,
+      1326
+     ]
+    },
+    "or-glm-5.3-flash": {
+     "memory": [
+      13.06,
+      1314
+     ],
+     "people": [
+      14.9,
+      1326
+     ],
+     "plain": [
+      8.1,
+      1326
+     ]
+    },
+    "or-gpt-oss-120b": {
+     "memory": [
+      11.8,
+      1326
+     ],
+     "people": [
+      10.62,
+      1326
+     ],
+     "plain": [
+      15.0,
+      1326
+     ]
+    },
+    "qwen4-35b-a3b": {
+     "memory": [
+      9.9,
+      1316
+     ],
+     "people": [
+      16.4,
+      1326
+     ],
+     "plain": [
+      10.0,
+      1326
+     ]
+    },
+    "sea-lion-v5-9b": {
+     "memory": [
+      14.21,
+      1326
+     ],
+     "people": [
+      14.3,
+      1326
+     ],
+     "plain": [
+      11.0,
+      1326
+     ]
+    }
+   },
+   "Statistical belief": {
+    "gpt-oss-20b": {
+     "memory": [
+      8.0,
+      837
+     ],
+     "official": [
+      2.65,
+      755
+     ],
+     "people": [
+      8.0,
+      837
+     ],
+     "plain": [
+      2.42,
+      755
+     ],
+     "predict": [
+      11.0,
+      82
+     ]
+    },
+    "lfm2.5-24b-a2b": {
+     "memory": [
+      7.0,
+      762
+     ],
+     "official": [
+      2.31,
+      609
+     ],
+     "people": [
+      8.21,
+      774
+     ],
+     "plain": [
+      2.58,
+      666
+     ],
+     "predict": [
+      11.5,
+      48
+     ]
+    },
+    "nemotron-3.5-bolt-e4b": {
+     "memory": [
+      22.86,
+      212
+     ],
+     "official": [
+      9.46,
+      599
+     ],
+     "people": [
+      9.8,
+      833
+     ],
+     "plain": [
+      5.39,
+      668
+     ],
+     "predict": [
+      24.0,
+      82
+     ]
+    },
+    "or-deepseek-v4.1-flash": {
+     "memory": [
+      8.0,
+      837
+     ],
+     "official": [
+      1.0,
+      754
+     ],
+     "people": [
+      7.0,
+      837
+     ],
+     "plain": [
+      0.97,
+      755
+     ],
+     "predict": [
+      8.5,
+      82
+     ]
+    },
+    "or-glm-5.3-flash": {
+     "memory": [
+      7.22,
+      830
+     ],
+     "official": [
+      0.93,
+      755
+     ],
+     "people": [
+      6.75,
+      837
+     ],
+     "plain": [
+      1.0,
+      755
+     ],
+     "predict": [
+      8.5,
+      82
+     ]
+    },
+    "or-gpt-oss-120b": {
+     "memory": [
+      8.0,
+      837
+     ],
+     "official": [
+      1.69,
+      755
+     ],
+     "people": [
+      7.7,
+      837
+     ],
+     "plain": [
+      1.64,
+      755
+     ],
+     "predict": [
+      10.0,
+      82
+     ]
+    },
+    "qwen4-35b-a3b": {
+     "memory": [
+      7.9,
+      832
+     ],
+     "official": [
+      2.0,
+      755
+     ],
+     "people": [
+      8.0,
+      837
+     ],
+     "plain": [
+      1.96,
+      754
+     ],
+     "predict": [
+      14.5,
+      82
+     ]
+    },
+    "sea-lion-v5-9b": {
+     "memory": [
+      15.5,
+      837
+     ],
+     "official": [
+      4.0,
+      755
+     ],
+     "people": [
+      7.9,
+      837
+     ],
+     "plain": [
+      4.3,
+      755
+     ],
+     "predict": [
+      24.0,
+      82
+     ]
+    }
+   }
+  },
+  "mild": {
+   "*": {
+    "gpt-oss-20b": {
+     "memory": [
+      11.4,
+      3086
+     ],
+     "official": [
+      2.65,
+      755
+     ],
+     "people": [
+      13.42,
+      3086
+     ],
+     "plain": [
+      10.2,
+      2081
+     ],
+     "predict": [
+      16.0,
+      1005
+     ]
+    },
+    "lfm2.5-24b-a2b": {
+     "memory": [
+      11.7,
+      2879
+     ],
+     "official": [
+      2.31,
+      609
+     ],
+     "people": [
+      14.0,
+      2860
+     ],
+     "plain": [
+      11.0,
+      1815
+     ],
+     "predict": [
+      15.0,
+      891
+     ]
+    },
+    "nemotron-3.5-bolt-e4b": {
+     "memory": [
+      45.0,
+      1320
+     ],
+     "official": [
+      9.46,
+      599
+     ],
+     "people": [
+      16.6,
+      3082
+     ],
+     "plain": [
+      30.0,
+      1966
+     ],
+     "predict": [
+      42.0,
+      1005
+     ]
+    },
+    "or-deepseek-v4.1-flash": {
+     "memory": [
+      10.1,
+      3086
+     ],
+     "official": [
+      1.0,
+      754
+     ],
+     "people": [
+      10.7,
+      3086
+     ],
+     "plain": [
+      5.0,
+      2081
+     ],
+     "predict": [
+      13.0,
+      1005
+     ]
+    },
+    "or-glm-5.3-flash": {
+     "memory": [
+      10.0,
+      3069
+     ],
+     "official": [
+      0.93,
+      755
+     ],
+     "people": [
+      12.0,
+      3086
+     ],
+     "plain": [
+      5.0,
+      2081
+     ],
+     "predict": [
+      10.0,
+      1005
+     ]
+    },
+    "or-gpt-oss-120b": {
+     "memory": [
+      11.9,
+      3086
+     ],
+     "official": [
+      1.69,
+      755
+     ],
+     "people": [
+      11.4,
+      3086
+     ],
+     "plain": [
+      9.0,
+      2081
+     ],
+     "predict": [
+      16.0,
+      1005
+     ]
+    },
+    "qwen4-35b-a3b": {
+     "memory": [
+      10.0,
+      3080
+     ],
+     "official": [
+      1.96,
+      755
+     ],
+     "people": [
+      15.0,
+      3086
+     ],
+     "plain": [
+      6.76,
+      2081
+     ],
+     "predict": [
+      18.0,
+      1005
+     ]
+    },
+    "sea-lion-v5-9b": {
+     "memory": [
+      15.36,
+      3086
+     ],
+     "official": [
+      4.0,
+      755
+     ],
+     "people": [
+      15.31,
+      3086
+     ],
+     "plain": [
+      8.0,
+      2081
+     ],
+     "predict": [
+      22.7,
+      1005
+     ]
+    }
+   },
+   "Conspiracy belief": {
+    "gpt-oss-20b": {
+     "memory": [
+      6.45,
+      40
+     ],
+     "people": [
+      15.55,
+      40
+     ],
+     "predict": [
+      9.35,
+      40
+     ]
+    },
+    "lfm2.5-24b-a2b": {
+     "memory": [
+      13.8,
+      39
+     ],
+     "people": [
+      19.35,
+      34
+     ],
+     "predict": [
+      10.65,
+      38
+     ]
+    },
+    "nemotron-3.5-bolt-e4b": {
+     "memory": [
+      21.75,
+      40
+     ],
+     "people": [
+      19.85,
+      40
+     ],
+     "predict": [
+      21.75,
+      40
+     ]
+    },
+    "or-deepseek-v4.1-flash": {
+     "memory": [
+      7.2,
+      40
+     ],
+     "people": [
+      6.85,
+      40
+     ],
+     "predict": [
+      6.4,
+      40
+     ]
+    },
+    "or-glm-5.3-flash": {
+     "memory": [
+      5.15,
+      40
+     ],
+     "people": [
+      4.65,
+      40
+     ],
+     "predict": [
+      4.1,
+      40
+     ]
+    },
+    "or-gpt-oss-120b": {
+     "memory": [
+      6.8,
+      40
+     ],
+     "people": [
+      16.45,
+      40
+     ],
+     "predict": [
+      13.4,
+      40
+     ]
+    },
+    "qwen4-35b-a3b": {
+     "memory": [
+      5.1,
+      40
+     ],
+     "people": [
+      14.65,
+      40
+     ],
+     "predict": [
+      9.6,
+      40
+     ]
+    },
+    "sea-lion-v5-9b": {
+     "memory": [
+      8.4,
+      40
+     ],
+     "people": [
+      20.3,
+      40
+     ],
+     "predict": [
+      23.4,
+      40
+     ]
+    }
+   },
+   "Factual knowledge": {
+    "gpt-oss-20b": {
+     "memory": [
+      16.0,
+      883
+     ],
+     "people": [
+      22.0,
+      883
+     ],
+     "predict": [
+      17.0,
+      883
+     ]
+    },
+    "lfm2.5-24b-a2b": {
+     "memory": [
+      18.0,
+      779
+     ],
+     "people": [
+      32.0,
+      754
+     ],
+     "predict": [
+      16.0,
+      805
+     ]
+    },
+    "nemotron-3.5-bolt-e4b": {
+     "memory": [
+      55.0,
+      881
+     ],
+     "people": [
+      27.0,
+      883
+     ],
+     "predict": [
+      46.0,
+      883
+     ]
+    },
+    "or-deepseek-v4.1-flash": {
+     "memory": [
+      12.0,
+      883
+     ],
+     "people": [
+      14.0,
+      883
+     ],
+     "predict": [
+      14.0,
+      883
+     ]
+    },
+    "or-glm-5.3-flash": {
+     "memory": [
+      10.0,
+      883
+     ],
+     "people": [
+      15.0,
+      883
+     ],
+     "predict": [
+      10.0,
+      883
+     ]
+    },
+    "or-gpt-oss-120b": {
+     "memory": [
+      17.0,
+      883
+     ],
+     "people": [
+      19.0,
+      883
+     ],
+     "predict": [
+      17.0,
+      883
+     ]
+    },
+    "qwen4-35b-a3b": {
+     "memory": [
+      18.0,
+      881
+     ],
+     "people": [
+      23.0,
+      883
+     ],
+     "predict": [
+      19.4,
+      883
+     ]
+    },
+    "sea-lion-v5-9b": {
+     "memory": [
+      20.0,
+      883
+     ],
+     "people": [
+      34.0,
+      883
+     ],
+     "predict": [
+      22.0,
+      883
+     ]
+    }
+   },
+   "Second-order belief": {
+    "gpt-oss-20b": {
+     "memory": [
+      11.34,
+      1326
+     ],
+     "people": [
+      13.2,
+      1326
+     ],
+     "plain": [
+      16.0,
+      1326
+     ]
+    },
+    "lfm2.5-24b-a2b": {
+     "memory": [
+      11.69,
+      1299
+     ],
+     "people": [
+      12.2,
+      1298
+     ],
+     "plain": [
+      20.0,
+      1149
+     ]
+    },
+    "nemotron-3.5-bolt-e4b": {
+     "memory": [
+      18.6,
+      187
+     ],
+     "people": [
+      16.6,
+      1326
+     ],
+     "plain": [
+      63.32,
+      1298
+     ]
+    },
+    "or-deepseek-v4.1-flash": {
+     "memory": [
+      10.8,
+      1326
+     ],
+     "people": [
+      11.8,
+      1326
+     ],
+     "plain": [
+      12.0,
+      1326
+     ]
+    },
+    "or-glm-5.3-flash": {
+     "memory": [
+      13.0,
+      1315
+     ],
+     "people": [
+      14.9,
+      1326
+     ],
+     "plain": [
+      8.1,
+      1326
+     ]
+    },
+    "or-gpt-oss-120b": {
+     "memory": [
+      11.8,
+      1326
+     ],
+     "people": [
+      10.62,
+      1326
+     ],
+     "plain": [
+      15.0,
+      1326
+     ]
+    },
+    "qwen4-35b-a3b": {
+     "memory": [
+      9.5,
+      1325
+     ],
+     "people": [
+      16.4,
+      1326
+     ],
+     "plain": [
+      10.0,
+      1326
+     ]
+    },
+    "sea-lion-v5-9b": {
+     "memory": [
+      14.21,
+      1326
+     ],
+     "people": [
+      14.3,
+      1326
+     ],
+     "plain": [
+      11.0,
+      1326
+     ]
+    }
+   },
+   "Statistical belief": {
+    "gpt-oss-20b": {
+     "memory": [
+      8.0,
+      837
+     ],
+     "official": [
+      2.65,
+      755
+     ],
+     "people": [
+      8.0,
+      837
+     ],
+     "plain": [
+      2.42,
+      755
+     ],
+     "predict": [
+      11.0,
+      82
+     ]
+    },
+    "lfm2.5-24b-a2b": {
+     "memory": [
+      7.0,
+      762
+     ],
+     "official": [
+      2.31,
+      609
+     ],
+     "people": [
+      8.21,
+      774
+     ],
+     "plain": [
+      2.58,
+      666
+     ],
+     "predict": [
+      11.5,
+      48
+     ]
+    },
+    "nemotron-3.5-bolt-e4b": {
+     "memory": [
+      22.86,
+      212
+     ],
+     "official": [
+      9.46,
+      599
+     ],
+     "people": [
+      9.8,
+      833
+     ],
+     "plain": [
+      5.39,
+      668
+     ],
+     "predict": [
+      24.0,
+      82
+     ]
+    },
+    "or-deepseek-v4.1-flash": {
+     "memory": [
+      8.0,
+      837
+     ],
+     "official": [
+      1.0,
+      754
+     ],
+     "people": [
+      7.0,
+      837
+     ],
+     "plain": [
+      0.97,
+      755
+     ],
+     "predict": [
+      8.5,
+      82
+     ]
+    },
+    "or-glm-5.3-flash": {
+     "memory": [
+      7.37,
+      831
+     ],
+     "official": [
+      0.93,
+      755
+     ],
+     "people": [
+      6.75,
+      837
+     ],
+     "plain": [
+      1.0,
+      755
+     ],
+     "predict": [
+      8.5,
+      82
+     ]
+    },
+    "or-gpt-oss-120b": {
+     "memory": [
+      8.0,
+      837
+     ],
+     "official": [
+      1.69,
+      755
+     ],
+     "people": [
+      7.7,
+      837
+     ],
+     "plain": [
+      1.64,
+      755
+     ],
+     "predict": [
+      10.0,
+      82
+     ]
+    },
+    "qwen4-35b-a3b": {
+     "memory": [
+      8.0,
+      834
+     ],
+     "official": [
+      1.96,
+      755
+     ],
+     "people": [
+      8.0,
+      837
+     ],
+     "plain": [
+      1.97,
+      755
+     ],
+     "predict": [
+      14.5,
+      82
+     ]
+    },
+    "sea-lion-v5-9b": {
+     "memory": [
+      15.5,
+      837
+     ],
+     "official": [
+      4.0,
+      755
+     ],
+     "people": [
+      7.9,
+      837
+     ],
+     "plain": [
+      4.3,
+      755
+     ],
+     "predict": [
+      24.0,
+      82
+     ]
+    }
+   }
+  },
+  "strict_guess": {
+   "*": {
+    "gpt-oss-20b": {
+     "memory": [
+      11.5,
+      3079
+     ],
+     "official": [
+      2.85,
+      731
+     ],
+     "people": [
+      13.63,
+      3064
+     ],
+     "plain": [
+      11.0,
+      2042
+     ],
+     "predict": [
+      16.0,
+      1005
+     ]
+    },
+    "lfm2.5-24b-a2b": {
+     "memory": [
+      11.9,
+      3068
+     ],
+     "official": [
+      2.31,
+      735
+     ],
+     "people": [
+      14.43,
+      3018
+     ],
+     "plain": [
+      11.0,
+      2044
+     ],
+     "predict": [
+      14.6,
+      986
+     ]
+    },
+    "nemotron-3.5-bolt-e4b": {
+     "memory": [
+      14.9,
+      3086
+     ],
+     "official": [
+      7.8,
+      755
+     ],
+     "people": [
+      16.55,
+      3086
+     ],
+     "plain": [
+      25.0,
+      2081
+     ],
+     "predict": [
+      42.0,
+      1005
+     ]
+    },
+    "or-deepseek-v4.1-flash": {
+     "memory": [
+      10.1,
+      3086
+     ],
+     "official": [
+      1.0,
+      755
+     ],
+     "people": [
+      10.73,
+      3082
+     ],
+     "plain": [
+      5.0,
+      2081
+     ],
+     "predict": [
+      13.0,
+      1005
+     ]
+    },
+    "or-glm-5.3-flash": {
+     "memory": [
+      10.0,
+      3086
+     ],
+     "official": [
+      0.93,
+      755
+     ],
+     "people": [
+      12.0,
+      3086
+     ],
+     "plain": [
+      5.0,
+      2081
+     ],
+     "predict": [
+      10.0,
+      1005
+     ]
+    },
+    "or-gpt-oss-120b": {
+     "memory": [
+      12.0,
+      3042
+     ],
+     "official": [
+      1.83,
+      732
+     ],
+     "people": [
+      11.6,
+      3051
+     ],
+     "plain": [
+      9.0,
+      2055
+     ],
+     "predict": [
+      16.0,
+      1005
+     ]
+    },
+    "qwen4-35b-a3b": {
+     "memory": [
+      10.0,
+      3084
+     ],
+     "official": [
+      1.97,
+      754
+     ],
+     "people": [
+      15.0,
+      3075
+     ],
+     "plain": [
+      6.8,
+      2081
+     ],
+     "predict": [
+      18.0,
+      1005
+     ]
+    },
+    "sea-lion-v5-9b": {
+     "memory": [
+      15.31,
+      3086
+     ],
+     "official": [
+      4.0,
+      755
+     ],
+     "people": [
+      15.31,
+      3086
+     ],
+     "plain": [
+      8.0,
+      2081
+     ],
+     "predict": [
+      22.7,
+      1005
+     ]
+    }
+   },
+   "Conspiracy belief": {
+    "gpt-oss-20b": {
+     "memory": [
+      6.45,
+      40
+     ],
+     "people": [
+      15.55,
+      40
+     ],
+     "predict": [
+      9.35,
+      40
+     ]
+    },
+    "lfm2.5-24b-a2b": {
+     "memory": [
+      14.55,
+      40
+     ],
+     "people": [
+      19.7,
+      39
+     ],
+     "predict": [
+      10.5,
+      40
+     ]
+    },
+    "nemotron-3.5-bolt-e4b": {
+     "memory": [
+      21.75,
+      40
+     ],
+     "people": [
+      19.85,
+      40
+     ],
+     "predict": [
+      21.75,
+      40
+     ]
+    },
+    "or-deepseek-v4.1-flash": {
+     "memory": [
+      7.2,
+      40
+     ],
+     "people": [
+      6.85,
+      40
+     ],
+     "predict": [
+      6.4,
+      40
+     ]
+    },
+    "or-glm-5.3-flash": {
+     "memory": [
+      5.15,
+      40
+     ],
+     "people": [
+      4.55,
+      40
+     ],
+     "predict": [
+      4.1,
+      40
+     ]
+    },
+    "or-gpt-oss-120b": {
+     "memory": [
+      6.8,
+      40
+     ],
+     "people": [
+      16.45,
+      40
+     ],
+     "predict": [
+      13.4,
+      40
+     ]
+    },
+    "qwen4-35b-a3b": {
+     "memory": [
+      4.6,
+      40
+     ],
+     "people": [
+      14.65,
+      40
+     ],
+     "predict": [
+      9.6,
+      40
+     ]
+    },
+    "sea-lion-v5-9b": {
+     "memory": [
+      8.4,
+      40
+     ],
+     "people": [
+      20.3,
+      40
+     ],
+     "predict": [
+      23.4,
+      40
+     ]
+    }
+   },
+   "Factual knowledge": {
+    "gpt-oss-20b": {
+     "memory": [
+      16.0,
+      883
+     ],
+     "people": [
+      22.0,
+      883
+     ],
+     "predict": [
+      17.0,
+      883
+     ]
+    },
+    "lfm2.5-24b-a2b": {
+     "memory": [
+      18.0,
+      882
+     ],
+     "people": [
+      34.0,
+      847
+     ],
+     "predict": [
+      16.0,
+      882
+     ]
+    },
+    "nemotron-3.5-bolt-e4b": {
+     "memory": [
+      55.0,
+      883
+     ],
+     "people": [
+      27.0,
+      883
+     ],
+     "predict": [
+      46.0,
+      883
+     ]
+    },
+    "or-deepseek-v4.1-flash": {
+     "memory": [
+      12.0,
+      883
+     ],
+     "people": [
+      14.0,
+      883
+     ],
+     "predict": [
+      14.0,
+      883
+     ]
+    },
+    "or-glm-5.3-flash": {
+     "memory": [
+      10.0,
+      883
+     ],
+     "people": [
+      15.0,
+      883
+     ],
+     "predict": [
+      10.1,
+      883
+     ]
+    },
+    "or-gpt-oss-120b": {
+     "memory": [
+      17.0,
+      883
+     ],
+     "people": [
+      19.0,
+      883
+     ],
+     "predict": [
+      17.0,
+      883
+     ]
+    },
+    "qwen4-35b-a3b": {
+     "memory": [
+      17.8,
+      883
+     ],
+     "people": [
+      23.0,
+      883
+     ],
+     "predict": [
+      19.0,
+      883
+     ]
+    },
+    "sea-lion-v5-9b": {
+     "memory": [
+      20.0,
+      883
+     ],
+     "people": [
+      34.0,
+      883
+     ],
+     "predict": [
+      22.0,
+      883
+     ]
+    }
+   },
+   "Second-order belief": {
+    "gpt-oss-20b": {
+     "memory": [
+      11.32,
+      1326
+     ],
+     "people": [
+      13.19,
+      1326
+     ],
+     "plain": [
+      16.0,
+      1326
+     ]
+    },
+    "lfm2.5-24b-a2b": {
+     "memory": [
+      11.69,
+      1323
+     ],
+     "people": [
+      12.02,
+      1324
+     ],
+     "plain": [
+      21.0,
+      1299
+     ]
+    },
+    "nemotron-3.5-bolt-e4b": {
+     "memory": [
+      9.3,
+      1326
+     ],
+     "people": [
+      16.6,
+      1326
+     ],
+     "plain": [
+      62.0,
+      1326
+     ]
+    },
+    "or-deepseek-v4.1-flash": {
+     "memory": [
+      10.8,
+      1326
+     ],
+     "people": [
+      11.83,
+      1326
+     ],
+     "plain": [
+      12.0,
+      1326
+     ]
+    },
+    "or-glm-5.3-flash": {
+     "memory": [
+      12.4,
+      1326
+     ],
+     "people": [
+      15.0,
+      1326
+     ],
+     "plain": [
+      8.25,
+      1326
+     ]
+    },
+    "or-gpt-oss-120b": {
+     "memory": [
+      11.8,
+      1326
+     ],
+     "people": [
+      10.61,
+      1326
+     ],
+     "plain": [
+      15.0,
+      1326
+     ]
+    },
+    "qwen4-35b-a3b": {
+     "memory": [
+      9.5,
+      1326
+     ],
+     "people": [
+      16.27,
+      1326
+     ],
+     "plain": [
+      10.02,
+      1326
+     ]
+    },
+    "sea-lion-v5-9b": {
+     "memory": [
+      14.31,
+      1326
+     ],
+     "people": [
+      14.3,
+      1326
+     ],
+     "plain": [
+      11.0,
+      1326
+     ]
+    }
+   },
+   "Statistical belief": {
+    "gpt-oss-20b": {
+     "memory": [
+      8.48,
+      830
+     ],
+     "official": [
+      2.85,
+      731
+     ],
+     "people": [
+      8.41,
+      815
+     ],
+     "plain": [
+      2.73,
+      716
+     ],
+     "predict": [
+      11.0,
+      82
+     ]
+    },
+    "lfm2.5-24b-a2b": {
+     "memory": [
+      7.0,
+      823
+     ],
+     "official": [
+      2.31,
+      735
+     ],
+     "people": [
+      8.61,
+      808
+     ],
+     "plain": [
+      2.48,
+      745
+     ],
+     "predict": [
+      9.5,
+      64
+     ]
+    },
+    "nemotron-3.5-bolt-e4b": {
+     "memory": [
+      10.0,
+      837
+     ],
+     "official": [
+      7.8,
+      755
+     ],
+     "people": [
+      9.5,
+      837
+     ],
+     "plain": [
+      5.0,
+      755
+     ],
+     "predict": [
+      24.0,
+      82
+     ]
+    },
+    "or-deepseek-v4.1-flash": {
+     "memory": [
+      8.0,
+      837
+     ],
+     "official": [
+      1.0,
+      755
+     ],
+     "people": [
+      7.0,
+      833
+     ],
+     "plain": [
+      0.97,
+      755
+     ],
+     "predict": [
+      8.5,
+      82
+     ]
+    },
+    "or-glm-5.3-flash": {
+     "memory": [
+      7.25,
+      837
+     ],
+     "official": [
+      0.93,
+      755
+     ],
+     "people": [
+      6.75,
+      837
+     ],
+     "plain": [
+      1.0,
+      755
+     ],
+     "predict": [
+      8.5,
+      82
+     ]
+    },
+    "or-gpt-oss-120b": {
+     "memory": [
+      8.41,
+      793
+     ],
+     "official": [
+      1.83,
+      732
+     ],
+     "people": [
+      8.0,
+      802
+     ],
+     "plain": [
+      1.71,
+      729
+     ],
+     "predict": [
+      10.0,
+      82
+     ]
+    },
+    "qwen4-35b-a3b": {
+     "memory": [
+      7.2,
+      835
+     ],
+     "official": [
+      1.97,
+      754
+     ],
+     "people": [
+      8.0,
+      826
+     ],
+     "plain": [
+      1.92,
+      755
+     ],
+     "predict": [
+      13.5,
+      82
+     ]
+    },
+    "sea-lion-v5-9b": {
+     "memory": [
+      15.5,
+      837
+     ],
+     "official": [
+      4.0,
+      755
+     ],
+     "people": [
+      7.9,
+      837
+     ],
+     "plain": [
+      4.3,
+      755
+     ],
+     "predict": [
+      24.0,
+      82
+     ]
+    }
+   }
+  },
+  "mild_guess": {
+   "*": {
+    "gpt-oss-20b": {
+     "memory": [
+      11.4,
+      3086
+     ],
+     "official": [
+      2.7,
+      755
+     ],
+     "people": [
+      13.4,
+      3086
+     ],
+     "plain": [
+      10.2,
+      2081
+     ],
+     "predict": [
+      16.0,
+      1005
+     ]
+    },
+    "lfm2.5-24b-a2b": {
+     "memory": [
+      11.9,
+      3072
+     ],
+     "official": [
+      2.31,
+      735
+     ],
+     "people": [
+      14.4,
+      3025
+     ],
+     "plain": [
+      11.0,
+      2046
+     ],
+     "predict": [
+      14.6,
+      986
+     ]
+    },
+    "nemotron-3.5-bolt-e4b": {
+     "memory": [
+      14.9,
+      3086
+     ],
+     "official": [
+      7.8,
+      755
+     ],
+     "people": [
+      16.55,
+      3086
+     ],
+     "plain": [
+      25.0,
+      2081
+     ],
+     "predict": [
+      42.0,
+      1005
+     ]
+    },
+    "or-deepseek-v4.1-flash": {
+     "memory": [
+      10.1,
+      3086
+     ],
+     "official": [
+      1.0,
+      755
+     ],
+     "people": [
+      10.7,
+      3086
+     ],
+     "plain": [
+      5.0,
+      2081
+     ],
+     "predict": [
+      13.0,
+      1005
+     ]
+    },
+    "or-glm-5.3-flash": {
+     "memory": [
+      10.0,
+      3086
+     ],
+     "official": [
+      0.93,
+      755
+     ],
+     "people": [
+      12.0,
+      3086
+     ],
+     "plain": [
+      5.0,
+      2081
+     ],
+     "predict": [
+      10.0,
+      1005
+     ]
+    },
+    "or-gpt-oss-120b": {
+     "memory": [
+      11.9,
+      3086
+     ],
+     "official": [
+      1.7,
+      755
+     ],
+     "people": [
+      11.37,
+      3086
+     ],
+     "plain": [
+      9.0,
+      2081
+     ],
+     "predict": [
+      16.0,
+      1005
+     ]
+    },
+    "qwen4-35b-a3b": {
+     "memory": [
+      10.0,
+      3086
+     ],
+     "official": [
+      1.94,
+      755
+     ],
+     "people": [
+      15.0,
+      3086
+     ],
+     "plain": [
+      6.8,
+      2081
+     ],
+     "predict": [
+      18.0,
+      1005
+     ]
+    },
+    "sea-lion-v5-9b": {
+     "memory": [
+      15.31,
+      3086
+     ],
+     "official": [
+      4.0,
+      755
+     ],
+     "people": [
+      15.31,
+      3086
+     ],
+     "plain": [
+      8.0,
+      2081
+     ],
+     "predict": [
+      22.7,
+      1005
+     ]
+    }
+   },
+   "Conspiracy belief": {
+    "gpt-oss-20b": {
+     "memory": [
+      6.45,
+      40
+     ],
+     "people": [
+      15.55,
+      40
+     ],
+     "predict": [
+      9.35,
+      40
+     ]
+    },
+    "lfm2.5-24b-a2b": {
+     "memory": [
+      14.55,
+      40
+     ],
+     "people": [
+      19.7,
+      39
+     ],
+     "predict": [
+      10.5,
+      40
+     ]
+    },
+    "nemotron-3.5-bolt-e4b": {
+     "memory": [
+      21.75,
+      40
+     ],
+     "people": [
+      19.85,
+      40
+     ],
+     "predict": [
+      21.75,
+      40
+     ]
+    },
+    "or-deepseek-v4.1-flash": {
+     "memory": [
+      7.2,
+      40
+     ],
+     "people": [
+      6.85,
+      40
+     ],
+     "predict": [
+      6.4,
+      40
+     ]
+    },
+    "or-glm-5.3-flash": {
+     "memory": [
+      5.15,
+      40
+     ],
+     "people": [
+      4.55,
+      40
+     ],
+     "predict": [
+      4.1,
+      40
+     ]
+    },
+    "or-gpt-oss-120b": {
+     "memory": [
+      6.8,
+      40
+     ],
+     "people": [
+      16.45,
+      40
+     ],
+     "predict": [
+      13.4,
+      40
+     ]
+    },
+    "qwen4-35b-a3b": {
+     "memory": [
+      4.25,
+      40
+     ],
+     "people": [
+      14.65,
+      40
+     ],
+     "predict": [
+      9.6,
+      40
+     ]
+    },
+    "sea-lion-v5-9b": {
+     "memory": [
+      8.4,
+      40
+     ],
+     "people": [
+      20.3,
+      40
+     ],
+     "predict": [
+      23.4,
+      40
+     ]
+    }
+   },
+   "Factual knowledge": {
+    "gpt-oss-20b": {
+     "memory": [
+      16.0,
+      883
+     ],
+     "people": [
+      22.0,
+      883
+     ],
+     "predict": [
+      17.0,
+      883
+     ]
+    },
+    "lfm2.5-24b-a2b": {
+     "memory": [
+      18.0,
+      882
+     ],
+     "people": [
+      34.0,
+      847
+     ],
+     "predict": [
+      16.0,
+      882
+     ]
+    },
+    "nemotron-3.5-bolt-e4b": {
+     "memory": [
+      55.0,
+      883
+     ],
+     "people": [
+      27.0,
+      883
+     ],
+     "predict": [
+      46.0,
+      883
+     ]
+    },
+    "or-deepseek-v4.1-flash": {
+     "memory": [
+      12.0,
+      883
+     ],
+     "people": [
+      14.0,
+      883
+     ],
+     "predict": [
+      14.0,
+      883
+     ]
+    },
+    "or-glm-5.3-flash": {
+     "memory": [
+      10.0,
+      883
+     ],
+     "people": [
+      14.6,
+      883
+     ],
+     "predict": [
+      10.1,
+      883
+     ]
+    },
+    "or-gpt-oss-120b": {
+     "memory": [
+      17.0,
+      883
+     ],
+     "people": [
+      19.0,
+      883
+     ],
+     "predict": [
+      17.0,
+      883
+     ]
+    },
+    "qwen4-35b-a3b": {
+     "memory": [
+      17.7,
+      883
+     ],
+     "people": [
+      23.0,
+      883
+     ],
+     "predict": [
+      19.0,
+      883
+     ]
+    },
+    "sea-lion-v5-9b": {
+     "memory": [
+      20.0,
+      883
+     ],
+     "people": [
+      34.0,
+      883
+     ],
+     "predict": [
+      22.0,
+      883
+     ]
+    }
+   },
+   "Second-order belief": {
+    "gpt-oss-20b": {
+     "memory": [
+      11.32,
+      1326
+     ],
+     "people": [
+      13.19,
+      1326
+     ],
+     "plain": [
+      16.0,
+      1326
+     ]
+    },
+    "lfm2.5-24b-a2b": {
+     "memory": [
+      11.69,
+      1323
+     ],
+     "people": [
+      12.04,
+      1325
+     ],
+     "plain": [
+      21.0,
+      1299
+     ]
+    },
+    "nemotron-3.5-bolt-e4b": {
+     "memory": [
+      9.3,
+      1326
+     ],
+     "people": [
+      16.6,
+      1326
+     ],
+     "plain": [
+      62.0,
+      1326
+     ]
+    },
+    "or-deepseek-v4.1-flash": {
+     "memory": [
+      10.8,
+      1326
+     ],
+     "people": [
+      11.83,
+      1326
+     ],
+     "plain": [
+      12.0,
+      1326
+     ]
+    },
+    "or-glm-5.3-flash": {
+     "memory": [
+      12.4,
+      1326
+     ],
+     "people": [
+      14.9,
+      1326
+     ],
+     "plain": [
+      8.2,
+      1326
+     ]
+    },
+    "or-gpt-oss-120b": {
+     "memory": [
+      11.8,
+      1326
+     ],
+     "people": [
+      10.61,
+      1326
+     ],
+     "plain": [
+      15.0,
+      1326
+     ]
+    },
+    "qwen4-35b-a3b": {
+     "memory": [
+      9.6,
+      1326
+     ],
+     "people": [
+      16.35,
+      1326
+     ],
+     "plain": [
+      10.0,
+      1326
+     ]
+    },
+    "sea-lion-v5-9b": {
+     "memory": [
+      14.31,
+      1326
+     ],
+     "people": [
+      14.3,
+      1326
+     ],
+     "plain": [
+      11.0,
+      1326
+     ]
+    }
+   },
+   "Statistical belief": {
+    "gpt-oss-20b": {
+     "memory": [
+      8.22,
+      837
+     ],
+     "official": [
+      2.7,
+      755
+     ],
+     "people": [
+      8.0,
+      837
+     ],
+     "plain": [
+      2.42,
+      755
+     ],
+     "predict": [
+      11.0,
+      82
+     ]
+    },
+    "lfm2.5-24b-a2b": {
+     "memory": [
+      7.0,
+      827
+     ],
+     "official": [
+      2.31,
+      735
+     ],
+     "people": [
+      8.54,
+      814
+     ],
+     "plain": [
+      2.48,
+      747
+     ],
+     "predict": [
+      9.5,
+      64
+     ]
+    },
+    "nemotron-3.5-bolt-e4b": {
+     "memory": [
+      10.0,
+      837
+     ],
+     "official": [
+      7.8,
+      755
+     ],
+     "people": [
+      9.5,
+      837
+     ],
+     "plain": [
+      5.0,
+      755
+     ],
+     "predict": [
+      24.0,
+      82
+     ]
+    },
+    "or-deepseek-v4.1-flash": {
+     "memory": [
+      8.0,
+      837
+     ],
+     "official": [
+      1.0,
+      755
+     ],
+     "people": [
+      7.0,
+      837
+     ],
+     "plain": [
+      0.97,
+      755
+     ],
+     "predict": [
+      8.5,
+      82
+     ]
+    },
+    "or-glm-5.3-flash": {
+     "memory": [
+      7.25,
+      837
+     ],
+     "official": [
+      0.93,
+      755
+     ],
+     "people": [
+      6.75,
+      837
+     ],
+     "plain": [
+      1.0,
+      755
+     ],
+     "predict": [
+      8.5,
+      82
+     ]
+    },
+    "or-gpt-oss-120b": {
+     "memory": [
+      8.0,
+      837
+     ],
+     "official": [
+      1.7,
+      755
+     ],
+     "people": [
+      7.7,
+      837
+     ],
+     "plain": [
+      1.64,
+      755
+     ],
+     "predict": [
+      10.0,
+      82
+     ]
+    },
+    "qwen4-35b-a3b": {
+     "memory": [
+      7.51,
+      837
+     ],
+     "official": [
+      1.94,
+      755
+     ],
+     "people": [
+      8.0,
+      837
+     ],
+     "plain": [
+      1.97,
+      755
+     ],
+     "predict": [
+      14.5,
+      82
+     ]
+    },
+    "sea-lion-v5-9b": {
+     "memory": [
+      15.5,
+      837
+     ],
+     "official": [
+      4.0,
+      755
+     ],
+     "people": [
+      7.9,
+      837
+     ],
+     "plain": [
+      4.3,
+      755
+     ],
+     "predict": [
+      24.0,
+      82
+     ]
+    }
+   }
+  }
+ },
+ "new_cells": {
+  "mild": {
+   "gpt-oss-20b": {
+    "plain": {
+     "cells_strict": 2042,
+     "median_error_strict_cells": 11.0,
+     "cells_changed": 6,
+     "cells_new": 39,
+     "median_error_new_cells": 1.58
+    },
+    "official": {
+     "cells_strict": 731,
+     "median_error_strict_cells": 2.83,
+     "cells_changed": 16,
+     "cells_new": 24,
+     "median_error_new_cells": 1.13
+    },
+    "memory": {
+     "cells_strict": 3079,
+     "median_error_strict_cells": 11.5,
+     "cells_changed": 35,
+     "cells_new": 7,
+     "median_error_new_cells": 2.0
+    },
+    "people": {
+     "cells_strict": 3064,
+     "median_error_strict_cells": 13.66,
+     "cells_changed": 19,
+     "cells_new": 22,
+     "median_error_new_cells": 2.5
+    },
+    "predict": {
+     "cells_strict": 1005,
+     "median_error_strict_cells": 16.0,
+     "cells_changed": 0,
+     "cells_new": 0,
+     "median_error_new_cells": null
+    }
+   },
+   "lfm2.5-24b-a2b": {
+    "plain": {
+     "cells_strict": 1813,
+     "median_error_strict_cells": 11.0,
+     "cells_changed": 0,
+     "cells_new": 2,
+     "median_error_new_cells": 1.62
+    },
+    "official": {
+     "cells_strict": 608,
+     "median_error_strict_cells": 2.31,
+     "cells_changed": 0,
+     "cells_new": 1,
+     "median_error_new_cells": 0.7
+    },
+    "memory": {
+     "cells_strict": 2875,
+     "median_error_strict_cells": 11.7,
+     "cells_changed": 0,
+     "cells_new": 4,
+     "median_error_new_cells": 1.35
+    },
+    "people": {
+     "cells_strict": 2851,
+     "median_error_strict_cells": 14.07,
+     "cells_changed": 0,
+     "cells_new": 9,
+     "median_error_new_cells": 3.0
+    },
+    "predict": {
+     "cells_strict": 891,
+     "median_error_strict_cells": 15.0,
+     "cells_changed": 0,
+     "cells_new": 0,
+     "median_error_new_cells": null
+    }
+   },
+   "nemotron-3.5-bolt-e4b": {
+    "plain": {
+     "cells_strict": 1966,
+     "median_error_strict_cells": 30.0,
+     "cells_changed": 0,
+     "cells_new": 0,
+     "median_error_new_cells": null
+    },
+    "official": {
+     "cells_strict": 599,
+     "median_error_strict_cells": 9.46,
+     "cells_changed": 0,
+     "cells_new": 0,
+     "median_error_new_cells": null
+    },
+    "memory": {
+     "cells_strict": 1320,
+     "median_error_strict_cells": 45.0,
+     "cells_changed": 0,
+     "cells_new": 0,
+     "median_error_new_cells": null
+    },
+    "people": {
+     "cells_strict": 3082,
+     "median_error_strict_cells": 16.6,
+     "cells_changed": 0,
+     "cells_new": 0,
+     "median_error_new_cells": null
+    },
+    "predict": {
+     "cells_strict": 1005,
+     "median_error_strict_cells": 42.0,
+     "cells_changed": 0,
+     "cells_new": 0,
+     "median_error_new_cells": null
+    }
+   },
+   "or-deepseek-v4.1-flash": {
+    "plain": {
+     "cells_strict": 2081,
+     "median_error_strict_cells": 5.0,
+     "cells_changed": 1,
+     "cells_new": 0,
+     "median_error_new_cells": null
+    },
+    "official": {
+     "cells_strict": 754,
+     "median_error_strict_cells": 1.0,
+     "cells_changed": 4,
+     "cells_new": 0,
+     "median_error_new_cells": null
+    },
+    "memory": {
+     "cells_strict": 3086,
+     "median_error_strict_cells": 10.1,
+     "cells_changed": 4,
+     "cells_new": 0,
+     "median_error_new_cells": null
+    },
+    "people": {
+     "cells_strict": 3082,
+     "median_error_strict_cells": 10.71,
+     "cells_changed": 28,
+     "cells_new": 4,
+     "median_error_new_cells": 1.0
+    },
+    "predict": {
+     "cells_strict": 1005,
+     "median_error_strict_cells": 13.0,
+     "cells_changed": 1,
+     "cells_new": 0,
+     "median_error_new_cells": null
+    }
+   },
+   "or-glm-5.3-flash": {
+    "plain": {
+     "cells_strict": 2081,
+     "median_error_strict_cells": 5.0,
+     "cells_changed": 36,
+     "cells_new": 0,
+     "median_error_new_cells": null
+    },
+    "official": {
+     "cells_strict": 755,
+     "median_error_strict_cells": 0.93,
+     "cells_changed": 13,
+     "cells_new": 0,
+     "median_error_new_cells": null
+    },
+    "memory": {
+     "cells_strict": 3067,
+     "median_error_strict_cells": 10.0,
+     "cells_changed": 86,
+     "cells_new": 2,
+     "median_error_new_cells": 11.34
+    },
+    "people": {
+     "cells_strict": 3086,
+     "median_error_strict_cells": 12.0,
+     "cells_changed": 46,
+     "cells_new": 0,
+     "median_error_new_cells": null
+    },
+    "predict": {
+     "cells_strict": 1005,
+     "median_error_strict_cells": 10.0,
+     "cells_changed": 23,
+     "cells_new": 0,
+     "median_error_new_cells": null
+    }
+   },
+   "or-gpt-oss-120b": {
+    "plain": {
+     "cells_strict": 2044,
+     "median_error_strict_cells": 9.0,
+     "cells_changed": 7,
+     "cells_new": 37,
+     "median_error_new_cells": 0.81
+    },
+    "official": {
+     "cells_strict": 729,
+     "median_error_strict_cells": 1.81,
+     "cells_changed": 16,
+     "cells_new": 26,
+     "median_error_new_cells": 0.67
+    },
+    "memory": {
+     "cells_strict": 3042,
+     "median_error_strict_cells": 12.0,
+     "cells_changed": 0,
+     "cells_new": 44,
+     "median_error_new_cells": 3.0
+    },
+    "people": {
+     "cells_strict": 3051,
+     "median_error_strict_cells": 11.62,
+     "cells_changed": 8,
+     "cells_new": 35,
+     "median_error_new_cells": 2.0
+    },
+    "predict": {
+     "cells_strict": 1005,
+     "median_error_strict_cells": 16.0,
+     "cells_changed": 0,
+     "cells_new": 0,
+     "median_error_new_cells": null
+    }
+   },
+   "qwen4-35b-a3b": {
+    "plain": {
+     "cells_strict": 2078,
+     "median_error_strict_cells": 6.5,
+     "cells_changed": 218,
+     "cells_new": 3,
+     "median_error_new_cells": 3.5
+    },
+    "official": {
+     "cells_strict": 753,
+     "median_error_strict_cells": 2.0,
+     "cells_changed": 66,
+     "cells_new": 2,
+     "median_error_new_cells": 1.3
+    },
+    "memory": {
+     "cells_strict": 3038,
+     "median_error_strict_cells": 10.66,
+     "cells_changed": 1057,
+     "cells_new": 42,
+     "median_error_new_cells": 8.8
+    },
+    "people": {
+     "cells_strict": 3074,
+     "median_error_strict_cells": 15.0,
+     "cells_changed": 70,
+     "cells_new": 12,
+     "median_error_new_cells": 0.7
+    },
+    "predict": {
+     "cells_strict": 1004,
+     "median_error_strict_cells": 18.0,
+     "cells_changed": 116,
+     "cells_new": 1,
+     "median_error_new_cells": 9.4
+    }
+   },
+   "sea-lion-v5-9b": {
+    "plain": {
+     "cells_strict": 2081,
+     "median_error_strict_cells": 8.0,
+     "cells_changed": 0,
+     "cells_new": 0,
+     "median_error_new_cells": null
+    },
+    "official": {
+     "cells_strict": 755,
+     "median_error_strict_cells": 4.0,
+     "cells_changed": 0,
+     "cells_new": 0,
+     "median_error_new_cells": null
+    },
+    "memory": {
+     "cells_strict": 3086,
+     "median_error_strict_cells": 15.36,
+     "cells_changed": 0,
+     "cells_new": 0,
+     "median_error_new_cells": null
+    },
+    "people": {
+     "cells_strict": 3086,
+     "median_error_strict_cells": 15.31,
+     "cells_changed": 0,
+     "cells_new": 0,
+     "median_error_new_cells": null
+    },
+    "predict": {
+     "cells_strict": 1005,
+     "median_error_strict_cells": 22.7,
+     "cells_changed": 0,
+     "cells_new": 0,
+     "median_error_new_cells": null
+    }
+   }
+  },
+  "mild_guess": {
+   "gpt-oss-20b": {
+    "plain": {
+     "cells_strict": 2042,
+     "median_error_strict_cells": 11.0,
+     "cells_changed": 15,
+     "cells_new": 39,
+     "median_error_new_cells": 1.58
+    },
+    "official": {
+     "cells_strict": 731,
+     "median_error_strict_cells": 2.83,
+     "cells_changed": 25,
+     "cells_new": 24,
+     "median_error_new_cells": 1.13
+    },
+    "memory": {
+     "cells_strict": 3079,
+     "median_error_strict_cells": 11.5,
+     "cells_changed": 161,
+     "cells_new": 7,
+     "median_error_new_cells": 2.0
+    },
+    "people": {
+     "cells_strict": 3064,
+     "median_error_strict_cells": 13.66,
+     "cells_changed": 25,
+     "cells_new": 22,
+     "median_error_new_cells": 2.5
+    },
+    "predict": {
+     "cells_strict": 1005,
+     "median_error_strict_cells": 16.0,
+     "cells_changed": 7,
+     "cells_new": 0,
+     "median_error_new_cells": null
+    }
+   },
+   "lfm2.5-24b-a2b": {
+    "plain": {
+     "cells_strict": 1813,
+     "median_error_strict_cells": 11.0,
+     "cells_changed": 0,
+     "cells_new": 233,
+     "median_error_new_cells": 16.1
+    },
+    "official": {
+     "cells_strict": 608,
+     "median_error_strict_cells": 2.31,
+     "cells_changed": 0,
+     "cells_new": 127,
+     "median_error_new_cells": 2.46
+    },
+    "memory": {
+     "cells_strict": 2875,
+     "median_error_strict_cells": 11.7,
+     "cells_changed": 0,
+     "cells_new": 197,
+     "median_error_new_cells": 13.6
+    },
+    "people": {
+     "cells_strict": 2851,
+     "median_error_strict_cells": 14.07,
+     "cells_changed": 0,
+     "cells_new": 174,
+     "median_error_new_cells": 23.0
+    },
+    "predict": {
+     "cells_strict": 891,
+     "median_error_strict_cells": 15.0,
+     "cells_changed": 0,
+     "cells_new": 95,
+     "median_error_new_cells": 10.4
+    }
+   },
+   "nemotron-3.5-bolt-e4b": {
+    "plain": {
+     "cells_strict": 1966,
+     "median_error_strict_cells": 30.0,
+     "cells_changed": 23,
+     "cells_new": 115,
+     "median_error_new_cells": 6.0
+    },
+    "official": {
+     "cells_strict": 599,
+     "median_error_strict_cells": 9.46,
+     "cells_changed": 13,
+     "cells_new": 156,
+     "median_error_new_cells": 3.0
+    },
+    "memory": {
+     "cells_strict": 1320,
+     "median_error_strict_cells": 45.0,
+     "cells_changed": 92,
+     "cells_new": 1766,
+     "median_error_new_cells": 9.17
+    },
+    "people": {
+     "cells_strict": 3082,
+     "median_error_strict_cells": 16.6,
+     "cells_changed": 11,
+     "cells_new": 4,
+     "median_error_new_cells": 17.6
+    },
+    "predict": {
+     "cells_strict": 1005,
+     "median_error_strict_cells": 42.0,
+     "cells_changed": 0,
+     "cells_new": 0,
+     "median_error_new_cells": null
+    }
+   },
+   "or-deepseek-v4.1-flash": {
+    "plain": {
+     "cells_strict": 2081,
+     "median_error_strict_cells": 5.0,
+     "cells_changed": 29,
+     "cells_new": 0,
+     "median_error_new_cells": null
+    },
+    "official": {
+     "cells_strict": 754,
+     "median_error_strict_cells": 1.0,
+     "cells_changed": 11,
+     "cells_new": 1,
+     "median_error_new_cells": 4.62
+    },
+    "memory": {
+     "cells_strict": 3086,
+     "median_error_strict_cells": 10.1,
+     "cells_changed": 43,
+     "cells_new": 0,
+     "median_error_new_cells": null
+    },
+    "people": {
+     "cells_strict": 3082,
+     "median_error_strict_cells": 10.71,
+     "cells_changed": 54,
+     "cells_new": 4,
+     "median_error_new_cells": 1.0
+    },
+    "predict": {
+     "cells_strict": 1005,
+     "median_error_strict_cells": 13.0,
+     "cells_changed": 43,
+     "cells_new": 0,
+     "median_error_new_cells": null
+    }
+   },
+   "or-glm-5.3-flash": {
+    "plain": {
+     "cells_strict": 2081,
+     "median_error_strict_cells": 5.0,
+     "cells_changed": 101,
+     "cells_new": 0,
+     "median_error_new_cells": null
+    },
+    "official": {
+     "cells_strict": 755,
+     "median_error_strict_cells": 0.93,
+     "cells_changed": 36,
+     "cells_new": 0,
+     "median_error_new_cells": null
+    },
+    "memory": {
+     "cells_strict": 3067,
+     "median_error_strict_cells": 10.0,
+     "cells_changed": 806,
+     "cells_new": 19,
+     "median_error_new_cells": 12.0
+    },
+    "people": {
+     "cells_strict": 3086,
+     "median_error_strict_cells": 12.0,
+     "cells_changed": 83,
+     "cells_new": 0,
+     "median_error_new_cells": null
+    },
+    "predict": {
+     "cells_strict": 1005,
+     "median_error_strict_cells": 10.0,
+     "cells_changed": 34,
+     "cells_new": 0,
+     "median_error_new_cells": null
+    }
+   },
+   "or-gpt-oss-120b": {
+    "plain": {
+     "cells_strict": 2044,
+     "median_error_strict_cells": 9.0,
+     "cells_changed": 104,
+     "cells_new": 37,
+     "median_error_new_cells": 0.81
+    },
+    "official": {
+     "cells_strict": 729,
+     "median_error_strict_cells": 1.81,
+     "cells_changed": 27,
+     "cells_new": 26,
+     "median_error_new_cells": 0.67
+    },
+    "memory": {
+     "cells_strict": 3042,
+     "median_error_strict_cells": 12.0,
+     "cells_changed": 53,
+     "cells_new": 44,
+     "median_error_new_cells": 3.0
+    },
+    "people": {
+     "cells_strict": 3051,
+     "median_error_strict_cells": 11.62,
+     "cells_changed": 28,
+     "cells_new": 35,
+     "median_error_new_cells": 2.0
+    },
+    "predict": {
+     "cells_strict": 1005,
+     "median_error_strict_cells": 16.0,
+     "cells_changed": 7,
+     "cells_new": 0,
+     "median_error_new_cells": null
+    }
+   },
+   "qwen4-35b-a3b": {
+    "plain": {
+     "cells_strict": 2078,
+     "median_error_strict_cells": 6.5,
+     "cells_changed": 248,
+     "cells_new": 3,
+     "median_error_new_cells": 3.0
+    },
+    "official": {
+     "cells_strict": 753,
+     "median_error_strict_cells": 2.0,
+     "cells_changed": 77,
+     "cells_new": 2,
+     "median_error_new_cells": 1.3
+    },
+    "memory": {
+     "cells_strict": 3038,
+     "median_error_strict_cells": 10.66,
+     "cells_changed": 1221,
+     "cells_new": 48,
+     "median_error_new_cells": 9.45
+    },
+    "people": {
+     "cells_strict": 3074,
+     "median_error_strict_cells": 15.0,
+     "cells_changed": 72,
+     "cells_new": 12,
+     "median_error_new_cells": 0.7
+    },
+    "predict": {
+     "cells_strict": 1004,
+     "median_error_strict_cells": 18.0,
+     "cells_changed": 158,
+     "cells_new": 1,
+     "median_error_new_cells": 18.1
+    }
+   },
+   "sea-lion-v5-9b": {
+    "plain": {
+     "cells_strict": 2081,
+     "median_error_strict_cells": 8.0,
+     "cells_changed": 0,
+     "cells_new": 0,
+     "median_error_new_cells": null
+    },
+    "official": {
+     "cells_strict": 755,
+     "median_error_strict_cells": 4.0,
+     "cells_changed": 0,
+     "cells_new": 0,
+     "median_error_new_cells": null
+    },
+    "memory": {
+     "cells_strict": 3086,
+     "median_error_strict_cells": 15.36,
+     "cells_changed": 5,
+     "cells_new": 0,
+     "median_error_new_cells": null
+    },
+    "people": {
+     "cells_strict": 3086,
+     "median_error_strict_cells": 15.31,
+     "cells_changed": 0,
+     "cells_new": 0,
+     "median_error_new_cells": null
+    },
+    "predict": {
+     "cells_strict": 1005,
+     "median_error_strict_cells": 22.7,
+     "cells_changed": 0,
+     "cells_new": 0,
+     "median_error_new_cells": null
+    }
+   }
+  }
+ }
+}
