@@ -39,3 +39,7 @@ results/v4.1/*.sha256
 results/v4.1/*.log
 results/v4.1/partial.*
 results/v4.1/*.tmp
+results/v4.1/electricity/*.jsonl
+results/v4.1/electricity/*.sha256
+results/v4.1/electricity/*.log
+results/v4.1/electricity/*.tmp

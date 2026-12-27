@@ -276,6 +276,17 @@ def revise(p, r, geiger):
             assert "[member of a political party]" in t
             t = t.replace("Being [member of a political party]", "Being a member of my political party")
             p["flags"] = "Party identity paraphrase of published placeholder"
+        if q == "re100_by_2035_us":
+            fragment = (
+                "hold the following opinions? Requiring electric utilities to produce 100% "
+                "of their electricity from renewable energy sources by the year 2035."
+            )
+            assert fragment in t
+            t = t.replace(
+                fragment,
+                "support requiring electric utilities to produce 100% "
+                "of their electricity from renewable energy sources by 2035?",
+            )
         if q == "perceived_share_cc":
             before = t.split("would choose this response about climate change?")[0]
             assert before != t
@@ -382,7 +393,7 @@ def build():
     assert len(set(p["question_id"] for p in prompts)) == 267
     write(OUT / "prompts.csv", prompts)
     joint = {p["record"]: [item["record"] for item in g] for g in groups.values() for p in g}
-    tasks = []
+    tasks, electricity = [], []
     for p in prompts:
         i = int(p["record"])
         ids = joint.get(str(i), [str(i)])
@@ -391,7 +402,13 @@ def build():
         for k in PROMPTS:
             if not p[k] or (i <= len(old) and p[k] == old[i - 1][k]):
                 continue
-            tasks.append(dict(records=ids, prompt=k, text=p[k]))
+            batch = electricity if p["question_id"] == "re100_by_2035_us" else tasks
+            batch.append(dict(records=ids, prompt=k, text=p[k]))
+    assert Counter(t["prompt"] for t in electricity) == dict(plain=55, memory=55, people=55)
+    (OUT / "electricity").mkdir(exist_ok=True)
+    (OUT / "electricity/tasks.json").write_text(
+        json.dumps(electricity, ensure_ascii=False, indent=1) + "\n"
+    )
     assert sum(CENSUS in t["text"] for t in tasks) == 10
     assert sum(DEFINITION in t["text"] for t in tasks) == 54
     assert all("[member of a political party]" not in t["text"] for t in tasks)

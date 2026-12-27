@@ -15,7 +15,9 @@ class ClimateRelease(unittest.TestCase):
         cls.rows = read(DATA / "v4.1.csv")
         cls.prompts = read(OUT / "prompts.csv")
         cls.old = {p["record"]: p for p in read(OUT.parent / "v4/rerun/prompts.csv")}
-        cls.tasks = json.loads((OUT / "tasks.json").read_text())
+        cls.tasks = json.loads((OUT / "tasks.json").read_text()) + json.loads(
+            (OUT / "electricity/tasks.json").read_text()
+        )
         cls.current = {p["record"]: p for p in cls.prompts}
 
     def test_counts(self):
@@ -73,6 +75,19 @@ class ClimateRelease(unittest.TestCase):
                 self.assertEqual([k for k in PROMPTS if p[k]], ["memory", "people", "predict"])
                 self.assertEqual(target(p, "predict"), float(p["human_pct"]))
 
+    def test_wording_scope(self):
+        policy = [p for p in self.prompts if p["question_id"] == "re100_by_2035_us"]
+        self.assertEqual(len(policy), 55)
+        for p in policy:
+            self.assertIn("hold the following opinions", p["question"])
+            for condition in ("plain", "memory", "people"):
+                self.assertIn("support requiring", p[condition])
+        preserved = [p for p in self.prompts if p["question_id"] in {"atheist", "own_gun", "veteran"}]
+        self.assertEqual(len(preserved), 3)
+        for p in preserved:
+            for field in ("question", *PROMPTS):
+                self.assertEqual(p[field], self.old[p["record"]][field])
+
     def test_exact_delta(self):
         jobs = {(i, t["prompt"]): t["text"] for t in self.tasks for i in t["records"]}
         delta = {
@@ -83,9 +98,9 @@ class ClimateRelease(unittest.TestCase):
         }
         self.assertEqual(jobs, delta)
         ids = {i for i, k in jobs if i in self.old}
-        self.assertEqual(len(ids), 155)
-        self.assertEqual(len(self.tasks) * sum(MODELS.values()), 112140)
-        self.assertEqual(len({self.current[i]["question_id"] for i in ids}), 18)
+        self.assertEqual(len(ids), 210)
+        self.assertEqual(len(self.tasks) * sum(MODELS.values()), 118080)
+        self.assertEqual(len({self.current[i]["question_id"] for i in ids}), 19)
         self.assertEqual(sum(CENSUS in text for text in jobs.values()), 10)
         self.assertEqual(sum(DEFINITION in text for text in jobs.values()), 54)
         for i, p in self.current.items():
