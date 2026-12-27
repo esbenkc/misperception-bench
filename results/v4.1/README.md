@@ -12,6 +12,10 @@ A task in tasks.json contains the actual initial prompt, condition and ordered l
 
 The scorer verifies unchanged prompt text, scale and targets before reusing a V4 result, using the follow-up where applicable. It writes results.csv.gz and results.json after all batches arrive. Each record, model, condition and repeat has one result. The origin field distinguishes unchanged V4 results from the new run. A nonempty followup contains the exact second instruction. Invalid responses retain the raw text and have no numerical score. One number is required, with signed changes allowed for Japan. Allocations require a numeric array with values in [0, 100] totaling 100. No renormalization is applied.
 
+## Study-period references
+
+Where a study supplies its own comparison figure or scoring key, `fieldwork_match=study_reported` accepts it as the study-period benchmark. This applies to the eight YouGov chart references, explicit Ipsos comparisons, ESRI figures in Table A and Appendix II, KCL report comparisons and other identified study keys. The underlying measurement date may differ from fieldwork. The source notes retain definition caveats and distinguish publication-year labels from measured dates. This convention does not create recent statistics, replace independent proxies, or assign factual answers to attitude questions.
+
 ## New questions
 
 | Survey | IDs | Records | Scope |

@@ -164,6 +164,28 @@ def climate_row(x, study):
     )
 
 
+# Only direct study comparisons and published answer keys qualify. A source
+# link alone can also point to a proxy, or to a calculation made later.
+PUBLISHED = {
+    "YouGov chart only",
+    "Ipsos published comparison",
+    "Annenberg survey",
+    "Study-reported seat count",
+    "OECD scoring key",
+    "DHS scoring guide",
+    "Gapminder answer key",
+    "Eurobarometer workbook",
+}
+
+
+def study_reference(sid, row):
+    return (
+        row.get("fieldwork_source_type") in PUBLISHED
+        or sid == "kcl_mistaken_britain_2026"
+        or sid == "esri_2025_ireland"  # Table A and Appendix II, pp. 77–80
+    ) and bool(row.get("fieldwork_answer") or row.get("fieldwork_pct"))
+
+
 def inventory():
     studies, _ = preview.inventory()
     kcl = next(s for s in studies if s["survey_id"] == "kcl_mistaken_britain_2026")
@@ -175,6 +197,12 @@ def inventory():
         fieldwork_coverage="64/64 applicable",
     )
     kcl["children"] = preview.substudies(kcl, [r for r in original if r["derived_group"] != "yes"])
+    for study in studies:
+        for view in study.get("children", [study]):
+            for group in view.get("questions", []):
+                for sample in group.get("samples", [group]):
+                    if study_reference(study["survey_id"], sample):
+                        sample["fieldwork_match"] = "study_reported"
     catalog = {r["survey_id"]: r for r in read(DATA / "exclusions/studies.csv")}
     groups, prompts = defaultdict(dict), {}
     with gzip.open(ROOT / "results/v4/dataset/pairs.jsonl.gz") as f:
@@ -325,9 +353,12 @@ def build():
         assert p["record"] == str(i) and p["question_id"] == r["question_id"]
         if r["derived_group"] == "yes":
             continue
+        expected = dict(r)
+        if study_reference(r["survey_id"], r):
+            expected["fieldwork_match"] = "study_reported"
         assert all(
             records[len(prompts)][k] == v
-            for k, v in r.items()
+            for k, v in expected.items()
             if k not in ("unique_questions", "example_question")
         ), i
         p = p.copy()

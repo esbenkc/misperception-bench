@@ -31,6 +31,28 @@ class ClimateRelease(unittest.TestCase):
             self.assertEqual(p["question_id"], r["question_id"])
             self.assertEqual(p["country"], r["country"])
 
+    def test_study_references(self):
+        income = next(r for r in self.rows if r["question_id"] == "income_over_500k")
+        self.assertEqual(income["fieldwork_match"], "study_reported")
+        self.assertEqual(income["fieldwork_year"], "2022")
+        self.assertEqual(income["fieldwork_pct"], "0.74")
+        self.assertEqual(income["human_response_pct"], "25.98")
+        self.assertEqual(income["latest_pct"], "")
+        self.assertTrue(
+            all(
+                r["fieldwork_match"] == "approximate"
+                for r in self.rows
+                if r["question_id"] == "immigrant_share_non_eu_born"
+            )
+        )
+        self.assertTrue(
+            all(
+                r["fieldwork_match"] != "study_reported"
+                for r in self.rows
+                if r["ground_truth_data_type"] == "N/A"
+            )
+        )
+
     def test_climate(self):
         extra = [r for r in self.rows if r["survey_id"] in CLIMATE]
         self.assertEqual(Counter(r["survey_id"] for r in extra), dict(zip(CLIMATE, [214, 55, 180, 490])))

@@ -236,6 +236,7 @@ function completeColumns(tr,r,study,date){
  tr.insertCell(6).textContent=survey||noKey||r.fieldwork_year==='N/A'?'N/A':'Study period';
  const year=tr.insertCell(7);
  year.textContent=noKey||study.survey_id==='oecd_infe'?'N/A':date||(survey?r.survey_year:r.fieldwork_year)||'Unknown';
+ if(r.fieldwork_match==='study_reported')add(tr.cells[8],'small','Confirmed by study');
  if(r.fieldwork_match==='unknown')add(year,'small','Publication year only');
  if(r.fieldwork_match==='approximate')add(tr.cells[8],'small','Approximate');
  tr.insertCell().textContent=r.ground_truth_data_type;
