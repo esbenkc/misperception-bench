@@ -16,6 +16,8 @@ from xml.etree import ElementTree as ET
 
 import fitz
 import pycountry
+from climate import add_climate
+from references import audit, refresh
 from bs4 import BeautifulSoup
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -989,6 +991,7 @@ for x in pew_items:
         option_shares_pct=js(dict(zip(opts + [label], shares, strict=True))),
     )
 
+add_climate(study, add)
 active = []
 parked = []
 for r in rows:
@@ -1035,8 +1038,7 @@ for r in rows:
                 + d["source_table"]
                 + ". Perception is categorical, not a percentage guess."
             )
-        else:
-            print("no matching personal attitude", r["country"], r["question_id"])
+
     if s == "v5_ss" and r["analysis_role"] == "perceived":
         r["survey_answer"] = "67% favor legal recognition"
         r["survey_source_detail"] = "Q21, separate from the Q22 majority judgment."
@@ -1067,14 +1069,16 @@ with open(OUT / "v4.1.csv", encoding="utf-8-sig", newline="") as h:
     reader = csv.DictReader(h)
     base = list(reader)
     columns = reader.fieldnames
-assert len(base) == 4014 and len(active) == 5807 and len(parked) == 16
+refresh(base)
+audit(base + active)
+assert len(base) == 4014 and len(active) == 5864 and len(parked) == 16
 assert len({x["unit_id"] for x in active}) == len(active)
-assert len({x["question_id"] for x in active}) == 401
+assert len({x["question_id"] for x in active}) == 420
 assert all(
     0 <= float(r["human_response_pct"]) <= 100 and r["question"] and r["source_url"]
     for r in active
 )
-assert len({r["question_id"] for r in base + active}) == 668
+assert len({r["question_id"] for r in base + active}) == 687
 write("v5.csv", base + active, columns)
 write("v5-parked.csv", parked, columns + ["park_reason"])
 # OpinionQA is a review queue only. The released key is not unique for some batteries.
