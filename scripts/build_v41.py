@@ -278,6 +278,34 @@ def add_band_prediction(p):
     (OUT / "bands/tasks.json").write_text(json.dumps([task], indent=1) + "\n")
 
 
+def mic_edits(p, r):
+    year = {"mic_history_2022": "2022", "mic_faith_2023_24": "2023"}[r["wave"]]
+    date = {"2022": "May 2022", "2023": "September 2023"}[year]
+    group = r["target_group"]
+    edits = {
+        "plain": p["plain"].replace(
+            f"As of {date}, what percentage of {group} agree",
+            f"In {year}, what percentage of {group} in the United States agreed",
+            1,
+        ),
+        "memory": p["memory"].replace(date, year, 1),
+        "people": p["people"].replace(date, year, 1),
+    }
+    assert all(date not in text for text in edits.values())
+    return year, edits
+
+
+def ageing_edits(p):
+    if p["question_id"] not in {"share_over_65", "share_over_75"}:
+        return {}
+    age = p["question_id"].split("_")[-1]
+    edits = {}
+    for condition in ("plain", "official"):
+        assert p[condition].count(f"over {age} years old?") == 1
+        edits[condition] = p[condition].replace(f"over {age} years old?", f"aged {age} or older?")
+    return edits
+
+
 def model_wording(row, condition):
     text = row.get(condition, "")
     if row.get("question_id", "").startswith("appc_") and condition in ("memory", "people", "predict"):

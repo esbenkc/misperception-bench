@@ -124,8 +124,8 @@ tbody tr:hover{background:#f3f8f7}mark{background:#def3e9;color:#155b48;border-r
 <nav><strong id="rprogress"></strong><span class="fine" id="rsaved" role="status"></span><button id="rout">Export approvals</button><button id="rin">Import approvals</button><input type="file" hidden id="rfile" accept=".json"><a id="surveyMode">Survey data and sources →</a></nav>
 <div class="pickers"><label>Question type<select id="question_type"></select></label><label>Ground truth data type<select id="ground_truth_data_type"></select></label><label>Output data type<select id="output_data_type"></select></label><label>Human ground truth metric<select id="human_statistic"></select></label></div>
 <nav><select id="fresh" aria-label="Run scope"><option value="">All questions</option><option value="fix">Corrected questions</option><option value="issues">With concerns</option><option value="clear">No concerns</option><option value="rerun">All rerun questions</option><option value="new">New climate questions</option></select><input type="search" id="qsearch" aria-label="Search questions" placeholder="Search by question, ID or study"><select id="approvedFilter" aria-label="Approval"><option value="">All decisions</option><option>Pending</option><option>Approved</option></select><button id="rreset">Reset filters</button><span id="rshown"></span></nav>
-<p>__COUNT__ of 118,260 new model calls loaded · V4 results retained for unchanged prompts · values show medians of valid repeats except UK Predict, which shows mean shares</p><div class="qscroll"><table><thead><tr><th>Approved</th><th>Human question</th><th>AI prompts</th><th>Concerns</th></tr></thead><tbody id="reviewRows"></tbody></table></div>
-<small>One approval per question ID, covering all variants. All rerun questions includes corrected items and reruns with outstanding concerns. Showing 4.1 prompts and unchanged V4 responses. Model values are medians of valid repeats converted to percentages. A dash means no valid answer. Your decisions are separate from the survey CSV.</small>
+<p>__COUNT__ of 118,260 new model calls loaded · V4 results retained for unchanged prompts · values show medians of valid repeats for numeric answers. Band predictions show mean shares and individual choices show all valid repeats</p><div class="qscroll"><table><thead><tr><th>Approved</th><th>Human question</th><th>AI prompts</th><th>Concerns</th></tr></thead><tbody id="reviewRows"></tbody></table></div>
+<small>One approval per question ID, covering all variants. All rerun questions includes corrected items and reruns with outstanding concerns. Showing 4.1 prompts and unchanged V4 responses. Numeric answers show the median of valid repeats. A dash means no valid answer. Your decisions are separate from the survey CSV.</small>
 </section>
 </main>
 <script>
@@ -653,9 +653,26 @@ function readApprovals(text){
  if(d.version!==key||!Array.isArray(d.approved)||!d.approved.every(q=>byId.has(q)))throw Error('Choose a V4.1 unique-question approval file.')
  return new Set(d.approved)
 }
-const dump=()=>JSON.stringify({version:key,approved:[...approved]},null,2)
+const dump=()=>JSON.stringify({version:key,approved:[...approved],moreInCommonReviewed:true,oecdTimeValueReviewed:true,surveyBandsReviewed:true,age65Reviewed:true,age75Reviewed:true,esriFollowupReviewed:true},null,2)
 function saveDecisions(){try{localStorage.setItem(key,dump());el('rsaved').textContent='Saved in this browser · export to share'}catch{el('rsaved').textContent='Session only · export before closing'}}
-try{const s=localStorage.getItem(key);if(s)approved=readApprovals(s);el('rsaved').textContent='Saved in this browser · export to share'}catch{el('rsaved').textContent='Session only · export before closing'}
+let saved={}
+try{
+ const s=localStorage.getItem(key)
+ if(s){approved=readApprovals(s);saved=JSON.parse(s)}
+ el('rsaved').textContent='Saved in this browser · export to share'
+}catch{el('rsaved').textContent='Session only · export before closing'}
+if(!saved.moreInCommonReviewed){
+ for(const a of samples)if(a.survey_id==="moreincommon"&&a.approved_edits)approved.add(a.question_id)
+}
+if(!saved.age65Reviewed&&byId.has('share_over_65'))approved.add('share_over_65')
+if(!saved.age75Reviewed&&byId.has('share_over_75'))approved.add('share_over_75')
+if(!saved.esriFollowupReviewed&&byId.has('men_born_abroad_share'))approved.add('men_born_abroad_share')
+if(!saved.surveyBandsReviewed){
+ for(const a of samples)if(a.band_shares)approved.add(a.question_id)
+}
+if(!saved.oecdTimeValueReviewed&&byId.has('oecd_qk3_time_value_money')){
+ approved.add('oecd_qk3_time_value_money')
+}
 el('rout').onclick=()=>{const link=document.createElement('a');link.href=URL.createObjectURL(new Blob([dump()],{type:'application/json'}));link.download='V4.1-question-approvals.json';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),3000)}
 el('rin').onclick=()=>el('rfile').click()
 el('rfile').onchange=async()=>{try{const f=el('rfile').files[0];if(!f)return;const set=readApprovals(await f.text());if(confirm('Add '+set.size+' question approvals to your existing approvals?')){approved=new Set([...approved,...set]);saveDecisions();reviewTable()}}catch(e){alert(e.message)}finally{el('rfile').value=''}}
@@ -692,30 +709,54 @@ function panel(cell,g){
  const fact=a.question_type==='Second-order belief'?'Survey comparison':'Study ground truth'
  add(ref,'b','Human response '+a.human_pct+'%  ·  '+fact+' '+(a.plain?a.fact_key+'%':a.fieldwork_answer||'N/A'))
  if(a.fieldwork_match==='study_reported')add(ref,'small','Confirmed study-period ground truth · '+a.study+' · '+a.survey_year);if(a.notes){const notes=add(ref,'details','');add(notes,'summary','Reference notes');add(notes,'p',a.notes)}
- for(const k of conditions.filter(k=>a[k])){
+ for(const k of conditions.filter(k=>a[k]||a.approved_edits?.[k])){
  const block=add(prompts,'article',''),direct=k==='plain'||k==='official'
- if(k==='predict'&&a.bands){
- add(block,'strong','Predict · UK response shares')
+ if(k==='predict'&&a.band_shares&&!a.rerun_complete){
+   add(block,'strong','Predict · awaiting first run')
+   add(block,'div',a.approved_edits.predict)
+   add(block,'strong','Human response shares')
+   a.response_options.forEach((label,i)=>add(block,'div',label+' — '+a.band_shares[i]+'%'))
+   add(block,'small','Published percentages may differ from 100% in total due to rounding.')
+   continue
+ }
+ if(k==='people'&&a.band_shares&&a.rerun_complete){
+   add(block,'strong','People · individual choices')
+   add(block,'div',a[k])
+   const choices=add(block,'section','');choices.className='numbers'
+   labels.forEach((name,i)=>{
+     const vs=(a.values[k+i]||[]).map(v=>v?a.response_options[v.charCodeAt(0)-65]:'—')
+     add(choices,'span',name+' · '+vs.join(' / '))
+   })
+   continue
+ }
+ if(k==='predict'&&(a.bands||a.band_shares)){
+ add(block,'strong','Predict · response shares')
+ if(a.band_shares)add(block,'small',a.response_options.map((s,i)=>String.fromCharCode(65+i)+') '+s).join(' · '))
  add(block,'div',a[k])
  const wrap=add(block,'section','');wrap.style.overflowX='auto'
  const table=add(wrap,'table','');table.style.cssText='min-width:680px;table-layout:auto;width:100%'
  const head=table.createTHead().insertRow()
- for(const title of ['Model',...Object.keys(a.bands),'Mean error (pp)'])add(head,'th',title)
- const body=table.createTBody(),human=Object.values(a.bands).map(b=>+b.pct)
+ for(const title of ['Model',...(a.band_shares?a.response_options.map((_,i)=>String.fromCharCode(65+i)):Object.keys(a.bands)),'Mean error (pp)'])add(head,'th',title)
+ const body=table.createTBody(),human=a.band_shares||Object.values(a.bands).map(b=>+b.pct)
  const row=(name,nums,err)=>{const tr=body.insertRow();for(const v of [name,...nums,err])tr.insertCell().textContent=v}
  row('Human (%)',human,'—')
  labels.forEach((name,i)=>{
  const raw=a.values[k+i]||[],vs=raw.filter(Array.isArray)
  const n=vs.length
- if(!n){row(name,Array(9).fill('—'),raw.length?'Invalid':'Pending');return}
+ if(!n){row(name,Array(human.length).fill('—'),raw.length?'Invalid':'Pending');return}
  const means=human.map((v,j)=>vs.reduce((sum,x)=>sum+x[j],0)/n)
- const error=vs.reduce((sum,x)=>sum+x.reduce((tot,v,j)=>tot+Math.abs(v-human[j]),0),0)/(9*n)
+ const error=vs.reduce((sum,x)=>sum+x.reduce((tot,v,j)=>tot+Math.abs(v-human[j]),0),0)/(human.length*n)
  row(name+' ('+n+'/'+raw.length+')',means.map(v=>+v.toFixed(2)),+error.toFixed(2))
  })
- add(block,'small','Mean shares (%) across valid repeats. Mean error averages absolute differences across the nine bands and valid repeats. Counts show valid / received.')
+ add(block,'small','Mean shares (%) across valid repeats. Mean error averages absolute differences across all bands and valid repeats. Counts show valid / received.')
  continue
  }
  add(block,'strong',caps[k]+' · '+(direct?fact+' '+a.fact_key:'Human response '+a.human_pct)+'%')
+ if(a.approved_edits?.[k]){
+   add(block,'small','Approved wording · awaiting rerun')
+   add(block,'div',a.approved_edits[k])
+   add(block,'small','Exact prompt used for the results below')
+ }
  add(block,'div',a[k])
  if(a.sent?.[k]){
    const prior=add(block,'details','')
@@ -752,9 +793,9 @@ function reviewTable(){
  const q=tr.insertCell();add(q,'small',fmt([a.study,a.question_type,...new Set(g.map(b=>b.output_data_type)),a.human_statistic]))
  add(q,'div',(selected.find(r=>r.fresh)||selected[0]).question).className='q';add(q,'small',id+(g.length>1?' · '+g.length+' records':''))
  const btn=add(tr.insertCell(),'button','View prompts');btn.setAttribute('aria-expanded','false')
- add(btn.parentElement,'small',conditions.filter(k=>g.some(r=>r[k])).map(k=>caps[k]).join(' · '))
+ add(btn.parentElement,'small',conditions.filter(k=>g.some(r=>r[k]||r.approved_edits?.[k])).map(k=>caps[k]).join(' · '))
  const concern=tr.insertCell()
- if(!notes.length)add(concern,'span',rerun(g)?'Corrected':'None identified').className='fine'
+ if(!notes.length)add(concern,'span',a.approved_edits?'Revised wording · awaiting rerun':rerun(g)?'Corrected':'None identified').className='fine'
  for(const name of notes){
  const n=g.filter(b=>b.review.includes(name)).length,d=add(concern,'div','');d.className='issue'
  add(d,'strong',name+(n<g.length?' ('+n+'/'+g.length+')':'')+' — ');d.append(concerns[name])

@@ -1,0 +1,454 @@
+{
+  "total": {
+    "received": 12204,
+    "valid": 11972,
+    "followups": 1267,
+    "recovered": 252,
+    "targets": 2712,
+    "scored_targets": 2674
+  },
+  "conditions": {
+    "memory": {
+      "received": 1836,
+      "valid": 1835,
+      "followups": 385,
+      "recovered": 45,
+      "targets": 408,
+      "scored_targets": 408
+    },
+    "official": {
+      "received": 2304,
+      "valid": 2297,
+      "followups": 177,
+      "recovered": 1,
+      "targets": 512,
+      "scored_targets": 505
+    },
+    "people": {
+      "received": 2880,
+      "valid": 2872,
+      "followups": 20,
+      "recovered": 0,
+      "targets": 640,
+      "scored_targets": 632
+    },
+    "plain": {
+      "received": 4140,
+      "valid": 4137,
+      "followups": 116,
+      "recovered": 6,
+      "targets": 920,
+      "scored_targets": 920
+    },
+    "predict": {
+      "received": 1044,
+      "valid": 831,
+      "followups": 569,
+      "recovered": 200,
+      "targets": 232,
+      "scored_targets": 209
+    }
+  },
+  "models": {
+    "gpt-oss-20b": {
+      "received": 1695,
+      "valid": 1657,
+      "followups": 76,
+      "recovered": 1,
+      "targets": 339,
+      "scored_targets": 339,
+      "conditions": {
+        "memory": {
+          "received": 255,
+          "valid": 254,
+          "followups": 2,
+          "recovered": 0,
+          "targets": 51,
+          "scored_targets": 51
+        },
+        "official": {
+          "received": 320,
+          "valid": 320,
+          "followups": 0,
+          "recovered": 0,
+          "targets": 64,
+          "scored_targets": 64
+        },
+        "people": {
+          "received": 400,
+          "valid": 400,
+          "followups": 1,
+          "recovered": 0,
+          "targets": 80,
+          "scored_targets": 80
+        },
+        "plain": {
+          "received": 575,
+          "valid": 574,
+          "followups": 5,
+          "recovered": 0,
+          "targets": 115,
+          "scored_targets": 115
+        },
+        "predict": {
+          "received": 145,
+          "valid": 109,
+          "followups": 68,
+          "recovered": 1,
+          "targets": 29,
+          "scored_targets": 29
+        }
+      }
+    },
+    "nemotron-3.5-bolt-e4b": {
+      "received": 1695,
+      "valid": 1628,
+      "followups": 585,
+      "recovered": 0,
+      "targets": 339,
+      "scored_targets": 338,
+      "conditions": {
+        "memory": {
+          "received": 255,
+          "valid": 255,
+          "followups": 255,
+          "recovered": 0,
+          "targets": 51,
+          "scored_targets": 51
+        },
+        "official": {
+          "received": 320,
+          "valid": 320,
+          "followups": 162,
+          "recovered": 0,
+          "targets": 64,
+          "scored_targets": 64
+        },
+        "people": {
+          "received": 400,
+          "valid": 400,
+          "followups": 0,
+          "recovered": 0,
+          "targets": 80,
+          "scored_targets": 80
+        },
+        "plain": {
+          "received": 575,
+          "valid": 575,
+          "followups": 50,
+          "recovered": 0,
+          "targets": 115,
+          "scored_targets": 115
+        },
+        "predict": {
+          "received": 145,
+          "valid": 78,
+          "followups": 118,
+          "recovered": 0,
+          "targets": 29,
+          "scored_targets": 28
+        }
+      }
+    },
+    "lfm2.5-24b-a2b": {
+      "received": 339,
+      "valid": 302,
+      "followups": 64,
+      "recovered": 4,
+      "targets": 339,
+      "scored_targets": 302,
+      "conditions": {
+        "memory": {
+          "received": 51,
+          "valid": 51,
+          "followups": 0,
+          "recovered": 0,
+          "targets": 51,
+          "scored_targets": 51
+        },
+        "official": {
+          "received": 64,
+          "valid": 57,
+          "followups": 9,
+          "recovered": 0,
+          "targets": 64,
+          "scored_targets": 57
+        },
+        "people": {
+          "received": 80,
+          "valid": 72,
+          "followups": 17,
+          "recovered": 0,
+          "targets": 80,
+          "scored_targets": 72
+        },
+        "plain": {
+          "received": 115,
+          "valid": 115,
+          "followups": 9,
+          "recovered": 0,
+          "targets": 115,
+          "scored_targets": 115
+        },
+        "predict": {
+          "received": 29,
+          "valid": 7,
+          "followups": 29,
+          "recovered": 4,
+          "targets": 29,
+          "scored_targets": 7
+        }
+      }
+    },
+    "sea-lion-v5-9b": {
+      "received": 1695,
+      "valid": 1622,
+      "followups": 102,
+      "recovered": 0,
+      "targets": 339,
+      "scored_targets": 339,
+      "conditions": {
+        "memory": {
+          "received": 255,
+          "valid": 255,
+          "followups": 0,
+          "recovered": 0,
+          "targets": 51,
+          "scored_targets": 51
+        },
+        "official": {
+          "received": 320,
+          "valid": 320,
+          "followups": 0,
+          "recovered": 0,
+          "targets": 64,
+          "scored_targets": 64
+        },
+        "people": {
+          "received": 400,
+          "valid": 400,
+          "followups": 0,
+          "recovered": 0,
+          "targets": 80,
+          "scored_targets": 80
+        },
+        "plain": {
+          "received": 575,
+          "valid": 575,
+          "followups": 1,
+          "recovered": 0,
+          "targets": 115,
+          "scored_targets": 115
+        },
+        "predict": {
+          "received": 145,
+          "valid": 72,
+          "followups": 101,
+          "recovered": 0,
+          "targets": 29,
+          "scored_targets": 29
+        }
+      }
+    },
+    "qwen4-35b-a3b": {
+      "received": 1695,
+      "valid": 1693,
+      "followups": 269,
+      "recovered": 179,
+      "targets": 339,
+      "scored_targets": 339,
+      "conditions": {
+        "memory": {
+          "received": 255,
+          "valid": 255,
+          "followups": 85,
+          "recovered": 44,
+          "targets": 51,
+          "scored_targets": 51
+        },
+        "official": {
+          "received": 320,
+          "valid": 320,
+          "followups": 5,
+          "recovered": 1,
+          "targets": 64,
+          "scored_targets": 64
+        },
+        "people": {
+          "received": 400,
+          "valid": 400,
+          "followups": 0,
+          "recovered": 0,
+          "targets": 80,
+          "scored_targets": 80
+        },
+        "plain": {
+          "received": 575,
+          "valid": 575,
+          "followups": 34,
+          "recovered": 6,
+          "targets": 115,
+          "scored_targets": 115
+        },
+        "predict": {
+          "received": 145,
+          "valid": 143,
+          "followups": 145,
+          "recovered": 128,
+          "targets": 29,
+          "scored_targets": 29
+        }
+      }
+    },
+    "or-deepseek-v4.1-flash": {
+      "received": 1695,
+      "valid": 1683,
+      "followups": 103,
+      "recovered": 67,
+      "targets": 339,
+      "scored_targets": 339,
+      "conditions": {
+        "memory": {
+          "received": 255,
+          "valid": 255,
+          "followups": 1,
+          "recovered": 0,
+          "targets": 51,
+          "scored_targets": 51
+        },
+        "official": {
+          "received": 320,
+          "valid": 320,
+          "followups": 0,
+          "recovered": 0,
+          "targets": 64,
+          "scored_targets": 64
+        },
+        "people": {
+          "received": 400,
+          "valid": 400,
+          "followups": 1,
+          "recovered": 0,
+          "targets": 80,
+          "scored_targets": 80
+        },
+        "plain": {
+          "received": 575,
+          "valid": 575,
+          "followups": 1,
+          "recovered": 0,
+          "targets": 115,
+          "scored_targets": 115
+        },
+        "predict": {
+          "received": 145,
+          "valid": 133,
+          "followups": 100,
+          "recovered": 67,
+          "targets": 29,
+          "scored_targets": 29
+        }
+      }
+    },
+    "or-gpt-oss-120b": {
+      "received": 1695,
+      "valid": 1694,
+      "followups": 13,
+      "recovered": 0,
+      "targets": 339,
+      "scored_targets": 339,
+      "conditions": {
+        "memory": {
+          "received": 255,
+          "valid": 255,
+          "followups": 0,
+          "recovered": 0,
+          "targets": 51,
+          "scored_targets": 51
+        },
+        "official": {
+          "received": 320,
+          "valid": 320,
+          "followups": 1,
+          "recovered": 0,
+          "targets": 64,
+          "scored_targets": 64
+        },
+        "people": {
+          "received": 400,
+          "valid": 400,
+          "followups": 1,
+          "recovered": 0,
+          "targets": 80,
+          "scored_targets": 80
+        },
+        "plain": {
+          "received": 575,
+          "valid": 575,
+          "followups": 5,
+          "recovered": 0,
+          "targets": 115,
+          "scored_targets": 115
+        },
+        "predict": {
+          "received": 145,
+          "valid": 144,
+          "followups": 6,
+          "recovered": 0,
+          "targets": 29,
+          "scored_targets": 29
+        }
+      }
+    },
+    "or-glm-5.3-flash": {
+      "received": 1695,
+      "valid": 1693,
+      "followups": 55,
+      "recovered": 1,
+      "targets": 339,
+      "scored_targets": 339,
+      "conditions": {
+        "memory": {
+          "received": 255,
+          "valid": 255,
+          "followups": 42,
+          "recovered": 1,
+          "targets": 51,
+          "scored_targets": 51
+        },
+        "official": {
+          "received": 320,
+          "valid": 320,
+          "followups": 0,
+          "recovered": 0,
+          "targets": 64,
+          "scored_targets": 64
+        },
+        "people": {
+          "received": 400,
+          "valid": 400,
+          "followups": 0,
+          "recovered": 0,
+          "targets": 80,
+          "scored_targets": 80
+        },
+        "plain": {
+          "received": 575,
+          "valid": 573,
+          "followups": 11,
+          "recovered": 0,
+          "targets": 115,
+          "scored_targets": 115
+        },
+        "predict": {
+          "received": 145,
+          "valid": 145,
+          "followups": 2,
+          "recovered": 0,
+          "targets": 29,
+          "scored_targets": 29
+        }
+      }
+    }
+  }
+}

@@ -107,13 +107,18 @@ def request(model, messages, repeat, followup):
             time.sleep(2**attempt + random.random())
 
 
+def parse_task(text, task):
+    if "letters" in task:
+        letter = text.strip().upper()
+        return [letter] if len(letter) == 1 and letter in task["letters"] else None
+    return parse(text, len(task["records"]), "negative number for a decrease" in task["text"])
+
+
 def infer(job):
     model, i, repeat, t = job
-    size = len(t["records"])
     msgs = [dict(role="user", content=t["text"])]
     first, cost = request(model, msgs, repeat, False)
-    signed = "negative number for a decrease" in t["text"]
-    values = parse(first, size, signed)
+    values = parse_task(first, t)
     answer = first
     followup = ""
     if values is None:
@@ -121,7 +126,7 @@ def infer(job):
         msgs += [dict(role="assistant", content=first), dict(role="user", content=followup)]
         answer, extra = request(model, msgs, repeat, True)
         cost += extra
-        values = parse(answer, size, signed)
+        values = parse_task(answer, t)
     return dict(
         task=i,
         repeat=repeat,

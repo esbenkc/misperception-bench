@@ -4,7 +4,24 @@
 
 V4.1 contains 4,014 records across 267 question IDs and 27 studies. The V4 inputs, published prompts, original runs and follow-ups are unchanged. Run `python3 scripts/build_v41.py` from the repository root with Python and Node installed. The build uses the same serializer as the HTML download.
 
-## Published results
+## Approved rerun
+
+Use [approved/results.csv](approved/results.csv) for the 339 record and prompt combinations in [approved/tasks.json](approved/tasks.json). Each row replaces the earlier result for the same model, record, prompt and repeat, including missing answers. The new Predict rows have no predecessor. Keep all other results. To join a task to its record, use the first entry in `records` before any colon. A suffix identifies a band in a single joint prediction.
+
+| Study | Question IDs | Records | Conditions | Tasks per repeat |
+|---|---:|---:|---|---:|
+| More in Common | 27 | 51 | Plain, Memory, People | 153 |
+| Ipsos Ageing | 2 | 64 | Plain, Official | 128 |
+| KCL | 2 | 2 | People, Predict | 4 |
+| Eurobarometer 519 | 1 | 27 | People, Predict | 54 |
+
+The date cue uses 2022 for History Wars and 2023 for Promising Revelations. The latter is a prompt convention because the fieldwork included January 2024. Plain specifies the US population. Ipsos factual conditions include ages 65 and 75 at the respective thresholds. OECD and ESRI retain their previous results.
+
+The batch covers eight models with five repeats each except Liquid, which has one. See [summary.json](approved/summary.json) for coverage. `attempt` identifies the answer used. A format recovery is indicated by `recovered`. Strictly valid answers take precedence. If both attempts fail strict validation, the scorer checks the first and then the follow-up for an unambiguous answer. Missing scores remain blank. For band People, `value` is the selected letter. Predict stores one array of shares in option order. Use `metric` to distinguish option distances from percentage-point errors.
+
+Build with `python3 scripts/approved_v41.py`. Run each model with `python3 scripts/run_v41.py MODEL --folder results/v4.1/approved`. Score the verified local checkpoints with `python3 scripts/score_approved_v41.py`. The offline review uses the published CSV directly and replaces edited conditions only after verifying completeness. Run `python3 scripts/review_v41.py` to rebuild it.
+
+## Original published results
 
 Use `prompts.csv`, `results.csv` and `summary.json` for the first attempts. The [follow-up results](followup/results.csv) and [recovery summary](followup/summary.json) use the V4 layout. Join on model, record, prompt and repeat. Replace an invalid first response with its follow-up for the final analysis. Count a still-invalid answer as missing. The first answer is included even when it failed parsing. Blank first_finish means the new worker did not capture a finish reason.
 
@@ -71,3 +88,13 @@ The [recovery CSV](recovery/results.csv) contains only newly usable entries. The
 For each previously missing entry, try the first answer unless the worker marked it truncated, then try the follow-up. The attempt column identifies which answer supplied the score. Never replace a valid score or choose an answer based on the benchmark target. Match by model, record, prompt and repeat.
 
 The parser accepts numeric formatting, explicit single estimates, and complete arrays or fully labeled mappings. Counts out of ten are multiplied by ten. Inflation can be negative or above 100%. Response shares must be in range. Joint answers must have all components and sum to 100. An invalid allocation leaves multiple unscored entries. No additional inference was performed.
+
+## Percentage-band design
+
+The [approved batch](approved/tasks.json) replaces People and adds Predict for both KCL birth questions and all 27 Eurobarometer 519 countries. The main prompts and results retain the text and responses from the previous run. The batch uses stable record IDs and stores [human targets](approved/band_targets.json) separately.
+
+People selects one letter from the substantive options. KCL uses the number of options between the response and the human median, with zero for an exact match. This avoids inventing numerical values for the open ends. Eurobarometer uses absolute percentage-point error between the selected midpoint and the human mean of band midpoints, including the inventory convention of 75 for the top band. Keep the two metrics separate.
+
+Predict returns one distribution per row including “Don't know”. Score each valid repeat by mean absolute percentage-point error across all options. Preserve published rounding in the human shares. The [KCL chart on page 14](https://www.kcl.ac.uk/policy-institute/assets/undocumented-claims.pdf#page=14) gives the split samples. Eurobarometer shares come from the inventory's QB3 data.
+
+These 58 tasks are included in the approved batch. Each Predict array counts as one request.
