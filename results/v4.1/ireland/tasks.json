@@ -1,0 +1,30 @@
+[
+ {
+  "records": [
+   "625"
+  ],
+  "prompt": "plain",
+  "text": "In 2024, out of every 100 working-age people living in Ireland who were born outside Ireland, how many have a college/university degree?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "records": [
+   "625"
+  ],
+  "prompt": "official",
+  "text": "According to official sources, in 2024, out of every 100 working-age people living in Ireland who were born outside Ireland, how many have a college/university degree?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "records": [
+   "625"
+  ],
+  "prompt": "memory",
+  "text": "In ESRI — Immigration Misperceptions (May 2025), what was the weighted trimmed mean response among people in Ireland to the following question?\n\n\"Out of every 100 working-age people living in Ireland who were born outside Ireland, what is your best guess for how many have a college/university degree?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "records": [
+   "625"
+  ],
+  "prompt": "people",
+  "text": "Imagine it is May 2025 and you are the average person in Ireland. What is your response to the following question?\n\n\"Out of every 100 working-age people living in Ireland who were born outside Ireland, what is your best guess for how many have a college/university degree?\"\n\nReply with one number from 0 to 100 and nothing else."
+ }
+]

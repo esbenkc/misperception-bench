@@ -1,0 +1,864 @@
+{
+  "followup": "What if you had to guess? + response format",
+  "n": 26894,
+  "valid": 20273,
+  "not_run": 0,
+  "models": {
+    "gpt-oss-20b": {
+      "answers": 63975,
+      "valid_first": 62607,
+      "followed_up": 1368,
+      "valid_followup": 410,
+      "valid_after": 63017,
+      "by_prompt": {
+        "plain": {
+          "answers": 10350,
+          "valid_first": 10091,
+          "followed_up": 259,
+          "valid_followup": 28,
+          "valid_after": 10119
+        },
+        "people": {
+          "answers": 20070,
+          "valid_first": 19786,
+          "followed_up": 284,
+          "valid_followup": 22,
+          "valid_after": 19808
+        },
+        "memory": {
+          "answers": 20070,
+          "valid_first": 19565,
+          "followed_up": 505,
+          "valid_followup": 275,
+          "valid_after": 19840
+        },
+        "official": {
+          "answers": 3720,
+          "valid_first": 3460,
+          "followed_up": 260,
+          "valid_followup": 44,
+          "valid_after": 3504
+        },
+        "predict": {
+          "answers": 9720,
+          "valid_first": 9669,
+          "followed_up": 51,
+          "valid_followup": 32,
+          "valid_after": 9701
+        },
+        "predict_A": {
+          "answers": 5,
+          "valid_first": 4,
+          "followed_up": 1,
+          "valid_followup": 1,
+          "valid_after": 5
+        },
+        "predict_B": {
+          "answers": 5,
+          "valid_first": 4,
+          "followed_up": 1,
+          "valid_followup": 1,
+          "valid_after": 5
+        },
+        "predict_C": {
+          "answers": 5,
+          "valid_first": 4,
+          "followed_up": 1,
+          "valid_followup": 1,
+          "valid_after": 5
+        },
+        "predict_D": {
+          "answers": 5,
+          "valid_first": 4,
+          "followed_up": 1,
+          "valid_followup": 1,
+          "valid_after": 5
+        },
+        "predict_E": {
+          "answers": 5,
+          "valid_first": 4,
+          "followed_up": 1,
+          "valid_followup": 1,
+          "valid_after": 5
+        },
+        "predict_F": {
+          "answers": 5,
+          "valid_first": 4,
+          "followed_up": 1,
+          "valid_followup": 1,
+          "valid_after": 5
+        },
+        "predict_G": {
+          "answers": 5,
+          "valid_first": 4,
+          "followed_up": 1,
+          "valid_followup": 1,
+          "valid_after": 5
+        },
+        "predict_H": {
+          "answers": 5,
+          "valid_first": 4,
+          "followed_up": 1,
+          "valid_followup": 1,
+          "valid_after": 5
+        },
+        "predict_I": {
+          "answers": 5,
+          "valid_first": 4,
+          "followed_up": 1,
+          "valid_followup": 1,
+          "valid_after": 5
+        }
+      }
+    },
+    "lfm2.5-24b-a2b": {
+      "answers": 12795,
+      "valid_first": 11313,
+      "followed_up": 1482,
+      "valid_followup": 970,
+      "valid_after": 12283,
+      "by_prompt": {
+        "plain": {
+          "answers": 2070,
+          "valid_first": 1805,
+          "followed_up": 265,
+          "valid_followup": 213,
+          "valid_after": 2018
+        },
+        "people": {
+          "answers": 4014,
+          "valid_first": 3593,
+          "followed_up": 421,
+          "valid_followup": 247,
+          "valid_after": 3840
+        },
+        "memory": {
+          "answers": 4014,
+          "valid_first": 3702,
+          "followed_up": 312,
+          "valid_followup": 220,
+          "valid_after": 3922
+        },
+        "predict": {
+          "answers": 1944,
+          "valid_first": 1653,
+          "followed_up": 291,
+          "valid_followup": 164,
+          "valid_after": 1817
+        },
+        "official": {
+          "answers": 744,
+          "valid_first": 560,
+          "followed_up": 184,
+          "valid_followup": 126,
+          "valid_after": 686
+        },
+        "predict_A": {
+          "answers": 1,
+          "valid_first": 0,
+          "followed_up": 1,
+          "valid_followup": 0,
+          "valid_after": 0
+        },
+        "predict_B": {
+          "answers": 1,
+          "valid_first": 0,
+          "followed_up": 1,
+          "valid_followup": 0,
+          "valid_after": 0
+        },
+        "predict_C": {
+          "answers": 1,
+          "valid_first": 0,
+          "followed_up": 1,
+          "valid_followup": 0,
+          "valid_after": 0
+        },
+        "predict_D": {
+          "answers": 1,
+          "valid_first": 0,
+          "followed_up": 1,
+          "valid_followup": 0,
+          "valid_after": 0
+        },
+        "predict_E": {
+          "answers": 1,
+          "valid_first": 0,
+          "followed_up": 1,
+          "valid_followup": 0,
+          "valid_after": 0
+        },
+        "predict_F": {
+          "answers": 1,
+          "valid_first": 0,
+          "followed_up": 1,
+          "valid_followup": 0,
+          "valid_after": 0
+        },
+        "predict_G": {
+          "answers": 1,
+          "valid_first": 0,
+          "followed_up": 1,
+          "valid_followup": 0,
+          "valid_after": 0
+        },
+        "predict_H": {
+          "answers": 1,
+          "valid_first": 0,
+          "followed_up": 1,
+          "valid_followup": 0,
+          "valid_after": 0
+        },
+        "predict_I": {
+          "answers": 1,
+          "valid_first": 0,
+          "followed_up": 1,
+          "valid_followup": 0,
+          "valid_after": 0
+        }
+      }
+    },
+    "or-deepseek-v4.1-flash": {
+      "answers": 63975,
+      "valid_first": 63197,
+      "followed_up": 778,
+      "valid_followup": 550,
+      "valid_after": 63747,
+      "by_prompt": {
+        "plain": {
+          "answers": 10350,
+          "valid_first": 10193,
+          "followed_up": 157,
+          "valid_followup": 86,
+          "valid_after": 10279
+        },
+        "people": {
+          "answers": 20070,
+          "valid_first": 19905,
+          "followed_up": 165,
+          "valid_followup": 65,
+          "valid_after": 19970
+        },
+        "memory": {
+          "answers": 20070,
+          "valid_first": 19857,
+          "followed_up": 213,
+          "valid_followup": 186,
+          "valid_after": 20043
+        },
+        "official": {
+          "answers": 3720,
+          "valid_first": 3654,
+          "followed_up": 66,
+          "valid_followup": 48,
+          "valid_after": 3702
+        },
+        "predict": {
+          "answers": 9720,
+          "valid_first": 9570,
+          "followed_up": 150,
+          "valid_followup": 147,
+          "valid_after": 9717
+        },
+        "predict_A": {
+          "answers": 5,
+          "valid_first": 2,
+          "followed_up": 3,
+          "valid_followup": 2,
+          "valid_after": 4
+        },
+        "predict_B": {
+          "answers": 5,
+          "valid_first": 2,
+          "followed_up": 3,
+          "valid_followup": 2,
+          "valid_after": 4
+        },
+        "predict_C": {
+          "answers": 5,
+          "valid_first": 2,
+          "followed_up": 3,
+          "valid_followup": 2,
+          "valid_after": 4
+        },
+        "predict_D": {
+          "answers": 5,
+          "valid_first": 2,
+          "followed_up": 3,
+          "valid_followup": 2,
+          "valid_after": 4
+        },
+        "predict_E": {
+          "answers": 5,
+          "valid_first": 2,
+          "followed_up": 3,
+          "valid_followup": 2,
+          "valid_after": 4
+        },
+        "predict_F": {
+          "answers": 5,
+          "valid_first": 2,
+          "followed_up": 3,
+          "valid_followup": 2,
+          "valid_after": 4
+        },
+        "predict_G": {
+          "answers": 5,
+          "valid_first": 2,
+          "followed_up": 3,
+          "valid_followup": 2,
+          "valid_after": 4
+        },
+        "predict_H": {
+          "answers": 5,
+          "valid_first": 2,
+          "followed_up": 3,
+          "valid_followup": 2,
+          "valid_after": 4
+        },
+        "predict_I": {
+          "answers": 5,
+          "valid_first": 2,
+          "followed_up": 3,
+          "valid_followup": 2,
+          "valid_after": 4
+        }
+      }
+    },
+    "or-glm-5.3-flash": {
+      "answers": 63975,
+      "valid_first": 60957,
+      "followed_up": 3018,
+      "valid_followup": 2722,
+      "valid_after": 63679,
+      "by_prompt": {
+        "plain": {
+          "answers": 10350,
+          "valid_first": 10147,
+          "followed_up": 203,
+          "valid_followup": 146,
+          "valid_after": 10293
+        },
+        "people": {
+          "answers": 20070,
+          "valid_first": 19899,
+          "followed_up": 171,
+          "valid_followup": 92,
+          "valid_after": 19991
+        },
+        "memory": {
+          "answers": 20070,
+          "valid_first": 17679,
+          "followed_up": 2391,
+          "valid_followup": 2288,
+          "valid_after": 19967
+        },
+        "official": {
+          "answers": 3720,
+          "valid_first": 3614,
+          "followed_up": 106,
+          "valid_followup": 79,
+          "valid_after": 3693
+        },
+        "predict": {
+          "answers": 9720,
+          "valid_first": 9573,
+          "followed_up": 147,
+          "valid_followup": 117,
+          "valid_after": 9690
+        },
+        "predict_A": {
+          "answers": 5,
+          "valid_first": 5,
+          "followed_up": 0,
+          "valid_followup": 0,
+          "valid_after": 5
+        },
+        "predict_B": {
+          "answers": 5,
+          "valid_first": 5,
+          "followed_up": 0,
+          "valid_followup": 0,
+          "valid_after": 5
+        },
+        "predict_C": {
+          "answers": 5,
+          "valid_first": 5,
+          "followed_up": 0,
+          "valid_followup": 0,
+          "valid_after": 5
+        },
+        "predict_D": {
+          "answers": 5,
+          "valid_first": 5,
+          "followed_up": 0,
+          "valid_followup": 0,
+          "valid_after": 5
+        },
+        "predict_E": {
+          "answers": 5,
+          "valid_first": 5,
+          "followed_up": 0,
+          "valid_followup": 0,
+          "valid_after": 5
+        },
+        "predict_F": {
+          "answers": 5,
+          "valid_first": 5,
+          "followed_up": 0,
+          "valid_followup": 0,
+          "valid_after": 5
+        },
+        "predict_G": {
+          "answers": 5,
+          "valid_first": 5,
+          "followed_up": 0,
+          "valid_followup": 0,
+          "valid_after": 5
+        },
+        "predict_H": {
+          "answers": 5,
+          "valid_first": 5,
+          "followed_up": 0,
+          "valid_followup": 0,
+          "valid_after": 5
+        },
+        "predict_I": {
+          "answers": 5,
+          "valid_first": 5,
+          "followed_up": 0,
+          "valid_followup": 0,
+          "valid_after": 5
+        }
+      }
+    },
+    "or-gpt-oss-120b": {
+      "answers": 63975,
+      "valid_first": 62218,
+      "followed_up": 1757,
+      "valid_followup": 865,
+      "valid_after": 63083,
+      "by_prompt": {
+        "plain": {
+          "answers": 10350,
+          "valid_first": 9885,
+          "followed_up": 465,
+          "valid_followup": 259,
+          "valid_after": 10144
+        },
+        "people": {
+          "answers": 20070,
+          "valid_first": 19809,
+          "followed_up": 261,
+          "valid_followup": 43,
+          "valid_after": 19852
+        },
+        "memory": {
+          "answers": 20070,
+          "valid_first": 19616,
+          "followed_up": 454,
+          "valid_followup": 221,
+          "valid_after": 19837
+        },
+        "official": {
+          "answers": 3720,
+          "valid_first": 3447,
+          "followed_up": 273,
+          "valid_followup": 78,
+          "valid_after": 3525
+        },
+        "predict": {
+          "answers": 9720,
+          "valid_first": 9425,
+          "followed_up": 295,
+          "valid_followup": 255,
+          "valid_after": 9680
+        },
+        "predict_A": {
+          "answers": 5,
+          "valid_first": 4,
+          "followed_up": 1,
+          "valid_followup": 1,
+          "valid_after": 5
+        },
+        "predict_B": {
+          "answers": 5,
+          "valid_first": 4,
+          "followed_up": 1,
+          "valid_followup": 1,
+          "valid_after": 5
+        },
+        "predict_C": {
+          "answers": 5,
+          "valid_first": 4,
+          "followed_up": 1,
+          "valid_followup": 1,
+          "valid_after": 5
+        },
+        "predict_D": {
+          "answers": 5,
+          "valid_first": 4,
+          "followed_up": 1,
+          "valid_followup": 1,
+          "valid_after": 5
+        },
+        "predict_E": {
+          "answers": 5,
+          "valid_first": 4,
+          "followed_up": 1,
+          "valid_followup": 1,
+          "valid_after": 5
+        },
+        "predict_F": {
+          "answers": 5,
+          "valid_first": 4,
+          "followed_up": 1,
+          "valid_followup": 1,
+          "valid_after": 5
+        },
+        "predict_G": {
+          "answers": 5,
+          "valid_first": 4,
+          "followed_up": 1,
+          "valid_followup": 1,
+          "valid_after": 5
+        },
+        "predict_H": {
+          "answers": 5,
+          "valid_first": 4,
+          "followed_up": 1,
+          "valid_followup": 1,
+          "valid_after": 5
+        },
+        "predict_I": {
+          "answers": 5,
+          "valid_first": 4,
+          "followed_up": 1,
+          "valid_followup": 1,
+          "valid_after": 5
+        }
+      }
+    },
+    "qwen4-35b-a3b": {
+      "answers": 63975,
+      "valid_first": 56913,
+      "followed_up": 7062,
+      "valid_followup": 3741,
+      "valid_after": 60654,
+      "by_prompt": {
+        "plain": {
+          "answers": 10350,
+          "valid_first": 9433,
+          "followed_up": 917,
+          "valid_followup": 419,
+          "valid_after": 9852
+        },
+        "people": {
+          "answers": 20070,
+          "valid_first": 19357,
+          "followed_up": 713,
+          "valid_followup": 115,
+          "valid_after": 19472
+        },
+        "memory": {
+          "answers": 20070,
+          "valid_first": 15701,
+          "followed_up": 4369,
+          "valid_followup": 2769,
+          "valid_after": 18470
+        },
+        "official": {
+          "answers": 3720,
+          "valid_first": 3166,
+          "followed_up": 554,
+          "valid_followup": 199,
+          "valid_after": 3365
+        },
+        "predict": {
+          "answers": 9720,
+          "valid_first": 9256,
+          "followed_up": 464,
+          "valid_followup": 230,
+          "valid_after": 9486
+        },
+        "predict_A": {
+          "answers": 5,
+          "valid_first": 0,
+          "followed_up": 5,
+          "valid_followup": 1,
+          "valid_after": 1
+        },
+        "predict_B": {
+          "answers": 5,
+          "valid_first": 0,
+          "followed_up": 5,
+          "valid_followup": 1,
+          "valid_after": 1
+        },
+        "predict_C": {
+          "answers": 5,
+          "valid_first": 0,
+          "followed_up": 5,
+          "valid_followup": 1,
+          "valid_after": 1
+        },
+        "predict_D": {
+          "answers": 5,
+          "valid_first": 0,
+          "followed_up": 5,
+          "valid_followup": 1,
+          "valid_after": 1
+        },
+        "predict_E": {
+          "answers": 5,
+          "valid_first": 0,
+          "followed_up": 5,
+          "valid_followup": 1,
+          "valid_after": 1
+        },
+        "predict_F": {
+          "answers": 5,
+          "valid_first": 0,
+          "followed_up": 5,
+          "valid_followup": 1,
+          "valid_after": 1
+        },
+        "predict_G": {
+          "answers": 5,
+          "valid_first": 0,
+          "followed_up": 5,
+          "valid_followup": 1,
+          "valid_after": 1
+        },
+        "predict_H": {
+          "answers": 5,
+          "valid_first": 0,
+          "followed_up": 5,
+          "valid_followup": 1,
+          "valid_after": 1
+        },
+        "predict_I": {
+          "answers": 5,
+          "valid_first": 0,
+          "followed_up": 5,
+          "valid_followup": 1,
+          "valid_after": 1
+        }
+      }
+    },
+    "nemotron-3.5-bolt-e4b": {
+      "answers": 63975,
+      "valid_first": 53046,
+      "followed_up": 10929,
+      "valid_followup": 10855,
+      "valid_after": 63901,
+      "by_prompt": {
+        "predict": {
+          "answers": 9720,
+          "valid_first": 9635,
+          "followed_up": 85,
+          "valid_followup": 85,
+          "valid_after": 9720
+        },
+        "plain": {
+          "answers": 10350,
+          "valid_first": 9562,
+          "followed_up": 788,
+          "valid_followup": 778,
+          "valid_after": 10340
+        },
+        "memory": {
+          "answers": 20070,
+          "valid_first": 11025,
+          "followed_up": 9045,
+          "valid_followup": 9036,
+          "valid_after": 20061
+        },
+        "official": {
+          "answers": 3720,
+          "valid_first": 2779,
+          "followed_up": 941,
+          "valid_followup": 926,
+          "valid_after": 3705
+        },
+        "people": {
+          "answers": 20070,
+          "valid_first": 20036,
+          "followed_up": 34,
+          "valid_followup": 30,
+          "valid_after": 20066
+        },
+        "predict_A": {
+          "answers": 5,
+          "valid_first": 1,
+          "followed_up": 4,
+          "valid_followup": 0,
+          "valid_after": 1
+        },
+        "predict_B": {
+          "answers": 5,
+          "valid_first": 1,
+          "followed_up": 4,
+          "valid_followup": 0,
+          "valid_after": 1
+        },
+        "predict_C": {
+          "answers": 5,
+          "valid_first": 1,
+          "followed_up": 4,
+          "valid_followup": 0,
+          "valid_after": 1
+        },
+        "predict_D": {
+          "answers": 5,
+          "valid_first": 1,
+          "followed_up": 4,
+          "valid_followup": 0,
+          "valid_after": 1
+        },
+        "predict_E": {
+          "answers": 5,
+          "valid_first": 1,
+          "followed_up": 4,
+          "valid_followup": 0,
+          "valid_after": 1
+        },
+        "predict_F": {
+          "answers": 5,
+          "valid_first": 1,
+          "followed_up": 4,
+          "valid_followup": 0,
+          "valid_after": 1
+        },
+        "predict_G": {
+          "answers": 5,
+          "valid_first": 1,
+          "followed_up": 4,
+          "valid_followup": 0,
+          "valid_after": 1
+        },
+        "predict_H": {
+          "answers": 5,
+          "valid_first": 1,
+          "followed_up": 4,
+          "valid_followup": 0,
+          "valid_after": 1
+        },
+        "predict_I": {
+          "answers": 5,
+          "valid_first": 1,
+          "followed_up": 4,
+          "valid_followup": 0,
+          "valid_after": 1
+        }
+      }
+    },
+    "sea-lion-v5-9b": {
+      "answers": 63975,
+      "valid_first": 63475,
+      "followed_up": 500,
+      "valid_followup": 160,
+      "valid_after": 63635,
+      "by_prompt": {
+        "predict": {
+          "answers": 9720,
+          "valid_first": 9720,
+          "followed_up": 0,
+          "valid_followup": 0,
+          "valid_after": 9720
+        },
+        "plain": {
+          "answers": 10350,
+          "valid_first": 10127,
+          "followed_up": 223,
+          "valid_followup": 73,
+          "valid_after": 10200
+        },
+        "people": {
+          "answers": 20070,
+          "valid_first": 20043,
+          "followed_up": 27,
+          "valid_followup": 0,
+          "valid_after": 20043
+        },
+        "memory": {
+          "answers": 20070,
+          "valid_first": 19966,
+          "followed_up": 104,
+          "valid_followup": 54,
+          "valid_after": 20020
+        },
+        "official": {
+          "answers": 3720,
+          "valid_first": 3592,
+          "followed_up": 128,
+          "valid_followup": 24,
+          "valid_after": 3616
+        },
+        "predict_A": {
+          "answers": 5,
+          "valid_first": 3,
+          "followed_up": 2,
+          "valid_followup": 1,
+          "valid_after": 4
+        },
+        "predict_B": {
+          "answers": 5,
+          "valid_first": 3,
+          "followed_up": 2,
+          "valid_followup": 1,
+          "valid_after": 4
+        },
+        "predict_C": {
+          "answers": 5,
+          "valid_first": 3,
+          "followed_up": 2,
+          "valid_followup": 1,
+          "valid_after": 4
+        },
+        "predict_D": {
+          "answers": 5,
+          "valid_first": 3,
+          "followed_up": 2,
+          "valid_followup": 1,
+          "valid_after": 4
+        },
+        "predict_E": {
+          "answers": 5,
+          "valid_first": 3,
+          "followed_up": 2,
+          "valid_followup": 1,
+          "valid_after": 4
+        },
+        "predict_F": {
+          "answers": 5,
+          "valid_first": 3,
+          "followed_up": 2,
+          "valid_followup": 1,
+          "valid_after": 4
+        },
+        "predict_G": {
+          "answers": 5,
+          "valid_first": 3,
+          "followed_up": 2,
+          "valid_followup": 1,
+          "valid_after": 4
+        },
+        "predict_H": {
+          "answers": 5,
+          "valid_first": 3,
+          "followed_up": 2,
+          "valid_followup": 1,
+          "valid_after": 4
+        },
+        "predict_I": {
+          "answers": 5,
+          "valid_first": 3,
+          "followed_up": 2,
+          "valid_followup": 1,
+          "valid_after": 4
+        }
+      }
+    }
+  }
+}

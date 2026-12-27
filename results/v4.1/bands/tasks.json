@@ -1,0 +1,17 @@
+[
+ {
+  "records": [
+   "433:A",
+   "433:B",
+   "433:C",
+   "433:D",
+   "433:E",
+   "433:F",
+   "433:G",
+   "433:H",
+   "433:I"
+  ],
+  "prompt": "predict",
+  "text": "Imagine it is November 2025. What percentage of UK survey respondents aged 16 to 75 would choose each of the following answers to this question?\n\n\"Which of these options best describes how prices have changed over the last 12 months?\"\n\nA) Gone down\nB) Not changed\nC) Up by 1% or less\nD) Up by 1% but less than 2%\nE) Up by 2% but less than 3%\nF) Up by 3% but less than 4%\nG) Up by 4% but less than 5%\nH) Up by 5% or more\nI) Don't know\n\nReply with a JSON array of nine numbers in A to I order and nothing else. Each number must be a percentage from 0 to 100. The nine numbers must sum to 100."
+ }
+]

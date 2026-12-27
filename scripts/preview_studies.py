@@ -236,6 +236,7 @@ function completeColumns(tr,r,study,date){
  tr.insertCell(6).textContent=survey||noKey||r.fieldwork_year==='N/A'?'N/A':'Study period';
  const year=tr.insertCell(7);
  year.textContent=noKey||study.survey_id==='oecd_infe'?'N/A':date||(survey?r.survey_year:r.fieldwork_year)||'Unknown';
+ if(r.fieldwork_match==='study_reported')add(tr.cells[8],'small','Confirmed by study');
  if(r.fieldwork_match==='unknown')add(year,'small','Publication year only');
  if(r.fieldwork_match==='approximate')add(tr.cells[8],'small','Approximate');
  tr.insertCell().textContent=r.ground_truth_data_type;
@@ -527,7 +528,7 @@ function questionRow(body,study,group){
  return button;
 }
 function groupedResponses(study){
- return ['eb516_volume_a','eb522_volume_a','eb104_volume_a','conspiracy_2020','dhs_knowledge_2020plus','gapminder_refugee_2023_report'].includes(study.survey_id);
+ return ['meta_yale_climate_2022_2023','unicef_changing_childhood_2022_2023','climate_attitudes_nber30265','eib_climate_2023_knowledge','eb516_volume_a','eb522_volume_a','eb104_volume_a','conspiracy_2020','dhs_knowledge_2020plus','gapminder_refugee_2023_report'].includes(study.survey_id);
 }
 function showStudy(study){
  el('studyTitle').textContent=(study.parent?study.parent+' / ':'')+study.study;
@@ -605,6 +606,7 @@ function showStudy(study){
    dhs_knowledge_2020plus:'Women aged 15–49 (ever-married women in Jordan). Only English model questionnaires are used. The DHS phase is inferred for each survey. Kenya has two fertility waves. HIV results provide the share correct only. Sample sizes are weighted bases.'
   };
   el('caption').textContent=captions[study.survey_id] ||
+   (study.study.includes('Climate')||study.study.includes('Childhood')?'For multi-select items the human response is the share selecting the named option. Other items show the share correct. Expand for the choices and study scoring key.':'') ||
    'Share correct includes all respondents in the denominator. Expand a country result to see the true, false and don’t know shares. Answers are keyed to the survey period.';
   el('studyInfo').textContent=[study.fieldwork_dates,study.unique_questions+' questions',study.countries+' countries',study.questions.reduce((n,g)=>n+g.samples.length,0)+' results'].join(' · ');
  }

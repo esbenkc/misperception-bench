@@ -1,5 +1,7 @@
 # Removed studies
 
+V4.1 restores the four climate studies below with the [documented selection](../../results/v4.1/README.md). The older Meta/Yale wave and five full rankings remain excluded. [Two derived KCL questions](kcl_derived_v41.csv) were removed from V4.1 because their 11 estimates were calculated from other responses.
+
 | Date | Study | Questions | Reason |
 |---|---|---:|---|
 | 2026-12-20 | [Douenne et al. — Inequality](douenne_2023_netherlands.csv) | 2 | Too few questions for this study to remain in the active inventory. |

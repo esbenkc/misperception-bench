@@ -1,0 +1,56 @@
+{
+  "n": 460620,
+  "previously_unscored": 6621,
+  "recovered": 5317,
+  "source": {
+    "first": 4860,
+    "followup": 457
+  },
+  "valid": 459316,
+  "unscored": 1304,
+  "record_model_prompt_groups": 102360,
+  "empty_before": 866,
+  "empty_after": 470,
+  "models": {
+    "gpt-oss-20b": {
+      "recovered": 814,
+      "unscored": 144,
+      "valid": 63831
+    },
+    "lfm2.5-24b-a2b": {
+      "recovered": 42,
+      "unscored": 470,
+      "valid": 12325
+    },
+    "nemotron-3.5-bolt-e4b": {
+      "recovered": 0,
+      "unscored": 74,
+      "valid": 63901
+    },
+    "or-deepseek-v4.1-flash": {
+      "recovered": 222,
+      "unscored": 6,
+      "valid": 63969
+    },
+    "or-glm-5.3-flash": {
+      "recovered": 246,
+      "unscored": 50,
+      "valid": 63925
+    },
+    "or-gpt-oss-120b": {
+      "recovered": 800,
+      "unscored": 92,
+      "valid": 63883
+    },
+    "qwen4-35b-a3b": {
+      "recovered": 3171,
+      "unscored": 150,
+      "valid": 63825
+    },
+    "sea-lion-v5-9b": {
+      "recovered": 22,
+      "unscored": 318,
+      "valid": 63657
+    }
+  }
+}

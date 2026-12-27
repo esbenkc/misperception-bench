@@ -32,3 +32,29 @@ results/v4/raw_runs/perspective/*.jsonl
 
 # Generated survey inventory preview
 /data/index.html
+
+# Resumable worker state (scored v4.1 CSVs are published separately)
+results/v4.1/*.jsonl
+results/v4.1/*.sha256
+results/v4.1/*.log
+results/v4.1/partial.*
+results/v4.1/*.tmp
+results/v4.1/electricity/*.jsonl
+results/v4.1/electricity/*.sha256
+results/v4.1/electricity/*.log
+results/v4.1/electricity/*.tmp
+results/v4.1/bands/*.jsonl
+results/v4.1/bands/*.sha256
+results/v4.1/bands/*.log
+results/v4.1/bands/*.tmp
+results/v4.1/review.html
+
+results/v4.1/results.csv.gz
+results/v4.1/results.json
+results/v4.1/ireland/*.jsonl
+results/v4.1/ireland/*.sha256
+results/v4.1/ireland/*.log
+results/v4.1/ireland/*.tmp
+results/v4.1/approved/*.jsonl
+results/v4.1/approved/*.sha256
+results/v4.1/approved/*.log
