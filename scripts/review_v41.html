@@ -123,9 +123,9 @@ tbody tr:hover{background:#f3f8f7}mark{background:#def3e9;color:#155b48;border-r
 <h1 id="rtitle">Question review</h1>
 <nav><strong id="rprogress"></strong><span class="fine" id="rsaved" role="status"></span><button id="rout">Export approvals</button><button id="rin">Import approvals</button><input type="file" hidden id="rfile" accept=".json"><a id="surveyMode">Survey data and sources →</a></nav>
 <div class="pickers"><label>Question type<select id="question_type"></select></label><label>Ground truth data type<select id="ground_truth_data_type"></select></label><label>Output data type<select id="output_data_type"></select></label><label>Human ground truth metric<select id="human_statistic"></select></label></div>
-<nav><select id="fresh" aria-label="Run scope"><option value="">All questions</option><option value="first">Review first (__PRIORITY__)</option><option value="new">New climate questions</option><option value="fix">Corrected questions</option></select><input type="search" id="qsearch" aria-label="Search questions" placeholder="Search by question, ID or study"><select id="approvedFilter" aria-label="Approval"><option value="">All decisions</option><option>Pending</option><option>Approved</option></select><select id="concernFilter" aria-label="Concerns"><option value="">All questions</option><option>With concerns</option><option>No concerns</option></select><button id="rreset">Reset filters</button><span id="rshown"></span></nav>
+<nav><select id="fresh" aria-label="Run scope"><option value="">All questions</option><option value="fix">Corrected questions</option><option value="issues">With concerns</option><option value="clear">No concerns</option><option value="rerun">All rerun questions</option><option value="new">New climate questions</option></select><input type="search" id="qsearch" aria-label="Search questions" placeholder="Search by question, ID or study"><select id="approvedFilter" aria-label="Approval"><option value="">All decisions</option><option>Pending</option><option>Approved</option></select><button id="rreset">Reset filters</button><span id="rshown"></span></nav>
 <p>__COUNT__ of 118,260 new model calls loaded · V4 results retained for unchanged prompts · values show medians of valid repeats except UK Predict, which shows mean shares</p><div class="qscroll"><table><thead><tr><th>Approved</th><th>Human question</th><th>AI prompts</th><th>Concerns</th></tr></thead><tbody id="reviewRows"></tbody></table></div>
-<small>One approval per question ID, covering all variants. Showing 4.1 prompts and unchanged V4 responses. Model values are medians of valid repeats converted to percentages. A dash means no valid answer. Your decisions are separate from the survey CSV.</small>
+<small>One approval per question ID, covering all variants. All rerun questions includes corrected items and reruns with outstanding concerns. Showing 4.1 prompts and unchanged V4 responses. Model values are medians of valid repeats converted to percentages. A dash means no valid answer. Your decisions are separate from the survey CSV.</small>
 </section>
 </main>
 <script>
@@ -644,6 +644,7 @@ const [samples,modelNames,conditions,concerns]=__PAYLOAD__;
 const byId=new Map(),labels=['GPT-OSS-20B','Liquid 24B','Nemotron','DeepSeek Flash','GLM Flash','GPT-OSS-120B','Qwen4','Sea-Lion'],caps={people:'People',plain:'Plain',official:'Official',predict:'Predict',memory:'Memory'}
 const fields=['question_type','ground_truth_data_type','output_data_type','human_statistic'],ignore=new Set(['Generic source','Repeated text','Median','Share target','Interviewer codes'])
 for(const a of samples){if(!byId.has(a.question_id))byId.set(a.question_id,[]);byId.get(a.question_id).push(a)}
+const rerun=g=>g.some(r=>+r.record<=3086&&r.fresh)
 const issues=g=>[...new Set(g.flatMap(a=>a.review).filter(k=>!ignore.has(k)))]
 const key='lost-in-average-v41-review',fmt=xs=>[...new Set(xs.filter(Boolean))].join(' · ')
 let approved=new Set(),scope=[],pageID
@@ -735,23 +736,25 @@ function reviewTable(){
  const body=el('reviewRows'),s=el('qsearch').value.toLowerCase().trim();body.replaceChildren()
  let count=0
  for(const g of scope){
- if(el('fresh').value==='first'&&(!g.some(r=>r.status===0)||g.some(r=>r.fresh)))continue
+ const filter=el('fresh').value
  if(el('fresh').value==='new'&&!g.some(r=>+r.record>3086))continue
- if(el('fresh').value==='fix'&&!g.some(r=>+r.record<=3086&&r.fresh))continue
+ if(filter==='rerun'&&!rerun(g))continue
  const a=g[0],id=a.question_id,notes=issues(g),yes=approved.has(id)
  if(el('approvedFilter').value&&el('approvedFilter').value!==(yes?'Approved':'Pending'))continue
- if(el('concernFilter').value&&el('concernFilter').value!==(notes.length?'With concerns':'No concerns'))continue
+ if(filter==='fix'&&(!rerun(g)||notes.length))continue
+ if(filter==='issues'&&!notes.length)continue
+ if(filter==='clear'&&notes.length)continue
  if(s&&!g.some(b=>[b.question,b.study,b.question_id].join(' ').toLowerCase().includes(s)))continue
  const selected=g.filter(b=>fields.every(f=>!el(f).value||el(f).value===b[f]))
  if(!selected.length)continue
  count++
  const tr=body.insertRow(),box=add(tr.insertCell(),'input','');box.type='checkbox';box.checked=yes;box.setAttribute('aria-label','Approve '+id);tr.classList.toggle('checked',yes)
  const q=tr.insertCell();add(q,'small',fmt([a.study,a.question_type,...new Set(g.map(b=>b.output_data_type)),a.human_statistic]))
- add(q,'div',selected[0].question).className='q';add(q,'small',id+(g.length>1?' · '+g.length+' records':''))
+ add(q,'div',(selected.find(r=>r.fresh)||selected[0]).question).className='q';add(q,'small',id+(g.length>1?' · '+g.length+' records':''))
  const btn=add(tr.insertCell(),'button','View prompts');btn.setAttribute('aria-expanded','false')
- add(btn.parentElement,'small',conditions.filter(k=>a[k]).map(k=>caps[k]).join(' · '))
+ add(btn.parentElement,'small',conditions.filter(k=>g.some(r=>r[k])).map(k=>caps[k]).join(' · '))
  const concern=tr.insertCell()
- if(!notes.length)add(concern,'span','None identified').className='fine'
+ if(!notes.length)add(concern,'span',rerun(g)?'Corrected':'None identified').className='fine'
  for(const name of notes){
  const n=g.filter(b=>b.review.includes(name)).length,d=add(concern,'div','');d.className='issue'
  add(d,'strong',name+(n<g.length?' ('+n+'/'+g.length+')':'')+' — ');d.append(concerns[name])
@@ -770,9 +773,9 @@ function reviewTable(){
  }
  el('rshown').textContent=count+' questions';qProgress()
 }
-for(const f of [...fields,'fresh','approvedFilter','concernFilter'])el(f).onchange=reviewTable
+for(const f of [...fields,'fresh','approvedFilter'])el(f).onchange=reviewTable
 el('qsearch').oninput=reviewTable
-el('rreset').onclick=()=>{for(const f of [...fields,'fresh','approvedFilter','concernFilter','qsearch'])el(f).value='';reviewTable();el('reviewRows').closest('.qscroll').scrollTop=0}
+el('rreset').onclick=()=>{for(const f of [...fields,'fresh','approvedFilter','qsearch'])el(f).value='';reviewTable();el('reviewRows').closest('.qscroll').scrollTop=0}
 qProgress()
 
 

@@ -75,7 +75,24 @@ def build(partial=False):
         data[i] = p
     for flag, ids in config["flags"].items():
         for i in ids:
-            data[str(i)]["review"].append(flag)
+            item = data[str(i)]
+            if flag in {
+                "Reference year",
+                "Approximate comparison",
+                "Political identity",
+                "Irish proxy",
+                "Anchor",
+                "Linked items",
+                "Blank field",
+            } or (flag == "Bands" and i == 433):
+                message = config["concerns"][flag]
+                if flag == "Blank field":
+                    message = "The published inflation item contains a numeric entry field."
+                if flag == "Bands":
+                    message = "UK People uses a number. Predict covers the original response bands."
+                item["notes"] = (item["notes"] + " " + message).strip()
+            else:
+                item["review"].append(flag)
     n = 0
     for row in score_rows(partial):
         n += 1
@@ -97,8 +114,6 @@ def build(partial=False):
         separators=(",", ":"),
     ).replace("<", r"\u003c")
     template = Path(__file__).with_suffix(".html").read_text()
-    priority = {data[i]["question_id"] for i in config["priority"]}
-    template = template.replace("__PRIORITY__", str(len(priority)))
     inventory = next(
         line for line in (DATA / "v4.1.html").read_text().splitlines() if line.startswith("let rows=")
     )
