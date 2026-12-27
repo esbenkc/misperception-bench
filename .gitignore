@@ -58,3 +58,9 @@ results/v4.1/ireland/*.tmp
 results/v4.1/approved/*.jsonl
 results/v4.1/approved/*.sha256
 results/v4.1/approved/*.log
+
+results/v5/*.log
+results/v5/*.lock
+results/v5/*.tmp
+results/v5/*.jsonl
+results/v5/*.sha256

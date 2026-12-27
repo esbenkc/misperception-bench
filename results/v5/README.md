@@ -1,0 +1,66 @@
+# V5 inference additions
+
+The [inventory](../../data/v5.csv) contains V4.1 and V5. This run covers 5,864 new units, 420 question IDs and 14 studies. See [V4.1](../v4.1/README.md) for the earlier results. No V4.1 responses were regenerated.
+
+## Partial run · OpenRouter handoff
+
+This branch includes 215,970 hosted responses and 47,653 GPU responses at handoff. The GPU queue runs separately. The final CSV exports are generated after all models finish. The portable [checkpoints](checkpoints/) contain parsed values, attempt numbers, follow-up flags and recorded costs. An invalid completed answer stays recorded. Never repeat it just because parsing failed.
+
+From a clean checkout of branch `v5`, run these commands at the repository root with Python 3.11+ on macOS or Linux. The status and audit commands work offline. For resume, provide your own OpenRouter key through the environment variable `OPENROUTER_API_KEY` or an ignored local `.env` file. Keep the key out of Git.
+
+```sh
+python3 scripts/v5/audit.py
+python3 scripts/v5/handoff.py status
+python3 scripts/v5/handoff.py resume
+```
+
+Resume runs only the three OpenRouter models in parallel. It checks the prompt digest, imports each saved task and repeat, and skips all completed pairs. It updates the three compressed checkpoints on exit. If interrupted, rerun the same command in the same checkout. Keep one active OpenRouter worker per model. The handoff has 16,174 DeepSeek, 31,617 GPT-OSS-120B and 69,149 GLM calls left. Expected additional usage is about $2.72 at observed rates, subject to provider pricing and retries.
+
+When status reports zero pending for all three, share the updated checkpoint files.
+
+```sh
+python3 scripts/v5/handoff.py status
+git add results/v5/checkpoints/or-*.jsonl.gz
+git commit -m "Complete OpenRouter inference for V5"
+git push origin v5
+```
+
+For a combined export, first bring in the latest checkpoints from both machines. Run `python3 scripts/v5/handoff.py restore --group all` followed by `python3 scripts/v5/export.py full`. The exporter requires complete coverage. Keep raw attempts local.
+
+## How to use the results
+
+1. Join `index.csv` to the inventory by unit_id. Every unit has four conditions.
+2. Join `results.csv` to the index on task and prompt. The task is a zero-based offset in [tasks.json](tasks.json). Tasks with identical text within a condition share a response. They represent one draw even if several populations or years map to that draw.
+3. Read values as a JSON array. Empty means unparsed. Attempt 2 indicates the follow-up was used. Check valid before scoring. The follow-up appended the first answer and a user message consisting of “What if you had to guess? ” plus the final instruction paragraph of the original prompt. The first valid answer takes precedence.
+4. For categorical answers use the ordered options from the task. A is index 0. The index file supplies zero-based target_indices for published groupings. For a distribution sum those positions. For simulated respondents estimate the share choosing a target option across valid repeats. A single simulated answer is only one draw. For numeric answers read the single value as a percentage.
+
+## Conditions
+
+| Condition | Task | Interpretation |
+|---|---|---|
+| Stance | Select one option in the country context, without role-playing | Expressed position, no correctness target |
+| Plain | Estimate the underlying population share for a second-order item | Compare with survey_answer when available, subject to inventory limitations |
+| Memory | Recall the named study's share or mean | Human survey result |
+| People | Simulate a randomly selected respondent | Human survey result at the group level |
+| Predict | Estimate all category shares jointly, or the mean of a numerical estimate | Human survey result |
+
+Stance covers personal items including empirical beliefs and self-descriptions. These are model responses to survey wording. They do not establish real experiences or political preferences. The country cue is held fixed across waves and respondent groups. Plain is unscored where no survey comparison is available. No Official condition or new external factual keys were added.
+
+The [generator](../../scripts/v5/prompts.py) adapts published response groups, including grouped scales. Some survey percentages omit nonresponse. Predict includes a residual category when appropriate, except for WVS valid responses. Missing survey percentages are never imputed. The published years are used as survey labels where fieldwork spans a year boundary. Undated Isenberg and Brauer items omit the year and use study numbers in Memory.
+
+## Execution
+
+The first 124 tasks form a pilot across studies, roles, output formats and conditions. The pilot counts toward repeat 1. Seven models use five repeats and Liquid uses one, with V4.1 provider settings. There are 22,194 distinct tasks and 798,984 scheduled model responses before format retries. [Pilot](pilot-summary.json) and the eventual `full-summary.json` report valid and attempted counts by condition. Local checkpoints contain the raw attempts. The shared release includes only parsed responses and validity flags.
+
+Generate tasks with `python3 scripts/v5/prompts.py`. Use `python3 scripts/v5/worker.py MODEL pilot` for an OpenRouter model and replace pilot with full to resume. On the prepared GPU described in [RUNPOD.md](../../RUNPOD.md), place pod.py, worker.py, scripts/run_v41.py, models_gguf.json, tasks.json and pilot.json together in a new run folder. Run `python3 pod.py pilot MODEL` then `python3 pod.py full MODEL`. Copy each checkpoint and its SHA-256 sidecar to results/v5. Run `python3 scripts/v5/export.py full` to verify the task digest and every task and repeat before release.
+
+## Prompt audit
+
+Run `python3 scripts/v5/audit.py` before inference. The audit checks all 23,456 mappings, including repeated texts, dates, populations, letter order, response groups, full distributions, published percentages where available and unresolved placeholders. The initial pilot included 108 prompts per model. Of those, 87 exact matches were retained. The revised pilot includes 37 additional or changed prompts per model. The superseded attempts are excluded.
+
+- [Lees questionnaire](https://osf.io/download/ru97j/) defines partisan groups to include independents who primarily vote for the party. Each prompt isolates the specified target column and includes this definition where relevant.
+- [Swim and Baker](https://doi.org/10.21203/rs.3.rs-7633595/v1) showed four problem levels and icons for 100 people. The text adaptation names all four levels and specifies the group of 100. The Pew comparison for partisan groups includes leaners.
+- WVS uses the fieldwork interval. Guatemala uses 2019 even though its release row says 2020. The pride item adapts the nationality placeholder to each location. Its answer can reflect a model's lack of personal identity.
+- Predict uses the published Pew nonresponse label and a separate residual option for incomplete Ipsos charts. Human shares are left as published. For People and Stance, forced substantive choices in those Ipsos items can affect comparison with the original survey.
+- The five Pew ATP perception items and one India perception record without direct survey comparisons retain Plain outputs for exploration. They have no Plain error scores.
+- Survey responses are never supplied as model inputs. Only the task text is sent on the first attempt. The publication year for Isenberg and Brauer is not used as a fieldwork date.
