@@ -7,3 +7,7 @@ results/v4/pilot.csv -text
 
 # Match the UTF-8 browser export, including its CSV line endings.
 data/v4.1.csv -text whitespace=cr-at-eol
+
+# Preserve verbatim model responses including whitespace in multiline CSV fields.
+results/v4.1/results.csv -text whitespace=-blank-at-eol,-space-before-tab
+results/v4.1/followup/results.csv -text whitespace=-blank-at-eol,-space-before-tab

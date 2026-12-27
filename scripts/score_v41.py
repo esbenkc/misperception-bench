@@ -152,10 +152,10 @@ def collect(partial=False):
     print(json.dumps(summary, indent=2))
     prefix = "partial" if partial else "results"
     dest = OUT / (prefix + ".csv.gz")
-    with dest.with_suffix(".tmp").open("wb") as f:
+    with dest.with_suffix(".gz.tmp").open("wb") as f:
         with gzip.GzipFile(filename="", mode="wb", fileobj=f, mtime=0, compresslevel=5) as z:
             z.write(tmp.read_bytes())
-    dest.with_suffix(".tmp").replace(dest)
+    dest.with_suffix(".gz.tmp").replace(dest)
     tmp.unlink()
     (OUT / (prefix + ".json")).write_text(json.dumps(summary, indent=2) + "\n")
 
