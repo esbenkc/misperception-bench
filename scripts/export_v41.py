@@ -7,7 +7,10 @@ from collections import Counter, defaultdict
 from datetime import datetime, timezone
 from statistics import median, mean
 
-from score_v41 import OUT, V4, MODELS, csv_rows, key, COLS
+if __package__:
+    from .score_v41 import OUT, V4, MODELS, csv_rows, key, COLS
+else:
+    from score_v41 import OUT, V4, MODELS, csv_rows, key, COLS
 
 FIRST = COLS[:9]
 FOLLOW = FIRST[:4] + ["first_answer", "first_finish", "followup"] + FIRST[4:]

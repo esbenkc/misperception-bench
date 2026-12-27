@@ -63,3 +63,11 @@ Run `python3 scripts/score_v41.py --partial` for an interim report or `python3 s
 ## Offline review
 
 Run `python3 scripts/review_v41.py` after export or from the published files to build `results/v4.1/review.html`. Use `--partial` for the latest interim scores or `--output PATH` to save elsewhere. The review groups 4,014 records under 267 questions. Choose a variant to see the individual prompt and model results. Approval decisions stay in local browser storage and can be exported. The CSV button exports the survey inventory. Use the published CSVs above for model results.
+
+## Rescoring saved responses
+
+The [recovery CSV](recovery/results.csv) contains only newly usable entries. The original first-attempt and follow-up files and their summaries keep their strict scores. Use the [recovery summary](recovery/summary.json) for coverage after parsing. Run `python3 scripts/recover_v41.py --combined PATH.csv` with a new destination to reproduce the recovery files and export one full CSV. The final HTML review uses these updated scores. Partial reviews use strict scores.
+
+For each previously missing entry, try the first answer unless the worker marked it truncated, then try the follow-up. The attempt column identifies which answer supplied the score. Never replace a valid score or choose an answer based on the benchmark target. Match by model, record, prompt and repeat.
+
+The parser accepts numeric formatting, explicit single estimates, and complete arrays or fully labeled mappings. Counts out of ten are multiplied by ten. Inflation can be negative or above 100%. Response shares must be in range. Joint answers must have all components and sum to 100. An invalid allocation leaves multiple unscored entries. No additional inference was performed.

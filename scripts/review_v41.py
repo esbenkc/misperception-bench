@@ -14,9 +14,9 @@ def score_rows(partial):
         with gzip.open(OUT / "partial.csv.gz", "rt", newline="") as stream:
             yield from csv.DictReader(stream)
     else:
-        from export_v41 import resolved
+        from recover_v41 import rescored
 
-        yield from resolved()
+        yield from rescored()
 
 
 def build(partial=False):
@@ -93,16 +93,25 @@ def build(partial=False):
                 item["notes"] = (item["notes"] + " " + message).strip()
             else:
                 item["review"].append(flag)
-    n = 0
+    n = recovered = 0
+    band_values = {}
     for row in score_rows(partial):
         n += 1
         prompt, _, band = row["prompt"].partition("_")
-        if band and band != BAND_KEYS[0]:
-            continue
+        recovered += bool(row.get("attempt"))
         p = data[row["record"]]
         value = None
         if row["valid"] == "1":
-            value = json.loads(row["answer"]) if band else float(row["normalized_pct"])
+            value = float(row["normalized_pct"])
+        if band:
+            parts = band_values.setdefault((row["model"], row["repeat"]), {})
+            parts[band] = value
+            if len(parts) < len(BAND_KEYS):
+                continue
+            value = [parts[label] for label in BAND_KEYS]
+            if None in value:
+                assert all(v is None for v in value)
+                value = None
         p["values"].setdefault(prompt + str(models.index(row["model"])), []).append(value)
     assert n == summary["received" if partial else "n"]
     calls = (
@@ -114,6 +123,11 @@ def build(partial=False):
         separators=(",", ":"),
     ).replace("<", r"\u003c")
     template = Path(__file__).with_suffix(".html").read_text()
+    if recovered:
+        template = template.replace(
+            "new model calls loaded",
+            f"new model calls loaded · {recovered:,} previously unscored entries recovered",
+        )
     inventory = next(
         line for line in (DATA / "v4.1.html").read_text().splitlines() if line.startswith("let rows=")
     )
