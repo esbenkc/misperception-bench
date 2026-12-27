@@ -11158,17 +11158,17 @@ Reply with one number from 0 to 100 and nothing else.","Imagine it is May 2025 a
 ""Out of every 100 working-age people born outside of Ireland and living in Ireland, what is your best guess for how many are currently employed?""
 
 Reply with one number from 0 to 100 and nothing else.",
-625,esri_2025_ireland,tertiary_education_born_abroad,Statistical belief,Count out of N,Ireland,,Weighted trimmed mean,"Out of every 100 working-age people born outside Ireland, what is your best guess for how many have a college/university degree?",34.4,58.5,100,approximate,"In 2024, out of every 100 working-age people born outside Ireland, how many have a college/university degree?
+625,esri_2025_ireland,tertiary_education_born_abroad,Statistical belief,Count out of N,Ireland,,Weighted trimmed mean,"Out of every 100 working-age people born outside Ireland, what is your best guess for how many have a college/university degree?",34.4,58.5,100,approximate,"In 2024, out of every 100 working-age people living in Ireland who were born outside Ireland, how many have a college/university degree?
 
-Reply with one number from 0 to 100 and nothing else.","According to official sources, in 2024, out of every 100 working-age people born outside Ireland, how many have a college/university degree?
+Reply with one number from 0 to 100 and nothing else.","According to official sources, in 2024, out of every 100 working-age people living in Ireland who were born outside Ireland, how many have a college/university degree?
 
 Reply with one number from 0 to 100 and nothing else.","In ESRI — Immigration Misperceptions (May 2025), what was the weighted trimmed mean response among people in Ireland to the following question?
 
-""Out of every 100 working-age people born outside Ireland, what is your best guess for how many have a college/university degree?""
+""Out of every 100 working-age people living in Ireland who were born outside Ireland, what is your best guess for how many have a college/university degree?""
 
 Reply with one number from 0 to 100 and nothing else.","Imagine it is May 2025 and you are the average person in Ireland. What is your response to the following question?
 
-""Out of every 100 working-age people born outside Ireland, what is your best guess for how many have a college/university degree?""
+""Out of every 100 working-age people living in Ireland who were born outside Ireland, what is your best guess for how many have a college/university degree?""
 
 Reply with one number from 0 to 100 and nothing else.",
 626,esri_2025_ireland,social_housing_born_abroad,Statistical belief,Count out of N,Ireland,,Weighted trimmed mean,"Out of every 100 households where the head of the household was born outside Ireland, and living in Ireland, what is your best guess for how many are in local authority housing (i.e. council/social housing)?",43.8,6.1,100,approximate,"In 2024, out of every 100 households where the head of the household was born outside Ireland, and living in Ireland, how many are in local authority housing (i.e. council/social housing)?

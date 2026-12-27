@@ -51,12 +51,12 @@ def collect(partial=False):
     prompts = {r["record"]: r for r in csv_rows(OUT / "prompts.csv")}
     original = {r["record"]: r for r in csv_rows(V4 / "rerun/prompts.csv")}
     batches = {}
-    for folder in (OUT, OUT / "electricity", OUT / "bands"):
+    for folder in (OUT, OUT / "electricity", OUT / "bands", OUT / "ireland"):
         raw = (folder / "tasks.json").read_bytes()
         batches[folder] = (json.loads(raw), hashlib.sha256(raw).hexdigest())
     tasks = [t for batch, _ in batches.values() for t in batch]
     changed = {(i, t["prompt"]): t["text"] for t in tasks for i in t["records"]}
-    assert len(changed) == sum(len(t["records"]) for t in tasks) == 3489
+    assert len(changed) == sum(len(t["records"]) for t in tasks) == 3493
     for (i, k), text in changed.items():
         assert prompts[i.split(":")[0]][k] == text
     assert batches[OUT / "bands"][0][0]["records"] == [

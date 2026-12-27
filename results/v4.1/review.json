@@ -21,12 +21,10 @@
     "Five-way distribution": "Show all five climate statements together. The isolated option lacks the original choice context. Keep 2020 as comparison and 2022 as estimation date.",
     "Reference year": "Sparkman asks respondents in 2021. Plain uses 2021 against a 2020 reference. Match the reference date and population or label the proxy.",
     "Approximate comparison": "Keep the respondent and target groups distinct. Report this comparison separately from exact matches.",
-    "Conflicting years": "Plain should ask “In 2023, what percentage of Londoners said they probably would no longer live in London five years later?” Keep 2026 as the estimator date in People and Memory.",
     "Share target": "Use Predict and Memory for the population share. People elicits an individual probability and belongs in a separate analysis.",
     "Median": "Memory names the median. People simulates one respondent. To predict the median directly, add a population median prompt.",
     "Generic source": "Official uses a generic source cue. Compare only against Plain on the same rows. Do not interpret as named-source recall.",
     "Repeated text": "An identical Plain or Official prompt appears on other rows. Count it once per distinct target when analysing model knowledge.",
-    "Irish population": "For the degree item, add “living in Ireland” to all prompts. Plain currently includes people born outside Ireland anywhere in the world. For example, “In 2024, out of 100 working-age residents of Ireland born abroad, how many held a college or university degree?” The education reference is broader than degrees.",
     "Irish proxy": "Record 623 asks about birthplace. Its reference uses citizenship and a different North America grouping. Keep human prediction results separate from factual scoring until a matching reference is found.",
     "Follow-up": "The study displayed a previous answer. The benchmark asks a standalone question. Use the original follow-up for a replication or label this as an adaptation.",
     "Political identity": "The report uses a placeholder. The prompt paraphrases it as membership in my political party.",
@@ -37,10 +35,7 @@
     "Dates": "The survey notes do not assign each More in Common item to an exact fieldwork wave. Use the supported date range or year instead of implying a known month.",
     "Anchor": "Plain and Official include a numerical example. Keep this as a separate anchored condition when comparing against the unanchored London item."
   },
-  "priority": [
-    "262",
-    "625"
-  ],
+  "priority": [],
   "flags": {
     "Generic source": [
       1,
@@ -1556,9 +1551,6 @@
       2328,
       2329
     ],
-    "Conflicting years": [
-      262
-    ],
     "Share target": [
       275,
       276,
@@ -2743,9 +2735,6 @@
     ],
     "Irish proxy": [
       623
-    ],
-    "Irish population": [
-      625
     ],
     "Reference year": [
       627,

@@ -18,6 +18,7 @@ class ClimateRelease(unittest.TestCase):
         cls.tasks = json.loads((OUT / "tasks.json").read_text()) + json.loads(
             (OUT / "electricity/tasks.json").read_text()
         )
+        cls.tasks.extend(json.loads((OUT / "ireland/tasks.json").read_text()))
         cls.current = {p["record"]: p for p in cls.prompts}
 
     def test_counts(self):
@@ -131,6 +132,16 @@ class ClimateRelease(unittest.TestCase):
         self.assertEqual(len({i for i, k in edited}), 20)
         self.assertFalse(edited & {(i, t["prompt"]) for t in self.tasks for i in t["records"]})
 
+    def test_ireland(self):
+        self.assertEqual(self.old["625"]["question"], self.current["625"]["question"])
+        for k in ["plain", "official", "memory", "people"]:
+            self.assertIn(
+                "working-age people living in Ireland who were born outside Ireland",
+                self.current["625"][k],
+            )
+            self.assertNotEqual(self.old["625"][k], self.current["625"][k])
+        self.assertEqual(self.old["25"], self.current["25"])
+
     def test_exact_delta(self):
         jobs = {(i, t["prompt"]): t["text"] for t in self.tasks for i in t["records"]}
         delta = {
@@ -142,9 +153,9 @@ class ClimateRelease(unittest.TestCase):
         self.assertEqual(delta.pop(("433", "predict")), self.current["433"]["predict"])
         self.assertEqual(jobs, delta)
         ids = {i for i, k in jobs if i in self.old}
-        self.assertEqual(len(ids), 210)
-        self.assertEqual(len(self.tasks) * sum(MODELS.values()), 118080)
-        self.assertEqual(len({self.current[i]["question_id"] for i in ids}), 19)
+        self.assertEqual(len(ids), 211)
+        self.assertEqual((len(self.tasks) + 1) * sum(MODELS.values()), 118260)
+        self.assertEqual(len({self.current[i]["question_id"] for i in ids}), 20)
         self.assertEqual(sum(CENSUS in text for text in jobs.values()), 10)
         self.assertEqual(sum(DEFINITION in text for text in jobs.values()), 54)
         for i, p in self.current.items():

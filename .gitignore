@@ -51,3 +51,7 @@ results/v4.1/review.html
 
 results/v4.1/results.csv.gz
 results/v4.1/results.json
+results/v4.1/ireland/*.jsonl
+results/v4.1/ireland/*.sha256
+results/v4.1/ireland/*.log
+results/v4.1/ireland/*.tmp

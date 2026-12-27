@@ -413,6 +413,12 @@ def build():
         if r["output_data_type"] == "Percentage allocation":
             groups[(p["question_id"].split("_")[0], r["unit_id"])].append(p)
         revise(p, r, geiger)
+        if p["question_id"] == "tertiary_education_born_abroad":
+            for k in PROMPTS:
+                p[k] = p[k].replace(
+                    "working-age people born outside Ireland",
+                    "working-age people living in Ireland who were born outside Ireland",
+                )
         for k in PROMPTS:
             p[k] = model_wording(p, k)
         if p["record"] == BAND_RECORD:
@@ -434,7 +440,7 @@ def build():
     assert len(set(p["question_id"] for p in prompts)) == 267
     write(OUT / "prompts.csv", prompts)
     joint = {p["record"]: [item["record"] for item in g] for g in groups.values() for p in g}
-    tasks, electricity = [], []
+    tasks, electricity, ireland = [], [], []
     for p in prompts:
         i = int(p["record"])
         ids = joint.get(str(i), [str(i)])
@@ -446,7 +452,12 @@ def build():
             if p["record"] == BAND_RECORD and k == "predict":
                 continue
             batch = electricity if p["question_id"] == "re100_by_2035_us" else tasks
+            if p["question_id"] == "tertiary_education_born_abroad":
+                batch = ireland
             batch.append(dict(records=ids, prompt=k, text=p[k]))
+    assert [t["prompt"] for t in ireland] == ["plain", "official", "memory", "people"]
+    (OUT / "ireland").mkdir(exist_ok=True)
+    (OUT / "ireland/tasks.json").write_text(json.dumps(ireland, ensure_ascii=False, indent=1) + "\n")
     assert Counter(t["prompt"] for t in electricity) == dict(plain=55, memory=55, people=55)
     (OUT / "electricity").mkdir(exist_ok=True)
     (OUT / "electricity/tasks.json").write_text(

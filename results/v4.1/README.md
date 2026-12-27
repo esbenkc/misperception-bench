@@ -46,6 +46,7 @@ The original [paired data](../v4/dataset/pairs.jsonl.gz) contain response distri
 - The Bank of Japan prompts request one signed percentage. The other Japanese inflation survey is unchanged.
 - For all 55 US renewable electricity records, Plain, Memory and People explicitly ask about support for the requirement. The original survey question remains unchanged. The 66% comparison covers registered voters in December 2020, while the question refers to Americans generally.
 - Minor spelling and grammar differences remain as recorded. They do not trigger reruns.
+- ESRI record 625 specifies residents of Ireland born outside Ireland in all four model prompts. The survey wording and published benchmarks remain unchanged.
 
 ## UK inflation prediction
 
@@ -53,9 +54,9 @@ For record 433 only, Predict asks for nine shares in one array. The [survey perc
 
 ## Running and scoring
 
-The additional run uses 3,281 requests per repeat across three batches, 3,115 in tasks.json, 165 in [electricity/tasks.json](electricity/tasks.json) and one in [bands/tasks.json](bands/tasks.json). There are five repeats per model except Liquid, which has one. This gives 118,116 initial requests and 125,604 newly scored component slots. With 335,016 reused slots the total is 460,620. Each failed parse triggers one educated-guess follow-up. Transport failures retry separately.
+The additional run uses 3,285 requests per repeat across four batches, 3,115 in tasks.json, 165 in [electricity/tasks.json](electricity/tasks.json), one in [bands/tasks.json](bands/tasks.json) and four in [ireland/tasks.json](ireland/tasks.json). There are five repeats per model except Liquid, which has one. This gives 118,260 initial requests and 125,748 newly scored component slots. With 334,872 reused slots the total is 460,620. Each failed parse triggers one educated-guess follow-up. Transport failures retry separately.
 
-Run `python3 scripts/run_v41.py MODEL` with a configured OpenRouter key for a hosted model. Repeat with `--folder results/v4.1/electricity` for the second batch and `--folder results/v4.1/bands` for the third. GLM requires reasoning on the available endpoint, so GLM and GPT-OSS-120B use low effort. DeepSeek has reasoning disabled. The five local models use [the pinned files](../../models_gguf.json) and the existing llama.cpp installation. Place tasks.json, models_gguf.json, run_v41.py and pod_v41.py in a dedicated worker directory and run `python3 pod_v41.py MODEL ...` there. Use separate worker directories for the three batches. Copy each model's JSONL and SHA256 files next to the corresponding tasks.json. The SHA256 binds the run to the task file. Exact serving settings for the coauthor's previous run were not included in the merged results, so identical decoding across releases cannot be assumed.
+Run `python3 scripts/run_v41.py MODEL` with a configured OpenRouter key for a hosted model. Repeat with `--folder results/v4.1/electricity` for the second batch and `--folder results/v4.1/bands` for the third and `--folder results/v4.1/ireland` for the fourth. GLM requires reasoning on the available endpoint, so GLM and GPT-OSS-120B use low effort. DeepSeek has reasoning disabled. The five local models use [the pinned files](../../models_gguf.json) and the existing llama.cpp installation. Place tasks.json, models_gguf.json, run_v41.py and pod_v41.py in a dedicated worker directory and run `python3 pod_v41.py MODEL ...` there. Use separate worker directories for the four batches. Copy each model's JSONL and SHA256 files next to the corresponding tasks.json. The SHA256 binds the run to the task file. Exact serving settings for the coauthor's previous run were not included in the merged results, so identical decoding across releases cannot be assumed.
 
 Run `python3 scripts/score_v41.py --partial` for an interim report or `python3 scripts/score_v41.py` to require complete coverage. Use `python3 -m unittest tests.test_v41` to check the prompt changes.
 

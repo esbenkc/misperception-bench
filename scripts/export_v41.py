@@ -17,7 +17,7 @@ def prior_attempts():
     prior = {
         key(r): (r["first_answer"], r["first_finish"]) for r in csv_rows(V4 / "followup/results.csv")
     }
-    for folder in [OUT, OUT / "electricity", OUT / "bands"]:
+    for folder in [OUT, OUT / "electricity", OUT / "bands", OUT / "ireland"]:
         tasks = json.loads((folder / "tasks.json").read_text())
         for model in MODELS:
             with (folder / (model + ".jsonl")).open() as f:

@@ -97,6 +97,8 @@ def build(partial=False):
         separators=(",", ":"),
     ).replace("<", r"\u003c")
     template = Path(__file__).with_suffix(".html").read_text()
+    priority = {data[i]["question_id"] for i in config["priority"]}
+    template = template.replace("__PRIORITY__", str(len(priority)))
     inventory = next(
         line for line in (DATA / "v4.1.html").read_text().splitlines() if line.startswith("let rows=")
     )
