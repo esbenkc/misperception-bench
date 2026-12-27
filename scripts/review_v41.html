@@ -718,7 +718,7 @@ function panel(cell,g){
  add(block,'div',a[k])
  if(a.sent?.[k]){
    const prior=add(block,'details','')
-   add(prior,'summary','Exact prompt used for these results · interviewer cue retained')
+   add(prior,'summary','Exact prompt used for these results')
    add(prior,'div',a.sent[k])
  }
  const results=add(block,'section','');results.className='numbers'

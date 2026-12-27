@@ -282,6 +282,14 @@ def model_wording(row, condition):
     text = row.get(condition, "")
     if row.get("question_id", "").startswith("appc_") and condition in ("memory", "people", "predict"):
         return text.replace(" [READ LIST]", "")
+    if row.get("question_id") in {
+        "mps_ethnic_minority_share",
+        "muslim_share_ew",
+        "christian_share_ew",
+        "london_leave_within_5_years",
+        "negative_towards_muslims_gb",
+    }:
+        return text.replace(" Write in 0-100", "").replace(" Write in 1-100?", "")
     return text
 
 

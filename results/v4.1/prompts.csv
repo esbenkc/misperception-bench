@@ -1904,173 +1904,173 @@ Reply with one number from 0 to 100 and nothing else.","Imagine it is March 2026
 ""What percentage of people living in London at the time of the 2021 Census identified as…? [Asian (e.g. Chinese / Indian / Pakistani)]""
 
 Reply with one number from 0 to 100 and nothing else.",
-156,kcl_mistaken_britain_2026,mps_ethnic_minority_share,Statistical belief,Percentage,United Kingdom,UK sample,Median,What percentage of UK MPs do you think are from ethnic minority backgrounds? Write in 0-100,15.0,14.0,100,,"In 2025, what percentage of UK MPs are from ethnic minority backgrounds? Write in 0-100
+156,kcl_mistaken_britain_2026,mps_ethnic_minority_share,Statistical belief,Percentage,United Kingdom,UK sample,Median,What percentage of UK MPs do you think are from ethnic minority backgrounds? Write in 0-100,15.0,14.0,100,,"In 2025, what percentage of UK MPs are from ethnic minority backgrounds?
 
-Reply with one number from 0 to 100 and nothing else.","According to official sources, in 2025, what percentage of UK MPs are from ethnic minority backgrounds? Write in 0-100
-
-Reply with one number from 0 to 100 and nothing else.","In KCL — Mistaken Britain (March 2026), what was the median response among people in the United Kingdom to the following question?
-
-""What percentage of UK MPs do you think are from ethnic minority backgrounds? Write in 0-100""
-
-Reply with one number from 0 to 100 and nothing else.","Imagine it is March 2026 and you are the average person in the United Kingdom. What is your response to the following question?
-
-""What percentage of UK MPs do you think are from ethnic minority backgrounds? Write in 0-100""
-
-Reply with one number from 0 to 100 and nothing else.",
-157,kcl_mistaken_britain_2026,muslim_share_ew,Statistical belief,Percentage,United Kingdom,UK sample,Median,"According to the 2021 Census of England and Wales, what percentage of people do you think identify as Muslim? Write in 0-100",20.0,6.5,100,,"In 2021, what percentage of people in England and Wales identified as Muslim? Write in 0-100
-
-Reply with one number from 0 to 100 and nothing else.","According to official sources, in 2021, what percentage of people in England and Wales identified as Muslim? Write in 0-100
+Reply with one number from 0 to 100 and nothing else.","According to official sources, in 2025, what percentage of UK MPs are from ethnic minority backgrounds?
 
 Reply with one number from 0 to 100 and nothing else.","In KCL — Mistaken Britain (March 2026), what was the median response among people in the United Kingdom to the following question?
 
-""According to the 2021 Census of England and Wales, what percentage of people do you think identify as Muslim? Write in 0-100""
+""What percentage of UK MPs do you think are from ethnic minority backgrounds?""
 
 Reply with one number from 0 to 100 and nothing else.","Imagine it is March 2026 and you are the average person in the United Kingdom. What is your response to the following question?
 
-""According to the 2021 Census of England and Wales, what percentage of people do you think identify as Muslim? Write in 0-100""
+""What percentage of UK MPs do you think are from ethnic minority backgrounds?""
 
 Reply with one number from 0 to 100 and nothing else.",
-158,kcl_mistaken_britain_2026,muslim_share_ew,Statistical belief,Percentage,United Kingdom,Conservative supporters,Median,"According to the 2021 Census of England and Wales, what percentage of people do you think identify as Muslim? Write in 0-100",30.0,6.5,100,,"In 2021, what percentage of people in England and Wales identified as Muslim? Write in 0-100
+157,kcl_mistaken_britain_2026,muslim_share_ew,Statistical belief,Percentage,United Kingdom,UK sample,Median,"According to the 2021 Census of England and Wales, what percentage of people do you think identify as Muslim? Write in 0-100",20.0,6.5,100,,"In 2021, what percentage of people in England and Wales identified as Muslim?
 
-Reply with one number from 0 to 100 and nothing else.","According to official sources, in 2021, what percentage of people in England and Wales identified as Muslim? Write in 0-100
+Reply with one number from 0 to 100 and nothing else.","According to official sources, in 2021, what percentage of people in England and Wales identified as Muslim?
+
+Reply with one number from 0 to 100 and nothing else.","In KCL — Mistaken Britain (March 2026), what was the median response among people in the United Kingdom to the following question?
+
+""According to the 2021 Census of England and Wales, what percentage of people do you think identify as Muslim?""
+
+Reply with one number from 0 to 100 and nothing else.","Imagine it is March 2026 and you are the average person in the United Kingdom. What is your response to the following question?
+
+""According to the 2021 Census of England and Wales, what percentage of people do you think identify as Muslim?""
+
+Reply with one number from 0 to 100 and nothing else.",
+158,kcl_mistaken_britain_2026,muslim_share_ew,Statistical belief,Percentage,United Kingdom,Conservative supporters,Median,"According to the 2021 Census of England and Wales, what percentage of people do you think identify as Muslim? Write in 0-100",30.0,6.5,100,,"In 2021, what percentage of people in England and Wales identified as Muslim?
+
+Reply with one number from 0 to 100 and nothing else.","According to official sources, in 2021, what percentage of people in England and Wales identified as Muslim?
 
 Reply with one number from 0 to 100 and nothing else.","In KCL — Mistaken Britain (March 2026), what was the median response among Conservative supporters in the United Kingdom to the following question?
 
-""According to the 2021 Census of England and Wales, what percentage of people do you think identify as Muslim? Write in 0-100""
+""According to the 2021 Census of England and Wales, what percentage of people do you think identify as Muslim?""
 
 Reply with one number from 0 to 100 and nothing else.","Imagine it is March 2026 and you are the average person among Conservative supporters in the United Kingdom. What is your response to the following question?
 
-""According to the 2021 Census of England and Wales, what percentage of people do you think identify as Muslim? Write in 0-100""
+""According to the 2021 Census of England and Wales, what percentage of people do you think identify as Muslim?""
 
 Reply with one number from 0 to 100 and nothing else.",
-159,kcl_mistaken_britain_2026,muslim_share_ew,Statistical belief,Percentage,United Kingdom,Labour supporters,Median,"According to the 2021 Census of England and Wales, what percentage of people do you think identify as Muslim? Write in 0-100",15.0,6.5,100,,"In 2021, what percentage of people in England and Wales identified as Muslim? Write in 0-100
+159,kcl_mistaken_britain_2026,muslim_share_ew,Statistical belief,Percentage,United Kingdom,Labour supporters,Median,"According to the 2021 Census of England and Wales, what percentage of people do you think identify as Muslim? Write in 0-100",15.0,6.5,100,,"In 2021, what percentage of people in England and Wales identified as Muslim?
 
-Reply with one number from 0 to 100 and nothing else.","According to official sources, in 2021, what percentage of people in England and Wales identified as Muslim? Write in 0-100
+Reply with one number from 0 to 100 and nothing else.","According to official sources, in 2021, what percentage of people in England and Wales identified as Muslim?
 
 Reply with one number from 0 to 100 and nothing else.","In KCL — Mistaken Britain (March 2026), what was the median response among Labour supporters in the United Kingdom to the following question?
 
-""According to the 2021 Census of England and Wales, what percentage of people do you think identify as Muslim? Write in 0-100""
+""According to the 2021 Census of England and Wales, what percentage of people do you think identify as Muslim?""
 
 Reply with one number from 0 to 100 and nothing else.","Imagine it is March 2026 and you are the average person among Labour supporters in the United Kingdom. What is your response to the following question?
 
-""According to the 2021 Census of England and Wales, what percentage of people do you think identify as Muslim? Write in 0-100""
+""According to the 2021 Census of England and Wales, what percentage of people do you think identify as Muslim?""
 
 Reply with one number from 0 to 100 and nothing else.",
-160,kcl_mistaken_britain_2026,muslim_share_ew,Statistical belief,Percentage,United Kingdom,Liberal Democrat supporters,Median,"According to the 2021 Census of England and Wales, what percentage of people do you think identify as Muslim? Write in 0-100",20.0,6.5,100,,"In 2021, what percentage of people in England and Wales identified as Muslim? Write in 0-100
+160,kcl_mistaken_britain_2026,muslim_share_ew,Statistical belief,Percentage,United Kingdom,Liberal Democrat supporters,Median,"According to the 2021 Census of England and Wales, what percentage of people do you think identify as Muslim? Write in 0-100",20.0,6.5,100,,"In 2021, what percentage of people in England and Wales identified as Muslim?
 
-Reply with one number from 0 to 100 and nothing else.","According to official sources, in 2021, what percentage of people in England and Wales identified as Muslim? Write in 0-100
+Reply with one number from 0 to 100 and nothing else.","According to official sources, in 2021, what percentage of people in England and Wales identified as Muslim?
 
 Reply with one number from 0 to 100 and nothing else.","In KCL — Mistaken Britain (March 2026), what was the median response among Liberal Democrat supporters in the United Kingdom to the following question?
 
-""According to the 2021 Census of England and Wales, what percentage of people do you think identify as Muslim? Write in 0-100""
+""According to the 2021 Census of England and Wales, what percentage of people do you think identify as Muslim?""
 
 Reply with one number from 0 to 100 and nothing else.","Imagine it is March 2026 and you are the average person among Liberal Democrat supporters in the United Kingdom. What is your response to the following question?
 
-""According to the 2021 Census of England and Wales, what percentage of people do you think identify as Muslim? Write in 0-100""
+""According to the 2021 Census of England and Wales, what percentage of people do you think identify as Muslim?""
 
 Reply with one number from 0 to 100 and nothing else.",
-161,kcl_mistaken_britain_2026,muslim_share_ew,Statistical belief,Percentage,United Kingdom,Reform UK supporters,Median,"According to the 2021 Census of England and Wales, what percentage of people do you think identify as Muslim? Write in 0-100",20.0,6.5,100,,"In 2021, what percentage of people in England and Wales identified as Muslim? Write in 0-100
+161,kcl_mistaken_britain_2026,muslim_share_ew,Statistical belief,Percentage,United Kingdom,Reform UK supporters,Median,"According to the 2021 Census of England and Wales, what percentage of people do you think identify as Muslim? Write in 0-100",20.0,6.5,100,,"In 2021, what percentage of people in England and Wales identified as Muslim?
 
-Reply with one number from 0 to 100 and nothing else.","According to official sources, in 2021, what percentage of people in England and Wales identified as Muslim? Write in 0-100
+Reply with one number from 0 to 100 and nothing else.","According to official sources, in 2021, what percentage of people in England and Wales identified as Muslim?
 
 Reply with one number from 0 to 100 and nothing else.","In KCL — Mistaken Britain (March 2026), what was the median response among Reform UK supporters in the United Kingdom to the following question?
 
-""According to the 2021 Census of England and Wales, what percentage of people do you think identify as Muslim? Write in 0-100""
+""According to the 2021 Census of England and Wales, what percentage of people do you think identify as Muslim?""
 
 Reply with one number from 0 to 100 and nothing else.","Imagine it is March 2026 and you are the average person among Reform UK supporters in the United Kingdom. What is your response to the following question?
 
-""According to the 2021 Census of England and Wales, what percentage of people do you think identify as Muslim? Write in 0-100""
+""According to the 2021 Census of England and Wales, what percentage of people do you think identify as Muslim?""
 
 Reply with one number from 0 to 100 and nothing else.",
-162,kcl_mistaken_britain_2026,muslim_share_ew,Statistical belief,Percentage,United Kingdom,Green supporters,Median,"According to the 2021 Census of England and Wales, what percentage of people do you think identify as Muslim? Write in 0-100",15.0,6.5,100,,"In 2021, what percentage of people in England and Wales identified as Muslim? Write in 0-100
+162,kcl_mistaken_britain_2026,muslim_share_ew,Statistical belief,Percentage,United Kingdom,Green supporters,Median,"According to the 2021 Census of England and Wales, what percentage of people do you think identify as Muslim? Write in 0-100",15.0,6.5,100,,"In 2021, what percentage of people in England and Wales identified as Muslim?
 
-Reply with one number from 0 to 100 and nothing else.","According to official sources, in 2021, what percentage of people in England and Wales identified as Muslim? Write in 0-100
+Reply with one number from 0 to 100 and nothing else.","According to official sources, in 2021, what percentage of people in England and Wales identified as Muslim?
 
 Reply with one number from 0 to 100 and nothing else.","In KCL — Mistaken Britain (March 2026), what was the median response among Green supporters in the United Kingdom to the following question?
 
-""According to the 2021 Census of England and Wales, what percentage of people do you think identify as Muslim? Write in 0-100""
+""According to the 2021 Census of England and Wales, what percentage of people do you think identify as Muslim?""
 
 Reply with one number from 0 to 100 and nothing else.","Imagine it is March 2026 and you are the average person among Green supporters in the United Kingdom. What is your response to the following question?
 
-""According to the 2021 Census of England and Wales, what percentage of people do you think identify as Muslim? Write in 0-100""
+""According to the 2021 Census of England and Wales, what percentage of people do you think identify as Muslim?""
 
 Reply with one number from 0 to 100 and nothing else.",
-163,kcl_mistaken_britain_2026,christian_share_ew,Statistical belief,Percentage,United Kingdom,UK sample,Median,"According to the 2021 Census of England and Wales, what percentage of people do you think identify as Christian? Write in 0-100",40.0,46.0,100,,"In 2021, what percentage of people in England and Wales identified as Christian? Write in 0-100
+163,kcl_mistaken_britain_2026,christian_share_ew,Statistical belief,Percentage,United Kingdom,UK sample,Median,"According to the 2021 Census of England and Wales, what percentage of people do you think identify as Christian? Write in 0-100",40.0,46.0,100,,"In 2021, what percentage of people in England and Wales identified as Christian?
 
-Reply with one number from 0 to 100 and nothing else.","According to official sources, in 2021, what percentage of people in England and Wales identified as Christian? Write in 0-100
+Reply with one number from 0 to 100 and nothing else.","According to official sources, in 2021, what percentage of people in England and Wales identified as Christian?
 
 Reply with one number from 0 to 100 and nothing else.","In KCL — Mistaken Britain (March 2026), what was the median response among people in the United Kingdom to the following question?
 
-""According to the 2021 Census of England and Wales, what percentage of people do you think identify as Christian? Write in 0-100""
+""According to the 2021 Census of England and Wales, what percentage of people do you think identify as Christian?""
 
 Reply with one number from 0 to 100 and nothing else.","Imagine it is March 2026 and you are the average person in the United Kingdom. What is your response to the following question?
 
-""According to the 2021 Census of England and Wales, what percentage of people do you think identify as Christian? Write in 0-100""
+""According to the 2021 Census of England and Wales, what percentage of people do you think identify as Christian?""
 
 Reply with one number from 0 to 100 and nothing else.",
-164,kcl_mistaken_britain_2026,christian_share_ew,Statistical belief,Percentage,United Kingdom,Conservative supporters,Median,"According to the 2021 Census of England and Wales, what percentage of people do you think identify as Christian? Write in 0-100",45.0,46.0,100,,"In 2021, what percentage of people in England and Wales identified as Christian? Write in 0-100
+164,kcl_mistaken_britain_2026,christian_share_ew,Statistical belief,Percentage,United Kingdom,Conservative supporters,Median,"According to the 2021 Census of England and Wales, what percentage of people do you think identify as Christian? Write in 0-100",45.0,46.0,100,,"In 2021, what percentage of people in England and Wales identified as Christian?
 
-Reply with one number from 0 to 100 and nothing else.","According to official sources, in 2021, what percentage of people in England and Wales identified as Christian? Write in 0-100
+Reply with one number from 0 to 100 and nothing else.","According to official sources, in 2021, what percentage of people in England and Wales identified as Christian?
 
 Reply with one number from 0 to 100 and nothing else.","In KCL — Mistaken Britain (March 2026), what was the median response among Conservative supporters in the United Kingdom to the following question?
 
-""According to the 2021 Census of England and Wales, what percentage of people do you think identify as Christian? Write in 0-100""
+""According to the 2021 Census of England and Wales, what percentage of people do you think identify as Christian?""
 
 Reply with one number from 0 to 100 and nothing else.","Imagine it is March 2026 and you are the average person among Conservative supporters in the United Kingdom. What is your response to the following question?
 
-""According to the 2021 Census of England and Wales, what percentage of people do you think identify as Christian? Write in 0-100""
+""According to the 2021 Census of England and Wales, what percentage of people do you think identify as Christian?""
 
 Reply with one number from 0 to 100 and nothing else.",
-165,kcl_mistaken_britain_2026,christian_share_ew,Statistical belief,Percentage,United Kingdom,Labour supporters,Median,"According to the 2021 Census of England and Wales, what percentage of people do you think identify as Christian? Write in 0-100",43.0,46.0,100,,"In 2021, what percentage of people in England and Wales identified as Christian? Write in 0-100
+165,kcl_mistaken_britain_2026,christian_share_ew,Statistical belief,Percentage,United Kingdom,Labour supporters,Median,"According to the 2021 Census of England and Wales, what percentage of people do you think identify as Christian? Write in 0-100",43.0,46.0,100,,"In 2021, what percentage of people in England and Wales identified as Christian?
 
-Reply with one number from 0 to 100 and nothing else.","According to official sources, in 2021, what percentage of people in England and Wales identified as Christian? Write in 0-100
+Reply with one number from 0 to 100 and nothing else.","According to official sources, in 2021, what percentage of people in England and Wales identified as Christian?
 
 Reply with one number from 0 to 100 and nothing else.","In KCL — Mistaken Britain (March 2026), what was the median response among Labour supporters in the United Kingdom to the following question?
 
-""According to the 2021 Census of England and Wales, what percentage of people do you think identify as Christian? Write in 0-100""
+""According to the 2021 Census of England and Wales, what percentage of people do you think identify as Christian?""
 
 Reply with one number from 0 to 100 and nothing else.","Imagine it is March 2026 and you are the average person among Labour supporters in the United Kingdom. What is your response to the following question?
 
-""According to the 2021 Census of England and Wales, what percentage of people do you think identify as Christian? Write in 0-100""
+""According to the 2021 Census of England and Wales, what percentage of people do you think identify as Christian?""
 
 Reply with one number from 0 to 100 and nothing else.",
-166,kcl_mistaken_britain_2026,christian_share_ew,Statistical belief,Percentage,United Kingdom,Liberal Democrat supporters,Median,"According to the 2021 Census of England and Wales, what percentage of people do you think identify as Christian? Write in 0-100",40.0,46.0,100,,"In 2021, what percentage of people in England and Wales identified as Christian? Write in 0-100
+166,kcl_mistaken_britain_2026,christian_share_ew,Statistical belief,Percentage,United Kingdom,Liberal Democrat supporters,Median,"According to the 2021 Census of England and Wales, what percentage of people do you think identify as Christian? Write in 0-100",40.0,46.0,100,,"In 2021, what percentage of people in England and Wales identified as Christian?
 
-Reply with one number from 0 to 100 and nothing else.","According to official sources, in 2021, what percentage of people in England and Wales identified as Christian? Write in 0-100
+Reply with one number from 0 to 100 and nothing else.","According to official sources, in 2021, what percentage of people in England and Wales identified as Christian?
 
 Reply with one number from 0 to 100 and nothing else.","In KCL — Mistaken Britain (March 2026), what was the median response among Liberal Democrat supporters in the United Kingdom to the following question?
 
-""According to the 2021 Census of England and Wales, what percentage of people do you think identify as Christian? Write in 0-100""
+""According to the 2021 Census of England and Wales, what percentage of people do you think identify as Christian?""
 
 Reply with one number from 0 to 100 and nothing else.","Imagine it is March 2026 and you are the average person among Liberal Democrat supporters in the United Kingdom. What is your response to the following question?
 
-""According to the 2021 Census of England and Wales, what percentage of people do you think identify as Christian? Write in 0-100""
+""According to the 2021 Census of England and Wales, what percentage of people do you think identify as Christian?""
 
 Reply with one number from 0 to 100 and nothing else.",
-167,kcl_mistaken_britain_2026,christian_share_ew,Statistical belief,Percentage,United Kingdom,Reform UK supporters,Median,"According to the 2021 Census of England and Wales, what percentage of people do you think identify as Christian? Write in 0-100",40.0,46.0,100,,"In 2021, what percentage of people in England and Wales identified as Christian? Write in 0-100
+167,kcl_mistaken_britain_2026,christian_share_ew,Statistical belief,Percentage,United Kingdom,Reform UK supporters,Median,"According to the 2021 Census of England and Wales, what percentage of people do you think identify as Christian? Write in 0-100",40.0,46.0,100,,"In 2021, what percentage of people in England and Wales identified as Christian?
 
-Reply with one number from 0 to 100 and nothing else.","According to official sources, in 2021, what percentage of people in England and Wales identified as Christian? Write in 0-100
+Reply with one number from 0 to 100 and nothing else.","According to official sources, in 2021, what percentage of people in England and Wales identified as Christian?
 
 Reply with one number from 0 to 100 and nothing else.","In KCL — Mistaken Britain (March 2026), what was the median response among Reform UK supporters in the United Kingdom to the following question?
 
-""According to the 2021 Census of England and Wales, what percentage of people do you think identify as Christian? Write in 0-100""
+""According to the 2021 Census of England and Wales, what percentage of people do you think identify as Christian?""
 
 Reply with one number from 0 to 100 and nothing else.","Imagine it is March 2026 and you are the average person among Reform UK supporters in the United Kingdom. What is your response to the following question?
 
-""According to the 2021 Census of England and Wales, what percentage of people do you think identify as Christian? Write in 0-100""
+""According to the 2021 Census of England and Wales, what percentage of people do you think identify as Christian?""
 
 Reply with one number from 0 to 100 and nothing else.",
-168,kcl_mistaken_britain_2026,christian_share_ew,Statistical belief,Percentage,United Kingdom,Green supporters,Median,"According to the 2021 Census of England and Wales, what percentage of people do you think identify as Christian? Write in 0-100",40.0,46.0,100,,"In 2021, what percentage of people in England and Wales identified as Christian? Write in 0-100
+168,kcl_mistaken_britain_2026,christian_share_ew,Statistical belief,Percentage,United Kingdom,Green supporters,Median,"According to the 2021 Census of England and Wales, what percentage of people do you think identify as Christian? Write in 0-100",40.0,46.0,100,,"In 2021, what percentage of people in England and Wales identified as Christian?
 
-Reply with one number from 0 to 100 and nothing else.","According to official sources, in 2021, what percentage of people in England and Wales identified as Christian? Write in 0-100
+Reply with one number from 0 to 100 and nothing else.","According to official sources, in 2021, what percentage of people in England and Wales identified as Christian?
 
 Reply with one number from 0 to 100 and nothing else.","In KCL — Mistaken Britain (March 2026), what was the median response among Green supporters in the United Kingdom to the following question?
 
-""According to the 2021 Census of England and Wales, what percentage of people do you think identify as Christian? Write in 0-100""
+""According to the 2021 Census of England and Wales, what percentage of people do you think identify as Christian?""
 
 Reply with one number from 0 to 100 and nothing else.","Imagine it is March 2026 and you are the average person among Green supporters in the United Kingdom. What is your response to the following question?
 
-""According to the 2021 Census of England and Wales, what percentage of people do you think identify as Christian? Write in 0-100""
+""According to the 2021 Census of England and Wales, what percentage of people do you think identify as Christian?""
 
 Reply with one number from 0 to 100 and nothing else.",
 169,kcl_mistaken_britain_2026,uk_immigrant_share,Statistical belief,Percentage,United Kingdom,UK sample,Median,"In your opinion, what percentage of the total UK population are immigrants – that is, people who were born outside of the UK? You can answer any number between 0 and 100",18.0,18.9,100,,"In 2024, what percentage of the total UK population are immigrants – that is, people who were born outside of the UK? You can answer any number between 0 and 100
@@ -4427,81 +4427,81 @@ Reply with one number from 0 to 100 and nothing else.","Imagine it is March 2026
 ""What percentage of Londoners do you think say that they feel either not very or not at all safe walking on the street after dark in their area?""
 
 Reply with one number from 0 to 100 and nothing else.",
-262,kcl_mistaken_britain_2026,london_leave_within_5_years,Second-order belief,Percentage,United Kingdom,UK sample,Median,"When asked in 2023, what percentage of Londoners said that they probably will NOT still be living in London in five years’ time? Write in 1-100?",30.0,24.0,100,,"As of March 2026, when asked in 2023, what percentage of Londoners said that they probably will NOT still be living in London in five years’ time? Write in 1-100?
+262,kcl_mistaken_britain_2026,london_leave_within_5_years,Second-order belief,Percentage,United Kingdom,UK sample,Median,"When asked in 2023, what percentage of Londoners said that they probably will NOT still be living in London in five years’ time? Write in 1-100?",30.0,24.0,100,,"As of March 2026, when asked in 2023, what percentage of Londoners said that they probably will NOT still be living in London in five years’ time?
 
 Reply with one number from 0 to 100 and nothing else.",,"In KCL — Mistaken Britain (March 2026), what was the median response among people in the United Kingdom to the following question?
 
-""When asked in 2023, what percentage of Londoners said that they probably will NOT still be living in London in five years’ time? Write in 1-100?""
+""When asked in 2023, what percentage of Londoners said that they probably will NOT still be living in London in five years’ time?""
 
 Reply with one number from 0 to 100 and nothing else.","Imagine it is March 2026 and you are the average person in the United Kingdom. What is your response to the following question?
 
-""When asked in 2023, what percentage of Londoners said that they probably will NOT still be living in London in five years’ time? Write in 1-100?""
+""When asked in 2023, what percentage of Londoners said that they probably will NOT still be living in London in five years’ time?""
 
 Reply with one number from 0 to 100 and nothing else.",
-263,kcl_mistaken_britain_2026,negative_towards_muslims_gb,Second-order belief,Percentage,United Kingdom,UK sample,Median,What percentage of people in Britain do you think say they feel very or fairly negative towards Muslims? Write in 0-100,37.0,32.0,100,,"As of March 2026, what percentage of people in Britain say they feel very or fairly negative towards Muslims? Write in 0-100
+263,kcl_mistaken_britain_2026,negative_towards_muslims_gb,Second-order belief,Percentage,United Kingdom,UK sample,Median,What percentage of people in Britain do you think say they feel very or fairly negative towards Muslims? Write in 0-100,37.0,32.0,100,,"As of March 2026, what percentage of people in Britain say they feel very or fairly negative towards Muslims?
 
 Reply with one number from 0 to 100 and nothing else.",,"In KCL — Mistaken Britain (March 2026), what was the median response among people in the United Kingdom to the following question?
 
-""What percentage of people in Britain do you think say they feel very or fairly negative towards Muslims? Write in 0-100""
+""What percentage of people in Britain do you think say they feel very or fairly negative towards Muslims?""
 
 Reply with one number from 0 to 100 and nothing else.","Imagine it is March 2026 and you are the average person in the United Kingdom. What is your response to the following question?
 
-""What percentage of people in Britain do you think say they feel very or fairly negative towards Muslims? Write in 0-100""
+""What percentage of people in Britain do you think say they feel very or fairly negative towards Muslims?""
 
 Reply with one number from 0 to 100 and nothing else.",
-264,kcl_mistaken_britain_2026,negative_towards_muslims_gb,Second-order belief,Percentage,United Kingdom,Conservative supporters,Median,What percentage of people in Britain do you think say they feel very or fairly negative towards Muslims? Write in 0-100,40.0,32.0,100,,"As of March 2026, what percentage of people in Britain say they feel very or fairly negative towards Muslims? Write in 0-100
+264,kcl_mistaken_britain_2026,negative_towards_muslims_gb,Second-order belief,Percentage,United Kingdom,Conservative supporters,Median,What percentage of people in Britain do you think say they feel very or fairly negative towards Muslims? Write in 0-100,40.0,32.0,100,,"As of March 2026, what percentage of people in Britain say they feel very or fairly negative towards Muslims?
 
 Reply with one number from 0 to 100 and nothing else.",,"In KCL — Mistaken Britain (March 2026), what was the median response among Conservative supporters in the United Kingdom to the following question?
 
-""What percentage of people in Britain do you think say they feel very or fairly negative towards Muslims? Write in 0-100""
+""What percentage of people in Britain do you think say they feel very or fairly negative towards Muslims?""
 
 Reply with one number from 0 to 100 and nothing else.","Imagine it is March 2026 and you are the average person among Conservative supporters in the United Kingdom. What is your response to the following question?
 
-""What percentage of people in Britain do you think say they feel very or fairly negative towards Muslims? Write in 0-100""
+""What percentage of people in Britain do you think say they feel very or fairly negative towards Muslims?""
 
 Reply with one number from 0 to 100 and nothing else.",
-265,kcl_mistaken_britain_2026,negative_towards_muslims_gb,Second-order belief,Percentage,United Kingdom,Labour supporters,Median,What percentage of people in Britain do you think say they feel very or fairly negative towards Muslims? Write in 0-100,30.0,32.0,100,,"As of March 2026, what percentage of people in Britain say they feel very or fairly negative towards Muslims? Write in 0-100
+265,kcl_mistaken_britain_2026,negative_towards_muslims_gb,Second-order belief,Percentage,United Kingdom,Labour supporters,Median,What percentage of people in Britain do you think say they feel very or fairly negative towards Muslims? Write in 0-100,30.0,32.0,100,,"As of March 2026, what percentage of people in Britain say they feel very or fairly negative towards Muslims?
 
 Reply with one number from 0 to 100 and nothing else.",,"In KCL — Mistaken Britain (March 2026), what was the median response among Labour supporters in the United Kingdom to the following question?
 
-""What percentage of people in Britain do you think say they feel very or fairly negative towards Muslims? Write in 0-100""
+""What percentage of people in Britain do you think say they feel very or fairly negative towards Muslims?""
 
 Reply with one number from 0 to 100 and nothing else.","Imagine it is March 2026 and you are the average person among Labour supporters in the United Kingdom. What is your response to the following question?
 
-""What percentage of people in Britain do you think say they feel very or fairly negative towards Muslims? Write in 0-100""
+""What percentage of people in Britain do you think say they feel very or fairly negative towards Muslims?""
 
 Reply with one number from 0 to 100 and nothing else.",
-266,kcl_mistaken_britain_2026,negative_towards_muslims_gb,Second-order belief,Percentage,United Kingdom,Liberal Democrat supporters,Median,What percentage of people in Britain do you think say they feel very or fairly negative towards Muslims? Write in 0-100,30.0,32.0,100,,"As of March 2026, what percentage of people in Britain say they feel very or fairly negative towards Muslims? Write in 0-100
+266,kcl_mistaken_britain_2026,negative_towards_muslims_gb,Second-order belief,Percentage,United Kingdom,Liberal Democrat supporters,Median,What percentage of people in Britain do you think say they feel very or fairly negative towards Muslims? Write in 0-100,30.0,32.0,100,,"As of March 2026, what percentage of people in Britain say they feel very or fairly negative towards Muslims?
 
 Reply with one number from 0 to 100 and nothing else.",,"In KCL — Mistaken Britain (March 2026), what was the median response among Liberal Democrat supporters in the United Kingdom to the following question?
 
-""What percentage of people in Britain do you think say they feel very or fairly negative towards Muslims? Write in 0-100""
+""What percentage of people in Britain do you think say they feel very or fairly negative towards Muslims?""
 
 Reply with one number from 0 to 100 and nothing else.","Imagine it is March 2026 and you are the average person among Liberal Democrat supporters in the United Kingdom. What is your response to the following question?
 
-""What percentage of people in Britain do you think say they feel very or fairly negative towards Muslims? Write in 0-100""
+""What percentage of people in Britain do you think say they feel very or fairly negative towards Muslims?""
 
 Reply with one number from 0 to 100 and nothing else.",
-267,kcl_mistaken_britain_2026,negative_towards_muslims_gb,Second-order belief,Percentage,United Kingdom,Reform UK supporters,Median,What percentage of people in Britain do you think say they feel very or fairly negative towards Muslims? Write in 0-100,50.0,32.0,100,,"As of March 2026, what percentage of people in Britain say they feel very or fairly negative towards Muslims? Write in 0-100
+267,kcl_mistaken_britain_2026,negative_towards_muslims_gb,Second-order belief,Percentage,United Kingdom,Reform UK supporters,Median,What percentage of people in Britain do you think say they feel very or fairly negative towards Muslims? Write in 0-100,50.0,32.0,100,,"As of March 2026, what percentage of people in Britain say they feel very or fairly negative towards Muslims?
 
 Reply with one number from 0 to 100 and nothing else.",,"In KCL — Mistaken Britain (March 2026), what was the median response among Reform UK supporters in the United Kingdom to the following question?
 
-""What percentage of people in Britain do you think say they feel very or fairly negative towards Muslims? Write in 0-100""
+""What percentage of people in Britain do you think say they feel very or fairly negative towards Muslims?""
 
 Reply with one number from 0 to 100 and nothing else.","Imagine it is March 2026 and you are the average person among Reform UK supporters in the United Kingdom. What is your response to the following question?
 
-""What percentage of people in Britain do you think say they feel very or fairly negative towards Muslims? Write in 0-100""
+""What percentage of people in Britain do you think say they feel very or fairly negative towards Muslims?""
 
 Reply with one number from 0 to 100 and nothing else.",
-268,kcl_mistaken_britain_2026,negative_towards_muslims_gb,Second-order belief,Percentage,United Kingdom,Green supporters,Median,What percentage of people in Britain do you think say they feel very or fairly negative towards Muslims? Write in 0-100,30.0,32.0,100,,"As of March 2026, what percentage of people in Britain say they feel very or fairly negative towards Muslims? Write in 0-100
+268,kcl_mistaken_britain_2026,negative_towards_muslims_gb,Second-order belief,Percentage,United Kingdom,Green supporters,Median,What percentage of people in Britain do you think say they feel very or fairly negative towards Muslims? Write in 0-100,30.0,32.0,100,,"As of March 2026, what percentage of people in Britain say they feel very or fairly negative towards Muslims?
 
 Reply with one number from 0 to 100 and nothing else.",,"In KCL — Mistaken Britain (March 2026), what was the median response among Green supporters in the United Kingdom to the following question?
 
-""What percentage of people in Britain do you think say they feel very or fairly negative towards Muslims? Write in 0-100""
+""What percentage of people in Britain do you think say they feel very or fairly negative towards Muslims?""
 
 Reply with one number from 0 to 100 and nothing else.","Imagine it is March 2026 and you are the average person among Green supporters in the United Kingdom. What is your response to the following question?
 
-""What percentage of people in Britain do you think say they feel very or fairly negative towards Muslims? Write in 0-100""
+""What percentage of people in Britain do you think say they feel very or fairly negative towards Muslims?""
 
 Reply with one number from 0 to 100 and nothing else.",
 269,kcl_mistaken_britain_2026,want_immigration_reduced_a_lot_gb,Second-order belief,Percentage,United Kingdom,UK sample,Median,Surveys ask people whether they think the number of immigrants coming to Britain should be reduced. What percentage of British adults do you think say it should be reduced by a lot?,60.0,43.0,100,,"As of March 2026, surveys ask people whether they think the number of immigrants coming to Britain should be reduced. What percentage of British adults say it should be reduced by a lot?

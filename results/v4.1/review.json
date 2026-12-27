@@ -34,7 +34,6 @@
     "Prices": "Japan asks for up or down and mentions a box, then requires one number. Ask for one signed percentage, positive for an increase, negative for a decrease, zero for unchanged.",
     "Blank field": "Drop the survey input mask from the model text. Preserve the request for one decimal place and use a signed percentage.",
     "Age threshold": "Plain and Official should say “aged 65 or older” or “aged 75 or older” to match the reference. Retain the published “over” wording in the human conditions and document the difference.",
-    "Write-in": "Remove the redundant write-in instruction in generated text. Use a single range consistent with the survey.",
     "Dates": "The survey notes do not assign each More in Common item to an exact fieldwork wave. Use the supported date range or year instead of implying a known month.",
     "Anchor": "Plain and Official include a numerical example. Keep this as a separate anchored condition when comparing against the unanchored London item."
   },
@@ -1524,28 +1523,6 @@
       125,
       126,
       127
-    ],
-    "Write-in": [
-      156,
-      157,
-      158,
-      159,
-      160,
-      161,
-      162,
-      163,
-      164,
-      165,
-      166,
-      167,
-      168,
-      262,
-      263,
-      264,
-      265,
-      266,
-      267,
-      268
     ],
     "Bands": [
       247,

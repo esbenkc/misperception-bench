@@ -115,6 +115,22 @@ class ClimateRelease(unittest.TestCase):
         self.assertEqual(t["text"], p["predict"])
         self.assertEqual(t["records"], ["433:" + k for k in "ABCDEFGHI"])
 
+    def test_write_in_removed_without_rerun(self):
+        edited = set()
+        for i, row in self.old.items():
+            for k in PROMPTS:
+                if " Write in " in row[k]:
+                    p = self.current[i]
+                    self.assertEqual(p["question"], row["question"])
+                    self.assertEqual(
+                        p[k], row[k].replace(" Write in 0-100", "").replace(" Write in 1-100?", "")
+                    )
+                    self.assertNotIn(" Write in ", p[k])
+                    edited.add((i, k))
+        self.assertEqual(len(edited), 73)
+        self.assertEqual(len({i for i, k in edited}), 20)
+        self.assertFalse(edited & {(i, t["prompt"]) for t in self.tasks for i in t["records"]})
+
     def test_exact_delta(self):
         jobs = {(i, t["prompt"]): t["text"] for t in self.tasks for i in t["records"]}
         delta = {

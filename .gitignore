@@ -48,3 +48,6 @@ results/v4.1/bands/*.sha256
 results/v4.1/bands/*.log
 results/v4.1/bands/*.tmp
 results/v4.1/review.html
+
+results/v4.1/results.csv.gz
+results/v4.1/results.json

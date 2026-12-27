@@ -4,15 +4,21 @@
 
 V4.1 contains 4,014 records across 267 question IDs and 27 studies. The V4 inputs, published prompts, original runs and follow-ups are unchanged. Run `python3 scripts/build_v41.py` from the repository root with Python and Node installed. The build uses the same serializer as the HTML download.
 
+## Published results
+
+Use `prompts.csv`, `results.csv` and `summary.json` for the first attempts. The [follow-up results](followup/results.csv) and [recovery summary](followup/summary.json) use the V4 layout. Join on model, record, prompt and repeat. Replace an invalid first response with its follow-up for the final analysis. Count a still-invalid answer as missing. The first answer is included even when it failed parsing. Blank first_finish means the new worker did not capture a finish reason.
+
+Summary groups use the median absolute error and number of usable records for each question type, model and prompt. Group 1 uses repeat 1. Group 5 uses the median prediction across valid repeats for models scheduled for five samples. For UK Predict, the nine absolute errors are averaged within each repeat and then across valid repeats. These summaries weight records equally, so countries with the same question are separate records.
+
 ## Matching records and results
 
 Use `record` in prompts.csv and the results file. Existing records retain their V4 IDs with gaps for the eleven exclusions. IDs 3087–4025 cover the climate additions. The order of prompts.csv matches the inventory CSV. Multiple countries, survey groups, options and waves can share a question ID.
 
 A task in tasks.json contains the actual initial prompt, condition and ordered list of records. For an allocation, a single response maps to four or five categories. Its array appears verbatim on every corresponding result. Use normalized_pct for the individual category. Do not count these as independent calls. Ground truth figures and human means may total 99 or 101 due to published rounding. They retain their published values.
 
-The only editorial exception is the removal of `[READ LIST]` in seven Annenberg items (21 prompts). All answer choices remain intact. These use existing results without rerunning. For exact text sent on all rows with origin `v4`, use [the original prompts](../v4/rerun/prompts.csv) by record and condition.
+Two editorial changes remove `[READ LIST]` in seven Annenberg items (21 prompts) and redundant write-in instructions in five KCL questions (73 prompts). The London item retains the 0–100 model response range and all zero answers despite the printed 1–100 survey cue. All answer choices remain intact. These use existing results without rerunning. For exact text sent on all rows with origin `v4`, use [the original prompts](../v4/rerun/prompts.csv) by record and condition.
 
-The scorer verifies prompt text allowing only that exception, scale and targets before reusing a V4 result, using the follow-up where applicable. It writes results.csv.gz and results.json after all batches arrive. Each record, model, condition and repeat has one result. The origin field distinguishes unchanged V4 results from the new run. A nonempty followup contains the exact second instruction. Invalid responses retain the raw text and have no numerical score. One number is required, with signed changes allowed for Japan. Allocations require a numeric array with values in [0, 100] totaling 100. No renormalization is applied.
+The scorer verifies prompt text allowing only those exceptions, scale and targets before reusing a V4 result, using the follow-up where applicable. It writes local intermediate files results.csv.gz and results.json after all batches arrive. Run `python3 scripts/export_v41.py` to split them into the published files and verify the round trip. Each record, model, condition and repeat has one result. The origin field distinguishes unchanged V4 results from the new run. A nonempty followup contains the exact second instruction. Invalid responses retain the raw text and have no numerical score. One number is required, with signed changes allowed for Japan. Allocations require a numeric array with values in [0, 100] totaling 100. No renormalization is applied.
 
 ## Study-period references
 
@@ -55,4 +61,4 @@ Run `python3 scripts/score_v41.py --partial` for an interim report or `python3 s
 
 ## Offline review
 
-Run `python3 scripts/review_v41.py` after scoring to build `results/v4.1/review.html`. Use `--partial` for the latest interim scores or `--output PATH` to save elsewhere. The review groups 4,014 records under 267 questions. Choose a variant to see the individual prompt and model results. Approval decisions stay in local browser storage and can be exported. The CSV button exports the survey inventory. Model results are in results.csv.gz.
+Run `python3 scripts/review_v41.py` after export or from the published files to build `results/v4.1/review.html`. Use `--partial` for the latest interim scores or `--output PATH` to save elsewhere. The review groups 4,014 records under 267 questions. Choose a variant to see the individual prompt and model results. Approval decisions stay in local browser storage and can be exported. The CSV button exports the survey inventory. Use the published CSVs above for model results.

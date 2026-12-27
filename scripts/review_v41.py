@@ -9,8 +9,18 @@ from pathlib import Path
 from build_v41 import DATA, OUT, BAND_KEYS, BAND_RECORD, PROMPTS, inflation_bands, read
 
 
+def score_rows(partial):
+    if partial:
+        with gzip.open(OUT / "partial.csv.gz", "rt", newline="") as stream:
+            yield from csv.DictReader(stream)
+    else:
+        from export_v41 import resolved
+
+        yield from resolved()
+
+
 def build(partial=False):
-    prefix = "partial" if partial else "results"
+    prefix = "partial" if partial else "summary"
     summary = json.loads((OUT / (prefix + ".json")).read_text())
     if not partial and not summary["complete"]:
         raise ValueError("Complete results required")
@@ -22,7 +32,11 @@ def build(partial=False):
         i = p["record"]
         assert p["question_id"] == r["question_id"] and p["country"] == r["country"]
         original = old.get(i, {})
-        sent = {k: original[k] for k in PROMPTS if " [READ LIST]" in original.get(k, "")}
+        sent = {
+            k: original[k]
+            for k in PROMPTS
+            if " [READ LIST]" in original.get(k, "") or " Write in " in original.get(k, "")
+        }
         for key in (
             "study",
             "ground_truth_data_type",
@@ -63,19 +77,20 @@ def build(partial=False):
         for i in ids:
             data[str(i)]["review"].append(flag)
     n = 0
-    with gzip.open(OUT / (prefix + ".csv.gz"), "rt", newline="") as stream:
-        for row in csv.DictReader(stream):
-            n += 1
-            prompt, _, band = row["prompt"].partition("_")
-            if band and band != BAND_KEYS[0]:
-                continue
-            p = data[row["record"]]
-            value = None
-            if row["valid"] == "1":
-                value = json.loads(row["answer"]) if band else float(row["normalized_pct"])
-            p["values"].setdefault(prompt + str(models.index(row["model"])), []).append(value)
-    assert n == summary["received"]
-    calls = sum(m.get("requests", 0) for m in summary["models"].values())
+    for row in score_rows(partial):
+        n += 1
+        prompt, _, band = row["prompt"].partition("_")
+        if band and band != BAND_KEYS[0]:
+            continue
+        p = data[row["record"]]
+        value = None
+        if row["valid"] == "1":
+            value = json.loads(row["answer"]) if band else float(row["normalized_pct"])
+        p["values"].setdefault(prompt + str(models.index(row["model"])), []).append(value)
+    assert n == summary["received" if partial else "n"]
+    calls = (
+        sum(m.get("requests", 0) for m in summary["models"].values()) if partial else summary["requests"]
+    )
     payload = json.dumps(
         [list(data.values()), models, PROMPTS, config["concerns"]],
         ensure_ascii=False,
