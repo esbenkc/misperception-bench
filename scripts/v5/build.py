@@ -920,6 +920,75 @@ for f, title, year, desc, begin, end in [
 
 
 # Keep separate populations and questions distinct while linking underlying statements.
+# Pew's published toplines are transcribed in pew.json. OpinionQA only
+# identifies the shortlist. The response shares use Pew's original bases.
+waves = {
+    29: ("2017-09-14", "2017-09-28", 4573),
+    32: ("2018-02-26", "2018-03-11", 6251),
+    43: ("2019-01-22", "2019-02-05", 6637),
+    82: ("2021-02-01", "2021-02-07", 2596),
+    92: ("2021-07-08", "2021-07-18", 10221),
+}
+pew_items = json.loads(Path(__file__).with_name("pew.json").read_text())
+assert collections.Counter(x["wave"] for x in pew_items) == {
+    29: 3,
+    32: 3,
+    43: 14,
+    82: 6,
+    92: 19,
+}
+for x in pew_items:
+    w = x["wave"]
+    start, end, size = waves[w]
+    study(
+        "atp",
+        "Pew Research Center — American Trends Panel",
+        int(start[:4]),
+        "US adults’ views on social issues, politics and what others believe.",
+        start,
+        end,
+        link=x["url"],
+    )
+    key = x["key"]
+    opts = x["options"]
+    shares = x["shares"]
+    assert len(opts) + 1 == len(shares) and len(opts) == len(set(opts))
+    assert abs(sum(v for v in shares if v != "*") - 100) <= 3
+    assert not re.search(r"ASK ALL|RANDOMIZE|\[|\]|____", x["question"])
+    note = x["note"]
+    if w == 82:
+        note = "US row of the Spring 2021 Global Attitudes topline. Fieldwork includes the February 1 soft launch. Public international wording localized to the US."
+    label = "DK/Refused" if w == 82 else "No answer"
+    if shares[-1] == "*":
+        note += " Pew reports * for a share below 0.5%."
+    add(
+        key.lower(),
+        x["question"],
+        "Share selecting " + opts[0],
+        shares[0],
+        opts,
+        fmt=x["fmt"],
+        second=x["second"],
+        source_item_id=key,
+        wave=f"W{w}",
+        n=x["n"] or size,
+        market_code="USA",
+        population="US adults reporting at least a few immigrants in their local community"
+        if key == "IMMIMPACT_W32"
+        else "US adults",
+        sample_note=note.strip(),
+        response_option=opts[0],
+        sample_basis="Pew published weighted percentages, including nonresponse",
+        source_table=f"Wave {w}, {x['table']}, PDF p. {x['page']}",
+        survey_source_type="Pew Research Center topline",
+        wording_status="Pew block introduction and later item"
+        if key == "TRANSGEND3_W29"
+        else "International topline localized to the US"
+        if w == 82
+        else "Pew published wording, items joined to stems and programming instructions removed",
+        option_shares_pct=js(dict(zip(opts + [label], shares, strict=True))),
+    )
+
 active = []
 parked = []
 for r in rows:
@@ -998,14 +1067,14 @@ with open(OUT / "v4.1.csv", encoding="utf-8-sig", newline="") as h:
     reader = csv.DictReader(h)
     base = list(reader)
     columns = reader.fieldnames
-assert len(base) == 4014 and len(active) == 5762 and len(parked) == 16
+assert len(base) == 4014 and len(active) == 5807 and len(parked) == 16
 assert len({x["unit_id"] for x in active}) == len(active)
-assert len({x["question_id"] for x in active}) == 356
+assert len({x["question_id"] for x in active}) == 401
 assert all(
     0 <= float(r["human_response_pct"]) <= 100 and r["question"] and r["source_url"]
     for r in active
 )
-assert len({r["question_id"] for r in base + active}) == 623
+assert len({r["question_id"] for r in base + active}) == 668
 write("v5.csv", base + active, columns)
 write("v5-parked.csv", parked, columns + ["park_reason"])
 # OpinionQA is a review queue only. The released key is not unique for some batteries.
@@ -1039,7 +1108,7 @@ for i, ((t, o), keys) in enumerate(pairs.items()):
     w, k, j = keys[0]
     qa.append(
         dict(
-            priority="Review" if tag else "Reserve",
+            priority="Added from Pew" if tag else "Reserve",
             topic=tag,
             wave="W" + w,
             source_item_id=k,
@@ -1050,6 +1119,8 @@ for i, ((t, o), keys) in enumerate(pairs.items()):
             source_url=urls["qa" + w],
         )
     )
-qa.sort(key=lambda x: x["priority"] != "Review")
-print("shortlist", sum(x["priority"] == "Review" for x in qa))
+qa.sort(key=lambda x: x["priority"] != "Added from Pew")
+assert {x["source_item_id"] for x in qa if x["priority"] == "Added from Pew"} == {
+    x["key"] for x in pew_items
+}
 write("opinionqa-review.csv", qa)

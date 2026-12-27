@@ -1,6 +1,6 @@
 # Survey inventory
 
-[V5 inventory](v5.csv) adds 11 studies. See [coverage and exclusions](v5.md).
+[V5 inventory](v5.csv) adds 12 studies. See [coverage and exclusions](v5.md).
 
 [V4.1](../results/v4.1/README.md) adds four climate studies and excludes two derived questions. Open [the V4.1 inventory](v4.1.html) or [its CSV](v4.1.csv). The source tables below describe V4.
 

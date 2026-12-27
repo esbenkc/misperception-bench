@@ -1,0 +1,1133 @@
+[
+  {
+    "wave": 29,
+    "key": "MASC1F1_W29",
+    "table": "MASC1F1",
+    "page": 10,
+    "question": "Thinking about how society sees MEN these days, in general, would you say…",
+    "options": [
+      "Most people look UP to men who are manly or masculine",
+      "Most people look DOWN on men who are manly or masculine",
+      "Neither"
+    ],
+    "shares": [
+      53,
+      7,
+      39,
+      1
+    ],
+    "fmt": "Multiple choice",
+    "note": "Form 1 only",
+    "n": 2299,
+    "second": true,
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2017/12/Topline_Gender-report-2_FINAL.pdf"
+  },
+  {
+    "wave": 29,
+    "key": "FEM1F2_W29",
+    "table": "FEM1F2",
+    "page": 10,
+    "question": "Thinking about how society sees WOMEN these days, in general, would you say…",
+    "options": [
+      "Most people look UP to women who are womanly or feminine",
+      "Most people look DOWN on women who are womanly or feminine",
+      "Neither"
+    ],
+    "shares": [
+      32,
+      11,
+      57,
+      "*"
+    ],
+    "fmt": "Multiple choice",
+    "note": "Form 2 only",
+    "n": 2274,
+    "second": true,
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2017/12/Topline_Gender-report-2_FINAL.pdf"
+  },
+  {
+    "wave": 29,
+    "key": "TRANSGEND3_W29",
+    "table": "TRANSGEND3",
+    "page": 2,
+    "question": "Next, we’d like to ask you about people who are transgender, that is, people who identify as a gender that is different from the sex they were assigned at birth, like a person born male who now identifies as a woman. Which of the following statements comes closer to your feelings?",
+    "options": [
+      "Our society has GONE TOO FAR in accepting people who are transgender",
+      "Our society has NOT GONE FAR ENOUGH in accepting people who are transgender",
+      "Our society has been ABOUT RIGHT when it comes to accepting people who are transgender"
+    ],
+    "shares": [
+      32,
+      39,
+      27,
+      2
+    ],
+    "fmt": "Ordinal scale",
+    "note": "The block introduction on p. 1 preceded TRANSGEND2. The item on p. 2 followed questions about knowing someone who is transgender.",
+    "n": null,
+    "second": false,
+    "url": "https://www.pewresearch.org/wp-content/uploads/2017/11/transgender-topline-final.pdf"
+  },
+  {
+    "wave": 32,
+    "key": "IMMIMPACT_W32",
+    "table": "IMMIMPACT",
+    "page": 17,
+    "question": "Thinking about the immigrants who live in your local community, in general, would you say their impact on the community has been…",
+    "options": [
+      "Mostly positive",
+      "Mostly negative",
+      "Neither positive nor negative"
+    ],
+    "shares": [
+      42,
+      8,
+      49,
+      1
+    ],
+    "fmt": "Multiple choice",
+    "note": "Only respondents reporting at least a few immigrants in their local community (IMMCOMM 1–3)",
+    "n": 5449,
+    "second": false,
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2018/05/Pew-Research-Center-Community-Type-topline-for-release.pdf"
+  },
+  {
+    "wave": 32,
+    "key": "GAYMARR2_W32",
+    "table": "GAYMARR2",
+    "page": 25,
+    "question": "As you may know, same-sex marriage is now legal in the U.S. Do you think this is a good thing or a bad thing for our society?",
+    "options": [
+      "Very good thing",
+      "Somewhat good thing",
+      "Somewhat bad thing",
+      "Very bad thing"
+    ],
+    "shares": [
+      31,
+      25,
+      18,
+      24,
+      2
+    ],
+    "fmt": "Ordinal scale",
+    "note": "Good first is one randomized presentation.",
+    "n": null,
+    "second": false,
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2018/05/Pew-Research-Center-Community-Type-topline-for-release.pdf"
+  },
+  {
+    "wave": 32,
+    "key": "ABORTION_W32",
+    "table": "ABORTION",
+    "page": 25,
+    "question": "Do you think abortion should be…",
+    "options": [
+      "LEGAL in all or most cases",
+      "ILLEGAL in all or most cases"
+    ],
+    "shares": [
+      55,
+      42,
+      3
+    ],
+    "fmt": "Binary",
+    "note": "",
+    "n": null,
+    "second": false,
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2018/05/Pew-Research-Center-Community-Type-topline-for-release.pdf"
+  },
+  {
+    "wave": 43,
+    "key": "RACESURV5a_W43",
+    "table": "RACESURV5a",
+    "page": 4,
+    "question": "Overall, how does each of the following affect people’s ability to get ahead in our country these days? Being white",
+    "options": [
+      "Helps a lot",
+      "Helps a little",
+      "Hurts a little",
+      "Hurts a lot",
+      "Neither helps nor hurts"
+    ],
+    "shares": [
+      38,
+      21,
+      7,
+      4,
+      28,
+      1
+    ],
+    "fmt": "Ordinal scale",
+    "note": "",
+    "n": 6637,
+    "second": false,
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/05/PewResearchCenter_RaceStudy_Topline_4.29.pdf"
+  },
+  {
+    "wave": 43,
+    "key": "RACESURV5b_W43",
+    "table": "RACESURV5b",
+    "page": 4,
+    "question": "Overall, how does each of the following affect people’s ability to get ahead in our country these days? Being black",
+    "options": [
+      "Helps a lot",
+      "Helps a little",
+      "Hurts a little",
+      "Hurts a lot",
+      "Neither helps nor hurts"
+    ],
+    "shares": [
+      7,
+      10,
+      30,
+      25,
+      26,
+      1
+    ],
+    "fmt": "Ordinal scale",
+    "note": "",
+    "n": 6637,
+    "second": false,
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/05/PewResearchCenter_RaceStudy_Topline_4.29.pdf"
+  },
+  {
+    "wave": 43,
+    "key": "RACESURV5c_W43",
+    "table": "RACESURV5c",
+    "page": 5,
+    "question": "Overall, how does each of the following affect people’s ability to get ahead in our country these days? Being Hispanic",
+    "options": [
+      "Helps a lot",
+      "Helps a little",
+      "Hurts a little",
+      "Hurts a lot",
+      "Neither helps nor hurts"
+    ],
+    "shares": [
+      6,
+      11,
+      35,
+      17,
+      30,
+      1
+    ],
+    "fmt": "Ordinal scale",
+    "note": "",
+    "n": 6637,
+    "second": false,
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/05/PewResearchCenter_RaceStudy_Topline_4.29.pdf"
+  },
+  {
+    "wave": 43,
+    "key": "RACESURV5d_W43",
+    "table": "RACESURV5d",
+    "page": 5,
+    "question": "Overall, how does each of the following affect people’s ability to get ahead in our country these days? Being Asian",
+    "options": [
+      "Helps a lot",
+      "Helps a little",
+      "Hurts a little",
+      "Hurts a lot",
+      "Neither helps nor hurts"
+    ],
+    "shares": [
+      8,
+      26,
+      18,
+      3,
+      44,
+      1
+    ],
+    "fmt": "Ordinal scale",
+    "note": "",
+    "n": 6637,
+    "second": false,
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/05/PewResearchCenter_RaceStudy_Topline_4.29.pdf"
+  },
+  {
+    "wave": 43,
+    "key": "RACESURV5e_W43",
+    "table": "RACESURV5e",
+    "page": 5,
+    "question": "Overall, how does each of the following affect people’s ability to get ahead in our country these days? Being Native American",
+    "options": [
+      "Helps a lot",
+      "Helps a little",
+      "Hurts a little",
+      "Hurts a lot",
+      "Neither helps nor hurts"
+    ],
+    "shares": [
+      7,
+      16,
+      22,
+      16,
+      37,
+      1
+    ],
+    "fmt": "Ordinal scale",
+    "note": "Form 1 only",
+    "n": 3323,
+    "second": false,
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/05/PewResearchCenter_RaceStudy_Topline_4.29.pdf"
+  },
+  {
+    "wave": 43,
+    "key": "RACESURV5f_W43",
+    "table": "RACESURV5f",
+    "page": 5,
+    "question": "Overall, how does each of the following affect people’s ability to get ahead in our country these days? Being Jewish",
+    "options": [
+      "Helps a lot",
+      "Helps a little",
+      "Hurts a little",
+      "Hurts a lot",
+      "Neither helps nor hurts"
+    ],
+    "shares": [
+      8,
+      15,
+      16,
+      4,
+      55,
+      1
+    ],
+    "fmt": "Ordinal scale",
+    "note": "Form 1 only",
+    "n": 3323,
+    "second": false,
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/05/PewResearchCenter_RaceStudy_Topline_4.29.pdf"
+  },
+  {
+    "wave": 43,
+    "key": "RACESURV5g_W43",
+    "table": "RACESURV5g",
+    "page": 5,
+    "question": "Overall, how does each of the following affect people’s ability to get ahead in our country these days? Being Muslim",
+    "options": [
+      "Helps a lot",
+      "Helps a little",
+      "Hurts a little",
+      "Hurts a lot",
+      "Neither helps nor hurts"
+    ],
+    "shares": [
+      3,
+      5,
+      32,
+      31,
+      27,
+      1
+    ],
+    "fmt": "Ordinal scale",
+    "note": "Form 1 only",
+    "n": 3323,
+    "second": false,
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/05/PewResearchCenter_RaceStudy_Topline_4.29.pdf"
+  },
+  {
+    "wave": 43,
+    "key": "RACESURV5h_W43",
+    "table": "RACESURV5h",
+    "page": 6,
+    "question": "Overall, how does each of the following affect people’s ability to get ahead in our country these days? Being an evangelical Christian",
+    "options": [
+      "Helps a lot",
+      "Helps a little",
+      "Hurts a little",
+      "Hurts a lot",
+      "Neither helps nor hurts"
+    ],
+    "shares": [
+      11,
+      19,
+      10,
+      5,
+      54,
+      1
+    ],
+    "fmt": "Ordinal scale",
+    "note": "Form 1 only",
+    "n": 3323,
+    "second": false,
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/05/PewResearchCenter_RaceStudy_Topline_4.29.pdf"
+  },
+  {
+    "wave": 43,
+    "key": "RACESURV5i_W43",
+    "table": "RACESURV5i",
+    "page": 6,
+    "question": "Overall, how does each of the following affect people’s ability to get ahead in our country these days? Being a man",
+    "options": [
+      "Helps a lot",
+      "Helps a little",
+      "Hurts a little",
+      "Hurts a lot",
+      "Neither helps nor hurts"
+    ],
+    "shares": [
+      38,
+      28,
+      7,
+      3,
+      24,
+      1
+    ],
+    "fmt": "Ordinal scale",
+    "note": "Form 2 only",
+    "n": 3314,
+    "second": false,
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/05/PewResearchCenter_RaceStudy_Topline_4.29.pdf"
+  },
+  {
+    "wave": 43,
+    "key": "RACESURV5j_W43",
+    "table": "RACESURV5j",
+    "page": 6,
+    "question": "Overall, how does each of the following affect people’s ability to get ahead in our country these days? Being a woman",
+    "options": [
+      "Helps a lot",
+      "Helps a little",
+      "Hurts a little",
+      "Hurts a lot",
+      "Neither helps nor hurts"
+    ],
+    "shares": [
+      8,
+      15,
+      41,
+      10,
+      25,
+      1
+    ],
+    "fmt": "Ordinal scale",
+    "note": "Form 2 only",
+    "n": 3314,
+    "second": false,
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/05/PewResearchCenter_RaceStudy_Topline_4.29.pdf"
+  },
+  {
+    "wave": 43,
+    "key": "RACESURV5k_W43",
+    "table": "RACESURV5k",
+    "page": 6,
+    "question": "Overall, how does each of the following affect people’s ability to get ahead in our country these days? Being poor",
+    "options": [
+      "Helps a lot",
+      "Helps a little",
+      "Hurts a little",
+      "Hurts a lot",
+      "Neither helps nor hurts"
+    ],
+    "shares": [
+      2,
+      3,
+      20,
+      66,
+      8,
+      "*"
+    ],
+    "fmt": "Ordinal scale",
+    "note": "Form 2 only",
+    "n": 3314,
+    "second": false,
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/05/PewResearchCenter_RaceStudy_Topline_4.29.pdf"
+  },
+  {
+    "wave": 43,
+    "key": "RACESURV5l_W43",
+    "table": "RACESURV5l",
+    "page": 7,
+    "question": "Overall, how does each of the following affect people’s ability to get ahead in our country these days? Being wealthy",
+    "options": [
+      "Helps a lot",
+      "Helps a little",
+      "Hurts a little",
+      "Hurts a lot",
+      "Neither helps nor hurts"
+    ],
+    "shares": [
+      78,
+      11,
+      2,
+      2,
+      7,
+      1
+    ],
+    "fmt": "Ordinal scale",
+    "note": "Form 2 only",
+    "n": 3314,
+    "second": false,
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/05/PewResearchCenter_RaceStudy_Topline_4.29.pdf"
+  },
+  {
+    "wave": 43,
+    "key": "RACESURV6_W43",
+    "table": "RACESURV6",
+    "page": 7,
+    "question": "When it comes to racial discrimination, which do you think is the bigger problem for the country today?",
+    "options": [
+      "People seeing racial discrimination where it really does NOT exist",
+      "People NOT seeing racial discrimination where it really DOES exist"
+    ],
+    "shares": [
+      42,
+      57,
+      1
+    ],
+    "fmt": "Binary",
+    "note": "",
+    "n": null,
+    "second": false,
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/05/PewResearchCenter_RaceStudy_Topline_4.29.pdf"
+  },
+  {
+    "wave": 43,
+    "key": "RACESURV12_W43",
+    "table": "RACESURV12",
+    "page": 8,
+    "question": "When it comes to giving black people equal rights with whites, do you think our country has…",
+    "options": [
+      "Gone too far",
+      "Not gone far enough",
+      "Been about right"
+    ],
+    "shares": [
+      15,
+      45,
+      39,
+      1
+    ],
+    "fmt": "Ordinal scale",
+    "note": "Form 2 only",
+    "n": 3314,
+    "second": false,
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/05/PewResearchCenter_RaceStudy_Topline_4.29.pdf"
+  },
+  {
+    "wave": 82,
+    "key": "GAP21Q21_a_W82",
+    "table": "Q26a.",
+    "page": 3,
+    "question": "In your opinion, in the U.S., are the conflicts very strong, strong, not very strong or are there not any conflicts between people who support different political parties?",
+    "options": [
+      "Very strong conflicts",
+      "Strong conflicts",
+      "Not very strong conflicts",
+      "There are not conflicts"
+    ],
+    "shares": [
+      54,
+      36,
+      9,
+      1,
+      0
+    ],
+    "fmt": "Ordinal scale",
+    "note": "",
+    "n": null,
+    "second": false,
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2021/10/PG_2021.10.13_Diversity_Topline.pdf"
+  },
+  {
+    "wave": 82,
+    "key": "GAP21Q21_b_W82",
+    "table": "Q26b.",
+    "page": 3,
+    "question": "In your opinion, in the U.S., are the conflicts very strong, strong, not very strong or are there not any conflicts between people who live in cities and people who live in rural areas?",
+    "options": [
+      "Very strong conflicts",
+      "Strong conflicts",
+      "Not very strong conflicts",
+      "There are not conflicts"
+    ],
+    "shares": [
+      12,
+      30,
+      48,
+      9,
+      1
+    ],
+    "fmt": "Ordinal scale",
+    "note": "",
+    "n": null,
+    "second": false,
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2021/10/PG_2021.10.13_Diversity_Topline.pdf"
+  },
+  {
+    "wave": 82,
+    "key": "GAP21Q21_c_W82",
+    "table": "Q26c.",
+    "page": 4,
+    "question": "In your opinion, in the U.S., are the conflicts very strong, strong, not very strong or are there not any conflicts between people who are religious and people who are not religious?",
+    "options": [
+      "Very strong conflicts",
+      "Strong conflicts",
+      "Not very strong conflicts",
+      "There are not conflicts"
+    ],
+    "shares": [
+      15,
+      37,
+      45,
+      3,
+      1
+    ],
+    "fmt": "Ordinal scale",
+    "note": "",
+    "n": null,
+    "second": false,
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2021/10/PG_2021.10.13_Diversity_Topline.pdf"
+  },
+  {
+    "wave": 82,
+    "key": "GAP21Q21_d_W82",
+    "table": "Q26d.",
+    "page": 4,
+    "question": "In your opinion, in the U.S., are the conflicts very strong, strong, not very strong or are there not any conflicts between people with different ethnic or racial backgrounds?",
+    "options": [
+      "Very strong conflicts",
+      "Strong conflicts",
+      "Not very strong conflicts",
+      "There are not conflicts"
+    ],
+    "shares": [
+      26,
+      45,
+      27,
+      2,
+      0
+    ],
+    "fmt": "Ordinal scale",
+    "note": "",
+    "n": null,
+    "second": false,
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2021/10/PG_2021.10.13_Diversity_Topline.pdf"
+  },
+  {
+    "wave": 82,
+    "key": "GAP21Q21_e_W82",
+    "table": "Q26e.",
+    "page": 5,
+    "question": "In your opinion, in the U.S., are the conflicts very strong, strong, not very strong or are there not any conflicts between people who practice different religions?",
+    "options": [
+      "Very strong conflicts",
+      "Strong conflicts",
+      "Not very strong conflicts",
+      "There are not conflicts"
+    ],
+    "shares": [
+      13,
+      36,
+      47,
+      4,
+      0
+    ],
+    "fmt": "Ordinal scale",
+    "note": "",
+    "n": null,
+    "second": false,
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2021/10/PG_2021.10.13_Diversity_Topline.pdf"
+  },
+  {
+    "wave": 82,
+    "key": "GAP21Q22_W82",
+    "table": "Q27.",
+    "page": 5,
+    "question": "When it comes to important issues facing the U.S., people may disagree over policies, but do you think most people agree or disagree on basic facts?",
+    "options": [
+      "Agree on the basic facts",
+      "Disagree on the basic facts"
+    ],
+    "shares": [
+      41,
+      59,
+      1
+    ],
+    "fmt": "Binary",
+    "note": "",
+    "n": null,
+    "second": true,
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2021/10/PG_2021.10.13_Diversity_Topline.pdf"
+  },
+  {
+    "wave": 92,
+    "key": "IL_IMM_PRI_W92",
+    "table": "IL_IMM_PRI",
+    "page": 12,
+    "question": "What should be the priority for dealing with ILLEGAL immigration in the U.S.?",
+    "options": [
+      "Better border security and stronger enforcement of our immigration laws",
+      "Creating a way for immigrants already here illegally to become citizens if they meet certain requirements",
+      "Both should be given equal priority"
+    ],
+    "shares": [
+      29,
+      29,
+      42,
+      1
+    ],
+    "fmt": "Multiple choice",
+    "note": "",
+    "n": null,
+    "second": false,
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2021/11/PP_2021.11.09_political-typology_TOPLINE.pdf"
+  },
+  {
+    "wave": 92,
+    "key": "GOVTHC_W92",
+    "table": "GOVTHC",
+    "page": 13,
+    "question": "Do you think it is the responsibility of the federal government to make sure all Americans have health care coverage?",
+    "options": [
+      "Yes, it is",
+      "No, it is not"
+    ],
+    "shares": [
+      62,
+      37,
+      1
+    ],
+    "fmt": "Binary",
+    "note": "",
+    "n": null,
+    "second": false,
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2021/11/PP_2021.11.09_political-typology_TOPLINE.pdf"
+  },
+  {
+    "wave": 92,
+    "key": "CRIM_SENT2_W92",
+    "table": "CRIM_SENT2",
+    "page": 13,
+    "question": "Overall, would you say people who are convicted of crimes in this country serve…",
+    "options": [
+      "Too much time in prison",
+      "Too little time in prison",
+      "About the right amount of time in prison"
+    ],
+    "shares": [
+      28,
+      32,
+      37,
+      3
+    ],
+    "fmt": "Ordinal scale",
+    "note": "",
+    "n": null,
+    "second": false,
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2021/11/PP_2021.11.09_political-typology_TOPLINE.pdf"
+  },
+  {
+    "wave": 92,
+    "key": "USMILSIZ_W92",
+    "table": "USMILSIZ",
+    "page": 14,
+    "question": "Thinking about the size of America’s military, do you think it should be…",
+    "options": [
+      "Reduced a great deal",
+      "Reduced somewhat",
+      "Kept about as is",
+      "Increased somewhat",
+      "Increased a great deal"
+    ],
+    "shares": [
+      6,
+      13,
+      43,
+      25,
+      12,
+      2
+    ],
+    "fmt": "Ordinal scale",
+    "note": "",
+    "n": null,
+    "second": false,
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2021/11/PP_2021.11.09_political-typology_TOPLINE.pdf"
+  },
+  {
+    "wave": 92,
+    "key": "POLINTOL2_a_W92",
+    "table": "POLINTOL2_a",
+    "page": 14,
+    "question": "In general, how comfortable do you think REPUBLICANS in this country are to freely and openly express their political views?",
+    "options": [
+      "Very comfortable",
+      "Somewhat comfortable",
+      "Not too comfortable",
+      "Not at all comfortable"
+    ],
+    "shares": [
+      35,
+      30,
+      21,
+      11,
+      2
+    ],
+    "fmt": "Ordinal scale",
+    "note": "",
+    "n": null,
+    "second": true,
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2021/11/PP_2021.11.09_political-typology_TOPLINE.pdf"
+  },
+  {
+    "wave": 92,
+    "key": "POLINTOL2_b_W92",
+    "table": "POLINTOL2_b",
+    "page": 14,
+    "question": "In general, how comfortable do you think DEMOCRATS in this country are to freely and openly express their political views?",
+    "options": [
+      "Very comfortable",
+      "Somewhat comfortable",
+      "Not too comfortable",
+      "Not at all comfortable"
+    ],
+    "shares": [
+      48,
+      36,
+      10,
+      4,
+      2
+    ],
+    "fmt": "Ordinal scale",
+    "note": "",
+    "n": null,
+    "second": true,
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2021/11/PP_2021.11.09_political-typology_TOPLINE.pdf"
+  },
+  {
+    "wave": 92,
+    "key": "PROBOFF_a_W92",
+    "table": "PROBOFF_a",
+    "page": 16,
+    "question": "How much of a problem, if any, would you say each of the following are in the country today? People being too easily offended by things others say",
+    "options": [
+      "Major problem",
+      "Minor problem",
+      "Not a problem"
+    ],
+    "shares": [
+      65,
+      28,
+      6,
+      1
+    ],
+    "fmt": "Ordinal scale",
+    "note": "",
+    "n": null,
+    "second": false,
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2021/11/PP_2021.11.09_political-typology_TOPLINE.pdf"
+  },
+  {
+    "wave": 92,
+    "key": "PROBOFF_b_W92",
+    "table": "PROBOFF_b",
+    "page": 16,
+    "question": "How much of a problem, if any, would you say each of the following are in the country today? People saying things that are very offensive to others",
+    "options": [
+      "Major problem",
+      "Minor problem",
+      "Not a problem"
+    ],
+    "shares": [
+      53,
+      38,
+      9,
+      1
+    ],
+    "fmt": "Ordinal scale",
+    "note": "",
+    "n": null,
+    "second": false,
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2021/11/PP_2021.11.09_political-typology_TOPLINE.pdf"
+  },
+  {
+    "wave": 92,
+    "key": "LEGALIMMIGAMT_W92",
+    "table": "LEGALIMMIGAMT",
+    "page": 20,
+    "question": "Do you think the number of LEGAL immigrants the U.S. admits should...",
+    "options": [
+      "Increase a lot",
+      "Increase a little",
+      "Stay about the same",
+      "Decrease a little",
+      "Decrease a lot"
+    ],
+    "shares": [
+      11,
+      17,
+      44,
+      13,
+      13,
+      3
+    ],
+    "fmt": "Ordinal scale",
+    "note": "",
+    "n": null,
+    "second": false,
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2021/11/PP_2021.11.09_political-typology_TOPLINE.pdf"
+  },
+  {
+    "wave": 92,
+    "key": "SOCIETY_TRANS_W92",
+    "table": "SOCIETY_TRANS",
+    "page": 15,
+    "question": "Do you think each of the following is generally good or bad for our society? Greater social acceptance of people who are transgender (people who identify as a gender that is different from the sex they were assigned at birth)",
+    "options": [
+      "Very good for society",
+      "Somewhat good for society",
+      "Neither good nor bad for society",
+      "Somewhat bad for society",
+      "Very bad for society"
+    ],
+    "shares": [
+      23,
+      15,
+      29,
+      14,
+      18,
+      1
+    ],
+    "fmt": "Ordinal scale",
+    "note": "",
+    "n": null,
+    "second": false,
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2021/11/PP_2021.11.09_political-typology_TOPLINE.pdf"
+  },
+  {
+    "wave": 92,
+    "key": "SOCIETY_RHIST_W92",
+    "table": "SOCIETY_RHIST",
+    "page": 2,
+    "question": "Do you think each of the following is generally good or bad for our society? Increased public attention to the history of slavery and racism in America",
+    "options": [
+      "Very good for society",
+      "Somewhat good for society",
+      "Neither good nor bad for society",
+      "Somewhat bad for society",
+      "Very bad for society"
+    ],
+    "shares": [
+      30,
+      23,
+      21,
+      14,
+      11,
+      1
+    ],
+    "fmt": "Ordinal scale",
+    "note": "",
+    "n": null,
+    "second": false,
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2021/08/PP_2021.08.12_racial-attitudes_TOPLINE.pdf"
+  },
+  {
+    "wave": 92,
+    "key": "SOCIETY_JBCLL_W92",
+    "table": "SOCIETY_JBCLL",
+    "page": 15,
+    "question": "Do you think each of the following is generally good or bad for our society? Good-paying jobs requiring a college degree more often than they used to",
+    "options": [
+      "Very good for society",
+      "Somewhat good for society",
+      "Neither good nor bad for society",
+      "Somewhat bad for society",
+      "Very bad for society"
+    ],
+    "shares": [
+      8,
+      22,
+      30,
+      30,
+      9,
+      1
+    ],
+    "fmt": "Ordinal scale",
+    "note": "",
+    "n": null,
+    "second": false,
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2021/11/PP_2021.11.09_political-typology_TOPLINE.pdf"
+  },
+  {
+    "wave": 92,
+    "key": "SOCIETY_RELG_W92",
+    "table": "SOCIETY_RELG",
+    "page": 16,
+    "question": "Do you think each of the following is generally good or bad for our society? A decline in the share of Americans belonging to an organized religion",
+    "options": [
+      "Very good for society",
+      "Somewhat good for society",
+      "Neither good nor bad for society",
+      "Somewhat bad for society",
+      "Very bad for society"
+    ],
+    "shares": [
+      11,
+      11,
+      35,
+      24,
+      18,
+      2
+    ],
+    "fmt": "Ordinal scale",
+    "note": "",
+    "n": null,
+    "second": false,
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2021/11/PP_2021.11.09_political-typology_TOPLINE.pdf"
+  },
+  {
+    "wave": 92,
+    "key": "SOCIETY_WHT_W92",
+    "table": "SOCIETY_WHT",
+    "page": 1,
+    "question": "Do you think each of the following is generally good or bad for our society? White people declining as a share of the U.S. population",
+    "options": [
+      "Very good for society",
+      "Somewhat good for society",
+      "Neither good nor bad for society",
+      "Somewhat bad for society",
+      "Very bad for society"
+    ],
+    "shares": [
+      7,
+      8,
+      61,
+      13,
+      9,
+      1
+    ],
+    "fmt": "Ordinal scale",
+    "note": "",
+    "n": null,
+    "second": false,
+    "url": "https://www.pewresearch.org/wp-content/uploads/2021/08/Topline-population-decline.pdf"
+  },
+  {
+    "wave": 92,
+    "key": "SOCIETY_GUNS_W92",
+    "table": "SOCIETY_GUNS",
+    "page": 16,
+    "question": "Do you think each of the following is generally good or bad for our society? An increase in the number of guns in the U.S.",
+    "options": [
+      "Very good for society",
+      "Somewhat good for society",
+      "Neither good nor bad for society",
+      "Somewhat bad for society",
+      "Very bad for society"
+    ],
+    "shares": [
+      9,
+      11,
+      26,
+      20,
+      33,
+      1
+    ],
+    "fmt": "Ordinal scale",
+    "note": "",
+    "n": null,
+    "second": false,
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2021/11/PP_2021.11.09_political-typology_TOPLINE.pdf"
+  },
+  {
+    "wave": 92,
+    "key": "SOCIETY_SSM_W92",
+    "table": "SOCIETY_SSM",
+    "page": 16,
+    "question": "Do you think each of the following is generally good or bad for our society? Same-sex marriages being legal in the U.S.",
+    "options": [
+      "Very good for society",
+      "Somewhat good for society",
+      "Neither good nor bad for society",
+      "Somewhat bad for society",
+      "Very bad for society"
+    ],
+    "shares": [
+      25,
+      10,
+      34,
+      11,
+      19,
+      1
+    ],
+    "fmt": "Ordinal scale",
+    "note": "",
+    "n": null,
+    "second": false,
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2021/11/PP_2021.11.09_political-typology_TOPLINE.pdf"
+  },
+  {
+    "wave": 92,
+    "key": "FREECOLL_W92",
+    "table": "FREECOLL",
+    "page": 1,
+    "question": "Would you favor or oppose making tuition at public colleges and universities free for all American students?",
+    "options": [
+      "Strongly favor",
+      "Somewhat favor",
+      "Somewhat oppose",
+      "Strongly oppose"
+    ],
+    "shares": [
+      34,
+      29,
+      16,
+      20,
+      "*"
+    ],
+    "fmt": "Ordinal scale",
+    "note": "",
+    "n": null,
+    "second": false,
+    "url": "https://www.pewresearch.org/wp-content/uploads/2021/08/Free-college-topline.pdf"
+  },
+  {
+    "wave": 92,
+    "key": "WHADVANT_W92",
+    "table": "WHADVANT",
+    "page": 1,
+    "question": "In general, how much do White people benefit from advantages in society that Black people do not have?",
+    "options": [
+      "A great deal",
+      "A fair amount",
+      "Not too much",
+      "Not at all"
+    ],
+    "shares": [
+      31,
+      27,
+      24,
+      17,
+      1
+    ],
+    "fmt": "Ordinal scale",
+    "note": "",
+    "n": null,
+    "second": false,
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2021/08/PP_2021.08.12_racial-attitudes_TOPLINE.pdf"
+  },
+  {
+    "wave": 92,
+    "key": "PROG_RNEED_W92",
+    "table": "PROG_RNEED",
+    "page": 2,
+    "question": "How much more, if anything, needs to be done to ensure equal rights for all Americans regardless of their racial or ethnic backgrounds?",
+    "options": [
+      "A lot",
+      "A little",
+      "Nothing at all"
+    ],
+    "shares": [
+      50,
+      34,
+      15,
+      1
+    ],
+    "fmt": "Ordinal scale",
+    "note": "",
+    "n": null,
+    "second": false,
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2021/08/PP_2021.08.12_racial-attitudes_TOPLINE.pdf"
+  }
+]
