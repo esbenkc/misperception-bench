@@ -256,6 +256,13 @@ def inventory():
     return prompts
 
 
+def model_wording(row, condition):
+    text = row.get(condition, "")
+    if row.get("question_id", "").startswith("appc_") and condition in ("memory", "people", "predict"):
+        return text.replace(" [READ LIST]", "")
+    return text
+
+
 def revise(p, r, geiger):
     q = r["question_id"]
     for k in PROMPTS:
@@ -376,6 +383,8 @@ def build():
         if r["output_data_type"] == "Percentage allocation":
             groups[(p["question_id"].split("_")[0], r["unit_id"])].append(p)
         revise(p, r, geiger)
+        for k in PROMPTS:
+            p[k] = model_wording(p, k)
         prompts.append(p)
     assert len(groups) == 14
     for group in groups.values():
@@ -400,7 +409,7 @@ def build():
         if ids[0] != str(i):
             continue
         for k in PROMPTS:
-            if not p[k] or (i <= len(old) and p[k] == old[i - 1][k]):
+            if not p[k] or (i <= len(old) and p[k] == model_wording(old[i - 1], k)):
                 continue
             batch = electricity if p["question_id"] == "re100_by_2035_us" else tasks
             batch.append(dict(records=ids, prompt=k, text=p[k]))

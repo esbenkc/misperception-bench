@@ -1,4 +1,4 @@
-"""Join verified, unchanged V4 responses and the new 4.1 responses by stable record ID."""
+"""Join verified, reused V4 responses and the new 4.1 responses by stable record ID."""
 
 import argparse
 import csv
@@ -9,8 +9,10 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 if __package__:
+    from .build_v41 import model_wording
     from .run_v41 import REMOTE, LOCAL, parse
 else:
+    from build_v41 import model_wording
     from run_v41 import REMOTE, LOCAL, parse
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -78,7 +80,7 @@ def collect(partial=False):
             m, i, k, rep = key(r)
             if i not in prompts or (i, k) in changed:
                 continue
-            assert prompts[i][k] == original[i][k]
+            assert prompts[i][k] == model_wording(original[i], k)
             assert all(
                 prompts[i][f] == original[i][f]
                 for f in ["question_id", "human_pct", "fact_key", "scale"]

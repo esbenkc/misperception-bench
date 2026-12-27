@@ -4,7 +4,7 @@ import json
 import unittest
 from collections import Counter
 
-from scripts.build_v41 import CLIMATE, CENSUS, DEFINITION, DATA, OUT, PROMPTS, read
+from scripts.build_v41 import CLIMATE, CENSUS, DEFINITION, DATA, OUT, PROMPTS, model_wording, read
 from scripts.run_v41 import parse
 from scripts.score_v41 import MODELS, target
 
@@ -88,13 +88,27 @@ class ClimateRelease(unittest.TestCase):
             for field in ("question", *PROMPTS):
                 self.assertEqual(p[field], self.old[p["record"]][field])
 
+    def test_interviewer_cue(self):
+        edited = set()
+        for i, row in self.old.items():
+            for k in PROMPTS:
+                if "[READ LIST]" in row[k]:
+                    p = self.current[i]
+                    self.assertEqual(p["question"], row["question"])
+                    self.assertEqual(p[k], row[k].replace(" [READ LIST]", ""))
+                    self.assertNotIn("[READ LIST]", p[k])
+                    edited.add((i, k))
+        self.assertEqual(len(edited), 21)
+        self.assertEqual(len({i for i, k in edited}), 7)
+        self.assertFalse(edited & {(i, t["prompt"]) for t in self.tasks for i in t["records"]})
+
     def test_exact_delta(self):
         jobs = {(i, t["prompt"]): t["text"] for t in self.tasks for i in t["records"]}
         delta = {
             (i, k): p[k]
             for i, p in self.current.items()
             for k in PROMPTS
-            if p[k] and p[k] != self.old.get(i, {}).get(k)
+            if p[k] and p[k] != model_wording(self.old.get(i, {}), k)
         }
         self.assertEqual(jobs, delta)
         ids = {i for i, k in jobs if i in self.old}

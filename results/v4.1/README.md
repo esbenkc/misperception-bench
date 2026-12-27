@@ -10,7 +10,9 @@ Use `record` in prompts.csv and the results file. Existing records retain their 
 
 A task in tasks.json contains the actual initial prompt, condition and ordered list of records. For an allocation, a single response maps to four or five categories. Its array appears verbatim on every corresponding result. Use normalized_pct for the individual category. Do not count these as independent calls. Ground truth figures and human means may total 99 or 101 due to published rounding. They retain their published values.
 
-The scorer verifies unchanged prompt text, scale and targets before reusing a V4 result, using the follow-up where applicable. It writes results.csv.gz and results.json after all batches arrive. Each record, model, condition and repeat has one result. The origin field distinguishes unchanged V4 results from the new run. A nonempty followup contains the exact second instruction. Invalid responses retain the raw text and have no numerical score. One number is required, with signed changes allowed for Japan. Allocations require a numeric array with values in [0, 100] totaling 100. No renormalization is applied.
+The only editorial exception is the removal of `[READ LIST]` in seven Annenberg items (21 prompts). All answer choices remain intact. These use existing results without rerunning. For exact text sent on all rows with origin `v4`, use [the original prompts](../v4/rerun/prompts.csv) by record and condition.
+
+The scorer verifies prompt text allowing only that exception, scale and targets before reusing a V4 result, using the follow-up where applicable. It writes results.csv.gz and results.json after all batches arrive. Each record, model, condition and repeat has one result. The origin field distinguishes unchanged V4 results from the new run. A nonempty followup contains the exact second instruction. Invalid responses retain the raw text and have no numerical score. One number is required, with signed changes allowed for Japan. Allocations require a numeric array with values in [0, 100] totaling 100. No renormalization is applied.
 
 ## Study-period references
 
