@@ -1,0 +1,90 @@
+"""Regressions for the incremental 4.1 release."""
+
+import json
+import unittest
+from collections import Counter
+
+from scripts.build_v41 import CLIMATE, CENSUS, DEFINITION, DATA, OUT, PROMPTS, read
+from scripts.run_v41 import parse
+from scripts.score_v41 import MODELS, target
+
+
+class ClimateRelease(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.rows = read(DATA / "v4.1.csv")
+        cls.prompts = read(OUT / "prompts.csv")
+        cls.old = {p["record"]: p for p in read(OUT.parent / "v4/rerun/prompts.csv")}
+        cls.tasks = json.loads((OUT / "tasks.json").read_text())
+        cls.current = {p["record"]: p for p in cls.prompts}
+
+    def test_counts(self):
+        self.assertEqual(len(self.rows), 4014)
+        self.assertEqual(len(self.current), 4014)
+        self.assertEqual(len({r["survey_id"] for r in self.rows}), 27)
+        self.assertEqual(len({r["question_id"] for r in self.rows}), 267)
+        self.assertFalse(any(r["derived_group"] == "yes" for r in self.rows))
+        excluded = read(DATA / "exclusions/kcl_derived_v41.csv")
+        self.assertEqual(len(excluded), 11)
+        self.assertEqual(len({r["question_id"] for r in excluded}), 2)
+        for p, r in zip(self.prompts, self.rows, strict=True):
+            self.assertEqual(p["question_id"], r["question_id"])
+            self.assertEqual(p["country"], r["country"])
+
+    def test_climate(self):
+        extra = [r for r in self.rows if r["survey_id"] in CLIMATE]
+        self.assertEqual(Counter(r["survey_id"] for r in extra), dict(zip(CLIMATE, [214, 55, 180, 490])))
+        self.assertEqual(len({r["question_id"] for r in extra}), 26)
+        self.assertFalse(any("clim_rank" in r["question_id"] or r["wave"] == "ccos_2022" for r in extra))
+        for r in extra:
+            self.assertTrue(r["fieldwork_answer"] and r["fieldwork_source_detail"])
+            if r["output_data_type"] == "Multi-select":
+                self.assertEqual(r["human_statistic"], "Share selected")
+                self.assertIn(r["response_option"], json.loads(r["response_options"]))
+                distribution = json.loads(r["option_shares_pct"])
+                self.assertEqual(
+                    float(r["human_response_pct"]),
+                    distribution.get("Selected", distribution.get(r["response_option"] + " selected")),
+                )
+        for p in self.prompts:
+            if p["survey_id"] in CLIMATE:
+                self.assertEqual([k for k in PROMPTS if p[k]], ["memory", "people", "predict"])
+                self.assertEqual(target(p, "predict"), float(p["human_pct"]))
+
+    def test_exact_delta(self):
+        jobs = {(i, t["prompt"]): t["text"] for t in self.tasks for i in t["records"]}
+        delta = {
+            (i, k): p[k]
+            for i, p in self.current.items()
+            for k in PROMPTS
+            if p[k] and p[k] != self.old.get(i, {}).get(k)
+        }
+        self.assertEqual(jobs, delta)
+        ids = {i for i, k in jobs if i in self.old}
+        self.assertEqual(len(ids), 155)
+        self.assertEqual(len(self.tasks) * sum(MODELS.values()), 112140)
+        self.assertEqual(len({self.current[i]["question_id"] for i in ids}), 18)
+        self.assertEqual(sum(CENSUS in text for text in jobs.values()), 10)
+        self.assertEqual(sum(DEFINITION in text for text in jobs.values()), 54)
+        for i, p in self.current.items():
+            if i in self.old and "Split B" in p["population"]:
+                self.assertEqual(p, self.old[i])
+            for k in PROMPTS:
+                self.assertNotIn("[member of a political party]", p[k])
+                if p["question_id"] == "perceived_share_cc" and p[k]:
+                    self.assertIn("E) ", p[k])
+                    self.assertIn("Don’t know", p[k])
+        self.assertIn("negative number", self.current["414"]["people"])
+        self.assertEqual(self.current["415"], self.old["415"])
+
+    def test_allocation(self):
+        joint = [t for t in self.tasks if len(t["records"]) > 1]
+        self.assertEqual(Counter(len(t["records"]) for t in joint), {4: 24, 5: 32})
+        for t in joint:
+            self.assertEqual(len({self.current[i]["population"] for i in t["records"]}), 1)
+            self.assertIn("summing to 100", t["text"])
+        self.assertEqual(parse("[0, 55.2, 40, 4.8]", 4), [0, 55.2, 40, 4.8])
+        for value in ["[50,30,19,0]", "[100]", "[110,-10,0,0]", "[true,99,0,0]", "[NaN,0,0,0]"]:
+            self.assertIsNone(parse(value, 4))
+        self.assertIsNone(parse("-2", 1))
+        self.assertEqual(parse("-2", 1, True), [-2.0])

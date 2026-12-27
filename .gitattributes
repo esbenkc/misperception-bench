@@ -4,3 +4,6 @@ results/v4/raw_runs/baseline/v*/*/*.csv whitespace=cr-at-eol
 results/v4/raw_runs/baseline/v*/*/metrics*.md whitespace=-blank-at-eof
 results/v4/raw_runs/perspective/verified/** -text
 results/v4/pilot.csv -text
+
+# Match the UTF-8 browser export, including its CSV line endings.
+data/v4.1.csv -text whitespace=cr-at-eol

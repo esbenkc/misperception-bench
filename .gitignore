@@ -32,3 +32,10 @@ results/v4/raw_runs/perspective/*.jsonl
 
 # Generated survey inventory preview
 /data/index.html
+
+# Resumable worker state (scored v4.1 CSVs are published separately)
+results/v4.1/*.jsonl
+results/v4.1/*.sha256
+results/v4.1/*.log
+results/v4.1/partial.*
+results/v4.1/*.tmp

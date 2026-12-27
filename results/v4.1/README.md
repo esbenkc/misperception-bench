@@ -1,0 +1,42 @@
+# V4.1 survey pilot
+
+[Inventory](../../data/v4.1.html) · [CSV](../../data/v4.1.csv) · [Model prompts](prompts.csv) · [Incremental requests](tasks.json)
+
+V4.1 contains 4,014 records across 267 question IDs and 27 studies. The V4 inputs, published prompts, original runs and follow-ups are unchanged. Run `python3 scripts/build_v41.py` from the repository root with Python and Node installed. The build uses the same serializer as the HTML download.
+
+## Matching records and results
+
+Use `record` in prompts.csv and the results file. Existing records retain their V4 IDs with gaps for the eleven exclusions. IDs 3087–4025 cover the climate additions. The order of prompts.csv matches the inventory CSV. Multiple countries, survey groups, options and waves can share a question ID.
+
+A task in tasks.json contains the actual initial prompt, condition and ordered list of records. For an allocation, a single response maps to four or five categories. Its array appears verbatim on every corresponding result. Use normalized_pct for the individual category. Do not count these as independent calls. Ground truth figures and human means may total 99 or 101 due to published rounding. They retain their published values.
+
+The scorer verifies unchanged prompt text, scale and targets before reusing a V4 result, using the follow-up where applicable. It writes results.csv.gz and results.json after all batches arrive. Each record, model, condition and repeat has one result. The origin field distinguishes unchanged V4 results from the new run. A nonempty followup contains the exact second instruction. Invalid responses retain the raw text and have no numerical score. One number is required, with signed changes allowed for Japan. Allocations require a numeric array with values in [0, 100] totaling 100. No renormalization is applied.
+
+## New questions
+
+| Survey | IDs | Records | Scope |
+|---|---:|---:|---|
+| Meta/Yale | 2 | 214 | 2023 only, adult Facebook users |
+| UNICEF | 1 | 55 | 2022–23 participants who had heard of climate change |
+| Dechezleprêtre et al. | 9 | 180 | Control group only, excluding five full rankings |
+| EIB | 14 | 490 | Nine individual questions and five scored options from Q10 |
+| Total | 26 | 939 | Memory, People and Predict |
+
+The original [paired data](../v4/dataset/pairs.jsonl.gz) contain response distributions, scoring keys and survey sources. For multi-select items the target is the percentage selecting the option, including distractors. For the two Dechezleprêtre options scored by non-selection the selection share equals 100 minus the published share correct. The [EIB questionnaire transcription](https://github.com/tanya-bas/misperception-bench/blob/archive/data/v3/eib_climate_2023_knowledge/items.yaml) supplies all ten choices and the none option. For other new items the target is the share giving a keyed response. A study scoring key describes that study's scoring convention.
+
+## Corrections
+
+- Removed [eleven derived KCL records](../../data/exclusions/kcl_derived_v41.csv). UK ethnicity and immigration reasons use joint allocations for 64 directly elicited estimates in 14 groups, with four conditions per group.
+- KCL homicide Group A receives the five census shares in Memory and People. Group B and the direct factual prompts remain unchanged.
+- Eurobarometer 519 includes the legal-residence and non-EU birth definition in People and Memory. Its factual prompts still ask about the available birthplace proxy. The published band midpoint comparison remains approximate.
+- The [More in Common report](https://www.faithperceptiongap.us/s/MoreinCommon-Promising-Revelations.pdf#page=25) prints a bracketed placeholder. The prompt paraphrases party membership without assigning a party. The inventory preserves the published statement.
+- [Geiger et al.](https://pure.plymouth.ac.uk/ws/portalfiles/portal/55123387/Geiger_et_al_2025_-_pluralistic_ignorance.pdf#page=9) now includes the underlying question and all five alternatives in each prompt. Predictions remain per option with 2020 comparison and 2022 perception dates.
+- The Bank of Japan prompts request one signed percentage. The other Japanese inflation survey is unchanged.
+
+## Running and scoring
+
+The additional run uses 3,115 requests per repeat. There are five repeats per model except Liquid, which has one. This gives 112,140 initial requests and 119,340 newly scored component slots. With 340,956 reused slots the total is 460,296. Each failed parse triggers one educated-guess follow-up. Transport failures retry separately.
+
+Run `python3 scripts/run_v41.py MODEL` with a configured OpenRouter key for a hosted model. GLM requires reasoning on the available endpoint, so GLM and GPT-OSS-120B use low effort. DeepSeek has reasoning disabled. The five local models use [the pinned files](../../models_gguf.json) and the existing llama.cpp installation. Place tasks.json, models_gguf.json, run_v41.py and pod_v41.py in a dedicated worker directory and run `python3 pod_v41.py MODEL ...` there. Copy each model's JSONL and SHA256 files to this directory. The SHA256 binds the run to the task file. Exact serving settings for the coauthor's previous run were not included in the merged results, so identical decoding across releases cannot be assumed.
+
+Run `python3 scripts/score_v41.py --partial` for an interim report or `python3 scripts/score_v41.py` to require complete coverage. Use `python3 -m unittest tests.test_v41` to check the prompt changes.

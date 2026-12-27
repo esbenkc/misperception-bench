@@ -1,5 +1,7 @@
 # Survey inventory
 
+[V4.1](../results/v4.1/README.md) adds four climate studies and excludes two derived questions. Open [the V4.1 inventory](v4.1.html) or [its CSV](v4.1.csv). The source tables below describe V4.
+
 [Information to find](to-find.md) tracks outstanding ground truth research.
 
 [studies.csv](studies.csv) has one row per study. The `human_ground_truth_metric` column identifies the survey statistic used to score public predictions. For YouGov, `mean` is the survey-weighted mean of respondents’ percentage estimates. The country/state count refers to distinct geographies with published estimates. The example question comes from the linked reference table. The 2022 YouGov study has national results only. Of 45 questions, 44 have a usable reference statistic. The separate reference file retains the human estimates and definition checks for those 44 questions. [See the archived source notes](https://github.com/tanya-bas/misperception-bench/tree/archive/data/v2/yougov_2022_group_shares).
