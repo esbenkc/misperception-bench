@@ -3,7 +3,8 @@ err = |answer - reference| ~ model (fixed) + (1 | question unit) + country varia
 held + climate rows out, Nemotron bare 0 out (build.py loader). Writes cells.json for the dashboard."""
 import sys, json, pathlib, warnings
 warnings.filterwarnings('ignore')
-D = pathlib.Path(__file__).resolve().parent
+_h = pathlib.Path(__file__).resolve().parent
+D = _h.parent / 'dash41' if (_h.parent / 'dash41').exists() else _h
 src = (D / 'build.py').read_text(); src = src[:src.index('# ---------- universe')]
 src = src.replace("pathlib.Path(__file__).resolve().parent", f"pathlib.Path({str(D)!r})")
 g = {}; sys.path.insert(0, str(D)); exec(src, g)

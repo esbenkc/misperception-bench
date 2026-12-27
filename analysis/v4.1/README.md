@@ -1,5 +1,7 @@
 # v4.1 hypotheses
 
+> **Status 2026-12-27 12:35 PST.** `code/` and `code/out/` are rebuilt on e93bf9d with 12 models (Opus 5.5 and Astra complete, Gemini 4 Carbon complete with 87% parsed answers, Gemini 4 Argon partial). The `README.md`, `figure.png` and `result.json` inside each hypothesis folder are still the first version (6b5e20b, partial frontier data). For current numbers open `code/out/index.html` or `acl-draft/`.
+
 One folder per hypothesis. Each has `README.md` (claim, test, finding, caveat), `figure.png` and `result.json`.
 The code that computes all of them is in [`code/`](code/) (`build.py` plus `iv.py` and `nh.py`; `tags.py` holds the topic tags; `cells.py` fits the per-cell mixed model). `code/out/index.html` is the full interactive hypothesis sheet.
 

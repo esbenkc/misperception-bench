@@ -3,23 +3,28 @@ Inputs: src/ = git archive of tanya-bas/misperception-bench origin/4.1 (commit i
 ../v41/out (v4.1 prompts) and ../v5 (rep 0 on v4 prompts; used only where the v4.1 prompt is unchanged).
 Repeat 1 only for every model, so the 8 old models and the 3 frontier models compare like for like.
 Rerun: python3 build.py  (then kranpub publish out/index.html --local)."""
-import csv, json, re, math, random, statistics as st, collections, pathlib, datetime, html
+import csv, json, re, math, random, statistics as st, collections, pathlib, datetime, html, os
+REP = os.environ.get('REP', '1')   # repeat 1-5 (Odin #5352); frontier v4 rep index = REP-1; v4.1-new frontier rows exist at repeat 1 only
 from tags import tag
 
 H = pathlib.Path(__file__).resolve().parent
-REPO = H.parents[2]
-FR = REPO / 'results/v4.1/frontier'
-SRC = REPO / 'results/v4.1'
-SRC_COMMIT = '6b5e20b'  # numbers use results/v4.1 as of 6b5e20b; approved/ (e93bf9d) is not used yet
-W = FR
+# Two layouts: Ovn's work folder (src/ = git archive of the repo) or inside the repo at analysis/v4.1/code/.
+_REPO = H.parents[2] if (len(H.parents) > 2 and (H.parents[2] / 'results/v4.1/prompts.csv').exists() and not (H / 'src').exists()) else None
+if _REPO:
+    SRC = _REPO / 'results/v4.1'; SRC_COMMIT = 'e93bf9d'
+    V41 = SRC / 'frontier/v41-prompts'; V5 = SRC / 'frontier/v4-prompts'; CFG = SRC / 'frontier/scripts'; CELLS = H / 'cells.json'
+else:
+    SRC = H / 'src/results/v4.1'
+    SRC_COMMIT = (H / 'src/COMMIT').read_text().strip() if (H / 'src/COMMIT').exists() else '?'
+    W = H.parent; V41 = W / 'v41/out'; V5 = W / 'v5'; CFG = None; CELLS = W / 'lmm41/cells.json'
 P = {x['record']: x for x in csv.DictReader(open(SRC / 'prompts.csv', encoding='utf-8-sig'))}
-HOLD = set(json.load(open(FR / 'scripts/hold-records.json')))
-SKIP = set(json.load(open(FR / 'scripts/skip-reps1-4.json'))['ids'])  # record:prompt whose v4 answer is not valid in v4.1
+HOLD = set(json.load(open(CFG / 'hold-records.json' if CFG else W / 'v41/hold-records.json')))
+SKIP = set(json.load(open(CFG / 'skip-reps1-4.json' if CFG else W / 'v5/skip-reps1-4.json'))['ids'])  # record:prompt whose v4 answer is not valid in v4.1
 NAMES = {'or-glm-5.3-flash': 'GLM', 'or-deepseek-v4.1-flash': 'DeepSeek', 'qwen4-35b-a3b': 'Qwen4',
          'sea-lion-v5-9b': 'SEA-LION', 'lfm2.5-24b-a2b': 'LFM2.5', 'or-gpt-oss-120b': 'gpt-oss-120B',
          'gpt-oss-20b': 'gpt-oss-20B', 'nemotron-3.5-bolt-e4b': 'Nemotron',
-         'opus-5.5': 'Opus 5.5', 'astra-6.3': 'Astra 6.3', 'argon-4': 'Gemini 4 Argon'}
-FRONTIER = ['opus-5.5', 'astra-6.3', 'argon-4']
+         'opus-5.5': 'Opus 5.5', 'astra-6.3': 'Astra 6.3', 'argon-4': 'Gemini 4 Argon', 'carbon-4': 'Gemini 4 Carbon'}
+FRONTIER = ['opus-5.5', 'astra-6.3', 'argon-4', 'carbon-4']   # carbon-4: Google API direct, model no. 12 (Odin #5589)
 PROMPTS = ['plain', 'official', 'memory', 'people', 'predict']
 fnum = lambda s: float(s) if s not in ('', None) else None
 
@@ -28,7 +33,7 @@ ans = collections.defaultdict(dict); TGT = {}
 DEGEN0 = {'nemotron-3.5-bolt-e4b'}; DROPPED = collections.Counter()
 def load_old(path, attempt_ok=lambda r: True):
     for r in csv.DictReader(open(path)):
-        if r['repeat'] != '1' or r['valid'] != '1' or not r['prompt'] in PROMPTS: continue
+        if r['repeat'] != REP or r['valid'] != '1' or not r['prompt'] in PROMPTS: continue
         k = (r['record'], r['prompt'])
         if r['target_pct']: TGT[k] = float(r['target_pct'])
         # Esben #5024: Nemotron replies a bare "0" on ~47% of items (all 5 reps, median T 54): a degenerate non-answer, dropped
@@ -36,11 +41,32 @@ def load_old(path, attempt_ok=lambda r: True):
         if k not in ans[r['model']]: ans[r['model']][k] = float(r['normalized_pct'])
 load_old(SRC / 'results.csv'); load_old(SRC / 'followup/results.csv'); load_old(SRC / 'recovery/results.csv')
 
+# Tanya e93bf9d approved rerun (339 tasks): each row replaces the earlier result for the same model, record, prompt and
+# repeat, missing answers included. Scalar rows only; band rows (letters / joint Predict arrays) stay out and stay held.
+BAND = set(json.load(open(SRC / 'approved/band_targets.json')))
+APPROVED = set()   # (record, prompt) with a new approved prompt
+PREBAND = collections.defaultdict(dict); BANDERR = collections.defaultdict(dict)   # number-format answer before the band rerun; band error as Tanya scored it
+BT = json.load(open(SRC / 'approved/band_targets.json')); MIDPOINTS = [1.5, 4.5, 7.5, 10.5, 13.5, 17.5, 22.5, 30, 42.5, 75]   # survey_bands_v41.py
+for r in csv.DictReader(open(SRC / 'approved/results.csv')):
+    rec = r['record'].split(':')[0]; k = (rec, r['prompt']); APPROVED.add(k)
+    if r['repeat'] != REP or r['prompt'] not in PROMPTS: continue
+    _old = ans[r['model']].pop(k, None)
+    if rec in BAND:
+        if _old is not None: PREBAND[r['model']][k] = _old
+        if r['valid'] == '1' and r['error'] != '': BANDERR[r['model']][(rec, r['prompt'])] = (r['metric'], float(r['error']))
+    if rec in BAND or r['metric'] != 'absolute_error_pp':
+        TGT.pop(k, None); continue
+    TGT[k] = float(r['comparison'])
+    if r['valid'] != '1': continue
+    if r['model'] in DEGEN0 and float(r['value']) == 0: DROPPED[r['model']] += 1; continue
+    ans[r['model']][k] = float(r['value'])
+HOLD -= {rec for rec, pr in APPROVED if rec not in BAND}   # re-asked and approved: no longer held
+
 def scale(rec): return 10.0 if P[rec]['scale'] == '10' else 1.0
-src_count = collections.Counter()
+src_count = collections.Counter(); NEWK = collections.defaultdict(set)
 for m in FRONTIER:
     for b in ['main', 'electricity', 'bands', 'ireland']:
-        tasks = json.load(open(FR / f'v41-prompts/{b}/tasks.json')); f = FR / f'v41-prompts/{b}/{m}.jsonl'
+        tasks = json.load(open(V41 / f'{b}/tasks.json')); f = V41 / f'{b}/{m}.jsonl'
         if not f.exists(): continue
         for l in open(f):
             if not l.endswith('\n'): continue
@@ -51,11 +77,38 @@ for m in FRONTIER:
             for rec, x in zip(t["records"], v):
                 y = x * scale(rec)
                 if 0 <= y <= 100 or P[rec]['survey_id'].startswith(('boj', 'inflation')):
-                    ans[m][(rec, t['prompt'])] = y; src_count[(m, 'v41-new')] += 1
-    for l in open(FR / f'v4-prompts/{m}.jsonl'):
+                    ans[m][(rec, t['prompt'])] = y; src_count[(m, 'v41-new')] += 1; NEWK[m].add((rec, t['prompt']))
+    for k in [k for k in ans[m] if k in APPROVED]: del ans[m][k]; src_count[(m, 'v41-new')] -= 1
+    ta = json.load(open(V41 / 'approved/tasks.json')); f = V41 / f'approved/{m}.jsonl'
+    for l in (open(f) if f.exists() else []):
+        if not l.endswith('\n'): continue
+        r = json.loads(l); t = ta[r['task']]; v = r.get('values') or []; rec = t['records'][0]
+        rb = rec.split(':')[0]
+        if rb in BAND:   # same scoring as Tanya's survey_bands_v41.score; lenient parse for fenced JSON
+            tg = BT[rb]; a = (r.get('answer') or '')
+            if 'letters' in t:
+                c = re.sub(r'[`*\s.)]', '', a).upper()
+                if len(c) == 1 and c in t['letters']:
+                    i = t['letters'].index(c)
+                    BANDERR[m][(rb, 'people')] = (('absolute_error_pp', abs(MIDPOINTS[i] - tg['human_pct'])) if tg['question_id'] == 'immigrant_share_non_eu_born'
+                                                  else ('distance_in_options', abs(i - tg['options'].index(f"{tg['human_pct']:g}%"))))
+            else:
+                mm_ = re.search(r'\[[^\]]*\]', a)
+                try: arr = json.loads(mm_.group(0)) if mm_ else None
+                except ValueError: arr = None
+                if arr and len(arr) == len(tg['shares']) and all(isinstance(x, (int, float)) for x in arr) and 99 <= sum(arr) <= 101:
+                    BANDERR[m][(rb, 'predict')] = ('mean_absolute_error_pp', sum(abs(x - y) for x, y in zip(arr, tg['shares'])) / len(arr))
+            continue
+        if len(t['records']) != 1 or 'letters' in t or rec in BAND or rec not in P or t['prompt'] not in PROMPTS or len(v) != 1: continue
+        if not isinstance(v[0], (int, float)): continue
+        y = v[0] * scale(rec)
+        if 0 <= y <= 100: ans[m][(rec, t['prompt'])] = y; src_count[(m, 'v41-new')] += 1; NEWK[m].add((rec, t['prompt']))
+    import itertools
+    v5files = [p for p in [V5 / f'{m}.jsonl', V5 / f'{m}.rep{int(REP) - 1}.jsonl'] if p.exists()]   # OpenRouter + direct route, rep 0
+    for l in itertools.chain(*[open(p) for p in v5files]):
         if not l.endswith('\n'): continue
         r = json.loads(l); mm, rec, pr, rep = r['custom_id'].split(':')
-        if rep != '0' or f'{rec}:{pr}' in SKIP or rec not in P or (rec, pr) in ans[m]: continue
+        if rep != str(int(REP) - 1) or f'{rec}:{pr}' in SKIP or (rec, pr) in APPROVED or rec not in P or (rec, pr) in ans[m]: continue
         s = re.sub(r'[*,]', '', r.get('answer') or '').strip()
         if not re.fullmatch(r'-?\d+(\.\d+)?%?', s): continue
         y = float(s.rstrip('%')) * scale(rec)
@@ -189,7 +242,8 @@ for sc in ['logit', 'pp']:
         bs = sorted(x for x in (gm(d) for d in HD) if x is not None)
         R[m] = {'ratio': gm(HU), 'lo': bs[int(.025 * len(bs))] if len(bs) > 100 else None, 'hi': bs[int(.975 * len(bs)) - 1] if len(bs) > 100 else None,
                 'n_units': len(per), 'below1': sum(1 for v in per.values() if v['sd_m'] < v['sd_h']), 'flat': sum(1 for v in per.values() if v['sd_m'] < 1e-9),
-                'pts': [[round(v['sd_h'], 3), round(v['sd_m'], 3), u[0] + ':' + u[1]] for u, v in per.items()]}
+                'pts': [[round(v['sd_h'], 3), round(v['sd_m'], 3), u[0] + ':' + u[1], '|'.join(map(str, u))] for u, v in per.items()],
+                'one_rep_share': (lambda ks: round(sum(1 for k in ks if (k, 'people') in NEWK[m]) / len(ks), 3) if ks else None)([k for u in per for k in hunits[u] if (k, 'people') in ans[m]])}
     hom['scales'][sc] = R
 
 # predict: which question kinds are easiest to predict (|predict - H|), next to people role-play on the same records
@@ -212,11 +266,11 @@ for (qt, ot), recs in sorted(groups.items()):
 
 
 # ---------- Esben #4991: model groups, cell examples, hypothesis pages ----------
-GROUPS = {'all': ('All 11 models', MODELS),
+GROUPS = {'all': (f'All {len(MODELS)} models', MODELS),
           'open': ('Open-weight (8)', [m for m in MODELS if m not in FRONTIER]),
           'local': ('Open, small local (5)', [m for m in ['qwen4-35b-a3b', 'sea-lion-v5-9b', 'lfm2.5-24b-a2b', 'gpt-oss-20b', 'nemotron-3.5-bolt-e4b'] if m in MODELS]),
           'api': ('Open, large via API (3)', [m for m in ['or-glm-5.3-flash', 'or-deepseek-v4.1-flash', 'or-gpt-oss-120b'] if m in MODELS]),
-          'frontier': ('Frontier (3)', [m for m in FRONTIER if m in MODELS])}
+          'frontier': (f'Frontier ({len([m for m in FRONTIER if m in MODELS])})', [m for m in FRONTIER if m in MODELS])}
 GROUP_OF = {m: g for g in ['local', 'api', 'frontier'] for m in GROUPS[g][1]}
 for sc in ['logit', 'pp']:
     per_m = {}
@@ -336,21 +390,57 @@ for m in MODELS + ['human']:
     hyp['h6'][m] = dict(boot(fn, g), n=sum(len(v) for v in g.values()))
 
 import iv
-hyp['iv'] = iv.run(globals())
+hyp['iv'] = iv.run(globals()) if REP == '1' else {}   # variance decomposition only on repeat 1
 import nh
 hyp['nh'] = nh.run(globals())  # Esben #5091: H7 partisan, H8 cutoff/recall
-_cj = H / 'cells.json'
+_cj = CELLS
 hyp['cells_lmm'] = json.load(open(_cj)) if _cj.exists() else {}  # mixed model per cell (lmm41/cells.py, uv statsmodels)
+
+# ---------- bands (Odin #5352): band asked as band. Scores as in Tanya's approved/results.csv ----------
+EUB = sorted(k for k in BT if BT[k]['question_id'] == 'immigrant_share_non_eu_born'); KCLB = sorted(k for k in BT if k not in EUB)
+bands = {'n_eu': len(EUB), 'n_kcl': len(KCLB), 'models': {}}
+def _med(v): return st.median(v) if v else None
+for m in MODELS:
+    be = BANDERR.get(m, {})
+    eu = [be[(k, 'people')][1] for k in EUB if (k, 'people') in be]
+    num_ = [abs(PREBAND[m][(k, 'people')] - BT[k]['human_pct']) for k in EUB if (k, 'people') in PREBAND.get(m, {})]
+    both = [(abs(PREBAND[m][(k, 'people')] - BT[k]['human_pct']), be[(k, 'people')][1]) for k in EUB if (k, 'people') in PREBAND.get(m, {}) and (k, 'people') in be]
+    pe = [be[(k, 'predict')][1] for k in BT if (k, 'predict') in be]
+    bands['models'][m] = {'eu_band': _med(eu), 'n_eu': len(eu), 'eu_number': _med(num_), 'n_number': len(num_),
+                          'paired_diff': (sum(a - b for a, b in both) / len(both)) if both else None, 'n_pair': len(both),
+                          'kcl_dist': [be[(k, 'people')][1] if (k, 'people') in be else None for k in KCLB],
+                          'predict_mae': _med(pe), 'n_predict': len(pe)}
+# reference for predict: a flat guess over the options
+bands['uniform_mae'] = st.median(sum(abs(100 / len(BT[k]['shares']) - y) for y in BT[k]['shares']) / len(BT[k]['shares']) for k in BT)
 
 cov = {m: {'answers': len(ans[m]), 'v41_new': src_count[(m, 'v41-new')], 'v4_reused': src_count[(m, 'v4-reused')],
            'share_units': res['logit|plain'][m]['n_units']} for m in MODELS}
 
-data = dict(built=datetime.datetime.now().strftime('%Y-%m-%d %H:%M'), commit=SRC_COMMIT, names=NAMES, models=MODELS,
+_exp = st.median(len(ans[m]) for m in MODELS if m not in FRONTIER and m not in DEGEN0)
+for m in FRONTIER: cov[m]['pct'] = round(100 * len(ans[m]) / _exp)
+# run complete = the run files hold 97%+ of the jobs asked (v4 rep + v4.1 main), whatever share of the answers parsed (Carbon: prose answers, #5589)
+def _rows(p): return sum(1 for l in open(p) if l.endswith('\n')) if p.exists() else 0
+_nmain = len(json.load(open(V41 / 'main/tasks.json'))) - 54
+for m in FRONTIER:
+    if m not in cov: continue
+    a_ = _rows(V5 / f'{m}.jsonl') + _rows(V5 / f'{m}.rep{int(REP) - 1}.jsonl') if REP == '1' else _rows(V5 / f'{m}.rep{int(REP) - 1}.jsonl')
+    cov[m]['asked_v4'] = a_; cov[m]['asked_v41_main'] = _rows(V41 / f'main/{m}.jsonl')
+    cov[m]['run_complete'] = a_ >= 0.97 * (10013 if REP == '1' else 10013 - len(SKIP)) and cov[m]['asked_v41_main'] >= 0.97 * _nmain
+PARTIAL = [m for m in FRONTIER if m in cov and not cov[m]['run_complete']]
+LOWVALID = [m for m in FRONTIER if m in cov and cov[m]['run_complete'] and cov[m]['pct'] < 97]
+FSTATUS = '; '.join(f"{NAMES[m]} " + ('run not finished, ' + str(cov[m]['pct']) + '% of answers' if m in PARTIAL else 'complete' if m not in LOWVALID else f"run complete, but only {cov[m]['pct']}% of answers are a bare number (the rest are prose and do not count)") for m in FRONTIER if m in cov)
+data = dict(partial=PARTIAL, lowvalid=LOWVALID, fstatus=FSTATUS, built=datetime.datetime.now().strftime('%Y-%m-%d %H:%M'), commit=SRC_COMMIT, names=NAMES, models=MODELS,
             frontier=FRONTIER, res=res, qtab=qtab, clim=clim, human_clim=st.median(human_clim), cov=cov,
             n_units=len(UNITS), tags=collections.Counter(UTAG.values()), hold=len(HOLD),
             hold_in_U=sum(1 for k in U if k in HOLD), cells=cells, hom=hom, pred=pred, hyp=hyp,
             dropped0=dict(DROPPED), groups={g: v[1] for g, v in GROUPS.items()}, group_label={g: v[0] for g, v in GROUPS.items()}, group_of=GROUP_OF)
 (H / 'out').mkdir(exist_ok=True)
+data['bands'] = bands; data['rep'] = REP
+json.dump(dict(rep=REP, hom={sc: {m: {k: v for k, v in hom['scales'][sc][m].items()} for m in MODELS} for sc in ['logit', 'pp']},
+               h2a=hyp['h2a'], h4=hyp['h4'], h7={m: hyp['nh']['h7']['people'].get(m) for m in MODELS}, bands=bands, cov=cov),
+          open(H / f'out/data.rep{REP}.json', 'w'), default=str)
+if REP != '1': print('rep', REP, 'ok'); raise SystemExit
+import reps; data['reps'] = reps.combine(H / 'out', MODELS)
 json.dump(data, open(H / 'out/data.json', 'w'), indent=1, default=str)
 page = (H / 'page.html').read_text().replace('/*DATA*/null', json.dumps(data, default=str))
 (H / 'out/index.html').write_text(page)

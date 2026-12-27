@@ -3,7 +3,7 @@ Outcome: |answer - reference| in pp (reference = target_pct for that prompt: T f
 Fixed: model, question_type, prompt (+ model x prompt). Random: study (survey_id) intercept, country as variance component.
 Excludes held records and climate surveys. Repeat 1 only. Working tool, not paper numbers."""
 import sys, json, pathlib, collections
-D = pathlib.Path(__file__).resolve().parent
+D = pathlib.Path(__file__).resolve().parent.parent / 'dash41'
 src = (D / 'build.py').read_text(); src = src[:src.index('MODELS = ')] + 'MODELS = [m for m in NAMES if m in ans]\n'
 src = src.replace("pathlib.Path(__file__).resolve().parent", f"pathlib.Path({str(D)!r})")
 g = {}; sys.path.insert(0, str(D)); exec(src, g)
