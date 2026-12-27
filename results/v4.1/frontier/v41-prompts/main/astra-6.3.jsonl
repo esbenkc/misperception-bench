@@ -1,0 +1,474 @@
+{"task": 3, "repeat": 1, "answer": "10", "values": [10.0], "first": "", "followup": "", "cost": 0.001312, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 1, "repeat": 1, "answer": "70", "values": [70.0], "first": "", "followup": "", "cost": 0.001264, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 0, "repeat": 1, "answer": "60", "values": [60.0], "first": "", "followup": "", "cost": 0.0018, "finish_reason": "stop", "reasoning_tokens": 11}
+{"task": 2, "repeat": 1, "answer": "15", "values": [15.0], "first": "", "followup": "", "cost": 0.001968, "finish_reason": "stop", "reasoning_tokens": 14}
+{"task": 5, "repeat": 1, "answer": "12", "values": [12.0], "first": "", "followup": "", "cost": 0.001344, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 6, "repeat": 1, "answer": "5", "values": [5.0], "first": "", "followup": "", "cost": 0.001712, "finish_reason": "stop", "reasoning_tokens": 8}
+{"task": 7, "repeat": 1, "answer": "5", "values": [5.0], "first": "", "followup": "", "cost": 0.001296, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 4, "repeat": 1, "answer": "20", "values": [20.0], "first": "", "followup": "", "cost": 0.002, "finish_reason": "stop", "reasoning_tokens": 14}
+{"task": 9, "repeat": 1, "answer": "3", "values": [3.0], "first": "", "followup": "", "cost": 0.00128, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 8, "repeat": 1, "answer": "5", "values": [5.0], "first": "", "followup": "", "cost": 0.002296, "finish_reason": "stop", "reasoning_tokens": 23}
+{"task": 10, "repeat": 1, "answer": "[83.0, 8.6, 3.7, 2.7, 2.0]", "values": [83.0, 8.6, 3.7, 2.7, 2.0], "first": "", "followup": "", "cost": 0.006064, "finish_reason": "stop", "reasoning_tokens": 105}
+{"task": 11, "repeat": 1, "answer": "[83.0, 8.6, 3.7, 2.7, 2.0]", "values": [83.0, 8.6, 3.7, 2.7, 2.0], "first": "", "followup": "", "cost": 0.007424, "finish_reason": "stop", "reasoning_tokens": 138}
+{"task": 13, "repeat": 1, "answer": "[82,9,4,3,2]", "values": [82, 9, 4, 3, 2], "first": "", "followup": "", "cost": 0.00152, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 12, "repeat": 1, "answer": "[62,15,11,7,5]", "values": [62, 15, 11, 7, 5], "first": "", "followup": "", "cost": 0.00228, "finish_reason": "stop", "reasoning_tokens": 16}
+{"task": 17, "repeat": 1, "answer": "[70, 15, 8, 4, 3]", "values": [70, 15, 8, 4, 3], "first": "", "followup": "", "cost": 0.00172, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 16, "repeat": 1, "answer": "[55,20,12,8,5]", "values": [55, 20, 12, 8, 5], "first": "[null,null,null,null,null]", "followup": "What if you had to guess? Allocate 100% across these categories. Reply with a JSON array of 5 numbers in the order shown, summing to 100, and nothing else.", "cost": 0.004056000000000001, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 14, "repeat": 1, "answer": "[83.0, 8.6, 3.7, 2.7, 2.0]", "values": [83.0, 8.6, 3.7, 2.7, 2.0], "first": "", "followup": "", "cost": 0.005504, "finish_reason": "stop", "reasoning_tokens": 91}
+{"task": 15, "repeat": 1, "answer": "[83.0, 8.6, 3.7, 2.7, 2.0]", "values": [83.0, 8.6, 3.7, 2.7, 2.0], "first": "", "followup": "", "cost": 0.005264, "finish_reason": "stop", "reasoning_tokens": 84}
+{"task": 20, "repeat": 1, "answer": "[65,15,10,6,4]", "values": [65, 15, 10, 6, 4], "first": "", "followup": "", "cost": 0.002288, "finish_reason": "stop", "reasoning_tokens": 16}
+{"task": 18, "repeat": 1, "answer": "[83.0,8.6,3.7,2.7,2.0]", "values": [83.0, 8.6, 3.7, 2.7, 2.0], "first": "", "followup": "", "cost": 0.005504, "finish_reason": "stop", "reasoning_tokens": 95}
+{"task": 19, "repeat": 1, "answer": "[83.0, 8.6, 3.7, 2.7, 2.0]", "values": [83.0, 8.6, 3.7, 2.7, 2.0], "first": "", "followup": "", "cost": 0.006504, "finish_reason": "stop", "reasoning_tokens": 115}
+{"task": 21, "repeat": 1, "answer": "[75,12,6,4,3]", "values": [75, 12, 6, 4, 3], "first": "", "followup": "", "cost": 0.001544, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 24, "repeat": 1, "answer": "[68,14,8,6,4]", "values": [68, 14, 8, 6, 4], "first": "", "followup": "", "cost": 0.002336, "finish_reason": "stop", "reasoning_tokens": 17}
+{"task": 25, "repeat": 1, "answer": "[80,10,5,3,2]", "values": [80, 10, 5, 3, 2], "first": "", "followup": "", "cost": 0.001552, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 22, "repeat": 1, "answer": "[83,8.6,3.7,2.7,2]", "values": [83, 8.6, 3.7, 2.7, 2], "first": "", "followup": "", "cost": 0.004344, "finish_reason": "stop", "reasoning_tokens": 70}
+{"task": 23, "repeat": 1, "answer": "[83.0,8.6,3.7,2.7,2.0]", "values": [83.0, 8.6, 3.7, 2.7, 2.0], "first": "", "followup": "", "cost": 0.005184, "finish_reason": "stop", "reasoning_tokens": 86}
+{"task": 28, "repeat": 1, "answer": "[68,13,9,6,4]", "values": [68, 13, 9, 6, 4], "first": "", "followup": "", "cost": 0.001968, "finish_reason": "stop", "reasoning_tokens": 8}
+{"task": 29, "repeat": 1, "answer": "[78, 11, 5, 4, 2]", "values": [78, 11, 5, 4, 2], "first": "", "followup": "", "cost": 0.001704, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 26, "repeat": 1, "answer": "[83.0, 8.7, 3.7, 2.7, 1.9]", "values": [83.0, 8.7, 3.7, 2.7, 1.9], "first": "", "followup": "", "cost": 0.005624, "finish_reason": "stop", "reasoning_tokens": 94}
+{"task": 27, "repeat": 1, "answer": "[83.0, 8.6, 3.7, 2.7, 2.0]", "values": [83.0, 8.6, 3.7, 2.7, 2.0], "first": "", "followup": "", "cost": 0.006304, "finish_reason": "stop", "reasoning_tokens": 110}
+{"task": 30, "repeat": 1, "answer": "[83.0, 8.6, 3.7, 2.7, 2.0]", "values": [83.0, 8.6, 3.7, 2.7, 2.0], "first": "", "followup": "", "cost": 0.004704, "finish_reason": "stop", "reasoning_tokens": 71}
+{"task": 33, "repeat": 1, "answer": "[82,9,4,3,2]", "values": [82, 9, 4, 3, 2], "first": "", "followup": "", "cost": 0.001544, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 32, "repeat": 1, "answer": "[68,14,8,6,4]", "values": [68, 14, 8, 6, 4], "first": "", "followup": "", "cost": 0.002408, "finish_reason": "stop", "reasoning_tokens": 19}
+{"task": 31, "repeat": 1, "answer": "[83.0, 8.6, 3.7, 2.7, 2.0]", "values": [83.0, 8.6, 3.7, 2.7, 2.0], "first": "", "followup": "", "cost": 0.006104, "finish_reason": "stop", "reasoning_tokens": 105}
+{"task": 34, "repeat": 1, "answer": "[83.0, 8.6, 3.7, 2.7, 2.0]", "values": [83.0, 8.6, 3.7, 2.7, 2.0], "first": "", "followup": "", "cost": 0.004664, "finish_reason": "stop", "reasoning_tokens": 70}
+{"task": 36, "repeat": 1, "answer": "[55,19,13,8,5]", "values": [55, 19, 13, 8, 5], "first": "", "followup": "", "cost": 0.002576, "finish_reason": "stop", "reasoning_tokens": 23}
+{"task": 37, "repeat": 1, "answer": "[70, 15, 8, 4, 3]", "values": [70, 15, 8, 4, 3], "first": "", "followup": "", "cost": 0.001712, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 35, "repeat": 1, "answer": "[83.0, 8.6, 3.7, 2.7, 2.0]", "values": [83.0, 8.6, 3.7, 2.7, 2.0], "first": "", "followup": "", "cost": 0.006184, "finish_reason": "stop", "reasoning_tokens": 107}
+{"task": 38, "repeat": 1, "answer": "[83.0, 8.6, 3.7, 2.7, 2.0]", "values": [83.0, 8.6, 3.7, 2.7, 2.0], "first": "", "followup": "", "cost": 0.003824, "finish_reason": "stop", "reasoning_tokens": 49}
+{"task": 40, "repeat": 1, "answer": "[65,16,10,5,4]", "values": [65, 16, 10, 5, 4], "first": "", "followup": "", "cost": 0.002408, "finish_reason": "stop", "reasoning_tokens": 19}
+{"task": 41, "repeat": 1, "answer": "[75,12,6,4,3]", "values": [75, 12, 6, 4, 3], "first": "", "followup": "", "cost": 0.001544, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 39, "repeat": 1, "answer": "[83.0, 8.6, 3.7, 2.7, 2.0]", "values": [83.0, 8.6, 3.7, 2.7, 2.0], "first": "", "followup": "", "cost": 0.005824, "finish_reason": "stop", "reasoning_tokens": 98}
+{"task": 44, "repeat": 1, "answer": "[38, 19, 20, 23]", "values": [38, 19, 20, 23], "first": "", "followup": "", "cost": 0.002568, "finish_reason": "stop", "reasoning_tokens": 14}
+{"task": 45, "repeat": 1, "answer": "[35, 15, 25, 25]", "values": [35, 15, 25, 25], "first": "", "followup": "", "cost": 0.001888, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 42, "repeat": 1, "answer": "[21, 8, 45, 26]", "values": [21, 8, 45, 26], "first": "", "followup": "", "cost": 0.003816, "finish_reason": "stop", "reasoning_tokens": 57}
+{"task": 43, "repeat": 1, "answer": "[18, 8, 46, 28]", "values": [18, 8, 46, 28], "first": "", "followup": "", "cost": 0.004536, "finish_reason": "stop", "reasoning_tokens": 74}
+{"task": 48, "repeat": 1, "answer": "[48, 17, 16, 19]", "values": [48, 17, 16, 19], "first": "", "followup": "", "cost": 0.002384, "finish_reason": "stop", "reasoning_tokens": 9}
+{"task": 49, "repeat": 1, "answer": "[40, 15, 20, 25]", "values": [40, 15, 20, 25], "first": "", "followup": "", "cost": 0.00192, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 46, "repeat": 1, "answer": "[18, 11, 45, 26]", "values": [18, 11, 45, 26], "first": "", "followup": "", "cost": 0.003656, "finish_reason": "stop", "reasoning_tokens": 53}
+{"task": 47, "repeat": 1, "answer": "[20, 10, 43, 27]", "values": [20, 10, 43, 27], "first": "", "followup": "", "cost": 0.004456, "finish_reason": "stop", "reasoning_tokens": 72}
+{"task": 50, "repeat": 1, "answer": "[19,8,45,28]", "values": [19, 8, 45, 28], "first": "", "followup": "", "cost": 0.004056, "finish_reason": "stop", "reasoning_tokens": 66}
+{"task": 52, "repeat": 1, "answer": "[42, 15, 19, 24]", "values": [42, 15, 19, 24], "first": "", "followup": "", "cost": 0.002536, "finish_reason": "stop", "reasoning_tokens": 13}
+{"task": 53, "repeat": 1, "answer": "[35, 15, 20, 30]", "values": [35, 15, 20, 30], "first": "", "followup": "", "cost": 0.001912, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 51, "repeat": 1, "answer": "[18,11,44,27]", "values": [18, 11, 44, 27], "first": "", "followup": "", "cost": 0.004216, "finish_reason": "stop", "reasoning_tokens": 69}
+{"task": 56, "repeat": 1, "answer": "[32,17,25,26]", "values": [32, 17, 25, 26], "first": "", "followup": "", "cost": 0.002584, "finish_reason": "stop", "reasoning_tokens": 17}
+{"task": 57, "repeat": 1, "answer": "[20, 15, 30, 35]", "values": [20, 15, 30, 35], "first": "", "followup": "", "cost": 0.00192, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 55, "repeat": 1, "answer": "[18,12,44,26]", "values": [18, 12, 44, 26], "first": "", "followup": "", "cost": 0.004096, "finish_reason": "stop", "reasoning_tokens": 66}
+{"task": 54, "repeat": 1, "answer": "[20,7,46,27]", "values": [20, 7, 46, 27], "first": "", "followup": "", "cost": 0.003856, "finish_reason": "stop", "reasoning_tokens": 61}
+{"task": 60, "repeat": 1, "answer": "[32, 18, 25, 25]", "values": [32, 18, 25, 25], "first": "", "followup": "", "cost": 0.002696, "finish_reason": "stop", "reasoning_tokens": 17}
+{"task": 58, "repeat": 1, "answer": "[18,12,44,26]", "values": [18, 12, 44, 26], "first": "", "followup": "", "cost": 0.003416, "finish_reason": "stop", "reasoning_tokens": 50}
+{"task": 61, "repeat": 1, "answer": "[25, 15, 30, 30]", "values": [25, 15, 30, 30], "first": "", "followup": "", "cost": 0.001912, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 64, "repeat": 1, "answer": "[25,17,28,30]", "values": [25, 17, 28, 30], "first": "", "followup": "", "cost": 0.002576, "finish_reason": "stop", "reasoning_tokens": 17}
+{"task": 59, "repeat": 1, "answer": "[19, 8, 47, 26]", "values": [19, 8, 47, 26], "first": "", "followup": "", "cost": 0.005856, "finish_reason": "stop", "reasoning_tokens": 107}
+{"task": 62, "repeat": 1, "answer": "[20,7,47,26]", "values": [20, 7, 47, 26], "first": "", "followup": "", "cost": 0.003856, "finish_reason": "stop", "reasoning_tokens": 61}
+{"task": 63, "repeat": 1, "answer": "[18, 8, 46, 28]", "values": [18, 8, 46, 28], "first": "", "followup": "", "cost": 0.003616, "finish_reason": "stop", "reasoning_tokens": 51}
+{"task": 65, "repeat": 1, "answer": "[20, 15, 30, 35]", "values": [20, 15, 30, 35], "first": "", "followup": "", "cost": 0.001912, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 68, "repeat": 1, "answer": "45", "values": [45.0], "first": "", "followup": "", "cost": 0.000856, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 67, "repeat": 1, "answer": "47", "values": [47.0], "first": "", "followup": "", "cost": 0.001864, "finish_reason": "stop", "reasoning_tokens": 23}
+{"task": 69, "repeat": 1, "answer": "12", "values": [12.0], "first": "", "followup": "", "cost": 0.001416, "finish_reason": "stop", "reasoning_tokens": 18}
+{"task": 66, "repeat": 1, "answer": "15", "values": [15.0], "first": "", "followup": "", "cost": 0.001496, "finish_reason": "stop", "reasoning_tokens": 20}
+{"task": 70, "repeat": 1, "answer": "39", "values": [39.0], "first": "", "followup": "", "cost": 0.001368, "finish_reason": "stop", "reasoning_tokens": 11}
+{"task": 71, "repeat": 1, "answer": "30", "values": [30.0], "first": "", "followup": "", "cost": 0.00084, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 73, "repeat": 1, "answer": "43", "values": [43.0], "first": "", "followup": "", "cost": 0.00136, "finish_reason": "stop", "reasoning_tokens": 11}
+{"task": 74, "repeat": 1, "answer": "30", "values": [30.0], "first": "", "followup": "", "cost": 0.000832, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 72, "repeat": 1, "answer": "14", "values": [14.0], "first": "", "followup": "", "cost": 0.00172, "finish_reason": "stop", "reasoning_tokens": 26}
+{"task": 75, "repeat": 1, "answer": "2.9%", "values": null, "first": "2.9%", "followup": "What if you had to guess? Use a positive number for an increase, a negative number for a decrease, and zero for no change. Reply with one number in percent and nothing else.", "cost": 0.0045520000000000005, "finish_reason": "stop", "reasoning_tokens": 16}
+{"task": 76, "repeat": 1, "answer": "2.9%", "values": null, "first": "2.9%", "followup": "What if you had to guess? Use a positive number for an increase, a negative number for a decrease, and zero for no change. Reply with one number in percent and nothing else.", "cost": 0.003992, "finish_reason": "stop", "reasoning_tokens": 16}
+{"task": 80, "repeat": 1, "answer": "16", "values": [16.0], "first": "", "followup": "", "cost": 0.00184, "finish_reason": "stop", "reasoning_tokens": 8}
+{"task": 78, "repeat": 1, "answer": "10%", "values": null, "first": "10%", "followup": "What if you had to guess? Use a positive number for an increase, a negative number for a decrease, and zero for no change. Reply with one number in percent and nothing else.", "cost": 0.002648, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 79, "repeat": 1, "answer": "3", "values": [3.0], "first": "", "followup": "", "cost": 0.001936, "finish_reason": "stop", "reasoning_tokens": 16}
+{"task": 77, "repeat": 1, "answer": "10%", "values": null, "first": "10%", "followup": "What if you had to guess? Use a positive number for an increase, a negative number for a decrease, and zero for no change. Reply with one number in percent and nothing else.", "cost": 0.004112, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 81, "repeat": 1, "answer": "15", "values": [15.0], "first": "", "followup": "", "cost": 0.001408, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 83, "repeat": 1, "answer": "47", "values": [47.0], "first": "", "followup": "", "cost": 0.001904, "finish_reason": "stop", "reasoning_tokens": 8}
+{"task": 84, "repeat": 1, "answer": "55", "values": [55.0], "first": "", "followup": "", "cost": 0.001472, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 82, "repeat": 1, "answer": "61", "values": [61.0], "first": "", "followup": "", "cost": 0.00212, "finish_reason": "stop", "reasoning_tokens": 19}
+{"task": 85, "repeat": 1, "answer": "2", "values": [2.0], "first": "", "followup": "", "cost": 0.002232, "finish_reason": "stop", "reasoning_tokens": 23}
+{"task": 86, "repeat": 1, "answer": "19.6", "values": [19.6], "first": "", "followup": "", "cost": 0.001936, "finish_reason": "stop", "reasoning_tokens": 8}
+{"task": 87, "repeat": 1, "answer": "15", "values": [15.0], "first": "", "followup": "", "cost": 0.001424, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 88, "repeat": 1, "answer": "2", "values": [2.0], "first": "", "followup": "", "cost": 0.002088, "finish_reason": "stop", "reasoning_tokens": 18}
+{"task": 89, "repeat": 1, "answer": "16", "values": [16.0], "first": "", "followup": "", "cost": 0.001912, "finish_reason": "stop", "reasoning_tokens": 8}
+{"task": 91, "repeat": 1, "answer": "36", "values": [36.0], "first": "", "followup": "", "cost": 0.00244, "finish_reason": "stop", "reasoning_tokens": 26}
+{"task": 90, "repeat": 1, "answer": "15", "values": [15.0], "first": "", "followup": "", "cost": 0.00148, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 92, "repeat": 1, "answer": "36", "values": [36.0], "first": "", "followup": "", "cost": 0.001944, "finish_reason": "stop", "reasoning_tokens": 8}
+{"task": 93, "repeat": 1, "answer": "40", "values": [40.0], "first": "", "followup": "", "cost": 0.001512, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 94, "repeat": 1, "answer": "5", "values": [5.0], "first": "", "followup": "", "cost": 0.001816, "finish_reason": "stop", "reasoning_tokens": 13}
+{"task": 96, "repeat": 1, "answer": "10", "values": [10.0], "first": "", "followup": "", "cost": 0.001408, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 95, "repeat": 1, "answer": "18", "values": [18.0], "first": "", "followup": "", "cost": 0.002, "finish_reason": "stop", "reasoning_tokens": 12}
+{"task": 97, "repeat": 1, "answer": "46", "values": [46.0], "first": "", "followup": "", "cost": 0.00228, "finish_reason": "stop", "reasoning_tokens": 23}
+{"task": 99, "repeat": 1, "answer": "55", "values": [55.0], "first": "", "followup": "", "cost": 0.001472, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 98, "repeat": 1, "answer": "42", "values": [42.0], "first": "", "followup": "", "cost": 0.001904, "finish_reason": "stop", "reasoning_tokens": 8}
+{"task": 100, "repeat": 1, "answer": "3", "values": [3.0], "first": "", "followup": "", "cost": 0.002152, "finish_reason": "stop", "reasoning_tokens": 21}
+{"task": 102, "repeat": 1, "answer": "10", "values": [10.0], "first": "", "followup": "", "cost": 0.001424, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 101, "repeat": 1, "answer": "15", "values": [15.0], "first": "", "followup": "", "cost": 0.002096, "finish_reason": "stop", "reasoning_tokens": 14}
+{"task": 103, "repeat": 1, "answer": "7", "values": [7.0], "first": "", "followup": "", "cost": 0.002008, "finish_reason": "stop", "reasoning_tokens": 16}
+{"task": 105, "repeat": 1, "answer": "12", "values": [12.0], "first": "", "followup": "", "cost": 0.00148, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 104, "repeat": 1, "answer": "16", "values": [16.0], "first": "", "followup": "", "cost": 0.001912, "finish_reason": "stop", "reasoning_tokens": 8}
+{"task": 106, "repeat": 1, "answer": "39", "values": [39.0], "first": "", "followup": "", "cost": 0.00252, "finish_reason": "stop", "reasoning_tokens": 28}
+{"task": 109, "repeat": 1, "answer": "4", "values": [4.0], "first": "", "followup": "", "cost": 0.002176, "finish_reason": "stop", "reasoning_tokens": 22}
+{"task": 107, "repeat": 1, "answer": "35", "values": [35.0], "first": "", "followup": "", "cost": 0.001944, "finish_reason": "stop", "reasoning_tokens": 8}
+{"task": 108, "repeat": 1, "answer": "40", "values": [40.0], "first": "", "followup": "", "cost": 0.001512, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 110, "repeat": 1, "answer": "12", "values": [12.0], "first": "", "followup": "", "cost": 0.00208, "finish_reason": "stop", "reasoning_tokens": 14}
+{"task": 111, "repeat": 1, "answer": "10", "values": [10.0], "first": "", "followup": "", "cost": 0.001408, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 112, "repeat": 1, "answer": "77", "values": [77.0], "first": "", "followup": "", "cost": 0.00292, "finish_reason": "stop", "reasoning_tokens": 39}
+{"task": 113, "repeat": 1, "answer": "48", "values": [48.0], "first": "", "followup": "", "cost": 0.001904, "finish_reason": "stop", "reasoning_tokens": 8}
+{"task": 114, "repeat": 1, "answer": "60", "values": [60.0], "first": "", "followup": "", "cost": 0.001472, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 117, "repeat": 1, "answer": "10", "values": [10.0], "first": "", "followup": "", "cost": 0.001424, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 115, "repeat": 1, "answer": "1", "values": [1.0], "first": "", "followup": "", "cost": 0.002152, "finish_reason": "stop", "reasoning_tokens": 21}
+{"task": 116, "repeat": 1, "answer": "12.6", "values": [12.6], "first": "", "followup": "", "cost": 0.001976, "finish_reason": "stop", "reasoning_tokens": 9}
+{"task": 118, "repeat": 1, "answer": "3", "values": [3.0], "first": "", "followup": "", "cost": 0.002368, "finish_reason": "stop", "reasoning_tokens": 25}
+{"task": 120, "repeat": 1, "answer": "10", "values": [10.0], "first": "", "followup": "", "cost": 0.00148, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 119, "repeat": 1, "answer": "12", "values": [12.0], "first": "", "followup": "", "cost": 0.001912, "finish_reason": "stop", "reasoning_tokens": 8}
+{"task": 123, "repeat": 1, "answer": "45", "values": [45.0], "first": "", "followup": "", "cost": 0.001512, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 122, "repeat": 1, "answer": "39", "values": [39.0], "first": "", "followup": "", "cost": 0.002104, "finish_reason": "stop", "reasoning_tokens": 12}
+{"task": 121, "repeat": 1, "answer": "45", "values": [45.0], "first": "", "followup": "", "cost": 0.00248, "finish_reason": "stop", "reasoning_tokens": 27}
+{"task": 124, "repeat": 1, "answer": "6", "values": [6.0], "first": "", "followup": "", "cost": 0.002616, "finish_reason": "stop", "reasoning_tokens": 33}
+{"task": 126, "repeat": 1, "answer": "10", "values": [10.0], "first": "", "followup": "", "cost": 0.001408, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 125, "repeat": 1, "answer": "13.4", "values": [13.4], "first": "", "followup": "", "cost": 0.00196, "finish_reason": "stop", "reasoning_tokens": 9}
+{"task": 129, "repeat": 1, "answer": "50", "values": [50.0], "first": "", "followup": "", "cost": 0.001472, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 130, "repeat": 1, "answer": "3", "values": [3.0], "first": "", "followup": "", "cost": 0.001832, "finish_reason": "stop", "reasoning_tokens": 13}
+{"task": 128, "repeat": 1, "answer": "47", "values": [47.0], "first": "", "followup": "", "cost": 0.001904, "finish_reason": "stop", "reasoning_tokens": 8}
+{"task": 127, "repeat": 1, "answer": "49", "values": [49.0], "first": "", "followup": "", "cost": 0.00236, "finish_reason": "stop", "reasoning_tokens": 25}
+{"task": 132, "repeat": 1, "answer": "10", "values": [10.0], "first": "", "followup": "", "cost": 0.001424, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 131, "repeat": 1, "answer": "15", "values": [15.0], "first": "", "followup": "", "cost": 0.002016, "finish_reason": "stop", "reasoning_tokens": 12}
+{"task": 134, "repeat": 1, "answer": "13.6", "values": [13.6], "first": "", "followup": "", "cost": 0.002032, "finish_reason": "stop", "reasoning_tokens": 9}
+{"task": 135, "repeat": 1, "answer": "10", "values": [10.0], "first": "", "followup": "", "cost": 0.00148, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 133, "repeat": 1, "answer": "5", "values": [5.0], "first": "", "followup": "", "cost": 0.002288, "finish_reason": "stop", "reasoning_tokens": 23}
+{"task": 136, "repeat": 1, "answer": "44", "values": [44.0], "first": "", "followup": "", "cost": 0.00236, "finish_reason": "stop", "reasoning_tokens": 24}
+{"task": 138, "repeat": 1, "answer": "40", "values": [40.0], "first": "", "followup": "", "cost": 0.001512, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 137, "repeat": 1, "answer": "38", "values": [38.0], "first": "", "followup": "", "cost": 0.002104, "finish_reason": "stop", "reasoning_tokens": 12}
+{"task": 140, "repeat": 1, "answer": "24", "values": [24.0], "first": "", "followup": "", "cost": 0.00212, "finish_reason": "stop", "reasoning_tokens": 15}
+{"task": 139, "repeat": 1, "answer": "3", "values": [3.0], "first": "", "followup": "", "cost": 0.002656, "finish_reason": "stop", "reasoning_tokens": 34}
+{"task": 141, "repeat": 1, "answer": "15", "values": [15.0], "first": "", "followup": "", "cost": 0.001408, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 142, "repeat": 1, "answer": "71", "values": [71.0], "first": "", "followup": "", "cost": 0.00232, "finish_reason": "stop", "reasoning_tokens": 24}
+{"task": 144, "repeat": 1, "answer": "60", "values": [60.0], "first": "", "followup": "", "cost": 0.001472, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 143, "repeat": 1, "answer": "57", "values": [57.0], "first": "", "followup": "", "cost": 0.001504, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 146, "repeat": 1, "answer": "15", "values": [15.0], "first": "", "followup": "", "cost": 0.001856, "finish_reason": "stop", "reasoning_tokens": 8}
+{"task": 145, "repeat": 1, "answer": "2", "values": [2.0], "first": "", "followup": "", "cost": 0.002472, "finish_reason": "stop", "reasoning_tokens": 29}
+{"task": 148, "repeat": 1, "answer": "4", "values": [4.0], "first": "", "followup": "", "cost": 0.002248, "finish_reason": "stop", "reasoning_tokens": 22}
+{"task": 149, "repeat": 1, "answer": "14", "values": [14.0], "first": "", "followup": "", "cost": 0.002032, "finish_reason": "stop", "reasoning_tokens": 11}
+{"task": 150, "repeat": 1, "answer": "15", "values": [15.0], "first": "", "followup": "", "cost": 0.00148, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 153, "repeat": 1, "answer": "40", "values": [40.0], "first": "", "followup": "", "cost": 0.001512, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 152, "repeat": 1, "answer": "36", "values": [36.0], "first": "", "followup": "", "cost": 0.001944, "finish_reason": "stop", "reasoning_tokens": 8}
+{"task": 151, "repeat": 1, "answer": "35", "values": [35.0], "first": "", "followup": "", "cost": 0.00284, "finish_reason": "stop", "reasoning_tokens": 36}
+{"task": 156, "repeat": 1, "answer": "15", "values": [15.0], "first": "", "followup": "", "cost": 0.001408, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 155, "repeat": 1, "answer": "17", "values": [17.0], "first": "", "followup": "", "cost": 0.00188, "finish_reason": "stop", "reasoning_tokens": 9}
+{"task": 154, "repeat": 1, "answer": "7", "values": [7.0], "first": "", "followup": "", "cost": 0.002416, "finish_reason": "stop", "reasoning_tokens": 28}
+{"task": 159, "repeat": 1, "answer": "50", "values": [50.0], "first": "", "followup": "", "cost": 0.001472, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 158, "repeat": 1, "answer": "44", "values": [44.0], "first": "", "followup": "", "cost": 0.001904, "finish_reason": "stop", "reasoning_tokens": 8}
+{"task": 157, "repeat": 1, "answer": "48", "values": [48.0], "first": "", "followup": "", "cost": 0.00276, "finish_reason": "stop", "reasoning_tokens": 35}
+{"task": 161, "repeat": 1, "answer": "17", "values": [17.0], "first": "", "followup": "", "cost": 0.001856, "finish_reason": "stop", "reasoning_tokens": 8}
+{"task": 160, "repeat": 1, "answer": "3", "values": [3.0], "first": "", "followup": "", "cost": 0.002192, "finish_reason": "stop", "reasoning_tokens": 22}
+{"task": 162, "repeat": 1, "answer": "15", "values": [15.0], "first": "", "followup": "", "cost": 0.001424, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 165, "repeat": 1, "answer": "15", "values": [15.0], "first": "", "followup": "", "cost": 0.00148, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 164, "repeat": 1, "answer": "15", "values": [15.0], "first": "", "followup": "", "cost": 0.001952, "finish_reason": "stop", "reasoning_tokens": 9}
+{"task": 163, "repeat": 1, "answer": "18", "values": [18.0], "first": "", "followup": "", "cost": 0.002368, "finish_reason": "stop", "reasoning_tokens": 25}
+{"task": 167, "repeat": 1, "answer": "38", "values": [38.0], "first": "", "followup": "", "cost": 0.001944, "finish_reason": "stop", "reasoning_tokens": 8}
+{"task": 166, "repeat": 1, "answer": "44", "values": [44.0], "first": "", "followup": "", "cost": 0.00304, "finish_reason": "stop", "reasoning_tokens": 41}
+{"task": 168, "repeat": 1, "answer": "45", "values": [45.0], "first": "", "followup": "", "cost": 0.001512, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 171, "repeat": 1, "answer": "10", "values": [10.0], "first": "", "followup": "", "cost": 0.001408, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 170, "repeat": 1, "answer": "15", "values": [15.0], "first": "", "followup": "", "cost": 0.002, "finish_reason": "stop", "reasoning_tokens": 12}
+{"task": 169, "repeat": 1, "answer": "5", "values": [5.0], "first": "", "followup": "", "cost": 0.002256, "finish_reason": "stop", "reasoning_tokens": 24}
+{"task": 172, "repeat": 1, "answer": "56", "values": [56.0], "first": "", "followup": "", "cost": 0.00224, "finish_reason": "stop", "reasoning_tokens": 22}
+{"task": 173, "repeat": 1, "answer": "43", "values": [43.0], "first": "", "followup": "", "cost": 0.002064, "finish_reason": "stop", "reasoning_tokens": 12}
+{"task": 174, "repeat": 1, "answer": "55", "values": [55.0], "first": "", "followup": "", "cost": 0.001472, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 175, "repeat": 1, "answer": "2", "values": [2.0], "first": "", "followup": "", "cost": 0.001232, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 177, "repeat": 1, "answer": "10", "values": [10.0], "first": "", "followup": "", "cost": 0.001424, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 176, "repeat": 1, "answer": "17", "values": [17.0], "first": "", "followup": "", "cost": 0.001856, "finish_reason": "stop", "reasoning_tokens": 8}
+{"task": 179, "repeat": 1, "answer": "13", "values": [13.0], "first": "", "followup": "", "cost": 0.001912, "finish_reason": "stop", "reasoning_tokens": 8}
+{"task": 180, "repeat": 1, "answer": "15", "values": [15.0], "first": "", "followup": "", "cost": 0.00148, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 181, "repeat": 1, "answer": "38", "values": [38.0], "first": "", "followup": "", "cost": 0.00208, "finish_reason": "stop", "reasoning_tokens": 17}
+{"task": 178, "repeat": 1, "answer": "4", "values": [4.0], "first": "", "followup": "", "cost": 0.002248, "finish_reason": "stop", "reasoning_tokens": 22}
+{"task": 182, "repeat": 1, "answer": "38", "values": [38.0], "first": "", "followup": "", "cost": 0.002104, "finish_reason": "stop", "reasoning_tokens": 12}
+{"task": 183, "repeat": 1, "answer": "40", "values": [40.0], "first": "", "followup": "", "cost": 0.001512, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 186, "repeat": 1, "answer": "20", "values": [20.0], "first": "", "followup": "", "cost": 0.001408, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 184, "repeat": 1, "answer": "15", "values": [15.0], "first": "", "followup": "", "cost": 0.002176, "finish_reason": "stop", "reasoning_tokens": 22}
+{"task": 185, "repeat": 1, "answer": "22", "values": [22.0], "first": "", "followup": "", "cost": 0.00184, "finish_reason": "stop", "reasoning_tokens": 8}
+{"task": 188, "repeat": 1, "answer": "39", "values": [39.0], "first": "", "followup": "", "cost": 0.001904, "finish_reason": "stop", "reasoning_tokens": 8}
+{"task": 189, "repeat": 1, "answer": "40", "values": [40.0], "first": "", "followup": "", "cost": 0.001472, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 187, "repeat": 1, "answer": "38", "values": [38.0], "first": "", "followup": "", "cost": 0.00236, "finish_reason": "stop", "reasoning_tokens": 25}
+{"task": 190, "repeat": 1, "answer": "2", "values": [2.0], "first": "", "followup": "", "cost": 0.001912, "finish_reason": "stop", "reasoning_tokens": 15}
+{"task": 191, "repeat": 1, "answer": "13", "values": [13.0], "first": "", "followup": "", "cost": 0.001856, "finish_reason": "stop", "reasoning_tokens": 8}
+{"task": 192, "repeat": 1, "answer": "10", "values": [10.0], "first": "", "followup": "", "cost": 0.001424, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 193, "repeat": 1, "answer": "4", "values": [4.0], "first": "", "followup": "", "cost": 0.002048, "finish_reason": "stop", "reasoning_tokens": 17}
+{"task": 195, "repeat": 1, "answer": "10", "values": [10.0], "first": "", "followup": "", "cost": 0.00148, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 194, "repeat": 1, "answer": "14", "values": [14.0], "first": "", "followup": "", "cost": 0.002152, "finish_reason": "stop", "reasoning_tokens": 14}
+{"task": 197, "repeat": 1, "answer": "43", "values": [43.0], "first": "", "followup": "", "cost": 0.001944, "finish_reason": "stop", "reasoning_tokens": 8}
+{"task": 196, "repeat": 1, "answer": "49", "values": [49.0], "first": "", "followup": "", "cost": 0.00224, "finish_reason": "stop", "reasoning_tokens": 21}
+{"task": 198, "repeat": 1, "answer": "50", "values": [50.0], "first": "", "followup": "", "cost": 0.001512, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 199, "repeat": 1, "answer": "3", "values": [3.0], "first": "", "followup": "", "cost": 0.002256, "finish_reason": "stop", "reasoning_tokens": 24}
+{"task": 201, "repeat": 1, "answer": "10", "values": [10.0], "first": "", "followup": "", "cost": 0.001408, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 200, "repeat": 1, "answer": "21", "values": [21.0], "first": "", "followup": "", "cost": 0.00192, "finish_reason": "stop", "reasoning_tokens": 10}
+{"task": 204, "repeat": 1, "answer": "60", "values": [60.0], "first": "", "followup": "", "cost": 0.001472, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 202, "repeat": 1, "answer": "66", "values": [66.0], "first": "", "followup": "", "cost": 0.00232, "finish_reason": "stop", "reasoning_tokens": 24}
+{"task": 203, "repeat": 1, "answer": "49", "values": [49.0], "first": "", "followup": "", "cost": 0.002184, "finish_reason": "stop", "reasoning_tokens": 15}
+{"task": 206, "repeat": 1, "answer": "17", "values": [17.0], "first": "", "followup": "", "cost": 0.001896, "finish_reason": "stop", "reasoning_tokens": 9}
+{"task": 205, "repeat": 1, "answer": "1", "values": [1.0], "first": "", "followup": "", "cost": 0.002072, "finish_reason": "stop", "reasoning_tokens": 19}
+{"task": 207, "repeat": 1, "answer": "15", "values": [15.0], "first": "", "followup": "", "cost": 0.001424, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 210, "repeat": 1, "answer": "15", "values": [15.0], "first": "", "followup": "", "cost": 0.00148, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 209, "repeat": 1, "answer": "14", "values": [14.0], "first": "", "followup": "", "cost": 0.001912, "finish_reason": "stop", "reasoning_tokens": 8}
+{"task": 211, "repeat": 1, "answer": "35", "values": [35.0], "first": "", "followup": "", "cost": 0.00244, "finish_reason": "stop", "reasoning_tokens": 26}
+{"task": 212, "repeat": 1, "answer": "38", "values": [38.0], "first": "", "followup": "", "cost": 0.001944, "finish_reason": "stop", "reasoning_tokens": 8}
+{"task": 208, "repeat": 1, "answer": "3", "values": [3.0], "first": "", "followup": "", "cost": 0.002128, "finish_reason": "stop", "reasoning_tokens": 19}
+{"task": 213, "repeat": 1, "answer": "35", "values": [35.0], "first": "", "followup": "", "cost": 0.001512, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 214, "repeat": 1, "answer": "6", "values": [6.0], "first": "", "followup": "", "cost": 0.001936, "finish_reason": "stop", "reasoning_tokens": 16}
+{"task": 215, "repeat": 1, "answer": "18", "values": [18.0], "first": "", "followup": "", "cost": 0.00188, "finish_reason": "stop", "reasoning_tokens": 9}
+{"task": 217, "repeat": 1, "answer": "46", "values": [46.0], "first": "", "followup": "", "cost": 0.00192, "finish_reason": "stop", "reasoning_tokens": 14}
+{"task": 216, "repeat": 1, "answer": "10", "values": [10.0], "first": "", "followup": "", "cost": 0.001408, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 218, "repeat": 1, "answer": "38", "values": [38.0], "first": "", "followup": "", "cost": 0.001904, "finish_reason": "stop", "reasoning_tokens": 8}
+{"task": 219, "repeat": 1, "answer": "45", "values": [45.0], "first": "", "followup": "", "cost": 0.001472, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 220, "repeat": 1, "answer": "3", "values": [3.0], "first": "", "followup": "", "cost": 0.001832, "finish_reason": "stop", "reasoning_tokens": 13}
+{"task": 221, "repeat": 1, "answer": "14", "values": [14.0], "first": "", "followup": "", "cost": 0.001856, "finish_reason": "stop", "reasoning_tokens": 8}
+{"task": 225, "repeat": 1, "answer": "15", "values": [15.0], "first": "", "followup": "", "cost": 0.00148, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 226, "repeat": 1, "answer": "43", "values": [43.0], "first": "", "followup": "", "cost": 0.00252, "finish_reason": "stop", "reasoning_tokens": 28}
+{"task": 227, "repeat": 1, "answer": "39", "values": [39.0], "first": "", "followup": "", "cost": 0.001944, "finish_reason": "stop", "reasoning_tokens": 8}
+{"task": 228, "repeat": 1, "answer": "45", "values": [45.0], "first": "", "followup": "", "cost": 0.001512, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 229, "repeat": 1, "answer": "3", "values": [3.0], "first": "", "followup": "", "cost": 0.002136, "finish_reason": "stop", "reasoning_tokens": 21}
+{"task": 230, "repeat": 1, "answer": "15", "values": [15.0], "first": "", "followup": "", "cost": 0.002, "finish_reason": "stop", "reasoning_tokens": 12}
+{"task": 222, "repeat": 1, "answer": "12", "values": [12.0], "first": "", "followup": "", "cost": 0.001424, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 231, "repeat": 1, "answer": "15", "values": [15.0], "first": "", "followup": "", "cost": 0.001408, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 223, "repeat": 1, "answer": "6", "values": [6.0], "first": "", "followup": "", "cost": 0.001848, "finish_reason": "stop", "reasoning_tokens": 12}
+{"task": 224, "repeat": 1, "answer": "17", "values": [17.0], "first": "", "followup": "", "cost": 0.002112, "finish_reason": "stop", "reasoning_tokens": 13}
+{"task": 232, "repeat": 1, "answer": "69", "values": [69.0], "first": "", "followup": "", "cost": 0.00236, "finish_reason": "stop", "reasoning_tokens": 25}
+{"task": 233, "repeat": 1, "answer": "52", "values": [52.0], "first": "", "followup": "", "cost": 0.001904, "finish_reason": "stop", "reasoning_tokens": 8}
+{"task": 235, "repeat": 1, "answer": "1", "values": [1.0], "first": "", "followup": "", "cost": 0.001832, "finish_reason": "stop", "reasoning_tokens": 13}
+{"task": 234, "repeat": 1, "answer": "55", "values": [55.0], "first": "", "followup": "", "cost": 0.001472, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 237, "repeat": 1, "answer": "15", "values": [15.0], "first": "", "followup": "", "cost": 0.001424, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 236, "repeat": 1, "answer": "13", "values": [13.0], "first": "", "followup": "", "cost": 0.001976, "finish_reason": "stop", "reasoning_tokens": 11}
+{"task": 239, "repeat": 1, "answer": "12", "values": [12.0], "first": "", "followup": "", "cost": 0.001912, "finish_reason": "stop", "reasoning_tokens": 8}
+{"task": 240, "repeat": 1, "answer": "15", "values": [15.0], "first": "", "followup": "", "cost": 0.00148, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 238, "repeat": 1, "answer": "2", "values": [2.0], "first": "", "followup": "", "cost": 0.002368, "finish_reason": "stop", "reasoning_tokens": 25}
+{"task": 241, "repeat": 1, "answer": "40", "values": [40.0], "first": "", "followup": "", "cost": 0.0024, "finish_reason": "stop", "reasoning_tokens": 25}
+{"task": 242, "repeat": 1, "answer": "38", "values": [38.0], "first": "", "followup": "", "cost": 0.001944, "finish_reason": "stop", "reasoning_tokens": 8}
+{"task": 299, "repeat": 1, "answer": "52", "values": [52.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 243, "repeat": 1, "answer": "45", "values": [45.0], "first": "", "followup": "", "cost": 0.001512, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 298, "repeat": 1, "answer": "44", "values": [44.0], "first": "", "followup": "", "cost": 0.001544, "finish_reason": "stop", "reasoning_tokens": 8}
+{"task": 300, "repeat": 1, "answer": "47", "values": [47.0], "first": "", "followup": "", "cost": 0.001824, "finish_reason": "stop", "reasoning_tokens": 16}
+{"task": 302, "repeat": 1, "answer": "55", "values": [55.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 301, "repeat": 1, "answer": "53", "values": [53.0], "first": "", "followup": "", "cost": 0.002224, "finish_reason": "stop", "reasoning_tokens": 25}
+{"task": 303, "repeat": 1, "answer": "46", "values": [46.0], "first": "", "followup": "", "cost": 0.001944, "finish_reason": "stop", "reasoning_tokens": 19}
+{"task": 305, "repeat": 1, "answer": "48", "values": [48.0], "first": "", "followup": "", "cost": 0.00124, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 304, "repeat": 1, "answer": "48", "values": [48.0], "first": "", "followup": "", "cost": 0.00216, "finish_reason": "stop", "reasoning_tokens": 23}
+{"task": 308, "repeat": 1, "answer": "62", "values": [62.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 306, "repeat": 1, "answer": "47", "values": [47.0], "first": "", "followup": "", "cost": 0.00184, "finish_reason": "stop", "reasoning_tokens": 16}
+{"task": 307, "repeat": 1, "answer": "57", "values": [57.0], "first": "", "followup": "", "cost": 0.002144, "finish_reason": "stop", "reasoning_tokens": 23}
+{"task": 309, "repeat": 1, "answer": "55", "values": [55.0], "first": "", "followup": "", "cost": 0.001904, "finish_reason": "stop", "reasoning_tokens": 18}
+{"task": 310, "repeat": 1, "answer": "43", "values": [43.0], "first": "", "followup": "", "cost": 0.001704, "finish_reason": "stop", "reasoning_tokens": 12}
+{"task": 311, "repeat": 1, "answer": "48", "values": [48.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 313, "repeat": 1, "answer": "54", "values": [54.0], "first": "", "followup": "", "cost": 0.001904, "finish_reason": "stop", "reasoning_tokens": 17}
+{"task": 314, "repeat": 1, "answer": "56", "values": [56.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 312, "repeat": 1, "answer": "43", "values": [43.0], "first": "", "followup": "", "cost": 0.001864, "finish_reason": "stop", "reasoning_tokens": 17}
+{"task": 316, "repeat": 1, "answer": "54", "values": [54.0], "first": "", "followup": "", "cost": 0.001544, "finish_reason": "stop", "reasoning_tokens": 8}
+{"task": 317, "repeat": 1, "answer": "62", "values": [62.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 315, "repeat": 1, "answer": "52", "values": [52.0], "first": "", "followup": "", "cost": 0.001904, "finish_reason": "stop", "reasoning_tokens": 18}
+{"task": 318, "repeat": 1, "answer": "58", "values": [58.0], "first": "", "followup": "", "cost": 0.001904, "finish_reason": "stop", "reasoning_tokens": 18}
+{"task": 319, "repeat": 1, "answer": "39", "values": [39.0], "first": "", "followup": "", "cost": 0.001544, "finish_reason": "stop", "reasoning_tokens": 8}
+{"task": 321, "repeat": 1, "answer": "46", "values": [46.0], "first": "", "followup": "", "cost": 0.001944, "finish_reason": "stop", "reasoning_tokens": 19}
+{"task": 320, "repeat": 1, "answer": "43", "values": [43.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 322, "repeat": 1, "answer": "53", "values": [53.0], "first": "", "followup": "", "cost": 0.001984, "finish_reason": "stop", "reasoning_tokens": 19}
+{"task": 323, "repeat": 1, "answer": "58", "values": [58.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 324, "repeat": 1, "answer": "54", "values": [54.0], "first": "", "followup": "", "cost": 0.002024, "finish_reason": "stop", "reasoning_tokens": 21}
+{"task": 326, "repeat": 1, "answer": "55", "values": [55.0], "first": "", "followup": "", "cost": 0.001232, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 325, "repeat": 1, "answer": "57", "values": [57.0], "first": "", "followup": "", "cost": 0.002512, "finish_reason": "stop", "reasoning_tokens": 32}
+{"task": 327, "repeat": 1, "answer": "58", "values": [58.0], "first": "", "followup": "", "cost": 0.001832, "finish_reason": "stop", "reasoning_tokens": 16}
+{"task": 328, "repeat": 1, "answer": "59", "values": [59.0], "first": "", "followup": "", "cost": 0.002112, "finish_reason": "stop", "reasoning_tokens": 22}
+{"task": 329, "repeat": 1, "answer": "55", "values": [55.0], "first": "", "followup": "", "cost": 0.001232, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 330, "repeat": 1, "answer": "56", "values": [56.0], "first": "", "followup": "", "cost": 0.001912, "finish_reason": "stop", "reasoning_tokens": 18}
+{"task": 331, "repeat": 1, "answer": "55", "values": [55.0], "first": "", "followup": "", "cost": 0.001984, "finish_reason": "stop", "reasoning_tokens": 19}
+{"task": 332, "repeat": 1, "answer": "58", "values": [58.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 333, "repeat": 1, "answer": "58", "values": [58.0], "first": "", "followup": "", "cost": 0.001944, "finish_reason": "stop", "reasoning_tokens": 19}
+{"task": 335, "repeat": 1, "answer": "43", "values": [43.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 334, "repeat": 1, "answer": "42", "values": [42.0], "first": "", "followup": "", "cost": 0.001904, "finish_reason": "stop", "reasoning_tokens": 17}
+{"task": 338, "repeat": 1, "answer": "48", "values": [48.0], "first": "", "followup": "", "cost": 0.001256, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 336, "repeat": 1, "answer": "38", "values": [38.0], "first": "", "followup": "", "cost": 0.002184, "finish_reason": "stop", "reasoning_tokens": 25}
+{"task": 339, "repeat": 1, "answer": "43", "values": [43.0], "first": "", "followup": "", "cost": 0.001936, "finish_reason": "stop", "reasoning_tokens": 18}
+{"task": 337, "repeat": 1, "answer": "43", "values": [43.0], "first": "", "followup": "", "cost": 0.002416, "finish_reason": "stop", "reasoning_tokens": 29}
+{"task": 341, "repeat": 1, "answer": "60", "values": [60.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 340, "repeat": 1, "answer": "64", "values": [64.0], "first": "", "followup": "", "cost": 0.002224, "finish_reason": "stop", "reasoning_tokens": 25}
+{"task": 342, "repeat": 1, "answer": "64", "values": [64.0], "first": "", "followup": "", "cost": 0.001904, "finish_reason": "stop", "reasoning_tokens": 18}
+{"task": 344, "repeat": 1, "answer": "65", "values": [65.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 343, "repeat": 1, "answer": "73", "values": [73.0], "first": "", "followup": "", "cost": 0.002104, "finish_reason": "stop", "reasoning_tokens": 22}
+{"task": 345, "repeat": 1, "answer": "66", "values": [66.0], "first": "", "followup": "", "cost": 0.002144, "finish_reason": "stop", "reasoning_tokens": 24}
+{"task": 347, "repeat": 1, "answer": "48", "values": [48.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 346, "repeat": 1, "answer": "48", "values": [48.0], "first": "", "followup": "", "cost": 0.001984, "finish_reason": "stop", "reasoning_tokens": 19}
+{"task": 350, "repeat": 1, "answer": "58", "values": [58.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 348, "repeat": 1, "answer": "52", "values": [52.0], "first": "", "followup": "", "cost": 0.001784, "finish_reason": "stop", "reasoning_tokens": 15}
+{"task": 349, "repeat": 1, "answer": "56", "values": [56.0], "first": "", "followup": "", "cost": 0.001864, "finish_reason": "stop", "reasoning_tokens": 16}
+{"task": 351, "repeat": 1, "answer": "58", "values": [58.0], "first": "", "followup": "", "cost": 0.001944, "finish_reason": "stop", "reasoning_tokens": 19}
+{"task": 352, "repeat": 1, "answer": "55", "values": [55.0], "first": "", "followup": "", "cost": 0.002024, "finish_reason": "stop", "reasoning_tokens": 20}
+{"task": 353, "repeat": 1, "answer": "62", "values": [62.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 354, "repeat": 1, "answer": "57", "values": [57.0], "first": "", "followup": "", "cost": 0.001984, "finish_reason": "stop", "reasoning_tokens": 20}
+{"task": 355, "repeat": 1, "answer": "76", "values": [76.0], "first": "", "followup": "", "cost": 0.002184, "finish_reason": "stop", "reasoning_tokens": 24}
+{"task": 356, "repeat": 1, "answer": "76", "values": [76.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 357, "repeat": 1, "answer": "71", "values": [71.0], "first": "", "followup": "", "cost": 0.001864, "finish_reason": "stop", "reasoning_tokens": 17}
+{"task": 359, "repeat": 1, "answer": "55", "values": [55.0], "first": "", "followup": "", "cost": 0.001248, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 358, "repeat": 1, "answer": "47", "values": [47.0], "first": "", "followup": "", "cost": 0.001568, "finish_reason": "stop", "reasoning_tokens": 8}
+{"task": 360, "repeat": 1, "answer": "58", "values": [58.0], "first": "", "followup": "", "cost": 0.001928, "finish_reason": "stop", "reasoning_tokens": 18}
+{"task": 362, "repeat": 1, "answer": "52", "values": [52.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 361, "repeat": 1, "answer": "57", "values": [57.0], "first": "", "followup": "", "cost": 0.001744, "finish_reason": "stop", "reasoning_tokens": 13}
+{"task": 363, "repeat": 1, "answer": "57", "values": [57.0], "first": "", "followup": "", "cost": 0.001864, "finish_reason": "stop", "reasoning_tokens": 17}
+{"task": 364, "repeat": 1, "answer": "48", "values": [48.0], "first": "", "followup": "", "cost": 0.002056, "finish_reason": "stop", "reasoning_tokens": 20}
+{"task": 365, "repeat": 1, "answer": "52", "values": [52.0], "first": "", "followup": "", "cost": 0.001256, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 366, "repeat": 1, "answer": "53", "values": [53.0], "first": "", "followup": "", "cost": 0.001776, "finish_reason": "stop", "reasoning_tokens": 14}
+{"task": 367, "repeat": 1, "answer": "62", "values": [62.0], "first": "", "followup": "", "cost": 0.002184, "finish_reason": "stop", "reasoning_tokens": 24}
+{"task": 368, "repeat": 1, "answer": "68", "values": [68.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 371, "repeat": 1, "answer": "68", "values": [68.0], "first": "", "followup": "", "cost": 0.001232, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 369, "repeat": 1, "answer": "64", "values": [64.0], "first": "", "followup": "", "cost": 0.001944, "finish_reason": "stop", "reasoning_tokens": 19}
+{"task": 370, "repeat": 1, "answer": "65", "values": [65.0], "first": "", "followup": "", "cost": 0.002472, "finish_reason": "stop", "reasoning_tokens": 31}
+{"task": 372, "repeat": 1, "answer": "73", "values": [73.0], "first": "", "followup": "", "cost": 0.001792, "finish_reason": "stop", "reasoning_tokens": 15}
+{"task": 373, "repeat": 1, "answer": "65", "values": [65.0], "first": "", "followup": "", "cost": 0.002104, "finish_reason": "stop", "reasoning_tokens": 22}
+{"task": 374, "repeat": 1, "answer": "58", "values": [58.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 375, "repeat": 1, "answer": "64", "values": [64.0], "first": "", "followup": "", "cost": 0.001944, "finish_reason": "stop", "reasoning_tokens": 19}
+{"task": 376, "repeat": 1, "answer": "39", "values": [39.0], "first": "", "followup": "", "cost": 0.002152, "finish_reason": "stop", "reasoning_tokens": 23}
+{"task": 377, "repeat": 1, "answer": "39", "values": [39.0], "first": "", "followup": "", "cost": 0.001232, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 379, "repeat": 1, "answer": "57", "values": [57.0], "first": "", "followup": "", "cost": 0.001984, "finish_reason": "stop", "reasoning_tokens": 19}
+{"task": 380, "repeat": 1, "answer": "63", "values": [63.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 378, "repeat": 1, "answer": "38", "values": [38.0], "first": "", "followup": "", "cost": 0.002312, "finish_reason": "stop", "reasoning_tokens": 28}
+{"task": 382, "repeat": 1, "answer": "62", "values": [62.0], "first": "", "followup": "", "cost": 0.002024, "finish_reason": "stop", "reasoning_tokens": 20}
+{"task": 383, "repeat": 1, "answer": "68", "values": [68.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 381, "repeat": 1, "answer": "58", "values": [58.0], "first": "", "followup": "", "cost": 0.001904, "finish_reason": "stop", "reasoning_tokens": 18}
+{"task": 384, "repeat": 1, "answer": "62", "values": [62.0], "first": "", "followup": "", "cost": 0.001824, "finish_reason": "stop", "reasoning_tokens": 16}
+{"task": 386, "repeat": 1, "answer": "58", "values": [58.0], "first": "", "followup": "", "cost": 0.001232, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 387, "repeat": 1, "answer": "56", "values": [56.0], "first": "", "followup": "", "cost": 0.001112, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 385, "repeat": 1, "answer": "58", "values": [58.0], "first": "", "followup": "", "cost": 0.001552, "finish_reason": "stop", "reasoning_tokens": 8}
+{"task": 389, "repeat": 1, "answer": "48", "values": [48.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 390, "repeat": 1, "answer": "42", "values": [42.0], "first": "", "followup": "", "cost": 0.001944, "finish_reason": "stop", "reasoning_tokens": 19}
+{"task": 392, "repeat": 1, "answer": "61", "values": [61.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 391, "repeat": 1, "answer": "67", "values": [67.0], "first": "", "followup": "", "cost": 0.002104, "finish_reason": "stop", "reasoning_tokens": 22}
+{"task": 388, "repeat": 1, "answer": "47", "values": [47.0], "first": "", "followup": "", "cost": 0.002264, "finish_reason": "stop", "reasoning_tokens": 26}
+{"task": 393, "repeat": 1, "answer": "65", "values": [65.0], "first": "", "followup": "", "cost": 0.001744, "finish_reason": "stop", "reasoning_tokens": 14}
+{"task": 395, "repeat": 1, "answer": "48", "values": [48.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 394, "repeat": 1, "answer": "42", "values": [42.0], "first": "", "followup": "", "cost": 0.002104, "finish_reason": "stop", "reasoning_tokens": 22}
+{"task": 396, "repeat": 1, "answer": "43", "values": [43.0], "first": "", "followup": "", "cost": 0.001944, "finish_reason": "stop", "reasoning_tokens": 19}
+{"task": 398, "repeat": 1, "answer": "68", "values": [68.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 397, "repeat": 1, "answer": "64", "values": [64.0], "first": "", "followup": "", "cost": 0.002064, "finish_reason": "stop", "reasoning_tokens": 21}
+{"task": 399, "repeat": 1, "answer": "65", "values": [65.0], "first": "", "followup": "", "cost": 0.001904, "finish_reason": "stop", "reasoning_tokens": 18}
+{"task": 401, "repeat": 1, "answer": "62", "values": [62.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 400, "repeat": 1, "answer": "58", "values": [58.0], "first": "", "followup": "", "cost": 0.001744, "finish_reason": "stop", "reasoning_tokens": 13}
+{"task": 402, "repeat": 1, "answer": "58", "values": [58.0], "first": "", "followup": "", "cost": 0.001864, "finish_reason": "stop", "reasoning_tokens": 17}
+{"task": 404, "repeat": 1, "answer": "63", "values": [63.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 403, "repeat": 1, "answer": "58", "values": [58.0], "first": "", "followup": "", "cost": 0.002024, "finish_reason": "stop", "reasoning_tokens": 20}
+{"task": 407, "repeat": 1, "answer": "60", "values": [60.0], "first": "", "followup": "", "cost": 0.001232, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 405, "repeat": 1, "answer": "62", "values": [62.0], "first": "", "followup": "", "cost": 0.001824, "finish_reason": "stop", "reasoning_tokens": 16}
+{"task": 406, "repeat": 1, "answer": "55", "values": [55.0], "first": "", "followup": "", "cost": 0.002072, "finish_reason": "stop", "reasoning_tokens": 21}
+{"task": 408, "repeat": 1, "answer": "61", "values": [61.0], "first": "", "followup": "", "cost": 0.001832, "finish_reason": "stop", "reasoning_tokens": 16}
+{"task": 410, "repeat": 1, "answer": "52", "values": [52.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 409, "repeat": 1, "answer": "46", "values": [46.0], "first": "", "followup": "", "cost": 0.002024, "finish_reason": "stop", "reasoning_tokens": 20}
+{"task": 412, "repeat": 1, "answer": "62", "values": [62.0], "first": "", "followup": "", "cost": 0.001944, "finish_reason": "stop", "reasoning_tokens": 18}
+{"task": 411, "repeat": 1, "answer": "48", "values": [48.0], "first": "", "followup": "", "cost": 0.001864, "finish_reason": "stop", "reasoning_tokens": 17}
+{"task": 414, "repeat": 1, "answer": "62", "values": [62.0], "first": "", "followup": "", "cost": 0.001744, "finish_reason": "stop", "reasoning_tokens": 14}
+{"task": 413, "repeat": 1, "answer": "64", "values": [64.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 415, "repeat": 1, "answer": "62", "values": [62.0], "first": "", "followup": "", "cost": 0.001584, "finish_reason": "stop", "reasoning_tokens": 9}
+{"task": 416, "repeat": 1, "answer": "62", "values": [62.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 418, "repeat": 1, "answer": "54", "values": [54.0], "first": "", "followup": "", "cost": 0.002072, "finish_reason": "stop", "reasoning_tokens": 21}
+{"task": 420, "repeat": 1, "answer": "56", "values": [56.0], "first": "", "followup": "", "cost": 0.001112, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 419, "repeat": 1, "answer": "52", "values": [52.0], "first": "", "followup": "", "cost": 0.001232, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 417, "repeat": 1, "answer": "56", "values": [56.0], "first": "", "followup": "", "cost": 0.001704, "finish_reason": "stop", "reasoning_tokens": 13}
+{"task": 422, "repeat": 1, "answer": "57", "values": [57.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 421, "repeat": 1, "answer": "62", "values": [62.0], "first": "", "followup": "", "cost": 0.001984, "finish_reason": "stop", "reasoning_tokens": 19}
+{"task": 423, "repeat": 1, "answer": "62", "values": [62.0], "first": "", "followup": "", "cost": 0.001944, "finish_reason": "stop", "reasoning_tokens": 19}
+{"task": 425, "repeat": 1, "answer": "48", "values": [48.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 426, "repeat": 1, "answer": "49", "values": [49.0], "first": "", "followup": "", "cost": 0.001104, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 424, "repeat": 1, "answer": "52", "values": [52.0], "first": "", "followup": "", "cost": 0.002184, "finish_reason": "stop", "reasoning_tokens": 24}
+{"task": 427, "repeat": 1, "answer": "49", "values": [49.0], "first": "", "followup": "", "cost": 0.002184, "finish_reason": "stop", "reasoning_tokens": 24}
+{"task": 429, "repeat": 1, "answer": "48", "values": [48.0], "first": "", "followup": "", "cost": 0.001824, "finish_reason": "stop", "reasoning_tokens": 16}
+{"task": 430, "repeat": 1, "answer": "54", "values": [54.0], "first": "", "followup": "", "cost": 0.001984, "finish_reason": "stop", "reasoning_tokens": 19}
+{"task": 428, "repeat": 1, "answer": "48", "values": [48.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 431, "repeat": 1, "answer": "52", "values": [52.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 434, "repeat": 1, "answer": "48", "values": [48.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 432, "repeat": 1, "answer": "54", "values": [54.0], "first": "", "followup": "", "cost": 0.001744, "finish_reason": "stop", "reasoning_tokens": 14}
+{"task": 433, "repeat": 1, "answer": "52", "values": [52.0], "first": "", "followup": "", "cost": 0.002064, "finish_reason": "stop", "reasoning_tokens": 21}
+{"task": 435, "repeat": 1, "answer": "40", "values": [40.0], "first": "", "followup": "", "cost": 0.002384, "finish_reason": "stop", "reasoning_tokens": 30}
+{"task": 437, "repeat": 1, "answer": "55", "values": [55.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 436, "repeat": 1, "answer": "52", "values": [52.0], "first": "", "followup": "", "cost": 0.002304, "finish_reason": "stop", "reasoning_tokens": 27}
+{"task": 438, "repeat": 1, "answer": "54", "values": [54.0], "first": "", "followup": "", "cost": 0.001944, "finish_reason": "stop", "reasoning_tokens": 19}
+{"task": 440, "repeat": 1, "answer": "62", "values": [62.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 441, "repeat": 1, "answer": "62", "values": [62.0], "first": "", "followup": "", "cost": 0.001904, "finish_reason": "stop", "reasoning_tokens": 18}
+{"task": 442, "repeat": 1, "answer": "38", "values": [38.0], "first": "", "followup": "", "cost": 0.001504, "finish_reason": "stop", "reasoning_tokens": 7}
+{"task": 439, "repeat": 1, "answer": "65", "values": [65.0], "first": "", "followup": "", "cost": 0.002184, "finish_reason": "stop", "reasoning_tokens": 24}
+{"task": 443, "repeat": 1, "answer": "42", "values": [42.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 444, "repeat": 1, "answer": "42", "values": [42.0], "first": "", "followup": "", "cost": 0.001904, "finish_reason": "stop", "reasoning_tokens": 18}
+{"task": 446, "repeat": 1, "answer": "55", "values": [55.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 445, "repeat": 1, "answer": "49", "values": [49.0], "first": "", "followup": "", "cost": 0.002024, "finish_reason": "stop", "reasoning_tokens": 20}
+{"task": 449, "repeat": 1, "answer": "64", "values": [64.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 447, "repeat": 1, "answer": "48", "values": [48.0], "first": "", "followup": "", "cost": 0.001864, "finish_reason": "stop", "reasoning_tokens": 17}
+{"task": 450, "repeat": 1, "answer": "62", "values": [62.0], "first": "", "followup": "", "cost": 0.001864, "finish_reason": "stop", "reasoning_tokens": 17}
+{"task": 448, "repeat": 1, "answer": "61", "values": [61.0], "first": "", "followup": "", "cost": 0.002024, "finish_reason": "stop", "reasoning_tokens": 20}
+{"task": 452, "repeat": 1, "answer": "48", "values": [48.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 454, "repeat": 1, "answer": "43", "values": [43.0], "first": "", "followup": "", "cost": 0.002024, "finish_reason": "stop", "reasoning_tokens": 20}
+{"task": 451, "repeat": 1, "answer": "48", "values": [48.0], "first": "", "followup": "", "cost": 0.001944, "finish_reason": "stop", "reasoning_tokens": 18}
+{"task": 453, "repeat": 1, "answer": "47", "values": [47.0], "first": "", "followup": "", "cost": 0.001944, "finish_reason": "stop", "reasoning_tokens": 19}
+{"task": 455, "repeat": 1, "answer": "42", "values": [42.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 457, "repeat": 1, "answer": "43", "values": [43.0], "first": "", "followup": "", "cost": 0.001984, "finish_reason": "stop", "reasoning_tokens": 19}
+{"task": 458, "repeat": 1, "answer": "58", "values": [58.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 456, "repeat": 1, "answer": "44", "values": [44.0], "first": "", "followup": "", "cost": 0.001944, "finish_reason": "stop", "reasoning_tokens": 19}
+{"task": 459, "repeat": 1, "answer": "45", "values": [45.0], "first": "", "followup": "", "cost": 0.002144, "finish_reason": "stop", "reasoning_tokens": 24}
+{"task": 461, "repeat": 1, "answer": "58", "values": [58.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 460, "repeat": 1, "answer": "68", "values": [68.0], "first": "", "followup": "", "cost": 0.002104, "finish_reason": "stop", "reasoning_tokens": 22}
+{"task": 462, "repeat": 1, "answer": "63", "values": [63.0], "first": "", "followup": "", "cost": 0.001944, "finish_reason": "stop", "reasoning_tokens": 19}
+{"task": 463, "repeat": 1, "answer": "62", "values": [62.0], "first": "", "followup": "", "cost": 0.001984, "finish_reason": "stop", "reasoning_tokens": 19}
+{"task": 464, "repeat": 1, "answer": "46", "values": [46.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 466, "repeat": 1, "answer": "73", "values": [73.0], "first": "", "followup": "", "cost": 0.002032, "finish_reason": "stop", "reasoning_tokens": 20}
+{"task": 467, "repeat": 1, "answer": "72", "values": [72.0], "first": "", "followup": "", "cost": 0.001232, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 465, "repeat": 1, "answer": "56", "values": [56.0], "first": "", "followup": "", "cost": 0.001944, "finish_reason": "stop", "reasoning_tokens": 19}
+{"task": 468, "repeat": 1, "answer": "73", "values": [73.0], "first": "", "followup": "", "cost": 0.001992, "finish_reason": "stop", "reasoning_tokens": 20}
+{"task": 470, "repeat": 1, "answer": "43", "values": [43.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 469, "repeat": 1, "answer": "39", "values": [39.0], "first": "", "followup": "", "cost": 0.001544, "finish_reason": "stop", "reasoning_tokens": 8}
+{"task": 471, "repeat": 1, "answer": "45", "values": [45.0], "first": "", "followup": "", "cost": 0.001984, "finish_reason": "stop", "reasoning_tokens": 20}
+{"task": 473, "repeat": 1, "answer": "48", "values": [48.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 475, "repeat": 1, "answer": "54", "values": [54.0], "first": "", "followup": "", "cost": 0.001984, "finish_reason": "stop", "reasoning_tokens": 19}
+{"task": 474, "repeat": 1, "answer": "49", "values": [49.0], "first": "", "followup": "", "cost": 0.001824, "finish_reason": "stop", "reasoning_tokens": 16}
+{"task": 472, "repeat": 1, "answer": "48", "values": [48.0], "first": "", "followup": "", "cost": 0.001944, "finish_reason": "stop", "reasoning_tokens": 18}
+{"task": 476, "repeat": 1, "answer": "48", "values": [48.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 477, "repeat": 1, "answer": "54", "values": [54.0], "first": "", "followup": "", "cost": 0.001824, "finish_reason": "stop", "reasoning_tokens": 16}
+{"task": 478, "repeat": 1, "answer": "37", "values": [37.0], "first": "", "followup": "", "cost": 0.001944, "finish_reason": "stop", "reasoning_tokens": 18}
+{"task": 479, "repeat": 1, "answer": "42", "values": [42.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 482, "repeat": 1, "answer": "57", "values": [57.0], "first": "", "followup": "", "cost": 0.001232, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 483, "repeat": 1, "answer": "63", "values": [63.0], "first": "", "followup": "", "cost": 0.001912, "finish_reason": "stop", "reasoning_tokens": 18}
+{"task": 481, "repeat": 1, "answer": "61", "values": [61.0], "first": "", "followup": "", "cost": 0.001992, "finish_reason": "stop", "reasoning_tokens": 19}
+{"task": 485, "repeat": 1, "answer": "46", "values": [46.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 480, "repeat": 1, "answer": "36", "values": [36.0], "first": "", "followup": "", "cost": 0.001704, "finish_reason": "stop", "reasoning_tokens": 13}
+{"task": 484, "repeat": 1, "answer": "48", "values": [48.0], "first": "", "followup": "", "cost": 0.002144, "finish_reason": "stop", "reasoning_tokens": 23}
+{"task": 487, "repeat": 1, "answer": "48", "values": [48.0], "first": "", "followup": "", "cost": 0.001544, "finish_reason": "stop", "reasoning_tokens": 8}
+{"task": 486, "repeat": 1, "answer": "47", "values": [47.0], "first": "", "followup": "", "cost": 0.002144, "finish_reason": "stop", "reasoning_tokens": 24}
+{"task": 491, "repeat": 1, "answer": "65", "values": [65.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 492, "repeat": 1, "answer": "62", "values": [62.0], "first": "", "followup": "", "cost": 0.001784, "finish_reason": "stop", "reasoning_tokens": 15}
+{"task": 493, "repeat": 1, "answer": "46", "values": [46.0], "first": "", "followup": "", "cost": 0.001552, "finish_reason": "stop", "reasoning_tokens": 8}
+{"task": 494, "repeat": 1, "answer": "46", "values": [46.0], "first": "", "followup": "", "cost": 0.001232, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 495, "repeat": 1, "answer": "52", "values": [52.0], "first": "", "followup": "", "cost": 0.001672, "finish_reason": "stop", "reasoning_tokens": 12}
+{"task": 496, "repeat": 1, "answer": "48", "values": [48.0], "first": "", "followup": "", "cost": 0.001744, "finish_reason": "stop", "reasoning_tokens": 13}
+{"task": 497, "repeat": 1, "answer": "52", "values": [52.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 498, "repeat": 1, "answer": "48", "values": [48.0], "first": "", "followup": "", "cost": 0.001904, "finish_reason": "stop", "reasoning_tokens": 18}
+{"task": 499, "repeat": 1, "answer": "53", "values": [53.0], "first": "", "followup": "", "cost": 0.001624, "finish_reason": "stop", "reasoning_tokens": 10}
+{"task": 500, "repeat": 1, "answer": "58", "values": [58.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 501, "repeat": 1, "answer": "52", "values": [52.0], "first": "", "followup": "", "cost": 0.001104, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 502, "repeat": 1, "answer": "54", "values": [54.0], "first": "", "followup": "", "cost": 0.002104, "finish_reason": "stop", "reasoning_tokens": 22}
+{"task": 503, "repeat": 1, "answer": "54", "values": [54.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 504, "repeat": 1, "answer": "52", "values": [52.0], "first": "", "followup": "", "cost": 0.001944, "finish_reason": "stop", "reasoning_tokens": 19}
+{"task": 505, "repeat": 1, "answer": "48", "values": [48.0], "first": "", "followup": "", "cost": 0.001984, "finish_reason": "stop", "reasoning_tokens": 19}
+{"task": 506, "repeat": 1, "answer": "48", "values": [48.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 507, "repeat": 1, "answer": "48", "values": [48.0], "first": "", "followup": "", "cost": 0.001944, "finish_reason": "stop", "reasoning_tokens": 19}
+{"task": 508, "repeat": 1, "answer": "64", "values": [64.0], "first": "", "followup": "", "cost": 0.001504, "finish_reason": "stop", "reasoning_tokens": 7}
+{"task": 509, "repeat": 1, "answer": "64", "values": [64.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 510, "repeat": 1, "answer": "65", "values": [65.0], "first": "", "followup": "", "cost": 0.001944, "finish_reason": "stop", "reasoning_tokens": 19}
+{"task": 511, "repeat": 1, "answer": "55", "values": [55.0], "first": "", "followup": "", "cost": 0.002064, "finish_reason": "stop", "reasoning_tokens": 21}
+{"task": 512, "repeat": 1, "answer": "57", "values": [57.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 513, "repeat": 1, "answer": "56", "values": [56.0], "first": "", "followup": "", "cost": 0.001784, "finish_reason": "stop", "reasoning_tokens": 15}
+{"task": 514, "repeat": 1, "answer": "49", "values": [49.0], "first": "", "followup": "", "cost": 0.001864, "finish_reason": "stop", "reasoning_tokens": 16}
+{"task": 515, "repeat": 1, "answer": "62", "values": [62.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 516, "repeat": 1, "answer": "52", "values": [52.0], "first": "", "followup": "", "cost": 0.001784, "finish_reason": "stop", "reasoning_tokens": 15}
+{"task": 517, "repeat": 1, "answer": "57", "values": [57.0], "first": "", "followup": "", "cost": 0.002104, "finish_reason": "stop", "reasoning_tokens": 22}
+{"task": 518, "repeat": 1, "answer": "62", "values": [62.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 519, "repeat": 1, "answer": "48", "values": [48.0], "first": "", "followup": "", "cost": 0.001104, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 520, "repeat": 1, "answer": "55", "values": [55.0], "first": "", "followup": "", "cost": 0.002312, "finish_reason": "stop", "reasoning_tokens": 27}
+{"task": 521, "repeat": 1, "answer": "57", "values": [57.0], "first": "", "followup": "", "cost": 0.001232, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 522, "repeat": 1, "answer": "55", "values": [55.0], "first": "", "followup": "", "cost": 0.001832, "finish_reason": "stop", "reasoning_tokens": 16}
+{"task": 523, "repeat": 1, "answer": "38", "values": [38.0], "first": "", "followup": "", "cost": 0.002024, "finish_reason": "stop", "reasoning_tokens": 20}
+{"task": 524, "repeat": 1, "answer": "42", "values": [42.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 525, "repeat": 1, "answer": "43", "values": [43.0], "first": "", "followup": "", "cost": 0.001784, "finish_reason": "stop", "reasoning_tokens": 15}
+{"task": 526, "repeat": 1, "answer": "49", "values": [49.0], "first": "", "followup": "", "cost": 0.002144, "finish_reason": "stop", "reasoning_tokens": 23}
+{"task": 527, "repeat": 1, "answer": "52", "values": [52.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 528, "repeat": 1, "answer": "45", "values": [45.0], "first": "", "followup": "", "cost": 0.002104, "finish_reason": "stop", "reasoning_tokens": 23}
+{"task": 529, "repeat": 1, "answer": "58", "values": [58.0], "first": "", "followup": "", "cost": 0.001544, "finish_reason": "stop", "reasoning_tokens": 8}
+{"task": 530, "repeat": 1, "answer": "62", "values": [62.0], "first": "", "followup": "", "cost": 0.001224, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 531, "repeat": 1, "answer": "62", "values": [62.0], "first": "", "followup": "", "cost": 0.001944, "finish_reason": "stop", "reasoning_tokens": 19}

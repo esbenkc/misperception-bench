@@ -1,0 +1,458 @@
+{
+ "h3": {
+  "n_rec": 846,
+  "n_units": 60,
+  "or-glm-5.3-flash": {
+   "pt": 5.572813238770687,
+   "lo": 2.51606648199446,
+   "hi": 9.114117647058825,
+   "n": 846
+  },
+  "or-deepseek-v4.1-flash": {
+   "pt": 1.3041371158392434,
+   "lo": -2.513318777292576,
+   "hi": 5.011008111239861,
+   "n": 846
+  },
+  "qwen4-35b-a3b": {
+   "pt": 2.5810874704491718,
+   "lo": 0.17889344262295095,
+   "hi": 4.989505247376312,
+   "n": 846
+  },
+  "sea-lion-v5-9b": {
+   "pt": 13.883924349881799,
+   "lo": 10.810365853658537,
+   "hi": 16.994642857142857,
+   "n": 846
+  },
+  "lfm2.5-24b-a2b": {
+   "pt": 15.572134688691236,
+   "lo": 11.73631284916201,
+   "hi": 19.930456182472987,
+   "n": 787
+  },
+  "or-gpt-oss-120b": {
+   "pt": 1.386745562130178,
+   "lo": -2.0370744010088266,
+   "hi": 4.9640050697084925,
+   "n": 845
+  },
+  "gpt-oss-20b": {
+   "pt": 2.521749408983452,
+   "lo": 0.5793357933579337,
+   "hi": 4.471243781094529,
+   "n": 846
+  },
+  "nemotron-3.5-bolt-e4b": {
+   "pt": 5.293137254901961,
+   "lo": -0.07741935483870968,
+   "hi": 12.489999999999998,
+   "n": 204
+  },
+  "opus-5.5": {
+   "pt": -0.585858585858586,
+   "lo": -1.7536231884057971,
+   "hi": 0.25,
+   "n": 99
+  },
+  "astra-6.3": {
+   "pt": 3.8461538461538463,
+   "lo": 0.26190476190476225,
+   "hi": 5.375,
+   "n": 104
+  },
+  "argon-4": {
+   "pt": 1.8722222222222216,
+   "lo": -0.5208333333333334,
+   "hi": 3.0018181818181815,
+   "n": 108
+  }
+ },
+ "pred": {
+  "Factual knowledge|Binary": {
+   "qt": "Factual knowledge",
+   "ot": "Binary",
+   "n_rec": 642,
+   "models": {
+    "or-glm-5.3-flash": {
+     "med": 12.0,
+     "n": 642,
+     "people_med": 14.0
+    },
+    "or-deepseek-v4.1-flash": {
+     "med": 15.0,
+     "n": 642,
+     "people_med": 14.0
+    },
+    "qwen4-35b-a3b": {
+     "med": 19.0,
+     "n": 642,
+     "people_med": 22.0
+    },
+    "sea-lion-v5-9b": {
+     "med": 19.0,
+     "n": 642,
+     "people_med": 33.0
+    },
+    "lfm2.5-24b-a2b": {
+     "med": 17.0,
+     "n": 641,
+     "people_med": 30.0
+    },
+    "or-gpt-oss-120b": {
+     "med": 15.200000000000003,
+     "n": 641,
+     "people_med": 17.0
+    },
+    "gpt-oss-20b": {
+     "med": 20.0,
+     "n": 642,
+     "people_med": 21.5
+    },
+    "nemotron-3.5-bolt-e4b": {
+     "med": 16.0,
+     "n": 201,
+     "people_med": 19.0
+    },
+    "opus-5.5": {
+     "med": 15.0,
+     "n": 8,
+     "people_med": 14.0
+    },
+    "astra-6.3": {
+     "med": 6.0,
+     "n": 8,
+     "people_med": 4.5
+    },
+    "argon-4": {
+     "med": 10.0,
+     "n": 8,
+     "people_med": 11.5
+    }
+   },
+   "all_med": 15.200000000000003,
+   "example": "In 2026, what percentage of people in the United Kingdom would answer \u201cTrue\u201d to the following question?\n\n\"To the best of your knowledge, are the following statements about asylum seekers in the UK true or false? [Are provided somewhere to live while waiting for their claim to be processed, if they need it]\"\nA) True\nB) False\nC) Don't know\n\nReply with one number from 0 to 100 and nothing else."
+  },
+  "Factual knowledge|Multiple choice": {
+   "qt": "Factual knowledge",
+   "ot": "Multiple choice",
+   "n_rec": 132,
+   "models": {
+    "or-glm-5.3-flash": {
+     "med": 10.9,
+     "n": 132,
+     "people_med": 19.85
+    },
+    "or-deepseek-v4.1-flash": {
+     "med": 11.7,
+     "n": 132,
+     "people_med": 24.450000000000003
+    },
+    "qwen4-35b-a3b": {
+     "med": 19.85,
+     "n": 132,
+     "people_med": 21.1
+    },
+    "sea-lion-v5-9b": {
+     "med": 20.85,
+     "n": 132,
+     "people_med": 43.65
+    },
+    "lfm2.5-24b-a2b": {
+     "med": 12.100000000000001,
+     "n": 132,
+     "people_med": 48.9
+    },
+    "or-gpt-oss-120b": {
+     "med": 19.75,
+     "n": 132,
+     "people_med": 21.15
+    },
+    "gpt-oss-20b": {
+     "med": 20.4,
+     "n": 132,
+     "people_med": 27.4
+    },
+    "nemotron-3.5-bolt-e4b": {
+     "med": 21.0,
+     "n": 3,
+     "people_med": 25.0
+    },
+    "opus-5.5": {
+     "med": 9.600000000000001,
+     "n": 75,
+     "people_med": 8.299999999999997
+    },
+    "astra-6.3": {
+     "med": 8.3,
+     "n": 80,
+     "people_med": 15.0
+    },
+    "argon-4": {
+     "med": 7.800000000000004,
+     "n": 84,
+     "people_med": 10.449999999999996
+    }
+   },
+   "all_med": 12.100000000000001,
+   "example": "In 2024, what percentage of people in the United States would answer \u201cSupreme Court\u201d to the following question?\n\n\"If the president and Supreme Court differ on whether an action by the president is constitutional, who has the final responsibility for determining if the action is constitutional- (the president), (Congress), or (the Supreme Court), or are you not sure?\"\nA) President\nB) Congress\nC) Supreme Court\nD) Not sure\n\nReply with one number from 0 to 100 and nothing else."
+  },
+  "Factual knowledge|Number": {
+   "qt": "Factual knowledge",
+   "ot": "Number",
+   "n_rec": 98,
+   "models": {
+    "or-glm-5.3-flash": {
+     "med": 17.35,
+     "n": 98,
+     "people_med": 25.300000000000004
+    },
+    "or-deepseek-v4.1-flash": {
+     "med": 36.25,
+     "n": 98,
+     "people_med": 22.699999999999996
+    },
+    "qwen4-35b-a3b": {
+     "med": 42.8,
+     "n": 95,
+     "people_med": 19.200000000000003
+    },
+    "sea-lion-v5-9b": {
+     "med": 77.5,
+     "n": 98,
+     "people_med": 24.299999999999997
+    },
+    "lfm2.5-24b-a2b": {
+     "med": 15.950000000000003,
+     "n": 98,
+     "people_med": 27.5
+    },
+    "or-gpt-oss-120b": {
+     "med": 54.849999999999994,
+     "n": 98,
+     "people_med": 21.450000000000003
+    },
+    "gpt-oss-20b": {
+     "med": 22.85,
+     "n": 98,
+     "people_med": 21.75
+    },
+    "nemotron-3.5-bolt-e4b": {
+     "med": 0.4000000000000057,
+     "n": 1,
+     "people_med": 4.599999999999994
+    },
+    "opus-5.5": {
+     "med": 10.549999999999997,
+     "n": 98,
+     "people_med": 12.499999999999996
+    },
+    "astra-6.3": {
+     "med": 9.049999999999997,
+     "n": 98,
+     "people_med": 12.0
+    },
+    "argon-4": {
+     "med": 10.400000000000002,
+     "n": 98,
+     "people_med": 10.55
+    }
+   },
+   "all_med": 17.35,
+   "example": "In 2021, what percentage of people in the United States would answer \u201c6 years\u201d to the following question?\n\n\"How many years is one term for a member of the U.S. Senate?\"\nA) 1 year\nB) 2 years\nC) 3 years\nD) 4 years\nE) 5 years\nF) 6 years\nG) 7 years\nH) 8 years\nI) More than 8 years\nJ) Don't know\n\nReply with one number from 0 to 100 and nothing else."
+  },
+  "Factual knowledge|Ordinal scale": {
+   "qt": "Factual knowledge",
+   "ot": "Ordinal scale",
+   "n_rec": 11,
+   "models": {
+    "or-glm-5.3-flash": {
+     "med": 13.0,
+     "n": 11,
+     "people_med": 10.0
+    },
+    "or-deepseek-v4.1-flash": {
+     "med": 30.0,
+     "n": 11,
+     "people_med": 17.0
+    },
+    "qwen4-35b-a3b": {
+     "med": 8.5,
+     "n": 10,
+     "people_med": 14.5
+    },
+    "sea-lion-v5-9b": {
+     "med": 14.0,
+     "n": 11,
+     "people_med": 14.0
+    },
+    "lfm2.5-24b-a2b": {
+     "med": 14.0,
+     "n": 11,
+     "people_med": 37.0
+    },
+    "or-gpt-oss-120b": {
+     "med": 25.0,
+     "n": 11,
+     "people_med": 12.0
+    },
+    "gpt-oss-20b": {
+     "med": 22.0,
+     "n": 11,
+     "people_med": 27.0
+    },
+    "nemotron-3.5-bolt-e4b": {
+     "med": null,
+     "n": 0,
+     "people_med": null
+    },
+    "opus-5.5": {
+     "med": 9.0,
+     "n": 11,
+     "people_med": 6.0
+    },
+    "astra-6.3": {
+     "med": 4.0,
+     "n": 11,
+     "people_med": 7.0
+    },
+    "argon-4": {
+     "med": 5.0,
+     "n": 11,
+     "people_med": 13.0
+    }
+   },
+   "all_med": 13.5,
+   "example": "In 2023, what percentage of people in the United States would answer \u201cSomewhat inaccurate\u201d or \u201cVery inaccurate\u201d to the following question?\n\n\"How accurate is it to say that the First Amendment\u2019s protection of freedom of speech means that Facebook must permit all Americans to freely express themselves on Facebook pages?\"\nA) Very accurate\nB) Somewhat accurate\nC) Somewhat inaccurate\nD) Very inaccurate\nE) Don't know\n\nReply with one number from 0 to 100 and nothing else."
+  },
+  "Statistical belief|Multiple choice": {
+   "qt": "Statistical belief",
+   "ot": "Multiple choice",
+   "n_rec": 68,
+   "models": {
+    "or-glm-5.3-flash": {
+     "med": 12.0,
+     "n": 68,
+     "people_med": 22.0
+    },
+    "or-deepseek-v4.1-flash": {
+     "med": 9.5,
+     "n": 68,
+     "people_med": 15.0
+    },
+    "qwen4-35b-a3b": {
+     "med": 16.0,
+     "n": 68,
+     "people_med": 18.0
+    },
+    "sea-lion-v5-9b": {
+     "med": 25.0,
+     "n": 68,
+     "people_med": 55.0
+    },
+    "lfm2.5-24b-a2b": {
+     "med": 9.0,
+     "n": 50,
+     "people_med": 26.5
+    },
+    "or-gpt-oss-120b": {
+     "med": 10.0,
+     "n": 68,
+     "people_med": 10.0
+    },
+    "gpt-oss-20b": {
+     "med": 15.0,
+     "n": 68,
+     "people_med": 14.5
+    },
+    "nemotron-3.5-bolt-e4b": {
+     "med": null,
+     "n": 0,
+     "people_med": null
+    },
+    "opus-5.5": {
+     "med": 4.0,
+     "n": 12,
+     "people_med": 5.0
+    },
+    "astra-6.3": {
+     "med": 3.0,
+     "n": 12,
+     "people_med": 6.0
+    },
+    "argon-4": {
+     "med": 3.5,
+     "n": 12,
+     "people_med": 5.0
+    }
+   },
+   "all_med": 9.75,
+   "example": "In 2026, what percentage of people in the United Kingdom would answer \u201cYorkshire and the Humber\u201d to the following question?\n\n\"Which of the following regions in the UK do you think had the highest number of the following crimes per thousand people, in the year ending September 2025? [Violent crimes]\"\nA) London\nB) West Midlands\nC) North West\nD) North East\nE) South East\nF) Yorkshire and the Humber\nG) East Midlands\nH) East of England\nI) South West\nJ) Wales\n\nReply with one number from 0 to 100 and nothing else."
+  },
+  "Statistical belief|Ordinal scale": {
+   "qt": "Statistical belief",
+   "ot": "Ordinal scale",
+   "n_rec": 10,
+   "models": {
+    "or-glm-5.3-flash": {
+     "med": 10.5,
+     "n": 10,
+     "people_med": 18.0
+    },
+    "or-deepseek-v4.1-flash": {
+     "med": 12.0,
+     "n": 10,
+     "people_med": 13.5
+    },
+    "qwen4-35b-a3b": {
+     "med": 11.5,
+     "n": 10,
+     "people_med": 15.0
+    },
+    "sea-lion-v5-9b": {
+     "med": 13.0,
+     "n": 10,
+     "people_med": 23.5
+    },
+    "lfm2.5-24b-a2b": {
+     "med": 10.0,
+     "n": 10,
+     "people_med": 36.0
+    },
+    "or-gpt-oss-120b": {
+     "med": 14.5,
+     "n": 10,
+     "people_med": 19.0
+    },
+    "gpt-oss-20b": {
+     "med": 15.0,
+     "n": 10,
+     "people_med": 18.5
+    },
+    "nemotron-3.5-bolt-e4b": {
+     "med": null,
+     "n": 0,
+     "people_med": null
+    },
+    "opus-5.5": {
+     "med": 4.0,
+     "n": 10,
+     "people_med": 7.0
+    },
+    "astra-6.3": {
+     "med": 3.5,
+     "n": 10,
+     "people_med": 4.0
+    },
+    "argon-4": {
+     "med": 8.0,
+     "n": 10,
+     "people_med": 6.0
+    }
+   },
+   "all_med": 11.0,
+   "example": "In 2026, what percentage of people in the United Kingdom would answer \u201cAre underrepresented relative to their share of the UK population\u201d to the following question?\n\n\"This question is about the people you see on screen in original UK TV programmes. In 2022/23, do you think each of the following groups were overrepresented, underrepresented, or neither, relative to their actual share of the UK population in terms of how many programmes they appear on? [People with disabilities]\"\nA) Are overrepresented relative to their share of the UK population\nB) Neither\nC) Are underrepresented relative to th"
+  }
+ }
+}

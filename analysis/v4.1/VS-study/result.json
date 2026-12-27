@@ -1,0 +1,84 @@
+{
+ "study": [
+  {
+   "study": "eb522_volume_a",
+   "resid": -5.381751995025935,
+   "n": 2516
+  },
+  {
+   "study": "annenberg_civics",
+   "resid": -5.171854680522547,
+   "n": 1005
+  },
+  {
+   "study": "ipsos_ageing_2025",
+   "resid": -4.470432755861787,
+   "n": 1019
+  },
+  {
+   "study": "dhs_knowledge_2020plus",
+   "resid": -1.8103022978723604,
+   "n": 1378
+  },
+  {
+   "study": "ipsos_perils_2020_causes_of_death_deck",
+   "resid": -1.7048250665780957,
+   "n": 5919
+  },
+  {
+   "study": "meta_gender_equality_2020_2021",
+   "resid": -1.3856453953131083,
+   "n": 10393
+  },
+  {
+   "study": "eb104_volume_a",
+   "resid": -0.4325042093830063,
+   "n": 2460
+  },
+  {
+   "study": "burden_ono_2020",
+   "resid": 0.006707736199246174,
+   "n": 1564
+  },
+  {
+   "study": "kcl_mistaken_britain_2026",
+   "resid": 0.06780380748176229,
+   "n": 9886
+  },
+  {
+   "study": "eb516_volume_a",
+   "resid": 0.20493673325241657,
+   "n": 8453
+  },
+  {
+   "study": "ipsos_perils_2024_report",
+   "resid": 0.3465422630898054,
+   "n": 2753
+  },
+  {
+   "study": "yougov_2022_group_shares",
+   "resid": 0.5108543505972095,
+   "n": 1911
+  },
+  {
+   "study": "bursztyn_2024_gender_norms",
+   "resid": 1.9711822998802964,
+   "n": 5622
+  },
+  {
+   "study": "moreincommon",
+   "resid": 2.335743270276483,
+   "n": 1647
+  },
+  {
+   "study": "oecd_infe",
+   "resid": 3.6894540819622645,
+   "n": 5406
+  },
+  {
+   "study": "gapminder_refugee_2023_report",
+   "resid": 9.329064964132856,
+   "n": 1192
+  }
+ ]
+}

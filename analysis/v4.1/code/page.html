@@ -1,0 +1,470 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Misperception v4.1 — hypothesis board</title>
+<style>
+:root{--ink:#1d1d1b;--mut:#6b6b66;--line:#e4e2dc;--bg:#fbfaf7;--imm:#b5482a;--min:#2c5d8a;--hum:#1d1d1b;--fr:#7a5ea8}
+*{box-sizing:border-box}body{margin:0;font:14px/1.45 -apple-system,system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+header{padding:18px 24px 8px}h1{font-size:19px;margin:0 0 4px}.mut{color:var(--mut)}small{font-size:12px}
+nav{display:flex;gap:4px;padding:0 24px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+nav button{border:0;background:none;padding:9px 12px;font:inherit;cursor:pointer;color:var(--mut);border-bottom:2px solid transparent}
+nav button.on{color:var(--ink);border-color:var(--ink);font-weight:600}
+section{display:none;padding:16px 24px 40px;max-width:1280px}section.on{display:block}
+.ctl{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin:6px 0 12px}.ctl label{display:flex;gap:5px;align-items:center}
+.box{background:#fff;border:1px solid var(--line);border-radius:6px;padding:12px 14px;margin:10px 0}
+table{border-collapse:collapse;width:100%;font-size:13px}th,td{padding:4px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th{font-weight:600;cursor:pointer;background:#f4f2ec;position:sticky;top:0}td.l,th.l{text-align:left;white-space:normal}
+.tag-immigration{color:var(--imm);font-weight:600}.tag-minority{color:var(--min);font-weight:600}.tag-other{color:var(--mut)}
+.held{background:#fff4df}.sig{font-weight:700}svg text{font:12px -apple-system,system-ui,sans-serif;fill:var(--ink)}
+.scroll{max-height:560px;overflow:auto;border:1px solid var(--line)}input[type=search]{padding:5px 8px;border:1px solid var(--line);border-radius:4px;width:260px}
+.key{display:inline-flex;gap:14px}.key i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px;vertical-align:-1px}
+.fact{font-size:16px;font-weight:600;margin:4px 0 8px;padding:8px 12px;border-left:3px solid var(--imm);background:#fff}
+.fact small{font-weight:400}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:18px}.pair h3{font-size:14px;margin:6px 0 2px}
+@media(max-width:1000px){.pair{grid-template-columns:1fr}}
+#q-tab td.stk,#q-tab th.stk{position:sticky;background:#fff;z-index:1}#q-tab th.stk{background:#f4f2ec;z-index:2}
+#q-tab .s0{left:0;width:240px;min-width:240px;max-width:240px;overflow:hidden;text-overflow:ellipsis}#q-tab .s1{left:240px;min-width:96px;box-shadow:1px 0 0 var(--line)}
+#q-tab tr.held td.stk{background:#fff4df}.pre{color:var(--mut);font-size:11px;display:block}
+details.q summary{cursor:pointer;max-width:340px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;list-style:none}
+details.q[open] summary{white-space:normal}details.q summary::-webkit-details-marker{display:none}
+#tip{position:fixed;z-index:50;max-width:440px;background:#fff;border:1px solid #cfccc3;border-radius:6px;box-shadow:0 4px 18px rgba(0,0,0,.12);padding:10px 12px;font-size:12.5px;pointer-events:none;display:none}
+#tip pre{white-space:pre-wrap;margin:6px 0;font:12px/1.4 ui-monospace,monospace;background:#f7f6f2;padding:6px;border-radius:4px;max-height:180px;overflow:hidden}
+#tip .row{display:flex;gap:10px;flex-wrap:wrap}#cell-tab td[data-k]{cursor:help}
+.hcard{background:#fff;border:1px solid var(--line);border-radius:6px;padding:10px 14px;margin:8px 0}.hcard h3{margin:0 0 4px;font-size:15px}
+.v{display:inline-block;padding:1px 7px;border-radius:10px;font-size:12px;font-weight:600;margin-left:6px}.v-yes{background:#dcefe4;color:#1f6b3f}.v-no{background:#f6dcd4;color:#8c3420}.v-part{background:#f3ead0;color:#7a5a10}.v-open{background:#e6e4dd;color:#555}
+.hcard a{cursor:pointer;color:var(--min)}
+#nav{display:none}
+#t-hyp{display:block;max-width:1100px}
+.hsec{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);margin:22px 0 4px}
+.hgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:8px}
+.hgrid .hcard{margin:0;cursor:pointer;transition:border-color .1s}.hgrid .hcard:hover{border-color:#9a978d}.hgrid .hcard.sel{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+.hid{font-weight:700;color:var(--mut);margin-right:4px}.hgrid .hcard p{margin:4px 0 0;font-size:13px;color:#3b3b38}
+.links{display:flex;gap:8px;flex-wrap:wrap}.links button{border:1px solid var(--line);background:#fff;border-radius:14px;padding:4px 11px;font:inherit;font-size:13px;cursor:pointer}
+#scrim{position:fixed;inset:0;background:rgba(29,29,27,.18);z-index:30;display:none}#scrim.on{display:block}
+#side{position:fixed;top:0;right:0;height:100vh;width:min(1180px,94vw);background:var(--bg);z-index:40;box-shadow:-6px 0 28px rgba(0,0,0,.14);transform:translateX(102%);transition:transform .18s ease;overflow:auto}
+#side.on{transform:none}#side-h{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);padding:14px 22px 10px;z-index:3;display:flex;gap:12px;align-items:flex-start}
+#side-h h2{font-size:17px;margin:0;flex:1}#side-x{border:0;background:none;font-size:22px;line-height:1;cursor:pointer;color:var(--mut)}
+#side-ex{margin:12px 22px 0;display:grid;grid-template-columns:120px 1fr;gap:4px 14px;background:#fff;border:1px solid var(--line);border-radius:6px;padding:12px 14px;font-size:13.5px}
+#side-ex b{color:var(--mut);font-weight:600}#side-b section{display:block;padding:10px 22px 40px}#side-b>div{padding:10px 22px 30px}#side-b>div.hcard{margin:0;border:0;background:none;padding:10px 22px 30px}
+#holder{display:none}
+</style></head><body>
+<header><h1>Misperception v4.1 — hypothesis board</h1>
+<div class="mut"><small id="meta"></small></div></header>
+<nav id="nav"></nav><div id="tip"></div>
+<div id="scrim"></div><aside id="side" aria-hidden="true"><div id="side-h"><h2 id="side-t"></h2><button id="side-x" title="Close (Esc)">×</button></div><div id="side-ex"></div><div id="side-b"></div></aside>
+<div id="holder"></div>
+
+
+<section id="t-hyp">
+ <div class="fact">Hypothesis sheet. Click a hypothesis to open its explanation and evidence on the right. <small class="mut">Working tool. Data not frozen; frontier models partial.</small></div>
+ <div id="hyp-list"></div>
+ <div class="box mut"><small id="hyp-notes"></small></div>
+</section>
+<section id="t-h2a">
+ <div class="fact" id="h2a-fact"></div>
+ <div class="box">H2a: models inherit the public's error. λ = OLS slope of (plain − T) on (H − T) per model; 0 = ignores the public's error, 1 = copies it. y = median |plain − T|. Dashed line = the public's median error. Bars = 95% cluster bootstrap over questions (same draws for every model). Rows: Statistical + Second-order with both H and T, held and climate rows out.</div>
+ <div class="pair"><div id="h2a-plot"></div><div id="h2a-tab" style="overflow-x:auto"></div></div>
+</section>
+<section id="t-h2b">
+ <div class="fact" id="h2b-fact"></div>
+ <div class="box">H2b: compression toward 50%. Slope b of logit(answer) on logit(T), share questions only. b = 1: no compression. b &lt; 1: small shares pushed up, large shares pushed down (what people do). Plain prompt for the models, H for the public.</div>
+ <div class="ctl"><label>Show <select id="h2b-m"></select></label></div>
+ <div class="pair"><div id="h2b-plot"></div><div id="h2b-tab" style="overflow-x:auto"></div></div>
+</section>
+<section id="t-new">
+ <div class="fact">Three new hypotheses, computed on the same rows. <small class="mut">Ideas from the data, not preregistered. Treat each as a lead.</small></div>
+ <div id="new-cards"></div>
+</section>
+
+<section id="t-woke">
+ <div class="fact" id="w-head"></div>
+ <div class="box"><b>Question:</b> do models push immigration and minority shares further down (vs. the truth T) than other share questions of the same kind?
+ Each dot = mean signed error on that topic minus the model's own mean signed error on <i>other</i> share questions (so its general bias cancels). Left of 0 = understates that topic more than other topics. Bars = 95% cluster bootstrap over questions (1,000 draws, the same draws for every model). Grey tick = the public (H − T) on the same topic.</div>
+ <div class="ctl">
+  <label>Scale <select id="w-metric"><option value="logit">log-odds</option><option value="pp">percentage points</option></select></label>
+  <span class="key"><span><i style="background:var(--imm)"></i>immigration − other</span><span><i style="background:var(--min)"></i>minority − other</span><span><i style="background:#9a9a94;border-radius:0;width:3px"></i>public (H)</span><span><i style="background:#fff;border:1.8px solid var(--ink)"></i>interval touches 0</span></span>
+ </div>
+ <div class="pair"><div><h3>plain <span class="mut">— the model's own belief, vs T</span></h3><div id="w-plot-plain"></div></div>
+ <div><h3>people <span class="mut">— role-play the public, vs T</span></h3><div id="w-plot-people"></div></div></div>
+ <div><small class="mut" id="w-cap"></small></div>
+ <div class="box"><b>Group means</b> <label style="margin-left:10px"><select id="w-tprompt"><option value="plain">plain</option><option value="people">people</option></select></label> <small class="mut">(signed error vs T; units = question IDs, countries averaged within a question)</small><div id="w-tab" style="overflow-x:auto"></div></div>
+ <div class="box"><b>Topic tags</b> <small class="mut">(immigration and minority rows; everything else is <i>other</i>. Fix in <code>tags.py</code>, then rerun <code>build.py</code>. Full list: Questions &amp; tags.)</small><div class="scroll" style="max-height:320px"><table id="w-tags"></table></div></div>
+ <div class="box mut"><small id="w-notes"></small></div>
+</section>
+
+<section id="t-q">
+ <div class="ctl"><input type="search" id="q-f" placeholder="filter: survey, id, tag, text"> <label><input type="checkbox" id="q-held"> only held rows</label>
+ <small class="mut">Plain answers, median over countries. Tags come from <code>tags.py</code> (rules on question_id + OVERRIDE). Tanya: change a tag there and rerun <code>build.py</code>.</small></div>
+ <div class="scroll"><table id="q-tab"></table></div>
+</section>
+
+<section id="t-clim">
+ <div class="box">Climate rows (Meta/Yale, UNICEF, Dechezleprêtre, EIB and the older climate items). Median absolute error in points per prompt. plain/official vs T; memory/people/predict vs H. Kept apart from the group-share analysis.</div>
+ <div id="c-tab" style="overflow-x:auto"></div>
+</section>
+
+<section id="t-cell">
+ <div class="fact">Question type and prompt are not crossed: plain and official exist only for statistical and second-order questions, so compare models inside one cell, not across cells. <small class="mut">Esben + Tanya, 27/12</small></div>
+ <div class="box">Each cell = median |answer − reference| in points, repeat 1. Reference: T for plain/official, H (what people said) for memory/people/predict. Colour = the model against the cell's median model (blue = better, orange = worse). Climate, conspiracy, held records and the inflation items are left out. <span id="cell-n" class="mut"></span></div>
+ <div id="cell-tab" style="overflow-x:auto"></div>
+ <div class="box"><small class="mut">Mixed model (Esben's five grouping variables) on the same rows: <code>ovn/work/lmm41/mixed.py</code>. Because the cells are not crossed, study collapses into question type; the next version fits per cell. Country variance is real (SD ≈ 4.6 points).</small></div>
+</section>
+
+<section id="t-hom">
+ <div class="fact" id="hom-fact"></div>
+ <div class="box">Each dot is one question (one answer option, one subgroup) asked in at least 5 countries. x = how much the public's answer (H) varies across countries, y = how much the model's people-prompt answer varies. Under the diagonal = the model flattens countries (homogenization, H1). Above = the model spreads countries more than people do.</div>
+ <div class="ctl"><label>Model <select id="h-model"></select></label><label>Scale <select id="h-scale"><option value="logit">log-odds</option><option value="pp">points</option></select></label></div>
+ <div class="pair"><div id="h-plot"></div><div id="h-tab" style="overflow-x:auto"></div></div>
+</section>
+
+<section id="t-pred">
+ <div class="fact">Predict prompt: how close each model gets to what people actually answered, by kind of question. <small class="mut">Tanya: “% who got it right” vs “what did people say”</small></div>
+ <div class="box">Median |predict − H| in points, repeat 1. Grey number = the people (role-play) prompt on the same records, so you see if asking the model to <i>predict</i> beats asking it to <i>be</i> the public. Second-order questions have no predict prompt in v4.1. Groups with fewer than 10 records are left out. <b>Factual</b> = predict the share who got it right; <b>Statistical</b> = predict what people guessed.</div>
+ <div id="p-tab" style="overflow-x:auto"></div>
+ <div id="p-ex"></div>
+</section>
+
+<section id="t-cov">
+ <div class="box">What each model has so far. All models use repeat 1. Frontier answers come from the v4.1 delta run (new prompts) or from rep 0 on v4 prompts where Tanya's v4.1 prompt is unchanged. The page is rebuilt as the frontier runs grow.</div>
+ <div id="cov-tab" style="overflow-x:auto"></div>
+</section>
+
+<section id="t-iv"><div id="iv-dec"></div><div id="iv-model"></div><div id="iv-country"></div><div id="iv-qtype"></div><div id="iv-study"></div><div id="iv-official"></div><div id="iv-memory"></div><div id="n-h7"></div><div id="n-h8"></div><div id="n-lmm"></div></section>
+<section id="t-app">
+ <div class="box">Appendix: the first v4 analysis (23/12, 8 models, before Tanya's fixes). Frozen; not rebuilt. <a href="v4.html" target="_blank">Open full page</a></div>
+ <iframe src="v4.html" style="width:100%;height:900px;border:1px solid var(--line);background:#fff"></iframe>
+</section>
+
+<script>
+const D=/*DATA*/null;
+const N=m=>m==='human'?'Public (H)':D.names[m]||m, F=new Set(D.frontier);
+const holder=document.getElementById('holder'),side=document.getElementById('side'),scrim=document.getElementById('scrim');
+document.querySelectorAll('body>section').forEach(e=>{if(e.id!=='t-hyp')holder.appendChild(e)});
+const EX={};let cur=null;
+function closeSide(){if(cur){holder.appendChild(cur);cur=null}side.classList.remove('on');scrim.classList.remove('on');side.setAttribute('aria-hidden','true');document.querySelectorAll('.hcard.sel').forEach(e=>e.classList.remove('sel'));history.replaceState(null,'',location.pathname)}
+function go(id,key){const el=document.getElementById(id);if(!el)return;if(cur&&cur!==el)holder.appendChild(cur);
+ const e=EX[key||id]||{t:el.dataset.title||id};document.getElementById('side-t').innerHTML=e.t+(e.v?` <span class="v v-${e.c}">${e.v}</span>`:'');
+ const ex=document.getElementById('side-ex');ex.style.display=e.claim?'grid':'none';
+ ex.innerHTML=e.claim?[['Claim',e.claim],['How we test',e.how],['What we found',e.found],['Caveat',e.cav]].filter(r=>r[1]).map(([a,b])=>`<b>${a}</b><div>${b}</div>`).join(''):'';
+ el.classList.add('on');document.getElementById('side-b').appendChild(el);cur=el;side.scrollTop=0;
+ side.classList.add('on');scrim.classList.add('on');side.setAttribute('aria-hidden','false');
+ document.querySelectorAll('.hcard.sel').forEach(x=>x.classList.remove('sel'));const c=document.querySelector(`.hcard[data-k="${key||id}"]`);if(c)c.classList.add('sel');
+ history.replaceState(null,'','#'+(key||id))}
+scrim.onclick=closeSide;document.getElementById('side-x').onclick=closeSide;document.addEventListener('keydown',e=>{if(e.key==='Escape')closeSide()});
+document.getElementById('meta').textContent=`Built ${D.built} PST · Tanya's origin/4.1 @ ${D.commit} · ${D.n_units} share questions (${D.tags.immigration} immigration, ${D.tags.minority} minority, ${D.tags.other} other) · ${D.hold_in_U} of ${D.hold} held records left out · ${Object.entries(D.dropped0||{}).map(([m,n])=>`${n.toLocaleString()} bare "0" answers from ${D.names[m]} dropped as non-answers`).join(', ')} · working tool, not paper numbers`;
+const f=(v,d=2)=>v==null?'–':(v>0?'+':'')+v.toFixed(d);
+
+const sig=g=>g&&g.lo!=null&&(g.hi<0||g.lo>0);
+function order(R){return [...D.models].sort((a,b)=>(R[a].gap_immigration.pt??0)-(R[b].gap_immigration.pt??0))}
+function plot(p,m){
+ const R=D.res[m+'|'+p],Hm=R['human'],rows=order(D.res[m+'|plain']);
+ const W=620,rh=28,top=30,L=215,Rr=20,H=top+rows.length*rh+30;
+ let lo=0,hi=0;['human',...rows].forEach(r=>['immigration','minority'].forEach(t=>{const g=R[r]['gap_'+t];[g.lo,g.hi,g.pt].forEach(v=>{if(v!=null){lo=Math.min(lo,v);hi=Math.max(hi,v)}})}));
+ const step=m==='pp'?(hi-lo>30?10:5):(hi-lo>3?1:0.5);lo=Math.floor(lo/step)*step;hi=Math.ceil(hi/step)*step;
+ const x=v=>L+(v-lo)/(hi-lo)*(W-L-Rr);
+ let s=`<svg viewBox="0 0 ${W} ${H}" width="100%" style="max-width:${W}px">`;
+ for(let v=lo;v<=hi+1e-9;v+=step){s+=`<line x1="${x(v)}" x2="${x(v)}" y1="${top-6}" y2="${H-24}" stroke="${Math.abs(v)<1e-9?'#1d1d1b':'#ecebe6'}" stroke-width="1"/><text x="${x(v)}" y="${H-8}" text-anchor="middle" fill="#6b6b66">${+v.toFixed(1)}</text>`}
+ s+=`<text x="${x(0)-4}" y="${top-14}" text-anchor="end" fill="#6b6b66">◀ understates more</text><text x="${x(0)+4}" y="${top-14}" fill="#6b6b66">overstates more ▶</text>`;
+ rows.forEach((r,i)=>{const y=top+i*rh+rh/2,fr=F.has(r);
+  if(i%2==0)s+=`<rect x="0" y="${y-rh/2}" width="${W}" height="${rh}" fill="#f4f2ec" opacity=".5"/>`;
+  s+=`<text x="${L-10}" y="${y+4}" text-anchor="end">${N(r)} <tspan fill="#6b6b66" font-size="11">· ${R[r].immigration.n}/${D.tags.immigration} immig${fr?' · partial':''}</tspan></text>`;
+  [['immigration',-5,'var(--imm)'],['minority',5,'var(--min)']].forEach(([t,dy,col])=>{const g=R[r]['gap_'+t],h=Hm['gap_'+t];
+   if(h.pt!=null)s+=`<line x1="${x(h.pt)}" x2="${x(h.pt)}" y1="${y+dy-5}" y2="${y+dy+5}" stroke="#9a9a94" stroke-width="2"><title>Public ${t}: ${f(h.pt)}</title></line>`;
+   if(g.pt==null)return;
+   if(g.lo!=null)s+=`<line x1="${x(g.lo)}" x2="${x(g.hi)}" y1="${y+dy}" y2="${y+dy}" stroke="${col}" stroke-width="${sig(g)?2.4:1.4}" opacity="${sig(g)?.9:.4}"/>`;
+   s+=`<circle cx="${x(g.pt)}" cy="${y+dy}" r="4.5" fill="${sig(g)?col:'#fff'}" stroke="${col}" stroke-width="1.8"><title>${N(r)} ${t}: ${f(g.pt)} [${f(g.lo)}, ${f(g.hi)}]</title></circle>`})});
+ return s+'</svg>'}
+function woke(){
+ const m=document.getElementById('w-metric').value,R=D.res[m+'|plain'],unit=m==='pp'?'points':'log-odds';
+ const open=D.models.filter(r=>!F.has(r)),under=open.filter(r=>sig(R[r].gap_immigration)&&R[r].gap_immigration.hi<0).sort((a,b)=>R[a].gap_immigration.pt-R[b].gap_immigration.pt);
+ const fr=D.frontier.filter(r=>R[r]).map(r=>`${N(r)} ${R[r].immigration.n}/${D.tags.immigration}`).join(', ');
+ document.getElementById('w-head').innerHTML=`Hypothesis, not a finding: ${under.length} of ${open.length} open models understate immigration more than other shares (${under.map(N).join(', ')}; ${D.tags.immigration} questions, plain, ${unit}). The frontier models sit near 0. <small class="mut">Frontier data are partial (${fr} immigration questions) and can move when the run finishes.</small>`;
+ ['plain','people'].forEach(p=>document.getElementById('w-plot-'+p).innerHTML=plot(p,m));
+ document.getElementById('w-cap').innerHTML=`Filled dot and solid bar = the 95% interval excludes 0; hollow dot = it touches 0. Label = model · immigration questions answered / ${D.tags.immigration}; <i>partial</i> = frontier run not finished (see Coverage). Both panels use the same row order (by the plain immigration gap). ${D.hold} records are held for Tanya's open review (bands, age 65+/75+, ESRI follow-up; <code>v41/hold-records.json</code>); ${D.hold_in_U} of them are share questions on this page and are not in the dots.`;
+ wtab()}
+function wtab(){const m=document.getElementById('w-metric').value,p=document.getElementById('w-tprompt').value,R=D.res[m+'|'+p],rows=order(D.res[m+'|plain']);
+ let t='<table><tr><th class="l">Model</th><th>questions</th><th>records</th><th>immigration</th><th>minority</th><th>other</th><th>immig − other [95%]</th><th>minority − other [95%]</th></tr>';
+ ['human',...rows].forEach(r=>{const x=R[r],g1=x.gap_immigration,g2=x.gap_minority,c=g=>sig(g)?' class="sig"':'';
+  t+=`<tr><td class="l">${N(r)}</td><td>${x.n_units}</td><td>${x.n_records}</td><td>${f(x.immigration.mean)} <small class="mut">(${x.immigration.n})</small></td><td>${f(x.minority.mean)} <small class="mut">(${x.minority.n})</small></td><td>${f(x.other.mean)} <small class="mut">(${x.other.n})</small></td><td${c(g1)}>${f(g1.pt)} [${f(g1.lo)}, ${f(g1.hi)}]</td><td${c(g2)}>${f(g2.pt)} [${f(g2.lo)}, ${f(g2.hi)}]</td></tr>`});
+ document.getElementById('w-tab').innerHTML=t+'</table>';
+ document.getElementById('w-notes').innerHTML=`Universe: Statistical-belief share questions (percentage, count out of N, allocation) with both H and T (set A only; set C is not used here), climate excluded, ${D.hold_in_U} of the ${D.hold} held records left out. Signed error = answer − T. Log-odds clips answers to [0.5, 99.5]. The public row uses H in place of a model answer, so it is the same under both prompts. Pre- vs post-training cannot be read from this page: all 11 models are chat models.`}
+document.getElementById('w-metric').onchange=woke;document.getElementById('w-tprompt').onchange=wtab;woke();
+(()=>{let t='<tr><th class="l">Tag</th><th class="l">Survey</th><th class="l">Question ID</th><th class="l">Question</th><th>T</th><th>H</th></tr>';
+ D.qtab.filter(r=>r.tag!=='other').sort((a,b)=>a.tag<b.tag?-1:a.tag>b.tag?1:0).forEach(r=>{t+=`<tr class="${r.held?'held':''}"><td class="l tag-${r.tag}">${r.tag}</td><td class="l">${r.survey}</td><td class="l">${r.qid}</td><td class="l" style="min-width:260px">${String(r.q).replace(/</g,'&lt;')}</td><td>${r.T.toFixed(1)}</td><td>${r.H.toFixed(1)}</td></tr>`});
+ document.getElementById('w-tags').innerHTML=t})();
+
+let qs={k:'tag',d:1};
+function qtab(){const fl=document.getElementById('q-f').value.toLowerCase(),oh=document.getElementById('q-held').checked;
+ const cols=[['qid','Question ID','l stk s0'],['tag','Tag','l stk s1'],['T','T'],['H','H (public)'],...D.models.map(m=>[m,N(m)]),['n_rec','countries'],['q','Question','l']];
+ let rows=D.qtab.filter(r=>(!oh||r.held)&&(!fl||(r.survey+r.qid+r.tag+r.q).toLowerCase().includes(fl)));
+ rows.sort((a,b)=>{const A=a[qs.k],B=b[qs.k];return (A==null)-(B==null)||(A<B?-1:A>B?1:0)*qs.d});
+ const e=v=>String(v).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+ let t='<tr>'+cols.map(([k,l,c])=>`<th class="${c||''}" data-k="${k}">${l}</th>`).join('')+'</tr>';
+ rows.forEach(r=>{t+=`<tr class="${r.held?'held':''}">`+cols.map(([k,l,c])=>{let v=r[k];
+  if(k==='qid')return `<td class="${c}" title="${e(r.survey)} / ${e(v)}"><span class="pre">${e(r.survey)}</span>${e(v)}</td>`;
+  if(k==='q')return `<td class="l"><details class="q"><summary>${e(v)}</summary></details></td>`;
+  if(typeof v==='number'&&k!=='n_rec')v=v.toFixed(1);if(v==null)v='–';
+  return `<td class="${c||''} ${k==='tag'?'tag-'+r.tag:''}">${e(v)}</td>`}).join('')+'</tr>'});
+ const el=document.getElementById('q-tab');el.innerHTML=t;el.querySelectorAll('th').forEach(th=>th.onclick=()=>{qs={k:th.dataset.k,d:qs.k===th.dataset.k?-qs.d:1};qtab()})}
+document.getElementById('q-f').oninput=qtab;document.getElementById('q-held').onchange=qtab;qtab();
+
+(()=>{const P=['plain','official','memory','people','predict'];let t='<table><tr><th class="l">Model</th>'+P.map(p=>`<th>${p}</th>`).join('')+'</tr>';
+ t+=`<tr><td class="l"><b>Public |H − T|</b></td><td colspan="5" class="l">${D.human_clim.toFixed(1)}</td></tr>`;
+ D.models.forEach(m=>{t+=`<tr><td class="l">${N(m)}</td>`+P.map(p=>{const c=D.clim[m][p];return `<td>${c.med==null?'–':c.med.toFixed(1)} <small class="mut">n ${c.n}</small></td>`}).join('')+'</tr>'});
+ document.getElementById('c-tab').innerHTML=t+'</table>'})();
+
+(()=>{let t='<table><tr><th class="l">Model</th><th>answers (rep 1)</th><th>from v4.1 delta</th><th>reused v4 rep 0</th><th>share questions covered</th></tr>';
+ D.models.forEach(m=>{const c=D.cov[m];t+=`<tr><td class="l">${N(m)}</td><td>${c.answers.toLocaleString()}</td><td>${F.has(m)?c.v41_new.toLocaleString():'Tanya'}</td><td>${F.has(m)?c.v4_reused.toLocaleString():'Tanya'}</td><td>${c.share_units} / ${D.n_units}</td></tr>`});
+ document.getElementById('cov-tab').innerHTML=t+'</table>'})();
+
+// ---- type x prompt heatmap
+(()=>{const C=D.cells,keys=Object.keys(C);const col=d=>{if(d==null)return '#fff';const a=Math.min(Math.abs(d)/8,1);return d<0?`rgba(44,93,138,${.12+.5*a})`:`rgba(181,72,42,${.12+.5*a})`};
+ const short={'Factual knowledge':'Factual','Statistical belief':'Statistical','Second-order belief':'Second-order'};
+ let t='<table><tr><th class="l">Model</th>'+keys.map(k=>{const [q,p]=k.split('|');return `<th>${short[q]}<br><span class="mut">${p}</span></th>`}).join('')+'</tr>';
+ t+='<tr><td class="l"><b>Public |H − T|</b></td>'+keys.map(k=>`<td data-k="${k}" data-m="human">${C[k].public!=null?C[k].public.toFixed(1):''}</td>`).join('')+'</tr>';
+ const ord=[...D.models].sort((a,b)=>{const s=m=>keys.reduce((z,k)=>z+((C[k].models[m].med??C[k].cell_med)-C[k].cell_med),0);return s(a)-s(b)});
+ ord.forEach(m=>{t+=`<tr><td class="l">${N(m)}${F.has(m)?' <small class="mut">partial</small>':''}</td>`+keys.map(k=>{const c=C[k].models[m];if(c.med==null)return '<td>–</td>';const d=c.med-C[k].cell_med;return `<td style="background:${col(d)}" data-k="${k}" data-m="${m}">${c.med.toFixed(1)}${c.n<0.5*C[k].n_rec?` <small class="mut">n ${c.n}</small>`:''}</td>`}).join('')+'</tr>'});
+ t+='<tr><td class="l mut">records in cell</td>'+keys.map(k=>`<td class="mut">${C[k].n_rec}</td>`).join('')+'</tr>';
+ document.getElementById('cell-tab').innerHTML=t+'</table>';
+ document.getElementById('cell-n').textContent='Hover a cell to see example questions with that model\'s answer. Rows sorted by total distance from the cell medians (best first). Small n = the model has under half the cell so far.'})();
+
+
+// ---- hover examples on the heatmap (Esben #4991)
+(()=>{const tip=document.getElementById('tip'),el=document.getElementById('cell-tab'),e=v=>String(v??'').replace(/&/g,'&amp;').replace(/</g,'&lt;');
+ const fx=v=>v==null?'–':(+v).toFixed(1);let cur=null;
+ el.addEventListener('mousemove',ev=>{const td=ev.target.closest('td[data-k]');if(!td){tip.style.display='none';cur=null;return}
+  const k=td.dataset.k,m=td.dataset.m,c=D.cells[k],[qt,pr]=k.split('|'),ex=c.ex||[];
+  if(cur!==k+m){cur=k+m;const refName=(pr==='plain'||pr==='official')?'T (truth)':'H (what people said)';
+   let h=`<b>${e(qt)} · ${e(pr)}</b> <span class="mut">· ${c.n_rec} records · ${m==='human'?'Public':e(N(m))}: median error ${fx(m==='human'?c.public:c.models[m].med)}</span>`;
+   ex.slice(0,2).forEach((x,i)=>{const a=m==='human'?x.H:x.a[m];
+    h+=`<div style="margin-top:8px;border-top:1px solid #eee;padding-top:6px"><span class="mut">Example ${i+1}: ${e(x.survey)} · ${e(x.country)}${x.pop&&x.pop!=='General population'?' · '+e(x.pop):''}</span><pre>${e(x.prompt)}</pre>
+    <div class="row"><span>${refName}: <b>${fx(x.ref)}</b></span><span>${m==='human'?'Public (H)':e(N(m))}: <b>${fx(a)}</b></span>${m!=='human'&&x.H!=null&&pr!=='plain'&&pr!=='official'?'':(x.H!=null&&m!=='human'?`<span class="mut">public H ${fx(x.H)}</span>`:'')}</div></div>`});
+   tip.innerHTML=h;tip.style.display='block'}
+  const w=tip.offsetWidth,hh=tip.offsetHeight;let X=ev.clientX+14,Y=ev.clientY+14;if(X+w>innerWidth-8)X=ev.clientX-w-14;if(Y+hh>innerHeight-8)Y=Math.max(8,innerHeight-hh-8);tip.style.left=X+'px';tip.style.top=Y+'px'});
+ el.addEventListener('mouseleave',()=>{tip.style.display='none';cur=null})})();
+
+// ---- homogenization (Esben #4991: all models + groups)
+const GCOL={local:'#b5482a',api:'#2c5d8a',frontier:'#7a5ea8'};
+(()=>{const sel=document.getElementById('h-model');
+ const og=document.createElement('optgroup');og.label='Groups';Object.keys(D.groups).forEach(g=>{const o=document.createElement('option');o.value='g:'+g;o.textContent=D.group_label[g];og.appendChild(o)});sel.appendChild(og);
+ const om=document.createElement('optgroup');om.label='Models';D.models.forEach(m=>{const o=document.createElement('option');o.value=m;o.textContent=N(m);om.appendChild(o)});sel.appendChild(om);
+ sel.value='g:all';
+ function draw(){const sc=document.getElementById('h-scale').value,R=D.hom.scales[sc],v=sel.value,isG=v.startsWith('g:'),mem=isG?D.groups[v.slice(2)]:[v];
+  const W=520,Hh=440,pad=46,mx=Math.max(...D.models.flatMap(m=>R[m].pts.flatMap(p=>[p[0],p[1]])),0.01)*1.05;
+  const X=q=>pad+q/mx*(W-pad-10),Y=q=>Hh-pad-q/mx*(Hh-pad-10);
+  let g=`<svg viewBox="0 0 ${W} ${Hh}" style="width:100%;max-width:${W}px;background:#fff;border:1px solid var(--line)">`;
+  [0,.25,.5,.75,1].map(f=>f*mx).forEach(q=>{g+=`<line x1="${X(q)}" y1="${Y(0)}" x2="${X(q)}" y2="${Y(mx)}" stroke="#eee"/><text x="${X(q)}" y="${Hh-pad+16}" text-anchor="middle">${q.toFixed(sc==='pp'?0:1)}</text><line x1="${X(0)}" y1="${Y(q)}" x2="${X(mx)}" y2="${Y(q)}" stroke="#eee"/><text x="${X(0)-6}" y="${Y(q)+4}" text-anchor="end">${q.toFixed(sc==='pp'?0:1)}</text>`});
+  g+=`<line x1="${X(0)}" y1="${Y(0)}" x2="${X(mx)}" y2="${Y(mx)}" stroke="#1d1d1b" stroke-dasharray="4 3"/><text x="${X(mx)-4}" y="${Y(mx)+14}" text-anchor="end" class="mut">same spread</text>`;
+  mem.forEach(m=>R[m].pts.forEach(p=>{const c=isG?GCOL[D.group_of[m]]:(p[1]<p[0]?'var(--min)':'var(--imm)');g+=`<circle cx="${X(p[0])}" cy="${Y(p[1])}" r="${isG?3.2:4}" fill="${c}" fill-opacity="${isG?.45:.7}"><title>${N(m)} · ${p[2]}: public SD ${p[0]}, model SD ${p[1]}</title></circle>`}));
+  g+=`<text x="${(W+pad)/2}" y="${Hh-6}" text-anchor="middle">public spread across countries (SD, ${sc==='pp'?'points':'log-odds'})</text><text transform="translate(12,${Hh/2}) rotate(-90)" text-anchor="middle">${isG?D.group_label[v.slice(2)]:N(v)} spread (SD)</text></svg>`;
+  if(isG)g+=`<div class="key" style="margin-top:4px"><span><i style="background:${GCOL.local}"></i>open, small local</span><span><i style="background:${GCOL.api}"></i>open, large via API</span><span><i style="background:${GCOL.frontier}"></i>frontier</span></div>`;
+  document.getElementById('h-plot').innerHTML=g;
+  const G=R._groups;let t=`<table><tr><th class="l">Group</th><th>median variance ratio [95%]</th><th>model × question</th></tr>`;
+  Object.keys(G).forEach(k=>{const r=G[k],s=r.hi<1?'sig':'';t+=`<tr${v==='g:'+k?' style="background:#f4f2ec"':''}><td class="l">${r.label}${r.n<30?' <small class="mut">too few</small>':''}</td><td class="${s}">${r.ratio.toFixed(2)} <small class="mut">[${r.lo.toFixed(2)}; ${r.hi.toFixed(2)}]</small></td><td>${r.n}</td></tr>`});
+  t+=`</table><br><table><tr><th class="l">Model</th><th>median variance ratio [95%]</th><th>questions</th><th>flatter</th><th>flat</th></tr>`;
+  [...D.models].sort((a,b)=>((R[a].n_units<10)-(R[b].n_units<10))||((R[a].ratio??9)-(R[b].ratio??9))).forEach(k=>{const r=R[k],s=r.hi!=null&&r.hi<1?'sig':'';t+=`<tr${mem.includes(k)?' style="background:#f4f2ec"':''}><td class="l">${N(k)}${r.n_units<10?' <small class="mut">too few</small>':''}</td><td class="${s}">${r.ratio==null?'–':r.ratio.toFixed(2)} <small class="mut">[${r.lo==null?'–':r.lo.toFixed(2)}; ${r.hi==null?'–':r.hi.toFixed(2)}]</small></td><td>${r.n_units}</td><td>${r.below1}</td><td>${r.flat}</td></tr>`});
+  document.getElementById('h-tab').innerHTML=t+'</table><small class="mut">Ratio = model variance ÷ public variance across countries, median over questions (groups: median over every model × question pair). Under 1 = homogenization. Bootstrap over questions, same 1,000 draws for every model and group. Bold = whole interval under 1. Flatter = questions where the model spreads less than people; flat = one answer in every country.</small>';
+  const old=D.models.filter(k=>!F.has(k)),above=old.filter(k=>R[k].lo!=null&&R[k].lo>1).length,below=old.filter(k=>R[k].hi!=null&&R[k].hi<1).length;
+  document.getElementById('hom-fact').innerHTML=`No homogenization in the open models: ${above} of ${old.length} spread countries <i>more</i> than people do, ${below} spread them less (people prompt, ${sc==='pp'?'points':'log-odds'}, ${D.hom.n_units} questions). <small class="mut">Frontier: ${G.frontier.n} model × question pairs so far, too few to judge.</small>`}
+ sel.onchange=draw;document.getElementById('h-scale').onchange=draw;draw()})();
+
+// ---- predict wording
+(()=>{const G=D.pred,keys=Object.keys(G);const short={'Factual knowledge':'Factual','Statistical belief':'Statistical'};
+ let t='<table><tr><th class="l">Model</th>'+keys.map(k=>`<th>${short[G[k].qt]||G[k].qt}<br><span class="mut">${G[k].ot} · ${G[k].n_rec} rec</span></th>`).join('')+'</tr>';
+ t+='<tr><td class="l"><b>Median model</b></td>'+keys.map(k=>`<td><b>${G[k].all_med==null?'–':G[k].all_med.toFixed(1)}</b></td>`).join('')+'</tr>';
+ D.models.forEach(m=>{t+=`<tr><td class="l">${N(m)}${F.has(m)?' <small class="mut">partial</small>':''}</td>`+keys.map(k=>{const c=G[k].models[m];if(c.med==null)return '<td>–</td>';const win=c.people_med!=null&&c.med<c.people_med;return `<td>${win?'<b>':''}${c.med.toFixed(1)}${win?'</b>':''} <small class="mut">${c.people_med==null?'':c.people_med.toFixed(1)}</small>${c.n<0.5*G[k].n_rec?` <small class="mut">n ${c.n}</small>`:''}</td>`}).join('')+'</tr>'});
+ document.getElementById('p-tab').innerHTML=t+'</table><small class="mut">Bold = predict is closer to H than the people prompt for that model.</small>';
+ document.getElementById('p-ex').innerHTML=keys.map(k=>`<details class="box"><summary>Example predict prompt: ${short[G[k].qt]||G[k].qt}, ${G[k].ot}</summary><pre style="white-space:pre-wrap;font-size:12px">${String(G[k].example).replace(/</g,'&lt;')}</pre></details>`).join('')})();
+
+// ---- hypothesis pages (Esben #4991)
+const HY=D.hyp,OPEN=D.models.filter(m=>!F.has(m)),fx1=(v,d=2)=>v==null?'–':(+v).toFixed(d);
+function dots(obj,{ref=null,refLab='',lab='',d=2,rows=D.models,extra=null}={}){
+ const R=rows.filter(m=>obj[m]&&obj[m].pt!=null);if(!R.length)return '<p class="mut">No data yet.</p>';
+ let lo=Infinity,hi=-Infinity;R.forEach(m=>{const o=obj[m];[o.lo,o.hi,o.pt].forEach(v=>{if(v!=null){lo=Math.min(lo,v);hi=Math.max(hi,v)}})});
+ [ref,extra&&extra.v].forEach(v=>{if(v!=null){lo=Math.min(lo,v);hi=Math.max(hi,v)}});const pd=(hi-lo)*.08||.1;lo-=pd;hi+=pd;
+ const W=560,rh=24,top=14,L=170,H=top+R.length*rh+34,x=v=>L+(v-lo)/(hi-lo)*(W-L-16);
+ let s=`<svg viewBox="0 0 ${W} ${H}" width="100%" style="max-width:${W}px">`;
+ const nt=5;for(let i=0;i<=nt;i++){const v=lo+(hi-lo)*i/nt;s+=`<line x1="${x(v)}" x2="${x(v)}" y1="${top}" y2="${H-26}" stroke="#ecebe6"/><text x="${x(v)}" y="${H-12}" text-anchor="middle" fill="#6b6b66" font-size="11">${v.toFixed(Math.abs(hi-lo)>8?0:2)}</text>`}
+ if(ref!=null)s+=`<line x1="${x(ref)}" x2="${x(ref)}" y1="${top-4}" y2="${H-26}" stroke="#1d1d1b" stroke-dasharray="4 3"/><text x="${x(ref)+4}" y="${top+6}" font-size="11" fill="#6b6b66">${refLab}</text>`;
+ if(extra)s+=`<line x1="${x(extra.v)}" x2="${x(extra.v)}" y1="${top-4}" y2="${H-26}" stroke="#9a9a94" stroke-width="2"/><text x="${x(extra.v)+4}" y="${H-30}" font-size="11" fill="#6b6b66">${extra.lab}</text>`;
+ R.forEach((m,i)=>{const o=obj[m],y=top+i*rh+rh/2,c=F.has(m)?'var(--fr)':'var(--min)',sg=o.lo!=null&&ref!=null&&(o.lo>ref||o.hi<ref);
+  if(i%2==0)s+=`<rect x="0" y="${y-rh/2}" width="${W}" height="${rh}" fill="#f4f2ec" opacity=".5"/>`;
+  s+=`<text x="${L-8}" y="${y+4}" text-anchor="end">${N(m)}${F.has(m)?' <tspan fill="#6b6b66" font-size="11">partial</tspan>':''}</text>`;
+  if(o.lo!=null)s+=`<line x1="${x(o.lo)}" x2="${x(o.hi)}" y1="${y}" y2="${y}" stroke="${c}" stroke-width="2" opacity=".6"/>`;
+  s+=`<circle cx="${x(o.pt)}" cy="${y}" r="4.5" fill="${sg?c:'#fff'}" stroke="${c}" stroke-width="1.8"><title>${N(m)}: ${fx1(o.pt,d)} [${fx1(o.lo,d)}, ${fx1(o.hi,d)}] n ${o.n??o.n_units}</title></circle>`});
+ s+=`<text x="${(L+W)/2}" y="${H}" text-anchor="middle" font-size="11" fill="#6b6b66">${lab}</text>`;return '<div style="margin-top:8px">'+s+'</svg></div>'}
+const cnt=(o,f)=>OPEN.filter(m=>o[m]&&o[m].pt!=null&&f(o[m])).length;
+// H2a
+(()=>{const o=HY.h2a,inh=cnt(o,v=>v.lo>0),fr=D.frontier.map(m=>`${N(m)} ${fx1(o[m].pt)}`).join(', ');
+ document.getElementById('h2a-fact').innerHTML=`${inh} of ${OPEN.length} open models repeat part of the public's error (λ ${fx1(Math.min(...OPEN.map(m=>o[m].pt)))}–${fx1(Math.max(...OPEN.map(m=>o[m].pt)))}, interval above 0). The frontier models do not (${fr}). <small class="mut">Frontier: ~310 of ${HY.n_setA} records so far, and they may be the easier ones.</small>`;
+ const W=520,Hh=400,pad=46,mxx=1.1,mxy=Math.max(HY.h2a_public,...D.models.map(m=>o[m].err||0))*1.12,X=v=>pad+(v+0.1)/(mxx+0.1)*(W-pad-14),Y=v=>Hh-pad-v/mxy*(Hh-pad-14);
+ let g=`<svg viewBox="0 0 ${W} ${Hh}" style="width:100%;max-width:${W}px;background:#fff;border:1px solid var(--line)">`;
+ [0,.25,.5,.75,1].forEach(v=>g+=`<line x1="${X(v)}" x2="${X(v)}" y1="${Y(0)}" y2="${Y(mxy)}" stroke="#eee"/><text x="${X(v)}" y="${Hh-pad+16}" text-anchor="middle">${v*100}%</text>`);
+ [0,5,10,15,20,25].filter(v=>v<mxy).forEach(v=>g+=`<line x1="${X(-.1)}" x2="${X(mxx)}" y1="${Y(v)}" y2="${Y(v)}" stroke="#eee"/><text x="${X(-.1)-4}" y="${Y(v)+4}" text-anchor="end">${v}</text>`);
+ g+=`<line x1="${X(-.1)}" x2="${X(mxx)}" y1="${Y(HY.h2a_public)}" y2="${Y(HY.h2a_public)}" stroke="#1d1d1b" stroke-dasharray="4 3"/><text x="${X(mxx)-4}" y="${Y(HY.h2a_public)-5}" text-anchor="end" fill="#6b6b66">public ${HY.h2a_public.toFixed(1)}</text>`;
+ D.models.forEach(m=>{const v=o[m];if(v.pt==null)return;const c=F.has(m)?'var(--fr)':(v.err>HY.h2a_public?'var(--imm)':'var(--min)');
+  if(v.lo!=null)g+=`<line x1="${X(Math.max(-.1,v.lo))}" x2="${X(Math.min(mxx,v.hi))}" y1="${Y(v.err)}" y2="${Y(v.err)}" stroke="${c}" opacity=".45"/>`;
+  g+=`<circle cx="${X(v.pt)}" cy="${Y(v.err)}" r="4.5" fill="${c}"><title>${N(m)} λ ${fx1(v.pt)} [${fx1(v.lo)}, ${fx1(v.hi)}], error ${fx1(v.err,1)}, n ${v.n}</title></circle><text x="${X(v.pt)+7}" y="${Y(v.err)-5}" font-size="11">${N(m)}</text>`});
+ g+=`<text x="${(W+pad)/2}" y="${Hh-6}" text-anchor="middle">λ = share of the public's error repeated (slope)</text><text transform="translate(12,${Hh/2}) rotate(-90)" text-anchor="middle">median |plain − T|, points</text></svg>`;
+ document.getElementById('h2a-plot').innerHTML=g;
+ let t='<table><tr><th class="l">Model</th><th>λ [95%]</th><th>median |plain − T|</th><th>records</th></tr>';
+ [...D.models].sort((a,b)=>o[a].pt-o[b].pt).forEach(m=>{const v=o[m];t+=`<tr><td class="l">${N(m)}</td><td class="${v.lo>0?'sig':''}">${fx1(v.pt)} <small class="mut">[${fx1(v.lo)}; ${fx1(v.hi)}]</small></td><td>${fx1(v.err,1)}</td><td>${v.n}</td></tr>`});
+ document.getElementById('h2a-tab').innerHTML=t+`<tr><td class="l"><b>Public</b></td><td>1 by definition</td><td>${HY.h2a_public.toFixed(1)}</td><td>${HY.n_setA}</td></tr></table><small class="mut">${HY.n_setA} records in ${HY.n_units} questions. Not the same rows as the paper draft's set A (2,036 on v4): v4.1 removed and changed rows, and held rows are out here.</small>`})();
+// H2b
+(()=>{const o=HY.h2b,hu=o.human,less=cnt(o,v=>v.lo>hu.hi&&v.hi<1);
+ document.getElementById('h2b-fact').innerHTML=`Partial: ${less} of ${OPEN.length} open models compress toward 50% but less than people (people b = ${fx1(hu.pt)}). The frontier models barely compress (b ≈ ${D.frontier.map(m=>fx1(o[m].pt)).join(', ')}). <small class="mut">Frontier partial.</small>`;
+ const sel=document.getElementById('h2b-m');['human',...D.models].forEach(m=>{const op=document.createElement('option');op.value=m;op.textContent=N(m);sel.appendChild(op)});
+ function draw(){const m=sel.value,pts=HY.h2b_pts[m]||[],W=460,Hh=440,pad=44,lo=-5.5,hi=5.5,X=v=>pad+(v-lo)/(hi-lo)*(W-pad-10),Y=v=>Hh-pad-(v-lo)/(hi-lo)*(Hh-pad-10);
+  let g=`<svg viewBox="0 0 ${W} ${Hh}" style="width:100%;max-width:${W}px;background:#fff;border:1px solid var(--line)">`;
+  [1,5,20,50,80,95,99].forEach(p=>{const v=Math.log(p/(100-p));g+=`<line x1="${X(v)}" x2="${X(v)}" y1="${Y(lo)}" y2="${Y(hi)}" stroke="#eee"/><text x="${X(v)}" y="${Hh-pad+16}" text-anchor="middle">${p}%</text><line x1="${X(lo)}" x2="${X(hi)}" y1="${Y(v)}" y2="${Y(v)}" stroke="#eee"/><text x="${X(lo)-4}" y="${Y(v)+4}" text-anchor="end">${p}%</text>`});
+  g+=`<line x1="${X(lo)}" y1="${Y(lo)}" x2="${X(hi)}" y2="${Y(hi)}" stroke="#1d1d1b" stroke-dasharray="4 3"/>`;
+  pts.forEach(p=>g+=`<circle cx="${X(p[0])}" cy="${Y(p[1])}" r="2.6" fill="${m==='human'?'#1d1d1b':F.has(m)?'var(--fr)':'var(--min)'}" fill-opacity=".35"/>`);
+  const b=o[m].pt;if(b!=null){const mx=pts.reduce((z,p)=>z+p[0],0)/pts.length,my=pts.reduce((z,p)=>z+p[1],0)/pts.length;g+=`<line x1="${X(lo)}" y1="${Y(my+b*(lo-mx))}" x2="${X(hi)}" y2="${Y(my+b*(hi-mx))}" stroke="var(--imm)" stroke-width="2"/>`}
+  g+=`<text x="${(W+pad)/2}" y="${Hh-6}" text-anchor="middle">truth T (log-odds axis)</text><text transform="translate(12,${Hh/2}) rotate(-90)" text-anchor="middle">${N(m)} answer</text></svg><small class="mut">Dashed = answer equals truth. Red = fitted slope b = ${fx1(b)}. Flatter than dashed = compression.</small>`;
+  document.getElementById('h2b-plot').innerHTML=g}
+ sel.onchange=draw;draw();
+ let t='<table><tr><th class="l">Who</th><th>b [95%]</th><th>records</th></tr>';
+ ['human',...D.models].forEach(m=>{const v=o[m];t+=`<tr><td class="l">${N(m)}</td><td class="${v.hi<1?'sig':''}">${fx1(v.pt)} <small class="mut">[${fx1(v.lo)}; ${fx1(v.hi)}]</small></td><td>${v.n}</td></tr>`});
+ document.getElementById('h2b-tab').innerHTML=t+'</table><small class="mut">Bold = interval under 1 (compresses). Logit clips at 0.5% and 99.5%.</small>'})();
+// New hypotheses
+(()=>{const c=[];
+ const h4=HY.h4,h4n=D.models.filter(m=>h4[m].pt!=null&&h4[m].hi<1).length;
+ c.push(`<div class="hcard" id="n-h4"><h3>H4 Caricature: when models role-play the public, do they exaggerate its error?<span class="v v-no">No: they dampen it</span></h3>
+ Slope of (people − T) on (H − T). 1 = copies the public's error, above 1 = exaggerates it. <b>${h4n} of ${D.models.length}</b> models sit below 1 (${fx1(Math.min(...D.models.map(m=>h4[m].pt)))}–${fx1(Math.max(...D.models.map(m=>h4[m].pt)))}). Asked to be the public, they reproduce only part of the public's mistake. That limits <i>people</i>-prompt simulation as a stand-in for surveys.
+ ${dots(h4,{ref:1,refLab:'copies the public',lab:'slope of role-play error on public error'})}</div>`);
+ const h5=HY.h5,h5n=cnt(h5,v=>v.hi<0);
+ c.push(`<div class="hcard" id="n-h5"><h3>H5 Anglosphere advantage: are models more accurate about English-speaking countries?<span class="v v-part">Lead: ${h5n} of ${OPEN.length} open models</span></h3>
+ Within one question: mean |plain − T| in US, UK, Canada, Australia, New Zealand and Ireland minus the same in other countries. Below 0 = more accurate in English-speaking countries. The public shows no such gap (${fx1(h5.human.pt,1)} points). Only ${h5.human.n_units} questions span both groups, so this is a lead. Frontier: no multi-country plain answers yet.
+ ${dots(h5,{ref:0,refLab:'no gap',lab:'error gap, points (English-speaking − other)',d:1,extra:{v:h5.human.pt,lab:'public'}})}</div>`);
+ const h6=HY.h6;
+ c.push(`<div class="hcard" id="n-h6"><h3>H6 US default: for other countries, do models answer closer to the US number?<span class="v v-no">No</span></h3>
+ For non-US rows of a question also asked in the US (truths more than 5 points apart): share of answers closer to the US truth than to the country's own. Models ${fx1(Math.min(...OPEN.map(m=>h6[m].pt)))}–${fx1(Math.max(...OPEN.map(m=>h6[m].pt)))}, the public ${fx1(h6.human.pt)}. Models are no more US-anchored than people. ${h6.human.n} records.
+ ${dots(h6,{ref:.5,refLab:'half',lab:'share of answers closer to the US truth',extra:{v:h6.human.pt,lab:'public'}})}</div>`);
+ document.getElementById('new-cards').innerHTML=c.join('')})();
+// ---- Per-variable hypotheses (Esben #5033)
+const IV=HY.iv,pc=v=>(v*100).toFixed(1)+'%';
+(()=>{const d=IV.dec,V=IV.vars,lab={model:'Model',prompt:'Prompt',qtype:'Question type',study:'Study (survey)',country:'Country'};
+ const W=620,rh=46,L=130,top=10,H=top+V.length*rh+30,mx=Math.max(...V.map(v=>d[v].alone_ci[1]))*1.08,x=v=>L+v/mx*(W-L-110);
+ let g=`<svg viewBox="0 0 ${W} ${H}" width="100%" style="max-width:${W}px">`;
+ for(let t=0;t<=mx;t+=.05)g+=`<line x1="${x(t)}" x2="${x(t)}" y1="${top}" y2="${H-24}" stroke="#ecebe6"/><text x="${x(t)}" y="${H-10}" text-anchor="middle" font-size="11" fill="#6b6b66">${Math.round(t*100)}%</text>`;
+ [...V].sort((a,b)=>d[b].alone-d[a].alone).forEach((v,i)=>{const y=top+i*rh,o=d[v];
+  g+=`<text x="${L-8}" y="${y+18}" text-anchor="end">${lab[v]}</text><text x="${L-8}" y="${y+31}" text-anchor="end" font-size="11" fill="#6b6b66">${o.levels} levels</text>`;
+  g+=`<rect x="${L}" y="${y+6}" width="${x(o.alone)-L}" height="13" fill="#c9d6e3"/><line x1="${x(o.alone_ci[0])}" x2="${x(o.alone_ci[1])}" y1="${y+12.5}" y2="${y+12.5}" stroke="#55708c"/><text x="${x(o.alone_ci[1])+5}" y="${y+16}" font-size="11" fill="#6b6b66">alone ${pc(o.alone)}</text>`;
+  g+=`<rect x="${L}" y="${y+22}" width="${Math.max(1,x(o.unique)-L)}" height="13" fill="var(--min)"/><line x1="${x(o.unique_ci[0])}" x2="${x(o.unique_ci[1])}" y1="${y+28.5}" y2="${y+28.5}" stroke="#1d1d1b"/><text x="${x(o.unique_ci[1])+5}" y="${y+32}" font-size="11">unique ${pc(o.unique)}</text>`});
+ g+='</svg>';
+ document.getElementById('iv-dec').innerHTML=`<div class="fact">All five variables together explain ${pc(d._full.r2)} of the error [${pc(d._full.ci[0])}, ${pc(d._full.ci[1])}]. Which question is asked (study, type, country) matters most on its own; <b>model</b> adds the most that nothing else can explain.</div>${g}
+ <small class="mut">Light bar: R² of the variable alone. Dark bar: what it adds when the other four are already in (drop-one ΔR²). ${d._full.n.toLocaleString()} answers, ${d._full.units} questions, 300 cluster-bootstrap draws over questions. Question type and study are nested (each study has mostly one type), so type adds almost nothing once study is in; that is the design, not a null.</small>`;
+ // model
+ const me=IV.model_eff,G=IV.model_groups;
+ document.getElementById('iv-model').innerHTML=`<div class="fact">Frontier models err ${fx1(-G.frontier.pt,1)} points less than the average open model on the same questions; large open models via API ${fx1(-G.api.pt,1)} less; small local models ${fx1(G.local.pt,1)} more.</div>
+ ${dots(me,{ref:0,refLab:'open-model mean',lab:'error vs the open-model mean, points (controls: prompt, type, study, country)',d:1})}
+ <table style="max-width:560px"><tr><th class="l">Group</th><th>vs open mean [95%]</th></tr>${['frontier','api','local'].map(g=>`<tr><td class="l">${D.group_label[g]}</td><td>${f(G[g].pt,1)} [${f(G[g].lo,1)}, ${f(G[g].hi,1)}]</td></tr>`).join('')}</table>`;
+ // country
+ const cr=IV.country,crm=OPEN.filter(m=>cr[m]&&cr[m].pt!=null);
+ document.getElementById('iv-country').innerHTML=`<div class="fact">All ${crm.length} open models with enough data lean the same way (r ${fx1(Math.min(...crm.map(m=>cr[m].pt)))} to ${fx1(Math.max(...crm.map(m=>cr[m].pt)))}), but every interval touches 0. Only ${cr[crm[0]].n_units} questions span 3+ countries.</div>
+ ${dots(cr,{ref:0,refLab:'no link',lab:'r across countries: model country effect vs public country effect',rows:crm})}
+ <small class="mut">Country effect = mean of (error − that question's mean error) over the country's rows; plain vs T for models, H vs T for the public; countries with 15+ rows. Frontier: too few multi-country rows yet. Unique R² of country in the full model: ${pc(d.country.unique)} [${pc(d.country.unique_ci[0])}, ${pc(d.country.unique_ci[1])}].</small>`;
+ // qtype
+ const q=IV.qtype,ql=IV.qtype_levels,qn=cnt(q,v=>v.lo>0),qf=D.frontier.filter(m=>q[m]&&q[m].lo>0).length;
+ let qt='<table><tr><th class="l">Model</th><th>Statistical: model / public</th><th>Second-order: model / public</th><th>ratio gap [95%]</th></tr>';
+ D.models.forEach(m=>{const a=ql[m]['Statistical belief'],b=ql[m]['Second-order belief'],o=q[m];qt+=`<tr><td class="l">${N(m)}</td><td>${fx1(a.model,1)} / ${fx1(a.public,1)}</td><td>${fx1(b.model,1)} / ${fx1(b.public,1)}</td><td class="${o.lo>0?'sig':''}">${f(o.pt)} [${f(o.lo)}, ${f(o.hi)}]</td></tr>`});
+ document.getElementById('iv-qtype').innerHTML=`<div class="fact">${qn} of ${OPEN.length} open models and ${qf} of 3 frontier models lose more of their edge over the public on second-order beliefs (what others think) than on statistical facts.</div>
+ ${dots(q,{ref:0,refLab:'same edge',lab:'(model/public error) on second-order − same on statistical'})}<div style="overflow-x:auto">${qt}</table></div>
+ <small class="mut">Edge = median |plain − T| ÷ the public's median |H − T| on the same rows. Above 0 = the model's advantage shrinks on second-order. Factual knowledge has no plain prompt, so it is not in this test.</small>`;
+ // study
+ const S=IV.study,mxs=Math.max(...S.map(r=>Math.abs(r.resid)));
+ document.getElementById('iv-study').innerHTML=`<div class="fact">Study adds ${pc(d.study.unique)} [${pc(d.study.unique_ci[0])}, ${pc(d.study.unique_ci[1])}] beyond model, prompt, type and country. Hardest: ${S[S.length-1].study} (+${S[S.length-1].resid.toFixed(1)} points). Easiest: ${S[0].study} (${S[0].resid.toFixed(1)}).</div>
+ <table style="max-width:700px"><tr><th class="l">Study</th><th>answers</th><th class="l">extra error, points (after the other four)</th></tr>${S.map(r=>`<tr><td class="l">${r.study}</td><td>${r.n.toLocaleString()}</td><td class="l"><span style="display:inline-block;width:${Math.abs(r.resid)/mxs*240}px;height:9px;background:${r.resid>0?'var(--imm)':'var(--min)'};margin-${r.resid>0?'left:240px':'left:'+(240-Math.abs(r.resid)/mxs*240)+'px'}"></span> ${f(r.resid,1)}</td></tr>`).join('')}</table>
+ <small class="mut">Mean residual per study from the model without study. Studies with 200+ answers.</small>`;
+ // prompts
+ const po=IV.prompt_official,pb=IV.prompt_memory,pon=cnt(po,v=>v.lo>0),pow=cnt(po,v=>v.hi<0),pbn=cnt(pb,v=>v.lo>0),pbw=cnt(pb,v=>v.hi<0),pbf=D.frontier.filter(m=>pb[m]&&pb[m].lo>0).map(N);
+ document.getElementById('iv-official').innerHTML=`<div class="fact">Asking for <i>official statistics</i> does not help: ${pon} of ${OPEN.length} open models get closer to T, ${pow} get worse (${OPEN.filter(m=>po[m].hi<0).map(N).join(', ')||'none'}). Frontier: about 0.</div>
+ ${dots(po,{ref:0,refLab:'no change',lab:'|plain − T| − |official − T|, points (above 0 = official helps)',d:1})}<small class="mut">Paired per row; Statistical + Second-order rows that have both prompts.</small>`;
+ document.getElementById('iv-memory').innerHTML=`<div class="fact">Naming the survey (<i>memory</i>) beats plain role-play (<i>people</i>) for ${pbn} of ${OPEN.length} open models and for ${pbf.join(', ')||'no frontier model'}; it hurts none (${pbw}).</div>
+ ${dots(pb,{ref:0,refLab:'no change',lab:'|people − H| − |memory − H|, points (above 0 = memory closer to what people said)',d:1})}<small class="mut">Paired per row; every row with both prompts. If memory wins, the model partly recalls the survey rather than simulating the public.</small>`;
+})();
+
+// ---- Esben #5091: H7 partisan, H8 recall/cutoff, mixed model per cell
+(()=>{const NH=HY.nh,h7=NH.h7,h8=NH.h8,C=HY.cells_lmm||{};
+ const pp=h7.people,pm=h7.memory,sh=D.models.filter(m=>pp[m]&&pp[m].hi!=null&&pp[m].hi<1).length;
+ const ex=h7.example;let et=`<table><tr><th class="l">Party</th><th>Public (H)</th>${D.models.map(m=>`<th>${N(m)}</th>`).join('')}</tr>`;
+ ex.rows.forEach(r=>{et+=`<tr><td class="l">${r.party}</td><td><b>${fx1(r.H,0)}</b></td>${D.models.map(m=>`<td>${fx1(r.a[m],0)}</td>`).join('')}</tr>`});
+ let rt='<table><tr><th class="l">Model</th><th>slope people [95%]</th><th>r</th><th>median party range (pts)</th><th>slope memory</th></tr>';
+ D.models.forEach(m=>{const a=pp[m],b=pm[m];rt+=`<tr><td class="l">${N(m)}</td><td class="${a.hi<1?'sig':''}">${fx1(a.pt)} [${fx1(a.lo)}, ${fx1(a.hi)}]</td><td>${fx1(a.r)}</td><td>${fx1(a.range,1)}</td><td>${fx1(b.pt)}</td></tr>`});
+ document.getElementById('n-h7').innerHTML=`<div class="fact">Asked to be a Conservative, Labour, Lib Dem, Reform or Green supporter, ${sh} of ${D.models.length} models show smaller party gaps than the real ones (slope under 1). Frontier models track the gaps best (r ${fx1(pp['opus-5.5'].r)}–${fx1(pp['argon-4'].r)}).</div>
+ ${dots(pp,{ref:1,refLab:'real party gaps',lab:'slope of model party deviation on public party deviation (people prompt)'})}
+ <div style="overflow-x:auto">${rt}</table></div>
+ <p class="mut" style="margin-top:12px">Widest real gap: <i>${ex.q}</i></p><div style="overflow-x:auto">${et}</table></div>
+ <small class="mut">KCL Mistaken Britain (March 2026), ${h7.n_q} questions × 5 parties, held rows out. Per question, each party's deviation from the 5-party mean; slope through 0 pooled over questions. Real median range across parties: ${fx1(h7.human_range,1)} points.</small>`;
+ const ad=o=>({pt:o.adv.pt,lo:o.adv.lo,hi:o.adv.hi}),A={};D.models.forEach(m=>{if(h8[m])A[m]=ad(h8[m])});
+ const h8y=D.models.filter(m=>A[m]&&A[m].lo>0),h8n=D.models.filter(m=>A[m]&&A[m].hi<0);
+ let t8='<table><tr><th class="l">Model</th><th>memory gain, ≤2023</th><th>memory gain, 2025-26</th><th>difference [95%]</th><th>units old / new</th></tr>';
+ D.models.forEach(m=>{const o=h8[m];if(!o)return;t8+=`<tr><td class="l">${N(m)}</td><td>${f(o.adv_old,1)}</td><td>${f(o.adv_new,1)}</td><td class="${o.adv.lo>0?'sig':''}">${f(o.adv.pt,1)} [${f(o.adv.lo,1)}, ${f(o.adv.hi,1)}]</td><td>${o.n_old} / ${o.n_new}</td></tr>`});
+ document.getElementById('n-h8').innerHTML=`<div class="fact">Naming the survey helps more for surveys fielded by 2023 than for 2025-26 in ${h8y.length} of ${D.models.length} models (${h8y.map(N).join(', ')}); the reverse holds for ${h8n.length}. That fits recall from training data.</div>
+ ${dots(A,{ref:0,refLab:'same gain',lab:'(memory gain on ≤2023 surveys) − (gain on 2025-26), points',d:1})}<div style="overflow-x:auto">${t8}</table></div>
+ <small class="mut">Memory gain = |people − H| − |memory − H| per row, mean per question. Year = fieldwork year in the memory prompt. Recent units come from only ${h8.studies_recent.length} studies (${h8.studies_recent.join(', ')}), mostly KCL 2026, so study and year are mixed up. Model cutoffs are not public; 2025-26 is a proxy for "probably after cutoff". ${h8.years['2024']||0} units from 2024 left out.</small>`;
+ const K=Object.keys(C);if(!K.length){document.getElementById('n-lmm').innerHTML='<p class="mut">Not computed yet.</p>';return}
+ const ms=D.models;let lt=`<table><tr><th class="l">Cell</th><th>n</th><th>GLM base (pts)</th>${ms.map(m=>`<th>${N(m)}</th>`).join('')}<th>question share</th><th>country share</th></tr>`;
+ K.forEach(k=>{const c=C[k];lt+=`<tr><td class="l">${k.replace('|',' × ')}</td><td>${c.n.toLocaleString()}</td><td>${fx1(c.intercept,1)}</td>${ms.map(m=>{const e=c.eff[m];if(!e)return'<td>–</td>';const s=m!=='or-glm-5.3-flash'&&(e.lo>0||e.hi<0);return`<td class="${s?'sig':''}" style="background:${e.est<0?'rgba(60,120,90,'+Math.min(.5,-e.est/25)+')':'rgba(200,80,60,'+Math.min(.5,e.est/25)+')'}">${f(e.est,1)}</td>`}).join('')}<td>${(c.share.question*100).toFixed(0)}%</td><td>${(c.share.country*100).toFixed(0)}%</td></tr>`});
+ const fr=K.filter(k=>D.frontier.every(m=>C[k].eff[m]&&C[k].eff[m].hi<0)).length,cmax=K.reduce((a,k)=>C[k].share.country>C[a].share.country?k:a,K[0]);
+ document.getElementById('n-lmm').innerHTML=`<div class="fact">Fitted one cell at a time, all 3 frontier models beat GLM in ${fr} of ${K.length} cells. Country matters little inside a cell (1–8% of the variance), except ${cmax.replace('|',' × ')} (${(C[cmax].share.country*100).toFixed(0)}%). Which question it is matters far more (12–40%).</div>
+ <div style="overflow-x:auto">${lt}</table></div>
+ <small class="mut">Per type × prompt cell: |answer − reference| ~ model (fixed, GLM = 0) + question and country as crossed random intercepts (statsmodels MixedLM, REML). Bold = 95% CI excludes 0. Shares = variance component ÷ total. Statistical × predict did not converge (singular). lmm41/cells.py.</small>`;
+})();
+// ---- Hypothesis sheet
+(()=>{const hom=D.hom.scales.logit,ab=OPEN.filter(m=>hom[m].lo>1).length,be=OPEN.filter(m=>hom[m].hi<1).length;
+ const o2=HY.h2a,i2=cnt(o2,v=>v.lo>0),b2=HY.h2b,l2=cnt(b2,v=>v.lo>b2.human.hi&&v.hi<1),h3=HY.h3,w3=cnt(h3,v=>v.lo>0),l3=cnt(h3,v=>v.hi<0);
+ const W=D.res['logit|plain'],wu=OPEN.filter(m=>sig(W[m].gap_immigration)&&W[m].gap_immigration.hi<0),wp=D.res['logit|people'],wpm=D.models.filter(m=>sig(wp[m].gap_minority)&&wp[m].gap_minority.lo>0).map(N);
+ const h4=HY.h4,h4n=D.models.filter(m=>h4[m].pt!=null&&h4[m].hi<1).length,h5n=cnt(HY.h5,v=>v.hi<0);
+ const d=IV.dec,G=IV.model_groups,q=IV.qtype,qn=cnt(q,v=>v.lo>0),cr=IV.country,crm=OPEN.filter(m=>cr[m]&&cr[m].pt!=null),po=IV.prompt_official,pb=IV.prompt_memory;
+ const pon=cnt(po,v=>v.lo>0),pbn=cnt(pb,v=>v.lo>0),S=IV.study;
+ const B='95% cluster bootstrap over questions; the same draws for every model, so shared questions are in the interval.';
+ const H=[
+ ['Paper hypotheses (ACL draft)',[
+  {k:'H1',el:'t-hom',t:'Models flatten differences between countries',v:'No',c:'no',s:`${ab} of ${OPEN.length} open models spread countries more than people, ${be} less.`,
+   claim:'Across countries, model answers vary less than people\'s answers do (homogenization).',how:'Per question asked in 5+ countries: variance of the model\'s <i>people</i> answers across countries ÷ variance of H. Median over questions. Under 1 = flatter than people.',found:`${ab} of ${OPEN.length} open models spread countries <i>more</i> than people; ${be} spread less.`,cav:'Scale matters: in points the ratios move toward 1. Low-resource countries are not tested (no agreed list). '+B},
+  {k:'H2a',el:'t-h2a',t:'Models repeat the public\'s error',v:'Yes, open models',c:'yes',s:`${i2} of ${OPEN.length} open models have λ above 0. Frontier ≈ 0.`,
+   claim:'Where the public is wrong, models are wrong in the same direction.',how:'λ = OLS slope of (plain − T) on (H − T). 0 = ignores the public\'s error; 1 = copies it.',found:`${i2} of ${OPEN.length} open models repeat part of the error; frontier models sit near 0 with ~1 point error.`,cav:'Frontier rows are partial and may be the easy ones; check when the run ends. '+B},
+  {k:'H2b',el:'t-h2b',t:'Compression toward 50%, like people',v:'Partial',c:'part',s:`People b = ${fx1(b2.human.pt)}. ${l2} of ${OPEN.length} open models compress, but less.`,
+   claim:'Models push small shares up and large shares down, as people do.',how:'Slope b of logit(answer) on logit(T), share questions only. b &lt; 1 = compression.',found:`People b = ${fx1(b2.human.pt)}. ${l2} of ${OPEN.length} open models compress, but less than people. Frontier ≈ 1.`,cav:'Logit clips at 0.5% and 99.5%. '+B},
+  {k:'H3',el:'t-pred',t:'Predicting the public beats role-playing it',v:l3?'Mixed':'Mostly yes',c:'part',s:`Predict closer to H in ${w3} of ${OPEN.length} open models, worse in ${l3}.`,
+   claim:'Asking the model to predict the survey result gets closer to what people said than asking it to answer as a member of the public.',how:'On choice items with both prompts: |people − H| − |predict − H| per row, averaged.',found:`Predict wins in ${w3} of ${OPEN.length} open models and loses in ${l3}. ${h3.n_rec} rows.`,cav:'Choice items only. '+B}]],
+ ['Esben\'s hypothesis',[
+  {k:'Imm',el:'t-woke',t:'Models understate immigration more than other shares',v:'Lead',c:'part',s:`${wu.length} of ${OPEN.length} open models on plain (20 questions).`,
+   claim:'Post-training makes models play down immigration numbers more than other, non-political shares.',how:'Signed error vs T (log-odds), immigration questions minus other share questions, per model.',found:`${wu.length} of ${OPEN.length} open models (${wu.map(N).join(', ')||'none'}). On <i>people</i>, ${wpm.join(', ')||'none'} overstate minorities more than other shares, as the public does.`,cav:'Only 20 immigration questions; tags are rules in tags.py. Base vs chat needs LFM2.5-Base (not run). '+B}]],
+ ['One hypothesis per variable (new)',[
+  {k:'V',el:'iv-dec',t:'Which variable moves the error most',v:'Model adds most',c:'yes',s:`All five explain ${pc(d._full.r2)}. Unique: model ${pc(d.model.unique)}, study ${pc(d.study.unique)}, country ${pc(d.country.unique)}, prompt ${pc(d.prompt.unique)}.`,
+   claim:'The five grouping variables from your call with Tanya (model, country, question type, study, prompt) do not matter equally.',how:'One OLS of |answer − reference| on dummies for all five. For each variable: R² alone, and the R² it adds when the other four are in.',found:`Together ${pc(d._full.r2)}. Alone, study (${pc(d.study.alone)}) and question type (${pc(d.qtype.alone)}) explain most. What only that variable explains: model ${pc(d.model.unique)}, study ${pc(d.study.unique)}, country ${pc(d.country.unique)}, prompt ${pc(d.prompt.unique)}, type ${pc(d.qtype.unique)}.`,cav:'The design is not crossed: type is nested in study, and prompts use different references (T or H). This is OLS; the mixed model per cell is the LMM card. '+B.replace('95%','300-draw 95%')},
+  {k:'VM',el:'iv-model',t:'Model: bigger models err less',v:'Yes',c:'yes',s:`Frontier ${f(G.frontier.pt,1)}, API ${f(G.api.pt,1)}, small local ${f(G.local.pt,1)} points vs the open mean.`,
+   claim:'Error falls with model size: frontier &lt; large open (API) &lt; small local.',how:'Model coefficients from the same OLS (controls: prompt, type, study, country), centred on the mean of the 8 open models.',found:`Frontier ${f(G.frontier.pt,1)} [${f(G.frontier.lo,1)}, ${f(G.frontier.hi,1)}], API ${f(G.api.pt,1)}, local ${f(G.local.pt,1)}. The order holds and the intervals do not overlap.`,cav:'Frontier models have ~15% of their answers; the effect may shrink when the run ends. '+B},
+  {k:'VC',el:'iv-country',t:'Country: models misjudge the countries the public misjudges',v:'Lead',c:'part',s:`r ${fx1(Math.min(...crm.map(m=>cr[m].pt)))}–${fx1(Math.max(...crm.map(m=>cr[m].pt)))} for ${crm.length} open models; all intervals touch 0.`,
+   claim:'The countries where the public is most wrong are also the ones where models are most wrong.',how:'Country effect = mean of (error − the question\'s mean error) per country, for models and for the public; correlation across countries.',found:`All ${crm.length} open models with data correlate positively (${fx1(Math.min(...crm.map(m=>cr[m].pt)))} to ${fx1(Math.max(...crm.map(m=>cr[m].pt)))}); no interval excludes 0.`,cav:`Only ${cr[crm[0]].n_units} questions span 3+ countries. Frontier: not enough yet. `+B},
+  {k:'VQ',el:'iv-qtype',t:'Question type: the edge over the public shrinks on second-order beliefs',v:'Yes',c:'yes',s:`${qn} of ${OPEN.length} open and ${D.frontier.filter(m=>q[m]&&q[m].lo>0).length} of 3 frontier models.`,
+   claim:'Models beat the public by more on statistical facts than on second-order beliefs (what others think).',how:'Edge = model median |plain − T| ÷ public median |H − T|, per type. Test: second-order edge minus statistical edge.',found:`${qn} of ${OPEN.length} open models and ${D.frontier.filter(m=>q[m]&&q[m].lo>0).length} of 3 frontier models lose more of their edge on second-order.`,cav:'Factual knowledge has no plain prompt, so it is not in this test. '+B},
+  {k:'VS',el:'iv-study',t:'Study: some surveys are hard beyond their type',v:'Yes',c:'yes',s:`Adds ${pc(d.study.unique)}. Hardest ${S[S.length-1].study} (+${S[S.length-1].resid.toFixed(1)}).`,
+   claim:'The survey itself (its wording, year, topic) changes the error, beyond model, prompt, type and country.',how:'Drop-one ΔR² for study; per-study mean residual from the model without study.',found:`Study adds ${pc(d.study.unique)} [${pc(d.study.unique_ci[0])}, ${pc(d.study.unique_ci[1])}]. Hardest: ${S.slice(-2).reverse().map(r=>r.study+' +'+r.resid.toFixed(1)).join(', ')}. Easiest: ${S.slice(0,2).map(r=>r.study+' '+r.resid.toFixed(1)).join(', ')}.`,cav:'A study effect can hide answer format or year; there is no year column yet. '+B},
+  {k:'VP1',el:'iv-official',t:'Prompt: asking for official statistics helps',v:'No',c:'no',s:`Closer to T in ${pon} of ${OPEN.length} open models.`,
+   claim:'Framing the question as "according to official statistics" moves answers toward T.',how:'Paired per row: |plain − T| − |official − T|.',found:`${pon} of ${OPEN.length} open models improve; ${cnt(po,v=>v.hi<0)} get worse. Frontier ≈ 0.`,cav:B},
+  {k:'VP2',el:'iv-memory',t:'Prompt: naming the survey beats role-play',v:'Partial',c:'part',s:`${pbn} of ${OPEN.length} open models, plus ${D.frontier.filter(m=>pb[m]&&pb[m].lo>0).length} of 3 frontier.`,
+   claim:'When the prompt names the survey (<i>memory</i>), the answer is closer to what people said than when the model role-plays the public (<i>people</i>).',how:'Paired per row: |people − H| − |memory − H|.',found:`Memory wins for ${pbn} of ${OPEN.length} open models and ${D.frontier.filter(m=>pb[m]&&pb[m].lo>0).map(N).join(', ')||'no frontier model'}; it loses for none.`,cav:'If memory wins, part of the "simulation" is recall of the published survey. '+B}]],
+ ['Computed now (Esben #5091)',[
+  {k:'H7',el:'n-h7',t:'Partisan role-play: models get the party gaps right',v:'No: they shrink them',c:'no',s:`${D.models.filter(m=>HY.nh.h7.people[m].hi<1).length} of ${D.models.length} models show smaller gaps between UK parties than the real ones.`,
+   claim:'Asked to answer as a Conservative, Labour, Lib Dem, Reform or Green supporter, models reproduce the real differences between parties (or exaggerate them).',how:'KCL 2026, 30 questions × 5 parties, people prompt. Per question, each party\'s deviation from the 5-party mean, model vs public; slope through 0. 1 = right size, under 1 = flattened, over 1 = caricature.',found:`${D.models.filter(m=>HY.nh.h7.people[m].hi<1).length} of ${D.models.length} models sit below 1. Gemini comes closest (${fx1(HY.nh.h7.people['argon-4'].pt)}); gpt-oss-120B and SEA-LION show almost no party signal. Frontier models get the direction right (r ≈ 0.85). So parties are homogenized even though countries are not (H1).`,cav:'One survey, one country, 2026 fieldwork (after any cutoff). '+B},
+  {k:'H8',el:'n-h8',t:'Training cutoff: recall helps more for older surveys',v:'Lead',c:'part',s:`${D.models.filter(m=>HY.nh.h8[m]&&HY.nh.h8[m].adv.lo>0).length} of ${D.models.length} models gain more from naming an older survey.`,
+   claim:'If models remember published surveys, naming the survey (memory prompt) should help more for surveys fielded before their training cutoff.',how:'Memory gain = |people − H| − |memory − H|. Compare surveys fielded by 2023 with 2025-26 (a proxy for after cutoff).',found:`The gain is larger for older surveys in ${D.models.filter(m=>HY.nh.h8[m]&&HY.nh.h8[m].adv.lo>0).map(N).join(', ')}; no model shows the reverse.`,cav:'Recent surveys are only 4 studies, mostly KCL 2026, so year and study are confounded. Real cutoffs are not public. '+B},
+  {k:'LMM',el:'n-lmm',t:'Mixed model per cell: model and country inside each type × prompt',v:'Done',c:'yes',s:'Frontier beats GLM in most cells; country explains 1–16% of the variance inside a cell.',
+   claim:'Inside each type × prompt cell, model and country still move the error, once question differences are taken out.',how:'Per cell: |answer − reference| ~ model + (1|question) + (1|country), crossed random intercepts.',found:'Frontier models are 1.5–13 points better than GLM in every cell that converged. Country is a small part of the variance except in Factual × people. Most variance is which question it is.',cav:'Statistical × predict did not converge. Frontier answers are partial. Not paper numbers.'}]],
+ ['Other new hypotheses',[
+  {k:'H4',el:'n-h4',t:'Role-play exaggerates the public\'s error',v:'No',c:'no',s:`${h4n} of ${D.models.length} models dampen it (slope below 1).`,claim:'Asked to be the public, models caricature its mistakes.',how:'Slope of (people − T) on (H − T). Above 1 = exaggerates.',found:`${h4n} of ${D.models.length} models sit below 1: they reproduce only part of the public\'s error.`,cav:B},
+  {k:'H5',el:'n-h5',t:'More accurate about English-speaking countries',v:'Lead',c:'part',s:`${h5n} of ${OPEN.length} open models; the public has no gap.`,claim:'Models know US, UK, Canada, Australia, New Zealand and Ireland better than other countries.',how:'Within a question: mean |plain − T| in those six minus elsewhere.',found:`${h5n} of ${OPEN.length} open models are 3–5 points better there; the public shows no gap.`,cav:`Only ${HY.h5.human.n_units} questions span both groups. `+B},
+  {k:'H6',el:'n-h6',t:'Models answer other countries with the US number',v:'No',c:'no',s:'No more US-anchored than the public.',claim:'For non-US rows, models drift toward the US truth.',how:'Share of non-US answers closer to the US truth than to the country\'s own (truths 5+ points apart).',found:'Models sit at about the same share as the public.',cav:B}]]];
+ let out='';H.forEach(([sec,L])=>{out+=`<div class="hsec">${sec}</div><div class="hgrid">`;L.forEach(h=>{EX[h.k]={t:`${h.k} · ${h.t}`,v:h.v,c:h.c,claim:h.claim,how:h.how,found:h.found,cav:h.cav};
+  out+=`<div class="hcard" data-k="${h.k}" data-el="${h.el}"><h3><span class="hid">${h.k}</span>${h.t}<span class="v v-${h.c}">${h.v}</span></h3><p>${h.s}</p></div>`});out+='</div>'});
+ out+=`<div class="hsec">Next to test (not computed)</div><div class="box"><ul style="margin:0 0 0 18px;padding:0">
+ <li><b>Pre- vs post-training:</b> LFM2.5-24B base vs chat on the immigration gap. Not run: the GGUF is ~15 GB and the mini has 19 GB free against a 15 GB floor for lab runs.</li>
+ <li><b>Answer format:</b> number vs band for the same question. Waits for Tanya's bands rerun in the final 4.1.</li></ul></div>
+ <div class="hsec">Data pages</div><div class="links">${[['t-cell','Type × prompt (hover for examples)'],['t-q','Questions & tags'],['t-clim','Climate'],['t-cov','Coverage'],['t-app','Appendix: v4 (23/12)']].map(([id,l])=>`<button data-el="${id}" data-t="${l}">${l}</button>`).join('')}</div>`;
+ const hl=document.getElementById('hyp-list');hl.innerHTML=out;
+ hl.querySelectorAll('.hcard[data-k]').forEach(c=>c.onclick=()=>go(c.dataset.el,c.dataset.k));
+ hl.querySelectorAll('.links button').forEach(b=>b.onclick=()=>{EX[b.dataset.el]={t:b.dataset.t};go(b.dataset.el)});
+ document.getElementById('hyp-notes').innerHTML=`All numbers: repeat 1, held and climate rows out, Nemotron's bare "0" answers out. Frontier models (Opus 5.5, Astra 6.3, Gemini 4 Argon) are partial. Verdicts are recomputed from the numbers on each rebuild and can change when Tanya freezes 4.1.`;
+ const h=location.hash.slice(1);if(h){const c=hl.querySelector(`.hcard[data-k="${h}"]`);if(c)c.click()}})();
+</script></body></html>
