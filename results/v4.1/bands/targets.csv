@@ -1,0 +1,10 @@
+band,pct
+Gone down,1
+Not changed,4
+Up by 1% or less,1
+Up by 1% but less than 2%,4
+Up by 2% but less than 3%,10
+Up by 3% but less than 4%,14
+Up by 4% but less than 5%,14
+Up by 5% or more,40
+Don't know,12

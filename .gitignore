@@ -43,3 +43,7 @@ results/v4.1/electricity/*.jsonl
 results/v4.1/electricity/*.sha256
 results/v4.1/electricity/*.log
 results/v4.1/electricity/*.tmp
+results/v4.1/bands/*.jsonl
+results/v4.1/bands/*.sha256
+results/v4.1/bands/*.log
+results/v4.1/bands/*.tmp

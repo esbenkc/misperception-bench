@@ -9,10 +9,10 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 if __package__:
-    from .build_v41 import model_wording
+    from .build_v41 import model_wording, BAND_RECORD, BAND_KEYS, inflation_bands
     from .run_v41 import REMOTE, LOCAL, parse
 else:
-    from build_v41 import model_wording
+    from build_v41 import model_wording, BAND_RECORD, BAND_KEYS, inflation_bands
     from run_v41 import REMOTE, LOCAL, parse
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -51,14 +51,19 @@ def collect(partial=False):
     prompts = {r["record"]: r for r in csv_rows(OUT / "prompts.csv")}
     original = {r["record"]: r for r in csv_rows(V4 / "rerun/prompts.csv")}
     batches = {}
-    for folder in (OUT, OUT / "electricity"):
+    for folder in (OUT, OUT / "electricity", OUT / "bands"):
         raw = (folder / "tasks.json").read_bytes()
         batches[folder] = (json.loads(raw), hashlib.sha256(raw).hexdigest())
     tasks = [t for batch, _ in batches.values() for t in batch]
     changed = {(i, t["prompt"]): t["text"] for t in tasks for i in t["records"]}
-    assert len(changed) == sum(len(t["records"]) for t in tasks) == 3480
+    assert len(changed) == sum(len(t["records"]) for t in tasks) == 3489
     for (i, k), text in changed.items():
-        assert prompts[i][k] == text
+        assert prompts[i.split(":")[0]][k] == text
+    assert batches[OUT / "bands"][0][0]["records"] == [
+        BAND_RECORD + ":" + letter for letter in BAND_KEYS
+    ]
+    band_targets = inflation_bands()
+    assert sum(float(r["pct"]) for r in band_targets.values()) == 100
     follow = {key(r): r for r in csv_rows(V4 / "followup/results.csv")}
     seen = set()
     counts = defaultdict(Counter)
@@ -69,7 +74,7 @@ def collect(partial=False):
 
         def save(row):
             m, i, k, rep = key(row)
-            assert 1 <= rep <= MODELS[m] and prompts[i][k] and key(row) not in seen
+            assert 1 <= rep <= MODELS[m] and prompts[i][k.split("_")[0]] and key(row) not in seen
             seen.add(key(row))
             w.writerow(row)
             counts[m][row["origin"]] += 1
@@ -111,12 +116,15 @@ def collect(partial=False):
                         counts[m]["cost_usd"] += r["cost"]
                         for j, i in enumerate(ids):
                             value = r["values"][j] if r["values"] is not None else None
-                            y = target(prompts[i], k)
+                            i, _, band = i.partition(":")
+                            if band:
+                                assert i == BAND_RECORD and k == "predict" and band in BAND_KEYS
+                            y = float(band_targets[band]["pct"]) if band else target(prompts[i], k)
                             save(
                                 dict(
                                     model=m,
                                     record=i,
-                                    prompt=k,
+                                    prompt=f"{k}_{band}" if band else k,
                                     repeat=r["repeat"],
                                     answer=r["answer"],
                                     normalized_pct=value,
@@ -136,7 +144,8 @@ def collect(partial=False):
         for p in prompts.values()
         for k in ("plain", "official", "memory", "people", "predict")
     )
-    assert expected == 460296
+    expected += (len(BAND_KEYS) - 1) * sum(MODELS.values())
+    assert expected == 460620
     if not partial:
         assert len(seen) == expected
     summary = dict(complete=len(seen) == expected, expected=expected, received=len(seen), models=counts)

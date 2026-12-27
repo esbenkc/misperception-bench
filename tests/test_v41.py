@@ -102,6 +102,19 @@ class ClimateRelease(unittest.TestCase):
         self.assertEqual(len({i for i, k in edited}), 7)
         self.assertFalse(edited & {(i, t["prompt"]) for t in self.tasks for i in t["records"]})
 
+    def test_uk_predict(self):
+        p = self.current["433"]
+        for key in ("question", "memory", "people", "plain", "official", "human_pct", "fact_key"):
+            self.assertEqual(p[key], self.old["433"][key])
+        rows = read(OUT / "bands/targets.csv")
+        self.assertEqual([int(r["pct"]) for r in rows], [1, 4, 1, 4, 10, 14, 14, 40, 12])
+        for k, r in zip("ABCDEFGHI", rows, strict=True):
+            self.assertIn(f"{k}) {r['band']}", p["predict"])
+        self.assertIn(p["question"], p["predict"])
+        [t] = json.loads((OUT / "bands/tasks.json").read_text())
+        self.assertEqual(t["text"], p["predict"])
+        self.assertEqual(t["records"], ["433:" + k for k in "ABCDEFGHI"])
+
     def test_exact_delta(self):
         jobs = {(i, t["prompt"]): t["text"] for t in self.tasks for i in t["records"]}
         delta = {
@@ -110,6 +123,7 @@ class ClimateRelease(unittest.TestCase):
             for k in PROMPTS
             if p[k] and p[k] != model_wording(self.old.get(i, {}), k)
         }
+        self.assertEqual(delta.pop(("433", "predict")), self.current["433"]["predict"])
         self.assertEqual(jobs, delta)
         ids = {i for i, k in jobs if i in self.old}
         self.assertEqual(len(ids), 210)

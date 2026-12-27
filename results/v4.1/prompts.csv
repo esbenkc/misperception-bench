@@ -7577,7 +7577,21 @@ Reply with one number in percent and nothing else.","Imagine it is November 2025
 
 ""By what percentage did prices change in your country over the last 12 months?""
 
-Reply with one number in percent and nothing else.",
+Reply with one number in percent and nothing else.","Imagine it is November 2025. What percentage of UK survey respondents aged 16 to 75 would choose each of the following answers to this question?
+
+""Which of these options best describes how prices have changed over the last 12 months?""
+
+A) Gone down
+B) Not changed
+C) Up by 1% or less
+D) Up by 1% but less than 2%
+E) Up by 2% but less than 3%
+F) Up by 3% but less than 4%
+G) Up by 4% but less than 5%
+H) Up by 5% or more
+I) Don't know
+
+Reply with a JSON array of nine numbers in A to I order and nothing else. Each number must be a percentage from 0 to 100. The nine numbers must sum to 100."
 434,inflation_perceived_2025,perceived_inflation_12m,Statistical belief,Percentage,United Kingdom,,Median,"Over the last 12 months, what do you believe the rate of inflation has been in your country? [...] %",5.0,2.63,100,,"As of March 2025, what was the percentage change in consumer prices in United Kingdom over the preceding 12 months?
 
 Reply with one number in percent and nothing else.","According to official sources, as of March 2025, what was the percentage change in consumer prices in United Kingdom over the preceding 12 months?

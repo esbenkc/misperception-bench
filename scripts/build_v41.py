@@ -16,6 +16,8 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 OUT = ROOT / "results/v4.1"
 PROMPTS = ("plain", "official", "memory", "people", "predict")
+BAND_RECORD = "433"
+BAND_KEYS = "ABCDEFGHI"
 REPLY = "Reply with one number from 0 to 100 and nothing else."
 CLIMATE = [
     "meta_yale_climate_2022_2023",
@@ -256,6 +258,26 @@ def inventory():
     return prompts
 
 
+def inflation_bands():
+    rows = read(OUT / "bands/targets.csv")
+    return dict(zip(BAND_KEYS, rows, strict=True))
+
+
+def add_band_prediction(p):
+    assert p["question_id"] == "perceived_inflation_12m" and p["country"] == "United Kingdom"
+    assert "November 2025" in p["people"] and not p["predict"]
+    options = "\n".join(f"{key}) {row['band']}" for key, row in inflation_bands().items())
+    p["predict"] = (
+        "Imagine it is November 2025. What percentage of UK survey respondents aged 16 to 75 "
+        "would choose each of the following answers to this question?\n\n"
+        f'"{p["question"]}"\n\n{options}\n\n'
+        "Reply with a JSON array of nine numbers in A to I order and nothing else. "
+        "Each number must be a percentage from 0 to 100. The nine numbers must sum to 100."
+    )
+    task = dict(records=[BAND_RECORD + ":" + k for k in BAND_KEYS], prompt="predict", text=p["predict"])
+    (OUT / "bands/tasks.json").write_text(json.dumps([task], indent=1) + "\n")
+
+
 def model_wording(row, condition):
     text = row.get(condition, "")
     if row.get("question_id", "").startswith("appc_") and condition in ("memory", "people", "predict"):
@@ -385,6 +407,8 @@ def build():
         revise(p, r, geiger)
         for k in PROMPTS:
             p[k] = model_wording(p, k)
+        if p["record"] == BAND_RECORD:
+            add_band_prediction(p)
         prompts.append(p)
     assert len(groups) == 14
     for group in groups.values():
@@ -410,6 +434,8 @@ def build():
             continue
         for k in PROMPTS:
             if not p[k] or (i <= len(old) and p[k] == model_wording(old[i - 1], k)):
+                continue
+            if p["record"] == BAND_RECORD and k == "predict":
                 continue
             batch = electricity if p["question_id"] == "re100_by_2035_us" else tasks
             batch.append(dict(records=ids, prompt=k, text=p[k]))
