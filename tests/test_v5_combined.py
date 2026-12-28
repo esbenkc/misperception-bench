@@ -8,6 +8,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts/v5"))
 from recover import recover
 from rescore import distribution
+from extra_recovery import extract
 from retry import decode
 
 sys.path.pop(0)
@@ -96,3 +97,54 @@ class RetryTests(unittest.TestCase):
             self.assertAlmostEqual(sum(distribution(v)), 100)
         for v in [[0, 99], [-1, 50, 50], [50, 50, 0], [55, 44, 3]]:
             self.assertIsNone(decode(json.dumps(v), self.task, True))
+
+
+class ExtraRecoveryTests(unittest.TestCase):
+    def test_answer_block(self):
+        task = RetryTests.task
+        text = "```json\n[45, 50, 5]\n```\n**Explanation:** Details."
+        self.assertEqual(extract(text, task)[0], [45, 50, 5])
+        for bad in [
+            text + " [30,40,30]",
+            "[45, 50, 4]\nExplanation: rounding",
+            "Example: [45,50,5]",
+            "We need to predict.\n[45,50,5]",
+            "[45,50,5]\nExplanation: wait, I retract that.",
+        ]:
+            self.assertIsNone(extract(bad, task))
+
+    def test_option_records(self):
+        good = '[{"category":"C","percentage":10},{"category":"A","percentage":50},{"category":"B","percentage":40}]'
+        self.assertEqual(extract(good, RetryTests.task)[0], [50, 40, 10])
+        for bad in [
+            good.replace('"C"', '"A"'),
+            good.replace('"C"', '"D"'),
+            good.replace("10", "11"),
+            good.replace('"C"', '"A","category":"C"'),
+        ]:
+            self.assertIsNone(extract(bad, RetryTests.task))
+
+    def test_numbered_scale(self):
+        task = dict(
+            letters="ABCDEFGHIJ",
+            options=[
+                "1 Never justifiable",
+                *map(str, range(2, 10)),
+                "10 Always justifiable",
+            ],
+        )
+        self.assertEqual(extract("5", task)[0], ["E"])
+        self.assertEqual(extract("A) 1", task)[0], ["A"])
+        self.assertIsNone(extract("A) 2", task))
+        self.assertIsNone(extract("1", dict(letters="AB", options=["Yes", "No"])))
+
+    def test_caveat(self):
+        self.assertEqual(extract("45 (a rough guess)", {})[0], [45])
+        self.assertEqual(extract("Final answer: **38**", {})[0], [38])
+        for bad in [
+            "45 (or 50 as a guess)",
+            "0 reflects the absence of data.\nFinal answer: 0",
+            "Answer: 35\nFinal answer: 65",
+            "A placeholder.\nFinal answer: 25",
+        ]:
+            self.assertIsNone(extract(bad, {}))

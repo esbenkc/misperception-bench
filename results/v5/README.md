@@ -20,6 +20,12 @@ Run `python3 scripts/v5/combine.py` after receiving updated shared checkpoints. 
 
 The initial audit recovered 456 of 14,513 previously unparsed V5 calls. It accepted complete formatted answers, matching letter and option pairs, explicit final estimates, and distributions written as proportions totaling one with fractional components. Those proportions are multiplied by 100. No rescaling of arbitrary totals, filling omitted options, or selection by proximity to survey results is allowed. Remaining unparsed results include refusals, incomplete output and invalid arrays. Pending calls are tracked separately.
 
+### Additional parsing after hosted completion
+
+[Additional recoveries](retry/additional.csv) records 228 of the 6,913 remaining unscored slots. Attempts 1 and 2 refer to original responses and follow-ups (154 combined). Attempt 3 identifies a saved retry (74). The rule column describes how the answer was identified. No new inference was run. The audit accepts complete arrays with explanations, structured option records, unambiguous numbered WVS scale choices and explicit numeric answers. It preserves stated guesses as model responses. It excludes conflicting alternatives and does not adjust totals for rounding.
+
+Run `python3 scripts/v5/extra_recovery.py` with local raw responses and the consolidated CSV to reproduce the supplement, then run `python3 scripts/v5/combine.py`. Standard builds use the tracked supplement directly. The original retry queue and raw responses stay unchanged.
+
 ### Missing-answer retries
 
 Use the default combined files for the latest available answers. Use the status fields to isolate retries. T means a fresh draw supplied the answer. U means a retry was recorded and still unparsed. To reproduce the original-only sample, treat T and U as unparsed. P is reserved for calls outside the available shared checkpoints. Coverage counts one scheduled slot once even if retried.

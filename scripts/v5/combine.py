@@ -315,6 +315,17 @@ def apply_retries(rows):
                 a["values"],
                 "R" if a["attempt"] == 1 else "S",
             )
+    # Extra recoveries apply only to slots still unscored after the frozen audit.
+    # Read them before retry CSVs so original answers retain precedence.
+    extra = folder / "additional.csv"
+    if extra.exists():
+        recovered = set()
+        for r in csv_rows(extra):
+            m, name, j = r["model"], r["task"], int(r["repeat"])
+            attempt = int(r["attempt"])
+            assert (m, name, j) not in recovered and attempt in (1, 2, 3)
+            recovered.add((m, name, j))
+            fill(m, name, j, json.loads(r["values"]), {1: "R", 2: "S", 3: "T"}[attempt])
     for m in MODELS:
         path = folder / (m + ".csv")
         if not path.exists():
