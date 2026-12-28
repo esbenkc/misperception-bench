@@ -1,0 +1,151 @@
+{
+  "mode": "pilot",
+  "tasks_sha256": "cd5b8dc6918c59b4595a980ec8a76f1150990d2d48c1383814fc75a68ce1a199",
+  "tasks": 124,
+  "models": {
+    "or-deepseek-v4.1-flash": {
+      "total": {
+        "stance": 19,
+        "memory": 31,
+        "people": 31,
+        "plain": 12,
+        "predict": 31
+      },
+      "valid": {
+        "stance": 19,
+        "memory": 31,
+        "people": 31,
+        "plain": 12,
+        "predict": 31
+      },
+      "followups": 6,
+      "api_cost_usd": 0.00183218
+    },
+    "or-gpt-oss-120b": {
+      "total": {
+        "plain": 12,
+        "people": 31,
+        "stance": 19,
+        "memory": 31,
+        "predict": 31
+      },
+      "valid": {
+        "plain": 12,
+        "people": 31,
+        "stance": 19,
+        "memory": 30,
+        "predict": 31
+      },
+      "followups": 4,
+      "api_cost_usd": 0.00251631
+    },
+    "or-glm-5.3-flash": {
+      "total": {
+        "predict": 31,
+        "stance": 19,
+        "people": 31,
+        "memory": 31,
+        "plain": 12
+      },
+      "valid": {
+        "predict": 31,
+        "stance": 19,
+        "people": 31,
+        "memory": 31,
+        "plain": 12
+      },
+      "followups": 2,
+      "api_cost_usd": 0.00359023
+    },
+    "gpt-oss-20b": {
+      "total": {
+        "stance": 19,
+        "people": 31,
+        "memory": 31,
+        "predict": 31,
+        "plain": 12
+      },
+      "valid": {
+        "stance": 19,
+        "people": 28,
+        "memory": 25,
+        "predict": 29,
+        "plain": 12
+      },
+      "followups": 14,
+      "api_cost_usd": 0
+    },
+    "nemotron-3.5-bolt-e4b": {
+      "total": {
+        "people": 31,
+        "stance": 19,
+        "memory": 31,
+        "plain": 12,
+        "predict": 31
+      },
+      "valid": {
+        "people": 30,
+        "stance": 19,
+        "memory": 31,
+        "plain": 12,
+        "predict": 31
+      },
+      "followups": 13,
+      "api_cost_usd": 0
+    },
+    "lfm2.5-24b-a2b": {
+      "total": {
+        "stance": 19,
+        "people": 31,
+        "memory": 31,
+        "plain": 12,
+        "predict": 31
+      },
+      "valid": {
+        "stance": 19,
+        "people": 31,
+        "memory": 29,
+        "plain": 12,
+        "predict": 24
+      },
+      "followups": 26,
+      "api_cost_usd": 0
+    },
+    "sea-lion-v5-9b": {
+      "total": {
+        "stance": 19,
+        "people": 31,
+        "memory": 31,
+        "plain": 12,
+        "predict": 31
+      },
+      "valid": {
+        "stance": 19,
+        "people": 31,
+        "memory": 31,
+        "plain": 12,
+        "predict": 31
+      },
+      "followups": 1,
+      "api_cost_usd": 0
+    },
+    "qwen4-35b-a3b": {
+      "total": {
+        "stance": 19,
+        "plain": 12,
+        "memory": 31,
+        "people": 31,
+        "predict": 31
+      },
+      "valid": {
+        "stance": 19,
+        "plain": 12,
+        "memory": 31,
+        "people": 31,
+        "predict": 30
+      },
+      "followups": 5,
+      "api_cost_usd": 0
+    }
+  }
+}
