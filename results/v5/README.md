@@ -42,7 +42,11 @@ python3 scripts/v5/combine.py
 
 To audit the original saved text again, run `python3 scripts/v5/rescore.py audit` only in a checkout with all original raw answers. Ordinary builds require only the tracked parsed files. The retry subset is selected for previous failures and should not be treated as a new independent sample of survey questions.
 
-## Partial run · OpenRouter handoff
+## Completed hosted run
+
+All 332,910 hosted V5 slots are recorded. The consolidated release includes 1,698 hosted retries from the original queue. See coverage.csv for the remaining unparsed counts.
+
+## Historical OpenRouter handoff
 
 All five GPU runs are complete. Of 466,074 unique task and repeat records across the five models, 453,255 have parseable responses and 12,819 remain unscored. The OpenRouter handoff contains 215,970 hosted responses.
 
