@@ -15,14 +15,14 @@ pre{font:inherit;white-space:pre-wrap;overflow-wrap:anywhere;margin:8px 0 14px;b
 <details id="guide"><summary>How to read these results</summary>
 <p>Select a question and then a specific population, country or wave. Each prompt shows the exact opening message and the selected results for each repeat. A shared task ID means the same model call was used across multiple records. Joint allocations show the component for this row.</p>
 <p>Estimates average valid repeats. For categorical People responses the estimate is the share selecting a target option. Liquid has one draw, so its share can only be 0 or 100%. Stance shows the model’s choice without a correctness score. Predict distributions are summed over the survey’s target options. Full band distributions use the mean absolute difference across options for each repeat. KCL bands use option distances. Eurobarometer uses band midpoints.</p>
-<p>The orange mark shows the comparison value. Gaps are absolute differences in percentage points unless otherwise labeled. Pending means no shared result yet. Unparsed means a recorded response had no usable score. Recovered means a saved response was parsed later. No missing answer is treated as zero. V4.1 includes retained V4 answers and approved reruns. V5 additions include partial OpenRouter results.</p></details>
+<p>The orange mark shows the comparison value. Gaps are absolute differences in percentage points unless otherwise labeled. Pending means no shared result yet. Unparsed means a recorded response had no usable score. Recovered means a saved response was parsed later. New retry indicates a separate draw with the original question and a fresh seed. A retry never replaces a usable original. No missing answer is treated as zero. V4.1 includes retained V4 answers and approved reruns. V5 additions include partial OpenRouter results.</p></details>
 <div id="filters"><label>Search<input type="search" id="search" placeholder="Question, country, ID…"></label></div>
 <div class="layout"><aside id="list"></aside><article id="view"></article></div></main>
 <script id="packed" type="application/octet-stream">__DATA__</script>
 <script>
 const $=id=>document.getElementById(id),esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),uniq=a=>Array.from(new Set(a)),fmt=x=>Number(x.toFixed(2)).toString(),pct=x=>x==null||x===''?'—':fmt(+x)+'%',mean=a=>a.reduce((s,x)=>s+x,0)/a.length
 const names={'gpt-oss-20b':'GPT-OSS-20B','nemotron-3.5-bolt-e4b':'Nemotron','qwen4-35b-a3b':'Qwen4','lfm2.5-24b-a2b':'Liquid','sea-lion-v5-9b':'SEA-LION','or-gpt-oss-120b':'GPT-OSS-120B','or-glm-5.3-flash':'GLM','or-deepseek-v4.1-flash':'DeepSeek'}
-const labels={F:'First',H:'Follow-up',R:'First · recovered',S:'Follow-up · recovered',P:'Pending',X:'Unparsed'}
+const labels={F:'First',H:'Follow-up',R:'First · recovered',S:'Follow-up · recovered',P:'Pending',X:'Unparsed',T:'New retry',U:'Retry unparsed'}
 const fields={study:'Study',question_type:'Question type',output_data_type:'Output data type',human_statistic:'Human ground truth metric',ground_truth_data_type:'Ground truth data type',country:'Country / region'}
 const kinds=['predict','memory','people','plain','official','stance']
 const opt=(v,t=v)=>'<option value="'+esc(v)+'">'+esc(t)+'</option>'
@@ -82,7 +82,7 @@ function panel(x){
  if(t!=null)gap=fmt(Math.abs(t-v))+' pp'
  }}
  const bar=v!=null&&v>=0&&v<=100&&typeof t==='number'&&t>=0&&t<=100?'<div class="bar"><i style="width:'+v+'%"></i><em style="left:'+t+'%"></em></div>':''
- const missing=[...s].filter(a=>a==='X'||a==='P')
+ const missing=[...s].filter(a=>a==='X'||a==='P'||a==='U')
  out+='<tr><td>'+esc(names[m]||m)+'</td><td class="num">'+title+bar+'</td><td>'+gap+'</td><td>'+good.length+'/'+a.length+(missing.length?'<br><small class="error">'+uniq(missing).map(z=>missing.filter(i=>i===z).length+' '+labels[z].toLowerCase()).join(' · ')+'</small>':'')+'</td></tr>'
  raw+='<tr><td>'+esc(names[m]||m)+'</td>'+a.map((z,j)=>'<td>'+readable(z)+'<br><small>'+labels[s[j]]+'</small></td>').join('')+'</tr>'
  }
@@ -95,7 +95,7 @@ async function start(){
  for(const x of rows)x.search=[x.question,x.id,x.question_id,x.country,x.study,x.population,x.wave,x.target_group,x.respondent_group].join(' ').toLowerCase()
  $('stats').textContent=uniq(rows.map(x=>x.study)).length+' studies　·　'+uniq(rows.map(x=>x.question_id)).length+' questions　·　'+rows.length.toLocaleString()+' observations'
  for(const k in fields)filter(k,fields[k],uniq(rows.map(x=>x[k]).filter(Boolean)).sort())
- filter('model','Model',Object.entries(names));filter('prompt','Prompt',kinds.map(k=>[k,k[0].toUpperCase()+k.slice(1)]));filter('status','Response status',[['P','Pending'],['X','Unparsed'],['[RS]','Recovered'],['[HS]','Follow-up'],['[FHRS]','Parsed']])
+ filter('model','Model',Object.entries(names));filter('prompt','Prompt',kinds.map(k=>[k,k[0].toUpperCase()+k.slice(1)]));filter('status','Response status',[['P','Pending'],['[XU]','Unparsed'],['T','New retry used'],['U','Retry unparsed'],['[RS]','Recovered'],['[HS]','Follow-up'],['[FHRST]','Parsed']])
  $('filters').onchange=refresh;$('search').oninput=refresh;refresh()
 }
 start().catch(err=>{$('stats').textContent='Unable to load data. Open in a current browser.';console.error(err)})

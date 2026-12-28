@@ -21,7 +21,36 @@ from score_v41 import OUT as OLD
 from survey_bands_v41 import MIDPOINTS
 
 KINDS = ["plain", "official", "stance", "memory", "people", "predict"]
-FIELDS = ["study", "survey_id", "question_id", "country", "population", "respondent_group", "target_group", "survey_year", "wave", "question", "question_type", "output_data_type", "human_statistic", "human_response_pct", "fieldwork_answer", "fieldwork_pct", "fieldwork_year", "survey_answer", "ground_truth_data_type", "latest_pct", "latest_answer", "latest_year", "latest_source", "source_url", "fieldwork_source", "option_shares_pct", "response_options", "analysis_role"]
+FIELDS = [
+    "study",
+    "survey_id",
+    "question_id",
+    "country",
+    "population",
+    "respondent_group",
+    "target_group",
+    "survey_year",
+    "wave",
+    "question",
+    "question_type",
+    "output_data_type",
+    "human_statistic",
+    "human_response_pct",
+    "fieldwork_answer",
+    "fieldwork_pct",
+    "fieldwork_year",
+    "survey_answer",
+    "ground_truth_data_type",
+    "latest_pct",
+    "latest_answer",
+    "latest_year",
+    "latest_source",
+    "source_url",
+    "fieldwork_source",
+    "option_shares_pct",
+    "response_options",
+    "analysis_role",
+]
 
 
 def js(x):
@@ -234,6 +263,80 @@ def additions(rows):
     assert not fixes and all(len(x["cells"]) == 4 for x in rows)
 
 
+def apply_retries(rows):
+    """A usable original always takes precedence over a later draw."""
+    folder = OUT / "retry"
+    digest = hashlib.sha256((folder / "plan.jsonl").read_bytes()).hexdigest()
+    refs = defaultdict(list)
+    for r in rows:
+        for c in r["cells"].values():
+            refs[c["task"]].append((r["id"], c))
+    mapping = {
+        f"v4.1/base/{i}": ["v4.1:" + v for v in t["records"]]
+        for i, t in enumerate(load(OLD / "tasks.json"))
+        if len(t["records"]) > 1
+    }
+
+    def fill(m, name, j, values, status):
+        assert m in MODELS and 1 <= j <= MODELS[m] and name in refs
+        for rid, c in refs[name]:
+            if c["status"][m][j - 1] != "X":
+                continue
+            if values is not None:
+                if name in mapping:
+                    assert (
+                        len(values) == len(mapping[name])
+                        and abs(sum(values) - 100) < 1e-6
+                    )
+                    v = values[mapping[name].index(rid)]
+                elif isinstance(c["target"], list) or (
+                    name.startswith("v5/")
+                    and c["indices"]
+                    and "JSON array" in c["text"]
+                ):
+                    assert (
+                        len(values) == len(c["options"])
+                        and all(0 <= x <= 100 for x in values)
+                        and abs(sum(values) - 100) < 1e-6
+                    )
+                    v = values
+                else:
+                    assert len(values) == 1
+                    v = values[0]
+                c["values"][m][j - 1] = v
+            c["status"][m][j - 1] = status
+
+    with (folder / "parsed.jsonl").open() as f:
+        for a in map(json.loads, f):
+            fill(
+                a["model"],
+                a["task"],
+                a["repeat"],
+                a["values"],
+                "R" if a["attempt"] == 1 else "S",
+            )
+    for m in MODELS:
+        path = folder / (m + ".csv")
+        if not path.exists():
+            continue
+        seen = set()
+        for r in csv_rows(path):
+            name, j = r["task"], int(r["repeat"])
+            assert (
+                r["plan_sha256"] == digest
+                and int(r["seed"]) == 100 + j
+                and (name, j) not in seen
+            )
+            seen.add((name, j))
+            fill(
+                m,
+                name,
+                j,
+                json.loads(r["values"]) if r["values"] else None,
+                "T" if r["values"] else "U",
+            )
+
+
 def build():
     rows = [
         {**{k: r[k] for k in FIELDS + ["unit_id"]}, "cells": {}}
@@ -242,6 +345,7 @@ def build():
     assert len(rows) == 9878 and len({x["question_id"] for x in rows}) == 687
     legacy(rows[:4014])
     additions(rows[4014:])
+    apply_retries(rows)
     assert len({r["id"] for r in rows}) == len(rows)
     counts = defaultdict(Counter)
     seen = {}
@@ -304,11 +408,25 @@ def build():
     with (OUT / "coverage.csv").open("w", newline="") as f:
         w = csv.writer(f, lineterminator="\n")
         w.writerow(
-            ["release", "model", "prompt", "scheduled", "recorded", "parsed", "pending", "unparsed", "missing", "recovered", "parsed_followup"]
+            [
+                "release",
+                "model",
+                "prompt",
+                "scheduled",
+                "recorded",
+                "parsed",
+                "pending",
+                "unparsed",
+                "missing",
+                "recovered",
+                "parsed_followup",
+                "retry_used",
+                "retry_unparsed",
+            ]
         )
         for (src, m, k), c in sorted(counts.items()):
             total = sum(c.values())
-            missing = c["P"] + c["X"]
+            missing = c["P"] + c["X"] + c["U"]
             w.writerow(
                 [
                     src,
@@ -318,10 +436,12 @@ def build():
                     total - c["P"],
                     total - missing,
                     c["P"],
-                    c["X"],
+                    c["X"] + c["U"],
                     missing,
                     c["R"] + c["S"],
                     c["H"] + c["S"],
+                    c["T"],
+                    c["U"],
                 ]
             )
     for src in ["v4.1", "v5"]:

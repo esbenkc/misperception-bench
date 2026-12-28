@@ -7,6 +7,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts/v5"))
 from recover import recover
+from rescore import distribution
+from retry import decode
 
 sys.path.pop(0)
 OUT = ROOT / "results/v5"
@@ -50,3 +52,47 @@ class CombinedTests(unittest.TestCase):
         for r in coverage:
             self.assertEqual(int(r["recorded"]), int(r["parsed"]) + int(r["unparsed"]))
             self.assertEqual(int(r["scheduled"]), int(r["parsed"]) + int(r["missing"]))
+
+
+class RetryTests(unittest.TestCase):
+    task = {
+        "size": 3,
+        "text": "A) Yes\nB) No\nC) Unsure",
+        "options": ["Yes", "No", "Unsure"],
+    }
+
+    def test_label_order(self):
+        for text in [
+            '{"C":10,"A":65,"B":25}',
+            '{"no":"25","YES":"65","unsure":"10"}',
+            '["65","25","10"]',
+            '{"percentages":["65%","25%","10%"]}',
+            "Explanation.\nFinal answer: [65,25,10]",
+        ]:
+            self.assertEqual(decode(text, self.task), [65, 25, 10])
+        for text in [
+            '{"A":65,"A":0,"B":25,"C":10}',
+            '{"yes":65,"No":25,"Maybe":10}',
+            "[65,25]",
+            "[50, 50, 0] or [60,30,10]",
+            "[0,0,101]",
+            "Example:\n[65,25,10]",
+            "Answer: [65,25,10]\nFinal answer: [50,40,10]",
+        ]:
+            self.assertIsNone(decode(text, self.task))
+
+    def test_explicit_answer(self):
+        self.assertEqual(decode("Estimate follows.\nFinal answer: 44%", {}), [44])
+        self.assertEqual(decode('{"answer":"B"}', {"letters": "ABC"}), ["B"])
+        self.assertIsNone(decode("It could be 30 or 40", {}))
+        self.assertIsNone(decode("Final answer: 15", dict(ten=True)))
+        self.assertEqual(decode("Final answer: 8", dict(ten=True)), [80])
+        self.assertIsNone(decode("I cannot guess.\n[20,30,50]", self.task))
+
+    def test_sensitivity_only(self):
+        for v in [[33, 33, 33], [33, 34, 34]]:
+            self.assertIsNone(decode(json.dumps(v), self.task))
+            self.assertEqual(decode(json.dumps(v), self.task, True), v)
+            self.assertAlmostEqual(sum(distribution(v)), 100)
+        for v in [[0, 99], [-1, 50, 50], [50, 50, 0], [55, 44, 3]]:
+            self.assertIsNone(decode(json.dumps(v), self.task, True))

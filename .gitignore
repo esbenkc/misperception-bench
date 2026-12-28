@@ -64,3 +64,10 @@ results/v5/*.lock
 results/v5/*.tmp
 results/v5/*.jsonl
 results/v5/*.sha256
+
+# Local V5 recovery attempts (publish parsed supplement only)
+results/v5/retry/*.sha256
+results/v5/retry/*.jsonl
+!results/v5/retry/plan.jsonl
+!results/v5/retry/format.jsonl
+!results/v5/retry/parsed.jsonl

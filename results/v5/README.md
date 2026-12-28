@@ -20,6 +20,28 @@ Run `python3 scripts/v5/combine.py` after receiving updated shared checkpoints. 
 
 The initial audit recovered 456 of 14,513 previously unparsed V5 calls. It accepted complete formatted answers, matching letter and option pairs, explicit final estimates, and distributions written as proportions totaling one with fractional components. Those proportions are multiplied by 100. No rescaling of arbitrary totals, filling omitted options, or selection by proximity to survey results is allowed. Remaining unparsed results include refusals, incomplete output and invalid arrays. Pending calls are tracked separately.
 
+### Missing-answer retries
+
+Use the default combined files for the latest available answers. Use the status fields to isolate retries. T means a fresh draw supplied the answer. U means a retry was recorded and still unparsed. To reproduce the original-only sample, treat T and U as unparsed. P is reserved for calls outside the available shared checkpoints. Coverage counts one scheduled slot once even if retried.
+
+The additional parser reads quoted JSON numbers, ordered arrays, dictionaries with unique option labels and clearly delimited final answers. It requires the right option count, range and total. It skips conflicting or duplicate keys and flagged examples or placeholders. [Parsed originals](retry/parsed.jsonl) contains 949 recoveries from the 15,088 previously unparsed calls. The first 258 in this audit were found before queuing retries and are also documented in [format.jsonl](retry/format.jsonl). These two files overlap. Do not add their counts.
+
+[The rounding sensitivity check](retry/rounding.csv) covers 104 otherwise unscored arrays with the correct length, all entries in range, and a total within one percentage point of 100. The alternative divides each value by the observed total and multiplies by 100. Mean absolute movement per category is 0.103 percentage points and the largest movement is 0.961. The total alone cannot distinguish arithmetic mistakes from rounding. The main data excludes these adjusted values. A later valid retry can fill the same slot.
+
+[The original queue](retry/plan.jsonl) is frozen for reproducibility. Each request uses the original initial prompt. For GPU retries the seed is the repeat number plus 100. No human answer or scoring reference is sent. The GPU queue was started before the expanded parser pass finished. Any newly parsed original takes precedence over the corresponding retry. Raw texts stay local. Published retry CSVs include the task, repeat, seed parameter, parsed answer if available and the queue digest. The OpenRouter client does not transmit a seed.
+
+For hosted retries, use a single checkout with the OpenRouter key in the environment. This is separate from the initial run. The retry script skips previously parsed originals. It never schedules outstanding first calls.
+
+```sh
+python3 scripts/v5/retry.py or-deepseek-v4.1-flash
+python3 scripts/v5/retry.py or-glm-5.3-flash
+python3 scripts/v5/retry.py or-gpt-oss-120b
+python3 scripts/v5/rescore.py or-deepseek-v4.1-flash or-glm-5.3-flash or-gpt-oss-120b
+python3 scripts/v5/combine.py
+```
+
+To audit the original saved text again, run `python3 scripts/v5/rescore.py audit` only in a checkout with all original raw answers. Ordinary builds require only the tracked parsed files. The retry subset is selected for previous failures and should not be treated as a new independent sample of survey questions.
+
 ## Partial run · OpenRouter handoff
 
 All five GPU runs are complete. Of 466,074 unique task and repeat records across the five models, 453,255 have parseable responses and 12,819 remain unscored. The OpenRouter handoff contains 215,970 hosted responses.
