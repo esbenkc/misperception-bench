@@ -2,6 +2,24 @@
 
 The [inventory](../../data/v5.csv) contains V4.1 and V5. This run covers 5,864 new units, 420 question IDs and 14 studies. See [V4.1](../v4.1/README.md) for the earlier results. No V4.1 responses were regenerated.
 
+## Consolidated release
+
+Open [combined.html](combined.html) locally in a current browser for all 687 questions across 41 studies. [combined.csv](combined.csv) contains 9,878 observations in [inventory](../../data/v5.csv) order. Join earlier rows using the V4.1 record number after the prefix in `id`, and V5 additions using `unit_id` from the inventory. The HTML works offline.
+
+Run `python3 scripts/v5/combine.py` after receiving updated shared checkpoints. It reads tracked inputs only. It resolves first responses, follow-ups and the V4.1 recovery file, then applies all approved replacements including unsuccessful reruns. Earlier V4 results are already represented. Prompt text is taken from the actual run, including original V4 wording for rows retained after editorial changes. Historical exclusions and superseded answers stay out.
+
+- Each condition has a task identifier, initial prompt, responses and statuses. Blank condition fields mean the prompt was inapplicable. Responses are JSON objects keyed by model. Arrays preserve repeat order, with five repeats except one for Liquid. A null repeat is missing. Values are parsed outputs, not full transcripts.
+- The corresponding model status string has one character per repeat. F means first answer, H means follow-up, R and S mean recovered first or follow-up respectively, X means unparsed and P means pending. A strict valid response always takes priority over a recovered one.
+- Targets are JSON values. A scalar generally represents a percentage. Letters correspond to ordered options beginning with A. For categorical V5 People use the fraction choosing a target option. For V5 Predict sum the shares at the zero-based target indices. Stance has no correctness target. Human responses and survey comparison values are separate from factual references. Use the prompt target for scoring.
+- The explorer uses means over valid repeats. For UK, KCL and Eurobarometer band predictions it averages per-repeat mean absolute errors across the full vector. KCL People uses distance in options. Eurobarometer People uses the included band midpoints. Earlier joint allocation responses are split into component percentages. A count out of ten is shown on the percentage scale where normalized in V4.1.
+- [coverage.csv](coverage.csv) counts distinct scheduled task, model and repeat combinations within each release and condition. A shared task can appear on multiple observations, including nine components of one UK distribution. Count that task once. Missing equals pending plus unparsed. The V4.1 group includes retained V4 responses. Follow-up attempts do not add scheduled calls.
+
+### Parser audit
+
+[recovered.csv](recovered.csv) supplements only unscored V5 checkpoint entries. To regenerate it, the original local worker JSONL files and SHA-256 sidecars are required. Run `python3 scripts/v5/recover.py` before rebuilding the release. Ordinary builds need only the shared supplement. It does not change worker state, billing or resume behavior.
+
+The initial audit recovered 456 of 14,513 previously unparsed V5 calls. It accepted complete formatted answers, matching letter and option pairs, explicit final estimates, and distributions written as proportions totaling one with fractional components. Those proportions are multiplied by 100. No rescaling of arbitrary totals, filling omitted options, or selection by proximity to survey results is allowed. Remaining unparsed results include refusals, incomplete output and invalid arrays. Pending calls are tracked separately.
+
 ## Partial run · OpenRouter handoff
 
 All five GPU runs are complete. Of 466,074 unique task and repeat records across the five models, 453,255 have parseable responses and 12,819 remain unscored. The OpenRouter handoff contains 215,970 hosted responses.

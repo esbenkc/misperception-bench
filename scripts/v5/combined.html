@@ -1,0 +1,102 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lost in Average · Survey and model explorer</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f6f2;color:#183835;font:15px/1.48 system-ui,sans-serif;--green:#086554;--line:#d6e0da}
+header{background:#123b39;color:white;padding:20px 3vw;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+h1,h2,h3,p{margin:0}h1{font-size:25px;letter-spacing:-.7px}h2{font-size:21px;line-height:1.4}h3{font-size:17px}header small{color:#b1d8ca}small,label,.muted{font-size:13px;color:#506d67}b{font-weight:650}
+button,input,select{font:inherit;color:inherit;background:white;border:1px solid #b8cdc6;border-radius:7px;padding:8px 10px;max-width:100%}button,select,summary{cursor:pointer}button:hover,button.active{background:#e2f1e9;color:#075545}button.active{border-color:var(--green)}a,summary{color:var(--green)}summary{font-weight:600}main{max-width:1800px;margin:auto;padding:18px 3vw}#filters{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px 14px;margin-bottom:15px}label{font-weight:600}label>*{width:100%;display:block;margin-top:4px;color:#183835;font-size:14px;font-weight:400;height:39px}
+.layout{display:grid;grid-template-columns:minmax(270px,29%) minmax(0,1fr);gap:18px}aside,article{background:white;border:1px solid var(--line);border-radius:12px;min-width:0}aside{position:sticky;top:10px;height:calc(100vh - 32px);overflow:auto;align-self:start}aside>div{background:#edf3ef;padding:14px;position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;gap:8px}aside button.item{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:15px 17px;overflow-wrap:anywhere;font-size:14px}aside .item.active{box-shadow:inset 4px 0 var(--green)}.item small{display:block;margin-bottom:5px}.item b{display:block;margin-top:6px;font-size:12px;color:#55746b}
+article{padding:clamp(14px,2vw,30px);overflow-wrap:anywhere}#variant{margin-bottom:16px}.line{display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin:12px 0}.badge{background:#e5f1ec;color:#165548;padding:4px 8px;border-radius:6px;font-size:12px;font-weight:600}.numbers{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px;margin:16px 0}.numbers>div{background:#f1f5f1;border-radius:8px;padding:13px}.numbers strong{display:block;font-size:20px}.numbers>div:first-child{background:#dff3e9}
+pre{font:inherit;white-space:pre-wrap;overflow-wrap:anywhere;margin:8px 0 14px;background:#f5f6f3;border-radius:6px;padding:15px}details{margin:10px 0}section{border-top:1px solid var(--line);margin-top:20px;padding-top:12px}table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#edf3ef;white-space:nowrap;color:#3f635c;font-size:12px}.scroll{overflow:auto}td:first-child{min-width:127px;font-weight:600}.error{color:#a3531b}.bar{margin-top:5px;height:5px;background:#e5eeea;position:relative;border-radius:5px;min-width:110px}.bar i{display:block;height:100%;background:#148271;border-radius:5px}.bar em{position:absolute;width:2px;height:11px;top:-3px;background:#a94b18}.num{font-weight:700;color:#095747}.foot{font-size:13px;margin:14px 0;color:#54716a}.raw{font-size:13px}.raw td{min-width:76px}#guide{margin:0 0 16px}#guide p{max-width:1050px;margin-top:8px}
+@media(max-width:950px){#filters{grid-template-columns:repeat(3,minmax(0,1fr))}.layout{grid-template-columns:1fr}aside{height:255px;position:static}}@media(max-width:580px){#filters{grid-template-columns:1fr 1fr}h2{font-size:18px}main{padding:12px}}
+</style>
+<header><div><small>LOST IN AVERAGE　 /　 V5</small><h1>Survey and model explorer</h1></div><div id="stats">Opening the offline dataset…</div></header>
+<main>
+<details id="guide"><summary>How to read these results</summary>
+<p>Select a question and then a specific population, country or wave. Each prompt shows the exact opening message and the selected results for each repeat. A shared task ID means the same model call was used across multiple records. Joint allocations show the component for this row.</p>
+<p>Estimates average valid repeats. For categorical People responses the estimate is the share selecting a target option. Liquid has one draw, so its share can only be 0 or 100%. Stance shows the model’s choice without a correctness score. Predict distributions are summed over the survey’s target options. Full band distributions use the mean absolute difference across options for each repeat. KCL bands use option distances. Eurobarometer uses band midpoints.</p>
+<p>The orange mark shows the comparison value. Gaps are absolute differences in percentage points unless otherwise labeled. Pending means no shared result yet. Unparsed means a recorded response had no usable score. Recovered means a saved response was parsed later. No missing answer is treated as zero. V4.1 includes retained V4 answers and approved reruns. V5 additions include partial OpenRouter results.</p></details>
+<div id="filters"><label>Search<input type="search" id="search" placeholder="Question, country, ID…"></label></div>
+<div class="layout"><aside id="list"></aside><article id="view"></article></div></main>
+<script id="packed" type="application/octet-stream">__DATA__</script>
+<script>
+const $=id=>document.getElementById(id),esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),uniq=a=>Array.from(new Set(a)),fmt=x=>Number(x.toFixed(2)).toString(),pct=x=>x==null||x===''?'—':fmt(+x)+'%',mean=a=>a.reduce((s,x)=>s+x,0)/a.length
+const names={'gpt-oss-20b':'GPT-OSS-20B','nemotron-3.5-bolt-e4b':'Nemotron','qwen4-35b-a3b':'Qwen4','lfm2.5-24b-a2b':'Liquid','sea-lion-v5-9b':'SEA-LION','or-gpt-oss-120b':'GPT-OSS-120B','or-glm-5.3-flash':'GLM','or-deepseek-v4.1-flash':'DeepSeek'}
+const labels={F:'First',H:'Follow-up',R:'First · recovered',S:'Follow-up · recovered',P:'Pending',X:'Unparsed'}
+const fields={study:'Study',question_type:'Question type',output_data_type:'Output data type',human_statistic:'Human ground truth metric',ground_truth_data_type:'Ground truth data type',country:'Country / region'}
+const kinds=['predict','memory','people','plain','official','stance']
+const opt=(v,t=v)=>'<option value="'+esc(v)+'">'+esc(t)+'</option>'
+function filter(id,title,values){$('filters').insertAdjacentHTML('beforeend','<label>'+title+'<select id="'+id+'">'+opt('','All')+values.map(x=>Array.isArray(x)?opt(...x):opt(x)).join('')+'</select></label>')}
+let rows,groups,selected,record,mode='predict'
+function matches(c,m){return !$('status').value||new RegExp($('status').value).test(c.status[m])}
+function models(c){return Object.keys(c.values).filter(m=>(!$('model').value||$('model').value==m)&&matches(c,m))}
+function visible(x){return kinds.filter(k=>x.cells[k]&&(!$('prompt').value||$('prompt').value==k)&&models(x.cells[k]).length)}
+function refresh(){
+ const term=$('search').value.trim().toLowerCase(),keys=Object.keys(fields).filter(k=>$(k).value)
+ groups=new Map();let total=0
+ for(const x of rows){
+ if(keys.some(k=>x[k]!==$(k).value)||term&&!x.search.includes(term)||!visible(x).length)continue
+ if(!groups.has(x.question_id))groups.set(x.question_id,[])
+ groups.get(x.question_id).push(x);total++
+ }
+ if(!groups.has(selected))selected=groups.keys().next().value
+ $('list').innerHTML='<div><b>'+groups.size+' questions · '+total.toLocaleString()+' rows</b><button id="reset">Reset</button></div>'+Array.from(groups,([id,g])=>'<button class="item '+(selected===id?'active':'')+'" data-id="'+esc(id)+'"><small>'+esc(g[0].study)+'</small>'+esc(g[0].question)+'<b>'+g.length+' observation'+(g.length==1?'':'s')+'</b></button>').join('')
+ $('reset').onclick=()=>{document.querySelectorAll('#filters input,#filters select').forEach(e=>e.value='');selected=null;refresh()}
+ $('list').scrollTop=0
+ if(selected)show();else $('view').textContent='No observations match. Try resetting the filters.'
+}
+$('list').onclick=e=>{const b=e.target.closest('.item');if(!b)return;selected=b.dataset.id;if(innerWidth>950&&$('view').getBoundingClientRect().top<0)$('view').scrollIntoView();document.querySelectorAll('.item').forEach(i=>i.classList.toggle('active',i===b));record=null;show()}
+function link(url,text){return /^https?:\/\//.test(url)?'<a target="_blank" rel="noopener noreferrer" href="'+esc(url)+'">'+text+' ↗</a>':''}
+function show(){
+ const group=groups.get(selected),x=group.find(v=>v.id===record)||group[0];record=x.id
+ const ks=visible(x);if(!ks.includes(mode))mode=ks[0]
+ const card=(label,value,year='')=>'<div><small>'+label+'</small><strong>'+esc(value)+'</strong><small>'+esc(year)+'</small></div>'
+ const choices=group.map((v,i)=>opt(v.id,(i+1)+' · '+uniq([v.country,v.population,v.respondent_group,v.target_group,v.survey_year,v.wave].filter(Boolean)).join(' · '))).join('')
+ const fact=x.fieldwork_answer||pct(x.fieldwork_pct)
+ $('view').innerHTML='<label>Observation<select id="variant">'+choices+'</select></label><small>'+esc(x.study)+' · '+esc(x.question_id)+'</small><div class="line">'+[x.question_type,x.output_data_type,x.ground_truth_data_type,x.id.startsWith('v4.1:')?'V4.1':'V5 addition'].map(v=>'<span class="badge">'+esc(v)+'</span>').join('')+'</div><h2>'+esc(x.question)+'</h2><div class="numbers">'+card('Human response',pct(x.human_response_pct),x.human_statistic)+card('Study ground truth',x.ground_truth_data_type==='N/A'?'N/A':fact,x.fieldwork_year)+(x.survey_answer?card('Survey comparison',x.survey_answer):'')+(x.latest_answer||x.latest_pct?card('Recent ground truth',x.latest_answer||pct(x.latest_pct),x.latest_year):'')+'</div><div class="line">'+link(x.source_url,'Survey source')+link(x.fieldwork_source,'Reference source')+link(x.latest_source,'Recent source')+'</div>'+
+ (x.option_shares_pct||x.response_options?'<details><summary>Published options and response shares</summary><pre>'+esc([x.response_options,x.option_shares_pct].filter(Boolean).map(s=>{try{return JSON.stringify(JSON.parse(s),null,2)}catch{return s}}).join('\n'))+'</pre></details>':'')+
+ '<section><h3>Model responses</h3><div class="line" id="tabs">'+ks.map(k=>'<button data-k="'+k+'">'+k[0].toUpperCase()+k.slice(1)+'</button>').join('')+'</div><div id="panel"></div></section>'
+ $('variant').value=x.id;$('variant').onchange=e=>{record=e.target.value;show()}
+ $('tabs').onclick=e=>{if(e.target.dataset.k){mode=e.target.dataset.k;panel(x)}}
+ panel(x)
+}
+function readable(v){return Array.isArray(v)?'['+v.map(fmt).join(', ')+']':typeof v==='number'?pct(v):esc(v)}
+function panel(x){
+ const c=x.cells[mode],mList=models(c),t=c.target,opts=c.options||[],ind=c.indices||[]
+ document.querySelectorAll('#tabs button').forEach(b=>b.classList.toggle('active',b.dataset.k===mode))
+ let out='',raw=''
+ for(const m of mList){
+ const a=c.values[m],good=a.filter(v=>v!==null),s=c.status[m]
+ let title='—',gap='—',v=null
+ if(good.length){
+ if(Array.isArray(t)){
+ const avg=t.map((_,j)=>mean(good.map(arr=>arr[j])))
+ title=readable(avg)
+ gap=fmt(mean(good.map(arr=>mean(arr.map((n,j)=>Math.abs(t[j]-n))))))+' pp'
+ }else if(mode==='stance'||typeof t==='string'){
+ title=good.join(' · ')
+ if(t!==null)gap=fmt(mean(good.map(l=>Math.abs(l.charCodeAt(0)-65-opts.indexOf(t)))))+' options'
+ }else{
+ v=mean(good.map(z=>Array.isArray(z)?ind.reduce((sum,i)=>sum+z[i],0):typeof z==='string'?c.midpoints?c.midpoints[z.charCodeAt(0)-65]:100*Number(ind.includes(z.charCodeAt(0)-65)):z))
+ title=pct(v)
+ if(t!=null)gap=fmt(Math.abs(t-v))+' pp'
+ }}
+ const bar=v!=null&&v>=0&&v<=100&&typeof t==='number'&&t>=0&&t<=100?'<div class="bar"><i style="width:'+v+'%"></i><em style="left:'+t+'%"></em></div>':''
+ const missing=[...s].filter(a=>a==='X'||a==='P')
+ out+='<tr><td>'+esc(names[m]||m)+'</td><td class="num">'+title+bar+'</td><td>'+gap+'</td><td>'+good.length+'/'+a.length+(missing.length?'<br><small class="error">'+uniq(missing).map(z=>missing.filter(i=>i===z).length+' '+labels[z].toLowerCase()).join(' · ')+'</small>':'')+'</td></tr>'
+ raw+='<tr><td>'+esc(names[m]||m)+'</td>'+a.map((z,j)=>'<td>'+readable(z)+'<br><small>'+labels[s[j]]+'</small></td>').join('')+'</tr>'
+ }
+ $('panel').innerHTML='<small>Initial prompt · '+esc(c.task)+'</small><pre>'+esc(c.text)+'</pre><p class="foot">'+(t==null?'No scoring target':(mode==='plain'||mode==='official'?'Comparison':'Human target')+' · '+readable(t))+(ind.length&&opts.length&&mode!=='stance'?' · '+esc(ind.map(j=>opts[j]).join(' + ')):'')+'</p><div class="scroll"><table><thead><tr><th>Model</th><th>Mean or choice</th><th>Absolute gap</th><th>Valid</th></tr></thead><tbody>'+out+'</tbody></table></div><details><summary>Individual repeats and follow-ups</summary><div class="scroll"><table class="raw"><tr><th>Model</th>'+Array.from({length:Math.max(...mList.map(m=>c.values[m].length))},(_,i)=>'<th>Run '+(i+1)+'</th>').join('')+'</tr>'+raw+'</table></div></details><p class="foot">Green bars show model estimates. Orange marks show the comparison value. Each row uses only valid repeats.</p>'
+}
+async function start(){
+ const blob=new Blob([Uint8Array.from(atob($('packed').textContent),c=>c.charCodeAt(0))])
+ rows=await new Response(blob.stream().pipeThrough(new DecompressionStream('gzip'))).json()
+ $('packed').remove()
+ for(const x of rows)x.search=[x.question,x.id,x.question_id,x.country,x.study,x.population,x.wave,x.target_group,x.respondent_group].join(' ').toLowerCase()
+ $('stats').textContent=uniq(rows.map(x=>x.study)).length+' studies　·　'+uniq(rows.map(x=>x.question_id)).length+' questions　·　'+rows.length.toLocaleString()+' observations'
+ for(const k in fields)filter(k,fields[k],uniq(rows.map(x=>x[k]).filter(Boolean)).sort())
+ filter('model','Model',Object.entries(names));filter('prompt','Prompt',kinds.map(k=>[k,k[0].toUpperCase()+k.slice(1)]));filter('status','Response status',[['P','Pending'],['X','Unparsed'],['[RS]','Recovered'],['[HS]','Follow-up'],['[FHRS]','Parsed']])
+ $('filters').onchange=refresh;$('search').oninput=refresh;refresh()
+}
+start().catch(err=>{$('stats').textContent='Unable to load data. Open in a current browser.';console.error(err)})
+</script></html>
