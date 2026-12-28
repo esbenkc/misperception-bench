@@ -4,7 +4,11 @@ The [inventory](../../data/v5.csv) contains V4.1 and V5. This run covers 5,864 n
 
 ## Partial run · OpenRouter handoff
 
-This branch includes 215,970 hosted responses and 47,653 GPU responses at handoff. The GPU queue runs separately. The final CSV exports are generated after all models finish. The portable [checkpoints](checkpoints/) contain parsed values, attempt numbers, follow-up flags and recorded costs. An invalid completed answer stays recorded. Never repeat it just because parsing failed.
+All five GPU runs are complete. Of 466,074 unique task and repeat records across the five models, 453,255 have parseable responses and 12,819 remain unscored. The OpenRouter handoff contains 215,970 hosted responses.
+
+Two recovered records used the standard follow-up after a server parsing failure. Nemotron task 208, repeat 1 returned an empty completion. GPT-OSS-20B task 16041, repeat 2 returned malformed text recovered from that request’s server log. Both follow-ups yielded valid responses. The checkpoints mark both as follow-ups.
+
+The final CSV exports are generated after all models finish. The portable [checkpoints](checkpoints/) contain parsed values, attempt numbers, follow-up flags and recorded costs. An invalid completed answer stays recorded. Never repeat it just because parsing failed.
 
 From a clean checkout of branch `v5`, run these commands at the repository root with Python 3.11+ on macOS or Linux. The status and audit commands work offline. For resume, provide your own OpenRouter key through the environment variable `OPENROUTER_API_KEY` or an ignored local `.env` file. Keep the key out of Git.
 
