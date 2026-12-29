@@ -1,12 +1,10 @@
 # Gap slope (exploratory)
 
-Draft: fact lines only.
-
-- Gap = people answer minus plain answer. Public error = H minus T. Gap slope = OLS slope of the gap on the public error.
-- Data: v4.1, set A. Bootstrap: 1,000 draws over questions, the draws of `../code/build.py`.
-- Adjusted: a cubic in T per question type is removed from both sides, refitted in each draw.
-- Not preregistered. Computed after the review.
-- `gapslope.py` writes every json file and table here; `run_all.sh` runs all steps (about 6 minutes).
+- Gap is the people answer minus the plain answer. The gap slope is the OLS slope of the gap on the public error.
+- Data: v4.1, set A. Bootstrap: 1,000 draws over questions. These are the same draws as in `../code/build.py`.
+- Adjusted: a cubic in T per question type is removed from both sides. The cubic is refitted in each bootstrap draw.
+- Not preregistered: computed after the review. Results are exploratory.
+- `gapslope.py` writes every json file and table in this folder. `run_all.sh` runs all steps. A full run takes about 6 minutes.
 
 | File | Content |
 |---|---|
