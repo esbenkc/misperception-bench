@@ -321,7 +321,7 @@ def byunit_pairs(fn):
         if v is not None: g[unit_of(k)].append(v)
     return g
 hyp = {'n_setA': len(SETA), 'n_units': len(AU)}
-# H2a inherit: slope of (plain - T) on (H - T)
+# H2a: slope of (plain - T) on (H - T)
 hyp['h2a'] = {}
 for m in MODELS:
     bu = byunit_pairs(lambda k: (float(P[k]['human_pct']) - float(P[k]['fact_key']), ans[m][(k, 'plain')] - float(P[k]['fact_key'])) if (k, 'plain') in ans[m] else None)
