@@ -1,4 +1,4 @@
-# Ovn 27/12: first v5 analysis. Tanya's origin/v5 @ 3052ab8 (22,194 tasks, 5,864 new units).
+# First v5 analysis. Tanya's origin/v5 @ 3052ab8 (22,194 tasks, 5,864 new units).
 # Models: Opus 5.5 (results/v5/frontier, repeat 1) vs DeepSeek, GPT-OSS-120B, GLM (her checkpoints, repeat 1 only).
 # Scoring follows results/v5/README.md: Memory/Predict/Plain numeric vs survey share; People/Stance = one draw per task.
 # rebuilt on Tanya's V5 release 65f745d (results/v5/combined.csv); open models = her consolidated repeat 1 (latest valid incl. retries T and recoveries R/S); frontier from results/v5/frontier.

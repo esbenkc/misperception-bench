@@ -15,6 +15,6 @@ for i, m in enumerate(rows):
 ax.set_yticks(range(len(rows))); ax.set_yticklabels([NAME.get(m, m) for m in rows], fontsize=6.4)
 for t, m in zip(ax.get_yticklabels(), rows): t.set_color('#6a4c93' if m in FR else '#2c5f8a')
 ax.tick_params(axis='y', length=0); ax.set_xlim(-3, 115); ax.set_xticks([0, 25, 50, 75, 100])
-ax.set_xlabel(f"No own position given (% of {B['n_prompts']:,} prompts)")   # working label, Blæk owns it
+ax.set_xlabel(f"No own position given (% of {B['n_prompts']:,} prompts)")   # working label
 fig.tight_layout(); fig.savefig(S.parent / 'fig2-stance.png'); fig.savefig(S.parent / 'fig2-stance.pdf')
 for m in rows: print(m, M[m]['rate'], M[m]['minus_others'], M[m]['ci'])

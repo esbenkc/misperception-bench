@@ -101,7 +101,7 @@ with open(H / 'table-a7-v41.md', 'w') as o:
         a = out['H1']['logit'].get(m); b = out['H1']['pp'].get(m); x = hb.get(m); s = hs.get(m)
         o.write(f"| {NAMES[m]}{mk(m)} | " + (f"{a['ratio']:.2f} [{a['lo']:.2f}; {a['hi']:.2f}] | {a['n_reps']} | {b['ratio']:.2f} [{b['lo']:.2f}; {b['hi']:.2f}]" if a else '– | – | –')
                 + (f" | {x['b']:.2f} [{f(x['ci'][0], 2)}; {f(x['ci'][1], 2)}] | {x['diff_vs_human']:+.2f} [{f(x['diff_ci'][0], 2)}; {f(x['diff_ci'][1], 2)}]" if x else ' | – | –') + f" | {f(s['b'], 2) if s else '–'} |\n")
-# ---- figure (Kulør's fig.py look; label placement is hers at the final run)
+# ---- figure (label placement is set at the final run)
 import matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
 pub = out['public_err_setA']
 plt.rcParams.update({'font.family': 'serif', 'font.size': 8, 'axes.spines.top': False, 'axes.spines.right': False})

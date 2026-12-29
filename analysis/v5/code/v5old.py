@@ -1,4 +1,4 @@
-# Ovn 28/12: old hypotheses re-tested on the v5 rows (Tanya 65f745d). Imports v5.py state; writes v5old.json.
+# Old hypotheses re-tested on the v5 rows (Tanya 65f745d). Imports v5.py state; writes v5old.json.
 # Only tests against H run here (v5 rows have no T except 121 second-order Percentage units). Same seed family, cluster bootstrap over question_id.
 import json, math, random, collections, pathlib
 src = open(pathlib.Path(__file__).parent / "v5.py").read().split("D = dict(join")[0]
