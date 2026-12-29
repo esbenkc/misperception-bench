@@ -1,9 +1,15 @@
 # v4.1 hypotheses
 
-> **Status 2026-12-29.** All four frontier runs are complete (Opus 5.5, Astra, Gemini 4 Argon, Gemini 4 Carbon; five repeats each on the V4 prompts). `code/`, `code/out/`, `acl-draft/` and each folder's `result.json` are rebuilt on the current data. The verdicts are in [`acl-draft/ranking.md`](acl-draft/ranking.md): rule = the interval excludes 0 (1 for slopes) at equal repeats, then relative effect size. Tests against the truth value use the 4,014 V4.1 rows only; the V5 re-tests are in [`../v5/`](../v5/).
+> **Status 2026-12-29.**
+>
+> All four frontier runs are complete: Opus 5.5, Astra, Gemini 4 Argon, Gemini 4 Carbon, five repeats each on the V4 prompts.
+>
+> `code/`, `code/out/`, `acl-draft/` and the `result.json` in each folder are rebuilt on the current data. The verdicts are in [`acl-draft/ranking.md`](acl-draft/ranking.md).
+>
+> Rule: the interval excludes 0 (1 for slopes) with equal repeats, then relative effect size. Tests against the truth value use the 4,014 V4.1 rows only. The V5 re-tests are in [`../v5/`](../v5/).
 
-One folder per hypothesis. Each has `README.md` (claim, test, caveat) and `result.json` (the numbers, sliced from `code/out/data.json`).
-The code that computes all of them is in [`code/`](code/) (`build.py` plus `iv.py` and `nh.py`; `tags.py` holds the topic tags; `cells.py` fits the per-cell mixed model). `code/out/index.html` is the full interactive hypothesis sheet. `acl-draft/run.sh` rebuilds the sheet data, the draft tables and Figure 1; `acl-draft/rank.py` writes the `main.*` blocks and `fig2-stance.py` draws Figure 2.
+One folder per hypothesis. Each folder has `README.md` (claim, test, caveat) and `result.json` (the numbers, taken from `code/out/data.json`).
+The code that computes all of them is in [`code/`](code/): `build.py` plus `iv.py` and `nh.py`; `tags.py` holds the topic tags; `cells.py` fits the mixed model per cell. `code/out/index.html` is the full interactive hypothesis sheet. `acl-draft/run.sh` rebuilds the sheet data, the draft tables and Figure 1. `acl-draft/rank.py` writes the `main.*` blocks, and `fig2-stance.py` draws Figure 2.
 
 | Folder | Hypothesis |
 |---|---|
@@ -26,6 +32,10 @@ The code that computes all of them is in [`code/`](code/) (`build.py` plus `iv.p
 | [VP2](VP2-memory-vs-roleplay/) | Prompt: naming the survey beats role-play |
 | [LMM](LMM-mixed-model-per-cell/) | Mixed model per cell: model and country inside each type × prompt |
 
-H1-H3 come from the pre-registration in the README. H4-H8, Imm and the V* cards are exploratory.
+H1 to H3 come from the pre-registration in the README. H4 to H8, Imm and the V cards are exploratory.
 
-All numbers: repeat 1 unless a card says otherwise, climate records and band rows excluded, Nemotron's bare `0` answers removed (count in `acl-draft/analysis-v41.json`, `meta.nemotron_bare0_dropped`; cause not confirmed). Intervals: 95% cluster bootstrap over questions with shared draws for all models. Nothing here is frozen for the paper.
+All numbers use repeat 1 unless a card says otherwise.
+
+Climate records and band rows are excluded. Nemotron's bare `0` answers are removed; the count is in `acl-draft/analysis-v41.json`, `meta.nemotron_bare0_dropped`; the cause is not confirmed.
+
+Intervals: 95% cluster bootstrap over questions, with shared draws for all models. Nothing here is frozen for the paper.
