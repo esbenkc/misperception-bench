@@ -4,6 +4,7 @@
 - Data: v4.1, set A. Bootstrap: 1,000 draws over questions. These are the same draws as in `../code/build.py`.
 - Adjusted: a cubic in T per question type is removed from both sides. The cubic is refitted in each bootstrap draw.
 - Not preregistered: computed after the review. Results are exploratory.
+- Multiple tests: `table-qtype.md` holds 24 adjusted intervals (12 models × 2 question types). There is no correction for multiple tests, and the split per question type is not a result on its own.
 - `gapslope.py` writes every json file and table in this folder. `run_all.sh` runs all steps. A full run takes about 6 minutes.
 
 | File | Content |
