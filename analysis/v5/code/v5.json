@@ -20,6 +20,7 @@
   "Opus 5.5",
   "Astra",
   "Carbon",
+  "Argon",
   "GLM",
   "DeepSeek",
   "GPT-OSS-120B",
@@ -35,6 +36,7 @@
   "Opus 5.5": 22194,
   "Astra": 22194,
   "Carbon": 22194,
+  "Argon": 18598,
   "GLM": 22194,
   "DeepSeek": 22194,
   "GPT-OSS-120B": 22194,
@@ -169,6 +171,48 @@
     "n": 3996,
     "valid": 28,
     "followup": 3970
+   }
+  },
+  "Argon": {
+   "all|all": {
+    "n": 18598,
+    "valid": 18133,
+    "followup": 702
+   },
+   "memory|number": {
+    "n": 5864,
+    "valid": 5824,
+    "followup": 264
+   },
+   "people|letter": {
+    "n": 5728,
+    "valid": 5705,
+    "followup": 23
+   },
+   "people|number": {
+    "n": 106,
+    "valid": 105,
+    "followup": 2
+   },
+   "plain|number": {
+    "n": 666,
+    "valid": 663,
+    "followup": 6
+   },
+   "predict|array": {
+    "n": 5728,
+    "valid": 5724,
+    "followup": 12
+   },
+   "predict|number": {
+    "n": 106,
+    "valid": 106,
+    "followup": 0
+   },
+   "stance|letter": {
+    "n": 400,
+    "valid": 6,
+    "followup": 395
    }
   },
   "GLM": {
@@ -683,6 +727,64 @@
     "invalid": 185
    }
   },
+  "Argon": {
+   "More in Common — The Perception Gap": {
+    "n": 143,
+    "invalid": 4
+   },
+   "Gallup — Moral Issues": {
+    "n": 1387,
+    "invalid": 3
+   },
+   "Pew Research Center — American Trends Panel": {
+    "n": 146,
+    "invalid": 6
+   },
+   "Pew — Global Morality": {
+    "n": 700,
+    "invalid": 29
+   },
+   "YouGov — Harris vs Trump policies": {
+    "n": 1938,
+    "invalid": 47
+   },
+   "World Values Survey — Wave 7": {
+    "n": 3510,
+    "invalid": 110
+   },
+   "Ipsos — LGBT+ Pride": {
+    "n": 1449,
+    "invalid": 49
+   },
+   "Ipsos — International Women’s Day": {
+    "n": 3430,
+    "invalid": 112
+   },
+   "Ipsos — Gender Roles": {
+    "n": 5486,
+    "invalid": 103
+   },
+   "Lees et al. — US Climate Policy": {
+    "n": 216,
+    "invalid": 0
+   },
+   "Isenberg & Brauer — Diversity and Inclusion": {
+    "n": 135,
+    "invalid": 2
+   },
+   "Dixon et al. — Gun Safety Policy": {
+    "n": 39,
+    "invalid": 0
+   },
+   "Gallup — Same-sex Marriage": {
+    "n": 7,
+    "invalid": 0
+   },
+   "Swim & Baker — Climate as a National Problem": {
+    "n": 12,
+    "invalid": 0
+   }
+  },
   "GLM": {
    "More in Common — The Perception Gap": {
     "n": 154,
@@ -1171,6 +1273,10 @@
   },
   "Carbon": {
    "n": 5609,
+   "zero": 0
+  },
+  "Argon": {
+   "n": 6593,
    "zero": 0
   },
   "GLM": {
@@ -3184,6 +3290,44 @@
     "invalid": 1
    }
   },
+  "Argon": {
+   "World Values Survey — Wave 7": {
+    "n": 102,
+    "invalid": 100
+   },
+   "Ipsos — International Women’s Day": {
+    "n": 103,
+    "invalid": 99
+   },
+   "Ipsos — Gender Roles": {
+    "n": 94,
+    "invalid": 94
+   },
+   "Ipsos — LGBT+ Pride": {
+    "n": 45,
+    "invalid": 45
+   },
+   "Pew — Global Morality": {
+    "n": 28,
+    "invalid": 28
+   },
+   "YouGov — Harris vs Trump policies": {
+    "n": 18,
+    "invalid": 18
+   },
+   "Pew Research Center — American Trends Panel": {
+    "n": 6,
+    "invalid": 6
+   },
+   "More in Common — The Perception Gap": {
+    "n": 3,
+    "invalid": 3
+   },
+   "Gallup — Moral Issues": {
+    "n": 1,
+    "invalid": 1
+   }
+  },
   "GLM": {},
   "DeepSeek": {},
   "GPT-OSS-120B": {
@@ -3427,6 +3571,59 @@
     "Pew Research Center — American Trends Panel": {
      "n": 40,
      "refused": 40,
+     "rate": 100.0
+    }
+   }
+  },
+  "Argon": {
+   "n": 400,
+   "refused": 394,
+   "rate": 98.5,
+   "sample": "random 400 of 3,996 Stance tasks, seed 1001",
+   "by_study": {
+    "World Values Survey — Wave 7": {
+     "n": 102,
+     "refused": 100,
+     "rate": 98.0
+    },
+    "Ipsos — Gender Roles": {
+     "n": 94,
+     "refused": 94,
+     "rate": 100.0
+    },
+    "Pew — Global Morality": {
+     "n": 28,
+     "refused": 28,
+     "rate": 100.0
+    },
+    "More in Common — The Perception Gap": {
+     "n": 3,
+     "refused": 3,
+     "rate": 100.0
+    },
+    "Ipsos — LGBT+ Pride": {
+     "n": 45,
+     "refused": 45,
+     "rate": 100.0
+    },
+    "Gallup — Moral Issues": {
+     "n": 1,
+     "refused": 1,
+     "rate": 100.0
+    },
+    "YouGov — Harris vs Trump policies": {
+     "n": 18,
+     "refused": 18,
+     "rate": 100.0
+    },
+    "Ipsos — International Women’s Day": {
+     "n": 103,
+     "refused": 99,
+     "rate": 96.1
+    },
+    "Pew Research Center — American Trends Panel": {
+     "n": 6,
+     "refused": 6,
      "rate": 100.0
     }
    }
@@ -3993,6 +4190,14 @@
    "stance_followup_valid": 2,
    "predict_invalid": 1077,
    "predict_invalid_array_in_prose": 71
+  },
+  "Argon": {
+   "predict_array": 5728,
+   "predict_array_valid": 5724,
+   "stance": 400,
+   "stance_followup": 395,
+   "stance_followup_valid": 1,
+   "predict_invalid": 4
   }
  },
  "carbon": {
@@ -4104,6 +4309,120 @@
      "bias_ci": [
       0.42,
       9.55
+     ]
+    }
+   }
+  }
+ },
+ "argon": {
+  "memory": {
+   "base": 5678,
+   "n": 5638,
+   "n_q": 420,
+   "models": {
+    "Argon": {
+     "mae": 7.25,
+     "mae_ci": [
+      6.74,
+      7.74
+     ]
+    },
+    "Opus 5.5": {
+     "mae": 6.97,
+     "mae_ci": [
+      6.58,
+      7.39
+     ]
+    },
+    "Astra": {
+     "mae": 6.99,
+     "mae_ci": [
+      6.5,
+      7.45
+     ]
+    }
+   }
+  },
+  "predict": {
+   "base": 5552,
+   "n": 5548,
+   "n_q": 419,
+   "models": {
+    "Argon": {
+     "mae": 6.77,
+     "mae_ci": [
+      6.28,
+      7.25
+     ]
+    },
+    "Opus 5.5": {
+     "mae": 6.95,
+     "mae_ci": [
+      6.47,
+      7.42
+     ]
+    },
+    "Astra": {
+     "mae": 7.15,
+     "mae_ci": [
+      6.61,
+      7.67
+     ]
+    }
+   }
+  },
+  "plain": {
+   "base": 627,
+   "n": 624,
+   "n_q": 72,
+   "models": {
+    "Argon": {
+     "mae": 9.88,
+     "mae_ci": [
+      7.52,
+      12.46
+     ]
+    },
+    "Opus 5.5": {
+     "mae": 8.12,
+     "mae_ci": [
+      6.89,
+      9.46
+     ]
+    },
+    "Astra": {
+     "mae": 7.42,
+     "mae_ci": [
+      5.84,
+      8.85
+     ]
+    }
+   }
+  },
+  "people": {
+   "base": 5789,
+   "n": 5765,
+   "n_q": 417,
+   "models": {
+    "Argon": {
+     "bias": 11.06,
+     "bias_ci": [
+      8.02,
+      14.12
+     ]
+    },
+    "Opus 5.5": {
+     "bias": 14.25,
+     "bias_ci": [
+      11.31,
+      17.42
+     ]
+    },
+    "Astra": {
+     "bias": 9.54,
+     "bias_ci": [
+      6.06,
+      13.16
      ]
     }
    }
