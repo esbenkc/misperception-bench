@@ -1,0 +1,704 @@
+[
+  {
+    "qid": "QID69",
+    "statement": "Regulate carbon dioxide (the primary greenhouse gas) as a pollutant",
+    "targets": {
+      "All registered voters": {
+        "table_estimate": 50,
+        "table_actual": 74,
+        "yale": [
+          30,
+          44,
+          15,
+          11,
+          1
+        ]
+      },
+      "Democrats": {
+        "table_estimate": 60,
+        "table_actual": 92,
+        "yale": [
+          50,
+          42,
+          5,
+          2,
+          1
+        ]
+      },
+      "Republicans": {
+        "table_estimate": 27,
+        "table_actual": 53,
+        "yale": [
+          10,
+          43,
+          24,
+          23,
+          0
+        ]
+      }
+    }
+  },
+  {
+    "qid": "QID69",
+    "statement": "Require electric utilities to produce 100% of their electricity from wind, solar, or other renewable energy sources by the year 2035",
+    "targets": {
+      "All registered voters": {
+        "table_estimate": 49,
+        "table_actual": 63,
+        "yale": [
+          26,
+          37,
+          16,
+          21,
+          0
+        ]
+      },
+      "Democrats": {
+        "table_estimate": 60,
+        "table_actual": 89,
+        "yale": [
+          43,
+          46,
+          8,
+          2,
+          0
+        ]
+      },
+      "Republicans": {
+        "table_estimate": 25,
+        "table_actual": 32,
+        "yale": [
+          6,
+          26,
+          24,
+          44,
+          0
+        ]
+      }
+    }
+  },
+  {
+    "qid": "QID69",
+    "statement": "Fund more research into renewable energy sources, such as solar and wind power",
+    "targets": {
+      "All registered voters": {
+        "table_estimate": 52,
+        "table_actual": 79,
+        "yale": [
+          40,
+          39,
+          11,
+          10,
+          0
+        ]
+      },
+      "Democrats": {
+        "table_estimate": 62,
+        "table_actual": 95,
+        "yale": [
+          64,
+          31,
+          2,
+          2,
+          0
+        ]
+      },
+      "Republicans": {
+        "table_estimate": 30,
+        "table_actual": 60,
+        "yale": [
+          14,
+          46,
+          19,
+          20,
+          0
+        ]
+      }
+    }
+  },
+  {
+    "qid": "QID69",
+    "statement": "Provide tax rebates for people who purchase energy-efficient vehicles or solar panels",
+    "targets": {
+      "All registered voters": {
+        "table_estimate": 53,
+        "table_actual": 78,
+        "yale": [
+          37,
+          41,
+          12,
+          10,
+          0
+        ]
+      },
+      "Democrats": {
+        "table_estimate": 61,
+        "table_actual": 96,
+        "yale": [
+          57,
+          39,
+          3,
+          2,
+          0
+        ]
+      },
+      "Republicans": {
+        "table_estimate": 32,
+        "table_actual": 56,
+        "yale": [
+          15,
+          41,
+          24,
+          20,
+          0
+        ]
+      }
+    }
+  },
+  {
+    "qid": "QID69",
+    "statement": "Require fossil fuel companies to pay a carbon tax and use the money to reduce other taxes (such as income tax) by an equal amount",
+    "targets": {
+      "All registered voters": {
+        "table_estimate": 50,
+        "table_actual": 66,
+        "yale": [
+          30,
+          36,
+          16,
+          17,
+          0
+        ]
+      },
+      "Democrats": {
+        "table_estimate": 60,
+        "table_actual": 89,
+        "yale": [
+          49,
+          40,
+          7,
+          2,
+          1
+        ]
+      },
+      "Republicans": {
+        "table_estimate": 26,
+        "table_actual": 40,
+        "yale": [
+          9,
+          31,
+          26,
+          34,
+          0
+        ]
+      }
+    }
+  },
+  {
+    "qid": "QID69",
+    "statement": "Transition the U.S. economy (including electric utilities, transportation, buildings, industry) from fossil fuels to 100% clean energy by 2050",
+    "targets": {
+      "All registered voters": {
+        "table_estimate": 51,
+        "table_actual": 69,
+        "yale": [
+          33,
+          36,
+          14,
+          17,
+          0
+        ]
+      },
+      "Democrats": {
+        "table_estimate": 62,
+        "table_actual": 93,
+        "yale": [
+          55,
+          38,
+          5,
+          2,
+          1
+        ]
+      },
+      "Republicans": {
+        "table_estimate": 26,
+        "table_actual": 41,
+        "yale": [
+          8,
+          33,
+          23,
+          36,
+          0
+        ]
+      }
+    }
+  },
+  {
+    "qid": "QID94",
+    "statement": "Provide tax incentives or rebates to homeowners, landlords, and businesses to purchase appliances that can be powered without burning fossil fuels",
+    "targets": {
+      "All registered voters": {
+        "table_estimate": 52,
+        "table_actual": 76,
+        "yale": [
+          34,
+          42,
+          13,
+          10,
+          0
+        ]
+      },
+      "Democrats": {
+        "table_estimate": 58,
+        "table_actual": 95,
+        "yale": [
+          55,
+          40,
+          4,
+          1,
+          0
+        ]
+      },
+      "Republicans": {
+        "table_estimate": 33,
+        "table_actual": 55,
+        "yale": [
+          11,
+          44,
+          22,
+          23,
+          0
+        ]
+      }
+    }
+  },
+  {
+    "qid": "QID94",
+    "statement": "Provide tax incentives or rebates to homeowners, landlords, and businesses to make existing buildings more energy efficient",
+    "targets": {
+      "All registered voters": {
+        "table_estimate": 53,
+        "table_actual": 87,
+        "yale": [
+          40,
+          47,
+          7,
+          6,
+          0
+        ]
+      },
+      "Democrats": {
+        "table_estimate": 58,
+        "table_actual": 96,
+        "yale": [
+          59,
+          37,
+          3,
+          1,
+          0
+        ]
+      },
+      "Republicans": {
+        "table_estimate": 35,
+        "table_actual": 75,
+        "yale": [
+          18,
+          57,
+          13,
+          13,
+          0
+        ]
+      }
+    }
+  },
+  {
+    "qid": "QID94",
+    "statement": "Provide federal funding to make residential buildings in low-income communities more energy efficient",
+    "targets": {
+      "All registered voters": {
+        "table_estimate": 51,
+        "table_actual": 77,
+        "yale": [
+          36,
+          41,
+          13,
+          10,
+          0
+        ]
+      },
+      "Democrats": {
+        "table_estimate": 60,
+        "table_actual": 95,
+        "yale": [
+          59,
+          36,
+          4,
+          1,
+          0
+        ]
+      },
+      "Republicans": {
+        "table_estimate": 29,
+        "table_actual": 56,
+        "yale": [
+          9,
+          47,
+          23,
+          20,
+          0
+        ]
+      }
+    }
+  },
+  {
+    "qid": "QID94",
+    "statement": "Increase federal funding to low-income communities and communities of color who are disproportionally harmed by air and water pollution",
+    "targets": {
+      "All registered voters": {
+        "table_estimate": 49,
+        "table_actual": 69,
+        "yale": [
+          32,
+          37,
+          15,
+          16,
+          0
+        ]
+      },
+      "Democrats": {
+        "table_estimate": 60,
+        "table_actual": 92,
+        "yale": [
+          54,
+          38,
+          6,
+          2,
+          1
+        ]
+      },
+      "Republicans": {
+        "table_estimate": 27,
+        "table_actual": 40,
+        "yale": [
+          7,
+          33,
+          28,
+          32,
+          0
+        ]
+      }
+    }
+  },
+  {
+    "qid": "QID94",
+    "statement": "Expand offshore drilling for oil and natural gas off the U.S. coast",
+    "targets": {
+      "All registered voters": {
+        "table_estimate": 54,
+        "table_actual": 41,
+        "yale": [
+          23,
+          36,
+          19,
+          22,
+          0
+        ]
+      },
+      "Democrats": {
+        "table_estimate": 68,
+        "table_actual": 58,
+        "yale": [
+          12,
+          30,
+          23,
+          34,
+          0
+        ]
+      },
+      "Republicans": {
+        "table_estimate": 45,
+        "table_actual": 20,
+        "yale": [
+          38,
+          42,
+          14,
+          7,
+          0
+        ]
+      }
+    }
+  },
+  {
+    "qid": "QID94",
+    "statement": "Drill for and mine fossil fuels (coal, oil, and natural gas) on public land in the U.S.",
+    "targets": {
+      "All registered voters": {
+        "table_estimate": 55,
+        "table_actual": 45,
+        "yale": [
+          21,
+          34,
+          20,
+          25,
+          0
+        ]
+      },
+      "Democrats": {
+        "table_estimate": 68,
+        "table_actual": 65,
+        "yale": [
+          11,
+          24,
+          22,
+          42,
+          1
+        ]
+      },
+      "Republicans": {
+        "table_estimate": 46,
+        "table_actual": 21,
+        "yale": [
+          36,
+          43,
+          14,
+          7,
+          0
+        ]
+      }
+    }
+  },
+  {
+    "qid": "QID96",
+    "statement": "Generate renewable energy (solar and wind) on public land in the U.S.",
+    "targets": {
+      "All registered voters": {
+        "table_estimate": 53,
+        "table_actual": 81,
+        "yale": [
+          37,
+          44,
+          9,
+          9,
+          1
+        ]
+      },
+      "Democrats": {
+        "table_estimate": 61,
+        "table_actual": 94,
+        "yale": [
+          56,
+          38,
+          3,
+          2,
+          1
+        ]
+      },
+      "Republicans": {
+        "table_estimate": 32,
+        "table_actual": 65,
+        "yale": [
+          15,
+          50,
+          16,
+          19,
+          1
+        ]
+      }
+    }
+  },
+  {
+    "qid": "QID96",
+    "statement": "Re-establish the Civilian Conservation Corps, which would employ workers to protect natural ecosystems, plant trees in rural and urban areas, and restore the soil on farmlands",
+    "targets": {
+      "All registered voters": {
+        "table_estimate": 53,
+        "table_actual": 86,
+        "yale": [
+          39,
+          47,
+          8,
+          6,
+          0
+        ]
+      },
+      "Democrats": {
+        "table_estimate": 58,
+        "table_actual": 94,
+        "yale": [
+          57,
+          37,
+          4,
+          1,
+          0
+        ]
+      },
+      "Republicans": {
+        "table_estimate": 34,
+        "table_actual": 76,
+        "yale": [
+          21,
+          55,
+          13,
+          12,
+          0
+        ]
+      }
+    }
+  },
+  {
+    "qid": "QID96",
+    "statement": "Create a jobs program that would hire unemployed oil and gas workers to safely close down thousands of abandoned oil and gas wells, which are a source of water and methane pollution",
+    "targets": {
+      "All registered voters": {
+        "table_estimate": 53,
+        "table_actual": 80,
+        "yale": [
+          41,
+          39,
+          9,
+          11,
+          0
+        ]
+      },
+      "Democrats": {
+        "table_estimate": 58,
+        "table_actual": 94,
+        "yale": [
+          65,
+          29,
+          4,
+          1,
+          0
+        ]
+      },
+      "Republicans": {
+        "table_estimate": 34,
+        "table_actual": 63,
+        "yale": [
+          15,
+          48,
+          16,
+          21,
+          0
+        ]
+      }
+    }
+  },
+  {
+    "qid": "QID96",
+    "statement": "Create a jobs program that would hire unemployed coal workers to safely close down old coal mines and restore the natural landscape",
+    "targets": {
+      "All registered voters": {
+        "table_estimate": 53,
+        "table_actual": 79,
+        "yale": [
+          39,
+          40,
+          10,
+          10,
+          0
+        ]
+      },
+      "Democrats": {
+        "table_estimate": 58,
+        "table_actual": 94,
+        "yale": [
+          64,
+          30,
+          5,
+          1,
+          0
+        ]
+      },
+      "Republicans": {
+        "table_estimate": 34,
+        "table_actual": 63,
+        "yale": [
+          13,
+          50,
+          16,
+          21,
+          0
+        ]
+      }
+    }
+  },
+  {
+    "qid": "QID96",
+    "statement": "Provide federal funding to help farmers improve farming practices to protect and restore the soil so it absorbs and stores more carbon",
+    "targets": {
+      "All registered voters": {
+        "table_estimate": 53,
+        "table_actual": 86,
+        "yale": [
+          39,
+          47,
+          9,
+          5,
+          0
+        ]
+      },
+      "Democrats": {
+        "table_estimate": 57,
+        "table_actual": 96,
+        "yale": [
+          55,
+          41,
+          3,
+          0,
+          0
+        ]
+      },
+      "Republicans": {
+        "table_estimate": 37,
+        "table_actual": 76,
+        "yale": [
+          22,
+          54,
+          15,
+          9,
+          0
+        ]
+      }
+    }
+  },
+  {
+    "qid": "QID96",
+    "statement": "If Congress does not take action on global warming, what percentage would support a U.S. president declaring global warming a national emergency to act on it without Congress?",
+    "targets": {
+      "All registered voters": {
+        "table_estimate": 46,
+        "table_actual": 58,
+        "yale": [
+          30,
+          28,
+          16,
+          25,
+          1
+        ]
+      },
+      "Democrats": {
+        "table_estimate": 59,
+        "table_actual": 87,
+        "yale": [
+          51,
+          36,
+          9,
+          3,
+          1
+        ]
+      },
+      "Republicans": {
+        "table_estimate": 21,
+        "table_actual": 26,
+        "yale": [
+          8,
+          18,
+          22,
+          52,
+          0
+        ]
+      }
+    }
+  }
+]

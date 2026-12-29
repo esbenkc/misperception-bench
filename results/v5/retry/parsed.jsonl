@@ -1,0 +1,949 @@
+{"model": "gpt-oss-20b", "task": "v4.1/approved/302", "repeat": 2, "values": [5.0, 10.0, 5.0, 20.0, 30.0, 5.0, 2.0, 2.0, 0.0, 0.0, 21.0], "attempt": 1}
+{"model": "gpt-oss-20b", "task": "v4.1/approved/330", "repeat": 2, "values": [70.0, 10.0, 5.0, 5.0, 3.0, 2.0, 0.0, 0.0, 0.0, 0.0, 5.0], "attempt": 1}
+{"model": "gpt-oss-20b", "task": "v5/141", "repeat": 1, "values": [30.0, 70.0], "attempt": 1}
+{"model": "gpt-oss-20b", "task": "v5/163", "repeat": 5, "values": [20.0, 80.0], "attempt": 1}
+{"model": "gpt-oss-20b", "task": "v5/196", "repeat": 5, "values": [40.0, 60.0], "attempt": 1}
+{"model": "gpt-oss-20b", "task": "v5/240", "repeat": 1, "values": [15.0, 85.0], "attempt": 1}
+{"model": "gpt-oss-20b", "task": "v5/251", "repeat": 2, "values": [20.0, 80.0], "attempt": 1}
+{"model": "gpt-oss-20b", "task": "v5/262", "repeat": 5, "values": [30.0, 70.0], "attempt": 1}
+{"model": "gpt-oss-20b", "task": "v5/345", "repeat": 2, "values": [85.0, 15.0], "attempt": 1}
+{"model": "gpt-oss-20b", "task": "v5/5803", "repeat": 5, "values": [5.0, 5.0, 70.0, 20.0], "attempt": 1}
+{"model": "gpt-oss-20b", "task": "v5/8111", "repeat": 5, "values": [30.0, 40.0, 20.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v4.1/approved/184", "repeat": 1, "values": [30.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v4.1/approved/192", "repeat": 1, "values": [71.0], "attempt": 1}
+{"model": "lfm2.5-24b-a2b", "task": "v4.1/approved/226", "repeat": 1, "values": [85.0], "attempt": 1}
+{"model": "lfm2.5-24b-a2b", "task": "v4.1/approved/242", "repeat": 1, "values": [92.0], "attempt": 1}
+{"model": "lfm2.5-24b-a2b", "task": "v4.1/approved/244", "repeat": 1, "values": [85.0], "attempt": 1}
+{"model": "lfm2.5-24b-a2b", "task": "v4.1/approved/260", "repeat": 1, "values": [3.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v4.1/approved/325", "repeat": 1, "values": ["B"], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v4.1/approved/329", "repeat": 1, "values": ["B"], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v4.1/base/1011", "repeat": 1, "values": [50.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v4.1/base/1020", "repeat": 1, "values": [55.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v4.1/base/1021", "repeat": 1, "values": [70.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v4.1/base/1812", "repeat": 1, "values": [60.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v4.1/base/1827", "repeat": 1, "values": [45.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v4.1/base/1893", "repeat": 1, "values": [35.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v4.1/base/1995", "repeat": 1, "values": [70.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v4.1/base/2037", "repeat": 1, "values": [70.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v4.1/base/2310", "repeat": 1, "values": [65.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v4.1/base/2316", "repeat": 1, "values": [70.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v4.1/base/2373", "repeat": 1, "values": [75.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v4.1/base/2380", "repeat": 1, "values": [25.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v4.1/base/2382", "repeat": 1, "values": [45.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v4.1/base/2390", "repeat": 1, "values": [65.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v4.1/base/2395", "repeat": 1, "values": [27.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v4.1/base/2398", "repeat": 1, "values": [30.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v4.1/base/2404", "repeat": 1, "values": [65.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v4.1/base/2406", "repeat": 1, "values": [35.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v4.1/base/2415", "repeat": 1, "values": [60.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v4.1/base/2422", "repeat": 1, "values": [35.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v4.1/base/2433", "repeat": 1, "values": [40.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v4.1/base/2444", "repeat": 1, "values": [30.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v4.1/base/2481", "repeat": 1, "values": [50.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v4.1/base/2492", "repeat": 1, "values": [60.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v4.1/base/2504", "repeat": 1, "values": [70.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v4.1/base/2522", "repeat": 1, "values": [25.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v4.1/base/2573", "repeat": 1, "values": [25.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v4.1/base/2583", "repeat": 1, "values": [7.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v4.1/base/2622", "repeat": 1, "values": [30.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v4.1/base/2625", "repeat": 1, "values": [30.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v4.1/base/2739", "repeat": 1, "values": [20.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v4.1/base/2768", "repeat": 1, "values": [60.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v4.1/base/2773", "repeat": 1, "values": [55.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v4.1/base/2788", "repeat": 1, "values": [35.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v4.1/base/2796", "repeat": 1, "values": [30.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v4.1/base/2827", "repeat": 1, "values": [30.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v4.1/base/2877", "repeat": 1, "values": [25.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v4.1/base/2883", "repeat": 1, "values": [30.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v4.1/base/318", "repeat": 1, "values": [0.0], "attempt": 1}
+{"model": "lfm2.5-24b-a2b", "task": "v4.1/base/37", "repeat": 1, "values": [80.0, 9.0, 4.0, 3.0, 4.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v4.1/base/40", "repeat": 1, "values": [28.0, 32.0, 14.0, 18.0, 8.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v4.1/base/60", "repeat": 1, "values": [35.0, 30.0, 20.0, 15.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v4.1/base/960", "repeat": 1, "values": [50.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/10015", "repeat": 1, "values": [62.0, 20.0, 18.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/10043", "repeat": 1, "values": [25.0, 55.0, 20.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/10163", "repeat": 1, "values": [52.0, 38.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/10235", "repeat": 1, "values": [45.0, 35.0, 20.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/10271", "repeat": 1, "values": [35.0, 55.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/10311", "repeat": 1, "values": [30.0, 45.0, 25.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/10327", "repeat": 1, "values": [45.0, 40.0, 15.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/10335", "repeat": 1, "values": [20.0, 55.0, 25.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/10339", "repeat": 1, "values": [45.0, 35.0, 20.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/10395", "repeat": 1, "values": [42.0, 48.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/10447", "repeat": 1, "values": [23.0, 52.0, 25.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/10587", "repeat": 1, "values": [45.0, 30.0, 25.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/10655", "repeat": 1, "values": [42.0, 38.0, 20.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/10783", "repeat": 1, "values": [45.0, 30.0, 25.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/10947", "repeat": 1, "values": [15.0, 25.0, 20.0, 40.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/10951", "repeat": 1, "values": [50.0, 30.0, 15.0, 5.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/11015", "repeat": 1, "values": [55.0, 25.0, 20.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/11151", "repeat": 1, "values": [55.0, 35.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/12315", "repeat": 1, "values": [3.0, 0.0, 5.0, 92.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/12411", "repeat": 1, "values": [55.0, 25.0, 15.0, 5.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/12523", "repeat": 1, "values": [48.0, 15.0, 32.0, 5.0], "attempt": 1}
+{"model": "lfm2.5-24b-a2b", "task": "v5/12531", "repeat": 1, "values": [20.0, 30.0, 25.0, 25.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/1256", "repeat": 1, "values": [55.0, 30.0, 10.0, 5.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/1259", "repeat": 1, "values": [44.0, 35.0, 15.0, 6.0], "attempt": 1}
+{"model": "lfm2.5-24b-a2b", "task": "v5/12603", "repeat": 1, "values": [55.0, 37.0, 8.0, 0.0], "attempt": 1}
+{"model": "lfm2.5-24b-a2b", "task": "v5/12939", "repeat": 1, "values": [30.0, 20.0, 45.0, 5.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/13011", "repeat": 1, "values": [58.0, 24.0, 16.0, 2.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/13023", "repeat": 1, "values": [45.0, 25.0, 30.0, 0.0], "attempt": 1}
+{"model": "lfm2.5-24b-a2b", "task": "v5/13035", "repeat": 1, "values": [38.0, 30.0, 32.0, 0.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/13091", "repeat": 1, "values": [48.0, 22.0, 30.0, 0.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/13111", "repeat": 1, "values": [45.0, 30.0, 20.0, 5.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/13123", "repeat": 1, "values": [42.0, 10.0, 38.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/13251", "repeat": 1, "values": [55.0, 25.0, 15.0, 5.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/13335", "repeat": 1, "values": [42.0, 30.0, 28.0, 0.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/1353", "repeat": 1, "values": [44.0, 30.0, 18.0, 8.0], "attempt": 1}
+{"model": "lfm2.5-24b-a2b", "task": "v5/1359", "repeat": 1, "values": [44.0, 30.0, 18.0, 8.0], "attempt": 1}
+{"model": "lfm2.5-24b-a2b", "task": "v5/1362", "repeat": 1, "values": [22.0, 53.0, 20.0, 5.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/13695", "repeat": 1, "values": [30.0, 20.0, 50.0, 0.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/13819", "repeat": 1, "values": [30.0, 25.0, 35.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/13855", "repeat": 1, "values": [35.0, 25.0, 30.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/13859", "repeat": 1, "values": [35.0, 25.0, 35.0, 5.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/13955", "repeat": 1, "values": [20.0, 60.0, 20.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/14027", "repeat": 1, "values": [25.0, 55.0, 20.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/1405", "repeat": 1, "values": [30.0, 25.0, 35.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/14151", "repeat": 1, "values": [20.0, 55.0, 25.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/1423", "repeat": 1, "values": [39.0, 31.0, 20.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/14267", "repeat": 1, "values": [45.0, 45.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/14339", "repeat": 1, "values": [45.0, 50.0, 5.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/14511", "repeat": 1, "values": [35.0, 55.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/14567", "repeat": 1, "values": [35.0, 55.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/14599", "repeat": 1, "values": [25.0, 60.0, 15.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/1463", "repeat": 1, "values": [40.0, 30.0, 25.0, 5.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/14631", "repeat": 1, "values": [35.0, 55.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/14775", "repeat": 1, "values": [38.0, 34.0, 25.0, 3.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/14819", "repeat": 1, "values": [38.0, 40.0, 18.0, 4.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/1484", "repeat": 1, "values": [45.0, 30.0, 20.0, 5.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/1487", "repeat": 1, "values": [42.0, 30.0, 20.0, 8.0], "attempt": 1}
+{"model": "lfm2.5-24b-a2b", "task": "v5/14875", "repeat": 1, "values": [30.0, 35.0, 25.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/1490", "repeat": 1, "values": [44.0, 30.0, 20.0, 6.0], "attempt": 1}
+{"model": "lfm2.5-24b-a2b", "task": "v5/1496", "repeat": 1, "values": [42.0, 23.0, 30.0, 5.0], "attempt": 1}
+{"model": "lfm2.5-24b-a2b", "task": "v5/15047", "repeat": 1, "values": [25.0, 40.0, 30.0, 5.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/16209", "repeat": 1, "values": [52.0, 5.0, 38.0, 5.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/16281", "repeat": 1, "values": [45.0, 30.0, 20.0, 5.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/16320", "repeat": 1, "values": [30.0, 35.0, 33.0, 2.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/16323", "repeat": 1, "values": [30.0, 35.0, 25.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/16383", "repeat": 1, "values": [35.0, 30.0, 30.0, 5.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/16395", "repeat": 1, "values": [0.0, 45.0, 40.0, 15.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/1642", "repeat": 1, "values": [36.0, 26.0, 30.0, 8.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/16689", "repeat": 1, "values": [25.0, 30.0, 20.0, 15.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/16861", "repeat": 1, "values": [23.0, 27.0, 30.0, 15.0, 5.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/16869", "repeat": 1, "values": [38.0, 42.0, 12.0, 5.0, 3.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/16918", "repeat": 1, "values": ["A"], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/1697", "repeat": 1, "values": [48.0, 30.0, 15.0, 7.0], "attempt": 1}
+{"model": "lfm2.5-24b-a2b", "task": "v5/1709", "repeat": 1, "values": [45.0, 30.0, 20.0, 5.0], "attempt": 1}
+{"model": "lfm2.5-24b-a2b", "task": "v5/1715", "repeat": 1, "values": [45.0, 30.0, 20.0, 5.0], "attempt": 1}
+{"model": "lfm2.5-24b-a2b", "task": "v5/17173", "repeat": 1, "values": [33.0, 27.0, 20.0, 15.0, 5.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/17217", "repeat": 1, "values": [40.0, 35.0, 15.0, 7.0, 3.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/17281", "repeat": 1, "values": [25.0, 40.0, 25.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/17317", "repeat": 1, "values": [28.0, 34.0, 24.0, 14.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/17377", "repeat": 1, "values": [28.0, 30.0, 25.0, 17.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/17465", "repeat": 1, "values": [25.0, 35.0, 30.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/1752", "repeat": 1, "values": [44.0, 6.0, 45.0, 5.0], "attempt": 1}
+{"model": "lfm2.5-24b-a2b", "task": "v5/17565", "repeat": 1, "values": [35.0, 30.0, 25.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/1758", "repeat": 1, "values": [33.0, 25.0, 27.0, 15.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/17593", "repeat": 1, "values": [22.0, 30.0, 35.0, 13.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/1761", "repeat": 1, "values": [50.0, 20.0, 25.0, 5.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/17637", "repeat": 1, "values": [45.0, 30.0, 20.0, 5.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/1764", "repeat": 1, "values": [48.0, 28.0, 18.0, 6.0], "attempt": 1}
+{"model": "lfm2.5-24b-a2b", "task": "v5/17641", "repeat": 1, "values": [42.0, 33.0, 20.0, 5.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/17645", "repeat": 1, "values": [35.0, 30.0, 25.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/17669", "repeat": 1, "values": [45.0, 35.0, 15.0, 5.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/17693", "repeat": 1, "values": [0.0, 45.0, 0.0, 55.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/17701", "repeat": 1, "values": [25.0, 30.0, 40.0, 5.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/17705", "repeat": 1, "values": [25.0, 35.0, 30.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/17769", "repeat": 1, "values": [25.0, 45.0, 20.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/17789", "repeat": 1, "values": [30.0, 35.0, 25.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/17813", "repeat": 1, "values": [45.0, 30.0, 15.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/17825", "repeat": 1, "values": [38.0, 32.0, 25.0, 5.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/1789", "repeat": 1, "values": [45.0, 30.0, 20.0, 5.0], "attempt": 1}
+{"model": "lfm2.5-24b-a2b", "task": "v5/17981", "repeat": 1, "values": [25.0, 40.0, 30.0, 5.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/17993", "repeat": 1, "values": [38.0, 32.0, 29.0, 1.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/1801", "repeat": 1, "values": [55.0, 35.0, 8.0, 2.0], "attempt": 1}
+{"model": "lfm2.5-24b-a2b", "task": "v5/18041", "repeat": 1, "values": [45.0, 30.0, 20.0, 5.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/18081", "repeat": 1, "values": [22.0, 30.0, 38.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/18089", "repeat": 1, "values": [45.0, 30.0, 20.0, 5.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/18113", "repeat": 1, "values": [35.0, 40.0, 20.0, 5.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/18129", "repeat": 1, "values": [30.0, 25.0, 35.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/18173", "repeat": 1, "values": [20.0, 40.0, 30.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/18369", "repeat": 1, "values": [42.0, 30.0, 20.0, 8.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/18405", "repeat": 1, "values": [45.0, 25.0, 20.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/18509", "repeat": 1, "values": [40.0, 30.0, 25.0, 5.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/18601", "repeat": 1, "values": [8.0, 12.0, 70.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/18673", "repeat": 1, "values": [35.0, 25.0, 30.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/18705", "repeat": 1, "values": [35.0, 25.0, 30.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/18745", "repeat": 1, "values": [35.0, 30.0, 30.0, 5.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/18753", "repeat": 1, "values": [35.0, 30.0, 25.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/18969", "repeat": 1, "values": [35.0, 25.0, 30.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/19449", "repeat": 1, "values": [25.0, 35.0, 30.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/19541", "repeat": 1, "values": [25.0, 35.0, 30.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/19581", "repeat": 1, "values": [42.0, 38.0, 16.0, 4.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/19641", "repeat": 1, "values": [42.0, 28.0, 27.0, 3.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/19949", "repeat": 1, "values": [30.0, 25.0, 35.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/20085", "repeat": 1, "values": [38.0, 32.0, 26.0, 4.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/20181", "repeat": 1, "values": [45.0, 30.0, 25.0, 0.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/20265", "repeat": 1, "values": [25.0, 30.0, 40.0, 5.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/20285", "repeat": 1, "values": [45.0, 30.0, 20.0, 5.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/20393", "repeat": 1, "values": [25.0, 30.0, 45.0, 0.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/20461", "repeat": 1, "values": [45.0, 25.0, 30.0, 0.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/20465", "repeat": 1, "values": [35.0, 30.0, 35.0, 0.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/20533", "repeat": 1, "values": [25.0, 30.0, 35.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/20801", "repeat": 1, "values": [30.0, 35.0, 25.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/20813", "repeat": 1, "values": [35.0, 30.0, 35.0, 0.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/20953", "repeat": 1, "values": [38.0, 32.0, 26.0, 4.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/20989", "repeat": 1, "values": [45.0, 10.0, 40.0, 5.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/21033", "repeat": 1, "values": [45.0, 25.0, 30.0, 0.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/21049", "repeat": 1, "values": [15.0, 30.0, 45.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/21069", "repeat": 1, "values": [0.0, 0.0, 100.0, 0.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/21081", "repeat": 1, "values": [35.0, 25.0, 35.0, 5.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/21245", "repeat": 1, "values": [35.0, 30.0, 30.0, 5.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/21321", "repeat": 1, "values": [55.0, 30.0, 10.0, 5.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/21349", "repeat": 1, "values": [22.0, 30.0, 45.0, 3.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/21513", "repeat": 1, "values": [38.0, 28.0, 30.0, 4.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/21737", "repeat": 1, "values": [38.0, 32.0, 29.0, 1.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/21797", "repeat": 1, "values": [35.0, 30.0, 25.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/21817", "repeat": 1, "values": [20.0, 30.0, 45.0, 5.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/21981", "repeat": 1, "values": [40.0, 30.0, 25.0, 5.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/2487", "repeat": 1, "values": [55.0, 25.0, 10.0, 7.0, 3.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/2519", "repeat": 1, "values": [12.0, 50.0, 28.0, 8.0, 2.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/2607", "repeat": 1, "values": [55.0, 30.0, 10.0, 3.0, 2.0], "attempt": 1}
+{"model": "lfm2.5-24b-a2b", "task": "v5/2687", "repeat": 1, "values": [14.0, 66.0, 10.0, 6.0, 4.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/2719", "repeat": 1, "values": [15.0, 65.0, 10.0, 5.0, 5.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/2938", "repeat": 1, "values": [20.0, 40.0, 15.0, 10.0, 15.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/2957", "repeat": 1, "values": [35.0, 30.0, 20.0, 15.0, 0.0], "attempt": 1}
+{"model": "lfm2.5-24b-a2b", "task": "v5/3098", "repeat": 1, "values": [25.0, 35.0, 15.0, 20.0, 5.0], "attempt": 1}
+{"model": "lfm2.5-24b-a2b", "task": "v5/3229", "repeat": 1, "values": [8.0, 15.0, 35.0, 32.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/3277", "repeat": 1, "values": [42.0, 28.0, 18.0, 10.0, 2.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/3306", "repeat": 1, "values": [45.0, 30.0, 10.0, 5.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/3309", "repeat": 1, "values": [30.0, 25.0, 20.0, 20.0, 5.0], "attempt": 1}
+{"model": "lfm2.5-24b-a2b", "task": "v5/3431", "repeat": 1, "values": [42.0, 28.0, 18.0, 10.0, 2.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/3437", "repeat": 1, "values": [44.0, 31.0, 14.0, 9.0, 2.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/3527", "repeat": 1, "values": [35.0, 25.0, 20.0, 15.0, 5.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/3575", "repeat": 1, "values": [35.0, 30.0, 20.0, 10.0, 5.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/3626", "repeat": 1, "values": [45.0, 25.0, 15.0, 10.0, 5.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/3664", "repeat": 1, "values": [35.0, 30.0, 25.0, 8.0, 2.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/3703", "repeat": 1, "values": [48.0, 27.0, 18.0, 6.0, 1.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/3789", "repeat": 1, "values": [38.0, 28.0, 20.0, 10.0, 4.0], "attempt": 1}
+{"model": "lfm2.5-24b-a2b", "task": "v5/4093", "repeat": 1, "values": [30.0, 35.0, 20.0, 10.0, 5.0], "attempt": 1}
+{"model": "lfm2.5-24b-a2b", "task": "v5/4272", "repeat": 1, "values": [35.0, 30.0, 15.0, 18.0, 2.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/4407", "repeat": 1, "values": [20.0, 24.0, 21.0, 27.0, 8.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/4557", "repeat": 1, "values": [35.0, 30.0, 20.0, 15.0, 0.0], "attempt": 1}
+{"model": "lfm2.5-24b-a2b", "task": "v5/460", "repeat": 1, "values": [52.0, 28.0, 15.0, 5.0], "attempt": 1}
+{"model": "lfm2.5-24b-a2b", "task": "v5/4695", "repeat": 1, "values": [45.0, 30.0, 10.0, 5.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/4799", "repeat": 1, "values": [12.0, 25.0, 38.0, 25.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/4923", "repeat": 1, "values": [55.0, 18.0, 12.0, 7.0, 5.0, 1.0, 0.0, 0.0, 0.0, 2.0], "attempt": 1}
+{"model": "lfm2.5-24b-a2b", "task": "v5/5127", "repeat": 1, "values": [55.0, 13.0, 12.0, 6.0, 4.0, 5.0, 3.0, 1.0, 0.0, 1.0], "attempt": 1}
+{"model": "lfm2.5-24b-a2b", "task": "v5/5251", "repeat": 1, "values": [30.0, 25.0, 20.0, 15.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/5487", "repeat": 1, "values": [55.0, 1.0, 3.0, 5.0, 7.0, 9.0, 8.0, 6.0, 4.0, 2.0], "attempt": 1}
+{"model": "lfm2.5-24b-a2b", "task": "v5/563", "repeat": 1, "values": [49.5, 44.0, 6.0, 0.5], "attempt": 1}
+{"model": "lfm2.5-24b-a2b", "task": "v5/5631", "repeat": 1, "values": [55.0, 13.0, 12.0, 5.0, 6.0, 3.0, 4.0, 2.0, 0.0, 0.0], "attempt": 1}
+{"model": "lfm2.5-24b-a2b", "task": "v5/566", "repeat": 1, "values": [42.0, 34.0, 18.0, 6.0], "attempt": 1}
+{"model": "lfm2.5-24b-a2b", "task": "v5/5755", "repeat": 1, "values": [35.0, 25.0, 15.0, 15.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/6003", "repeat": 1, "values": [45.0, 25.0, 20.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/6075", "repeat": 1, "values": [25.0, 30.0, 35.0, 10.0], "attempt": 1}
+{"model": "lfm2.5-24b-a2b", "task": "v5/618", "repeat": 1, "values": [45.0, 25.0, 20.0, 10.0], "attempt": 1}
+{"model": "lfm2.5-24b-a2b", "task": "v5/630", "repeat": 1, "values": [42.0, 38.0, 15.0, 5.0], "attempt": 1}
+{"model": "lfm2.5-24b-a2b", "task": "v5/633", "repeat": 1, "values": [32.0, 25.0, 28.0, 15.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/6363", "repeat": 1, "values": [0.0, 10.0, 70.0, 20.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/6467", "repeat": 1, "values": [50.0, 10.0, 10.0, 10.0, 10.0, 5.0, 5.0, 0.0, 0.0, 0.0], "attempt": 1}
+{"model": "lfm2.5-24b-a2b", "task": "v5/657", "repeat": 1, "values": [12.0, 5.0, 18.0, 65.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/6656", "repeat": 1, "values": ["D"], "attempt": 1}
+{"model": "lfm2.5-24b-a2b", "task": "v5/6771", "repeat": 1, "values": [25.0, 30.0, 30.0, 15.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/6796", "repeat": 1, "values": ["E"], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/6879", "repeat": 1, "values": [5.0, 15.0, 35.0, 45.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/7015", "repeat": 1, "values": [5.0, 15.0, 65.0, 15.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/7067", "repeat": 1, "values": [10.0, 15.0, 30.0, 35.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/7211", "repeat": 1, "values": [45.0, 30.0, 15.0, 8.0, 2.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/7379", "repeat": 1, "values": [50.0, 20.0, 10.0, 5.0, 5.0, 3.0, 4.0, 2.0, 1.0, 0.0], "attempt": 1}
+{"model": "lfm2.5-24b-a2b", "task": "v5/7387", "repeat": 1, "values": [12.0, 8.0, 15.0, 10.0, 5.0, 3.0, 20.0, 18.0, 7.0, 2.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/7555", "repeat": 1, "values": [0.0, 0.0, 50.0, 50.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/803", "repeat": 1, "values": [45.0, 35.0, 15.0, 5.0], "attempt": 1}
+{"model": "lfm2.5-24b-a2b", "task": "v5/8161", "repeat": 1, "values": [35.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/8187", "repeat": 1, "values": [10.0, 25.0, 35.0, 30.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/8191", "repeat": 1, "values": [45.0, 30.0, 20.0, 5.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/8207", "repeat": 1, "values": [15.0, 30.0, 20.0, 25.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/821", "repeat": 1, "values": [44.0, 42.0, 10.0, 4.0], "attempt": 1}
+{"model": "lfm2.5-24b-a2b", "task": "v5/858", "repeat": 1, "values": [45.0, 25.0, 20.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/8819", "repeat": 1, "values": [25.0, 30.0, 35.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/894", "repeat": 1, "values": [49.0, 33.0, 15.0, 3.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/9143", "repeat": 1, "values": [23.0, 27.0, 12.0, 28.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/931", "repeat": 1, "values": [44.0, 50.0, 5.0, 1.0], "attempt": 1}
+{"model": "lfm2.5-24b-a2b", "task": "v5/9339", "repeat": 1, "values": [45.0, 30.0, 25.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/9343", "repeat": 1, "values": [60.0, 25.0, 15.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/9375", "repeat": 1, "values": [65.0, 25.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/9435", "repeat": 1, "values": [40.0, 25.0, 35.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/9543", "repeat": 1, "values": [75.0, 10.0, 15.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/9547", "repeat": 1, "values": [58.0, 30.0, 12.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/9591", "repeat": 1, "values": [30.0, 45.0, 25.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/9671", "repeat": 1, "values": [55.0, 35.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/9703", "repeat": 1, "values": [48.0, 42.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/9739", "repeat": 1, "values": [70.0, 20.0, 10.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/9795", "repeat": 1, "values": [55.0, 30.0, 15.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/985", "repeat": 1, "values": [40.0, 45.0, 15.0, 0.0], "attempt": 2}
+{"model": "lfm2.5-24b-a2b", "task": "v5/9919", "repeat": 1, "values": [45.0, 25.0, 30.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v4.1/approved/290", "repeat": 4, "values": [30.0, 22.0, 12.0, 8.0, 6.0, 6.0, 5.0, 5.0, 3.0, 2.0, 1.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v4.1/approved/298", "repeat": 2, "values": [4.0, 9.0, 13.0, 16.0, 15.0, 16.0, 10.0, 7.0, 4.0, 2.0, 4.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v4.1/approved/298", "repeat": 5, "values": [3.0, 6.0, 12.0, 17.0, 18.0, 21.0, 12.0, 7.0, 2.0, 1.0, 1.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v4.1/approved/306", "repeat": 3, "values": [3.0, 7.0, 14.0, 17.0, 12.0, 16.0, 9.0, 5.0, 2.0, 1.0, 14.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v4.1/approved/314", "repeat": 1, "values": [15.0, 18.0, 16.0, 12.0, 10.0, 9.0, 6.0, 5.0, 2.0, 1.0, 6.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v4.1/approved/316", "repeat": 2, "values": [23.0, 21.0, 17.0, 12.0, 7.0, 6.0, 3.0, 2.0, 1.0, 1.0, 7.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v4.1/approved/318", "repeat": 1, "values": [22.0, 15.0, 11.0, 8.0, 6.0, 6.0, 4.0, 3.0, 1.0, 1.0, 23.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v4.1/approved/320", "repeat": 2, "values": [6.0, 9.0, 11.0, 11.0, 10.0, 13.0, 9.0, 12.0, 10.0, 4.0, 5.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v4.1/approved/324", "repeat": 1, "values": [10.0, 18.0, 17.0, 12.0, 10.0, 12.0, 7.0, 6.0, 3.0, 2.0, 3.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v4.1/approved/324", "repeat": 4, "values": [1.0, 2.0, 4.0, 7.0, 10.0, 14.0, 18.0, 15.0, 7.0, 4.0, 18.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v4.1/approved/334", "repeat": 5, "values": [38.0, 22.0, 12.0, 7.0, 5.0, 4.0, 3.0, 2.0, 1.0, 1.0, 5.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v4.1/approved/336", "repeat": 5, "values": [14.0, 19.0, 18.0, 15.0, 10.0, 9.0, 5.0, 3.0, 1.0, 0.0, 6.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v5/13119", "repeat": 3, "values": [42.0, 45.0, 11.0, 2.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v5/13403", "repeat": 1, "values": [2.0, 92.0, 3.0, 3.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v5/16143", "repeat": 4, "values": [54.0, 32.0, 14.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v5/16761", "repeat": 3, "values": [14.0, 48.0, 31.0, 2.0, 5.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v5/17097", "repeat": 1, "values": [38.0, 5.0, 44.0, 2.0, 11.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v5/17105", "repeat": 1, "values": [58.0, 4.0, 30.0, 3.0, 5.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v5/1955", "repeat": 4, "values": [14.0, 52.0, 24.0, 5.0, 5.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v5/21265", "repeat": 2, "values": [42.0, 31.0, 20.0, 7.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v5/21945", "repeat": 2, "values": [12.0, 18.0, 27.0, 12.0, 29.0, 2.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v5/21961", "repeat": 3, "values": [4.0, 8.0, 38.0, 20.0, 27.0, 3.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v5/3488", "repeat": 3, "values": [48.0, 34.0, 9.0, 6.0, 3.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v5/3648", "repeat": 1, "values": [60.0, 25.0, 5.0, 5.0, 5.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v5/3859", "repeat": 1, "values": [45.0, 35.0, 8.0, 7.0, 5.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v5/3904", "repeat": 2, "values": [48.0, 28.0, 8.0, 5.0, 11.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v5/4023", "repeat": 3, "values": [28.0, 34.0, 14.0, 16.0, 8.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v5/4554", "repeat": 2, "values": [52.0, 30.0, 6.0, 8.0, 4.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v5/4656", "repeat": 5, "values": [55.0, 30.0, 5.0, 3.0, 7.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v5/4867", "repeat": 4, "values": [4.0, 9.0, 38.0, 49.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v5/490", "repeat": 4, "values": [39.0, 51.0, 7.0, 3.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v5/4999", "repeat": 5, "values": [65.0, 25.0, 5.0, 3.0, 2.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v5/5127", "repeat": 1, "values": [89.0, 5.0, 2.0, 1.0, 1.0, 0.0, 0.0, 0.0, 0.0, 2.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v5/5203", "repeat": 1, "values": [62.3, 11.1, 8.2, 5.6, 4.4, 2.7, 2.1, 1.5, 0.8, 1.3], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v5/5403", "repeat": 4, "values": [18.0, 23.0, 34.0, 18.0, 7.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v5/5675", "repeat": 3, "values": [18.0, 34.0, 27.0, 15.0, 6.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v5/5799", "repeat": 4, "values": [7.0, 24.0, 41.0, 28.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v5/5943", "repeat": 3, "values": [28.0, 34.0, 17.0, 14.0, 7.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v5/5975", "repeat": 2, "values": [72.4, 7.1, 6.2, 4.8, 3.6, 2.1, 1.4, 1.0, 0.7, 0.7], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v5/6087", "repeat": 4, "values": [6.0, 12.0, 20.0, 38.0, 24.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v5/6331", "repeat": 3, "values": [62.0, 10.0, 7.0, 5.0, 5.0, 3.0, 2.0, 2.0, 1.0, 3.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v5/6383", "repeat": 1, "values": [38.0, 38.0, 14.0, 6.0, 4.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v5/6499", "repeat": 3, "values": [38.0, 27.0, 15.0, 11.0, 9.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v5/6651", "repeat": 2, "values": [55.0, 30.0, 8.0, 5.0, 2.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v5/6887", "repeat": 1, "values": [36.0, 14.0, 12.0, 9.0, 8.0, 7.0, 5.0, 3.0, 2.0, 4.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v5/6951", "repeat": 4, "values": [65.0, 10.0, 7.0, 5.0, 5.0, 2.0, 2.0, 1.0, 1.0, 2.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v5/6959", "repeat": 3, "values": [38.0, 12.0, 10.0, 8.0, 8.0, 6.0, 5.0, 4.0, 3.0, 6.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v5/7595", "repeat": 3, "values": [77.0, 8.0, 5.0, 3.0, 2.0, 2.0, 1.0, 1.0, 1.0, 0.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v5/8023", "repeat": 3, "values": [38.0, 12.0, 10.0, 7.0, 8.0, 6.0, 6.0, 4.0, 4.0, 5.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v5/803", "repeat": 5, "values": [42.0, 37.0, 12.0, 9.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v5/8439", "repeat": 2, "values": [15.0, 18.0, 45.0, 15.0, 7.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v5/8535", "repeat": 1, "values": [8.0, 6.0, 7.0, 9.0, 15.0, 12.0, 13.0, 10.0, 8.0, 12.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v5/8651", "repeat": 3, "values": [18.0, 15.0, 37.0, 20.0, 10.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v5/8735", "repeat": 1, "values": [58.0, 12.0, 8.0, 6.0, 5.0, 4.0, 3.0, 2.0, 1.0, 1.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v5/8859", "repeat": 4, "values": [2.0, 8.0, 45.0, 35.0, 10.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v5/8883", "repeat": 4, "values": [2.0, 2.0, 4.0, 6.0, 12.0, 18.0, 24.0, 16.0, 9.0, 7.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v5/9003", "repeat": 3, "values": [3.0, 9.0, 41.0, 33.0, 14.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v5/9019", "repeat": 1, "values": [38.0, 12.0, 11.0, 9.0, 8.0, 7.0, 6.0, 4.0, 2.0, 3.0], "attempt": 1}
+{"model": "or-deepseek-v4.1-flash", "task": "v5/9167", "repeat": 2, "values": [42.0, 14.0, 10.0, 8.0, 7.0, 5.0, 4.0, 4.0, 3.0, 3.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v4.1/approved/300", "repeat": 1, "values": [2.0, 3.0, 5.0, 7.0, 10.0, 16.0, 14.0, 12.0, 8.0, 3.0, 20.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v4.1/approved/330", "repeat": 5, "values": [20.0, 15.0, 8.0, 4.0, 2.0, 2.0, 1.0, 1.0, 1.0, 1.0, 45.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v4.1/base/16", "repeat": 5, "values": [82.0, 9.0, 4.0, 3.0, 2.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v4.1/base/24", "repeat": 1, "values": [78.0, 10.0, 5.0, 4.0, 3.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v4.1/base/24", "repeat": 2, "values": [76.0, 9.0, 4.0, 3.0, 8.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v4.1/base/60", "repeat": 4, "values": [35.0, 15.0, 15.0, 35.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/10011", "repeat": 4, "values": [63.0, 18.0, 19.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/10027", "repeat": 4, "values": [35.0, 40.0, 25.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/10047", "repeat": 1, "values": [87.0, 5.0, 8.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/10055", "repeat": 2, "values": [62.0, 25.0, 13.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/10055", "repeat": 5, "values": [60.0, 14.0, 26.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/10059", "repeat": 4, "values": [76.0, 13.0, 11.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/10067", "repeat": 1, "values": [73.0, 15.0, 12.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/10067", "repeat": 4, "values": [82.0, 10.0, 8.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/10067", "repeat": 5, "values": [87.0, 8.0, 5.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/10071", "repeat": 3, "values": [72.0, 18.0, 10.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/10079", "repeat": 1, "values": [89.0, 6.0, 5.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/10087", "repeat": 2, "values": [70.0, 12.0, 18.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/10087", "repeat": 5, "values": [82.0, 8.0, 10.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/10095", "repeat": 1, "values": [88.0, 5.0, 7.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/10103", "repeat": 5, "values": [58.0, 33.0, 9.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/10119", "repeat": 1, "values": [72.0, 22.0, 6.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/10119", "repeat": 3, "values": [72.0, 18.0, 10.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/10135", "repeat": 1, "values": [40.0, 42.0, 18.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/10187", "repeat": 5, "values": [42.0, 40.0, 18.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/10211", "repeat": 4, "values": [76.0, 16.0, 8.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/10223", "repeat": 3, "values": [62.0, 27.0, 11.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/10367", "repeat": 2, "values": [48.0, 28.0, 24.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/1046", "repeat": 5, "values": [72.0, 14.0, 10.0, 4.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/10571", "repeat": 4, "values": [25.0, 60.0, 15.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/1061", "repeat": 1, "values": [62.0, 22.0, 10.0, 6.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/1061", "repeat": 4, "values": [72.0, 14.0, 10.0, 4.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/10619", "repeat": 4, "values": [38.0, 40.0, 22.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/10631", "repeat": 4, "values": [48.0, 38.0, 14.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/10635", "repeat": 1, "values": [15.0, 65.0, 20.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/10663", "repeat": 2, "values": [18.0, 58.0, 24.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/10707", "repeat": 1, "values": [55.0, 18.0, 27.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/10731", "repeat": 4, "values": [52.0, 37.0, 11.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/10735", "repeat": 4, "values": [33.0, 38.0, 29.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/10759", "repeat": 4, "values": [50.0, 35.0, 15.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/10775", "repeat": 1, "values": [28.0, 50.0, 22.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/10895", "repeat": 1, "values": [57.0, 28.0, 8.0, 7.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/10915", "repeat": 2, "values": [62.0, 22.0, 5.0, 11.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/10935", "repeat": 4, "values": [68.0, 12.0, 8.0, 12.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/10983", "repeat": 2, "values": [76.0, 12.0, 12.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/10983", "repeat": 4, "values": [55.0, 22.0, 23.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/10987", "repeat": 2, "values": [74.0, 14.0, 12.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/10995", "repeat": 3, "values": [72.0, 18.0, 10.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/10995", "repeat": 4, "values": [80.0, 12.0, 8.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/10999", "repeat": 1, "values": [72.0, 15.0, 13.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/11003", "repeat": 2, "values": [68.0, 22.0, 10.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/11007", "repeat": 5, "values": [72.0, 19.0, 9.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/11019", "repeat": 3, "values": [62.0, 30.0, 8.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/11027", "repeat": 1, "values": [28.0, 52.0, 20.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/11039", "repeat": 2, "values": [65.0, 27.0, 8.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/11039", "repeat": 3, "values": [60.0, 33.0, 7.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/1104", "repeat": 1, "values": [18.0, 42.0, 22.0, 18.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/11063", "repeat": 3, "values": [52.0, 36.0, 12.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/11079", "repeat": 4, "values": [7.0, 80.0, 13.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/11083", "repeat": 3, "values": [85.0, 5.0, 10.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/11091", "repeat": 1, "values": [78.0, 12.0, 10.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/11091", "repeat": 5, "values": [80.0, 8.0, 12.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/11095", "repeat": 2, "values": [72.0, 17.0, 11.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/11107", "repeat": 5, "values": [72.0, 15.0, 13.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/11111", "repeat": 1, "values": [72.0, 18.0, 10.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/11111", "repeat": 2, "values": [67.0, 17.0, 16.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/11115", "repeat": 1, "values": [82.0, 5.0, 13.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/11119", "repeat": 1, "values": [58.0, 25.0, 17.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/11123", "repeat": 2, "values": [82.0, 9.0, 9.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/11123", "repeat": 3, "values": [76.0, 14.0, 10.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/11127", "repeat": 2, "values": [52.0, 27.0, 21.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/1119", "repeat": 4, "values": [18.0, 42.0, 25.0, 15.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/1122", "repeat": 4, "values": [14.0, 55.0, 22.0, 9.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/1125", "repeat": 4, "values": [18.0, 42.0, 28.0, 12.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/11291", "repeat": 4, "values": [28.0, 52.0, 20.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/1131", "repeat": 2, "values": [38.0, 28.0, 22.0, 12.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/1131", "repeat": 3, "values": [22.0, 33.0, 35.0, 10.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/1131", "repeat": 5, "values": [22.0, 48.0, 20.0, 10.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/1134", "repeat": 4, "values": [18.0, 35.0, 32.0, 15.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/1140", "repeat": 5, "values": [8.0, 40.0, 35.0, 17.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/11599", "repeat": 4, "values": [28.0, 46.0, 26.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/11711", "repeat": 4, "values": [15.0, 72.0, 13.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/11735", "repeat": 1, "values": [14.0, 72.0, 14.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/11739", "repeat": 1, "values": [10.0, 68.0, 22.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/11751", "repeat": 1, "values": [12.0, 75.0, 13.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/11755", "repeat": 4, "values": [25.0, 55.0, 20.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/11883", "repeat": 4, "values": [5.0, 85.0, 10.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/1198", "repeat": 4, "values": [3.0, 62.0, 22.0, 13.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/12027", "repeat": 1, "values": [58.0, 12.0, 10.0, 20.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/12051", "repeat": 3, "values": [28.0, 10.0, 37.0, 25.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/12095", "repeat": 5, "values": [42.0, 5.0, 38.0, 15.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/12103", "repeat": 1, "values": [58.0, 4.0, 28.0, 10.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/12103", "repeat": 2, "values": [76.0, 3.0, 12.0, 9.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/12119", "repeat": 1, "values": [58.0, 8.0, 22.0, 12.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/12135", "repeat": 1, "values": [55.0, 2.0, 33.0, 10.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/12135", "repeat": 5, "values": [30.0, 5.0, 55.0, 10.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/1216", "repeat": 5, "values": [3.0, 68.0, 14.0, 15.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/12259", "repeat": 4, "values": [72.0, 3.0, 2.0, 23.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/12311", "repeat": 3, "values": [62.0, 8.0, 3.0, 27.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/12351", "repeat": 1, "values": [72.0, 5.0, 2.0, 21.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/12359", "repeat": 2, "values": [8.0, 12.0, 3.0, 77.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/12363", "repeat": 4, "values": [82.0, 3.0, 2.0, 13.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/12391", "repeat": 1, "values": [72.0, 5.0, 3.0, 20.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/12467", "repeat": 1, "values": [52.0, 3.0, 8.0, 37.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/12499", "repeat": 2, "values": [35.0, 15.0, 38.0, 12.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/12499", "repeat": 4, "values": [82.0, 5.0, 3.0, 10.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/12539", "repeat": 2, "values": [12.0, 18.0, 42.0, 28.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/12543", "repeat": 1, "values": [15.0, 35.0, 25.0, 25.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/12543", "repeat": 2, "values": [20.0, 22.0, 42.0, 16.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/12567", "repeat": 1, "values": [60.0, 15.0, 10.0, 15.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/12579", "repeat": 3, "values": [22.0, 8.0, 5.0, 65.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/12587", "repeat": 2, "values": [45.0, 8.0, 22.0, 25.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/12587", "repeat": 4, "values": [18.0, 32.0, 12.0, 38.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/1259", "repeat": 1, "values": [5.0, 58.0, 22.0, 15.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/12619", "repeat": 4, "values": [18.0, 62.0, 10.0, 10.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/12627", "repeat": 3, "values": [52.0, 30.0, 4.0, 14.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/1265", "repeat": 1, "values": [22.0, 55.0, 12.0, 11.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/12663", "repeat": 1, "values": [82.0, 5.0, 3.0, 10.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/12671", "repeat": 4, "values": [30.0, 35.0, 25.0, 10.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/12699", "repeat": 1, "values": [72.0, 18.0, 2.0, 8.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/12699", "repeat": 4, "values": [78.0, 8.0, 4.0, 10.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/12703", "repeat": 2, "values": [65.0, 12.0, 5.0, 18.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/12703", "repeat": 3, "values": [52.0, 18.0, 8.0, 22.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/12715", "repeat": 4, "values": [82.0, 5.0, 4.0, 9.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/1277", "repeat": 4, "values": [10.0, 58.0, 18.0, 14.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/1283", "repeat": 1, "values": [8.0, 70.0, 14.0, 8.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/12855", "repeat": 1, "values": [28.0, 12.0, 50.0, 10.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/1286", "repeat": 1, "values": [10.0, 55.0, 25.0, 10.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/12879", "repeat": 3, "values": [22.0, 33.0, 18.0, 27.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/12915", "repeat": 4, "values": [52.0, 22.0, 12.0, 14.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/12943", "repeat": 4, "values": [22.0, 35.0, 22.0, 21.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/13023", "repeat": 1, "values": [22.0, 10.0, 48.0, 20.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/13095", "repeat": 5, "values": [68.0, 27.0, 3.0, 2.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/13119", "repeat": 1, "values": [62.0, 14.0, 12.0, 12.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/13135", "repeat": 4, "values": [5.0, 78.0, 7.0, 10.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/13191", "repeat": 1, "values": [28.0, 50.0, 5.0, 17.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/13315", "repeat": 5, "values": [4.0, 88.0, 3.0, 5.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/13479", "repeat": 3, "values": [72.0, 5.0, 18.0, 5.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/1350", "repeat": 5, "values": [37.0, 38.0, 15.0, 10.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/1353", "repeat": 1, "values": [33.0, 30.0, 22.0, 15.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/1356", "repeat": 1, "values": [33.0, 30.0, 22.0, 15.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/13571", "repeat": 1, "values": [2.0, 3.0, 87.0, 8.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/1359", "repeat": 3, "values": [30.0, 38.0, 18.0, 14.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/1362", "repeat": 3, "values": [33.0, 28.0, 25.0, 14.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/1368", "repeat": 3, "values": [31.0, 38.0, 18.0, 13.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/13703", "repeat": 5, "values": [2.0, 93.0, 3.0, 2.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/13723", "repeat": 2, "values": [4.0, 3.0, 85.0, 8.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/13743", "repeat": 2, "values": [2.0, 5.0, 89.0, 4.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/13815", "repeat": 4, "values": [22.0, 35.0, 32.0, 11.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/13931", "repeat": 1, "values": [8.0, 22.0, 60.0, 10.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/14071", "repeat": 1, "values": [45.0, 40.0, 15.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/14071", "repeat": 4, "values": [45.0, 35.0, 20.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/14071", "repeat": 5, "values": [38.0, 50.0, 12.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/14095", "repeat": 3, "values": [48.0, 33.0, 19.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/14095", "repeat": 5, "values": [30.0, 42.0, 28.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/14111", "repeat": 1, "values": [22.0, 52.0, 26.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/14123", "repeat": 4, "values": [30.0, 50.0, 20.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/14135", "repeat": 1, "values": [28.0, 42.0, 30.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/14151", "repeat": 4, "values": [25.0, 48.0, 27.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/14163", "repeat": 3, "values": [15.0, 68.0, 17.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/14167", "repeat": 4, "values": [38.0, 42.0, 20.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/1417", "repeat": 4, "values": [22.0, 45.0, 18.0, 15.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/14207", "repeat": 5, "values": [58.0, 20.0, 22.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/14455", "repeat": 1, "values": [28.0, 32.0, 40.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/14775", "repeat": 5, "values": [58.0, 18.0, 12.0, 12.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/14827", "repeat": 4, "values": [40.0, 25.0, 10.0, 25.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/14867", "repeat": 3, "values": [18.0, 30.0, 32.0, 20.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/14919", "repeat": 4, "values": [18.0, 30.0, 32.0, 20.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/14927", "repeat": 1, "values": [10.0, 27.0, 43.0, 20.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/14955", "repeat": 5, "values": [52.0, 24.0, 9.0, 15.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/14975", "repeat": 1, "values": [5.0, 15.0, 50.0, 30.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/14983", "repeat": 2, "values": [7.0, 18.0, 35.0, 40.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/1502", "repeat": 1, "values": [33.0, 37.0, 20.0, 10.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/15167", "repeat": 3, "values": [18.0, 30.0, 28.0, 24.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/152", "repeat": 1, "values": [22.0, 78.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/15239", "repeat": 1, "values": [10.0, 18.0, 37.0, 35.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/15399", "repeat": 4, "values": [48.0, 22.0, 3.0, 27.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/15467", "repeat": 4, "values": [22.0, 38.0, 12.0, 28.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/15479", "repeat": 5, "values": [8.0, 30.0, 18.0, 44.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/15491", "repeat": 1, "values": [33.0, 20.0, 8.0, 39.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/15511", "repeat": 1, "values": [50.0, 18.0, 14.0, 18.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/15511", "repeat": 4, "values": [58.0, 8.0, 22.0, 12.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/15515", "repeat": 5, "values": [58.0, 10.0, 5.0, 27.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/15555", "repeat": 1, "values": [48.0, 18.0, 12.0, 22.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/15591", "repeat": 4, "values": [50.0, 22.0, 7.0, 21.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/1572", "repeat": 4, "values": [4.0, 68.0, 18.0, 10.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/1575", "repeat": 1, "values": [3.0, 78.0, 8.0, 11.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/1575", "repeat": 3, "values": [3.0, 78.0, 10.0, 9.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/1587", "repeat": 4, "values": [2.0, 78.0, 10.0, 10.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/1587", "repeat": 5, "values": [5.0, 70.0, 15.0, 10.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/15948", "repeat": 2, "values": [22.0, 58.0, 20.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/15948", "repeat": 3, "values": [42.0, 38.0, 20.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/15996", "repeat": 4, "values": [22.0, 60.0, 18.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/16014", "repeat": 4, "values": [30.0, 48.0, 22.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/16041", "repeat": 5, "values": [22.0, 60.0, 18.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/16080", "repeat": 4, "values": [10.0, 78.0, 12.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/16080", "repeat": 5, "values": [18.0, 62.0, 20.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/16083", "repeat": 2, "values": [12.0, 76.0, 12.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/16101", "repeat": 5, "values": [28.0, 55.0, 17.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/16200", "repeat": 1, "values": [62.0, 8.0, 14.0, 16.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/16206", "repeat": 4, "values": [72.0, 6.0, 16.0, 6.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/16209", "repeat": 1, "values": [72.0, 8.0, 14.0, 6.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/16212", "repeat": 1, "values": [42.0, 12.0, 28.0, 18.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/16233", "repeat": 1, "values": [60.0, 10.0, 20.0, 10.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/16233", "repeat": 2, "values": [62.0, 5.0, 22.0, 11.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/16233", "repeat": 5, "values": [48.0, 22.0, 12.0, 18.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/16245", "repeat": 1, "values": [30.0, 12.0, 28.0, 30.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/16245", "repeat": 4, "values": [33.0, 5.0, 52.0, 10.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/16257", "repeat": 3, "values": [62.0, 10.0, 18.0, 10.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/16260", "repeat": 2, "values": [49.0, 18.0, 10.0, 23.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/16260", "repeat": 4, "values": [58.0, 10.0, 13.0, 19.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/16263", "repeat": 1, "values": [76.0, 5.0, 12.0, 7.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/16269", "repeat": 1, "values": [32.0, 8.0, 45.0, 15.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/16269", "repeat": 5, "values": [47.0, 5.0, 33.0, 15.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/16296", "repeat": 3, "values": [48.0, 27.0, 12.0, 13.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/1630", "repeat": 3, "values": [47.0, 40.0, 8.0, 5.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/16302", "repeat": 1, "values": [20.0, 40.0, 22.0, 18.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/16305", "repeat": 1, "values": [62.0, 22.0, 8.0, 8.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/16314", "repeat": 2, "values": [33.0, 18.0, 30.0, 19.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/16323", "repeat": 1, "values": [48.0, 22.0, 8.0, 22.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/16326", "repeat": 2, "values": [38.0, 28.0, 12.0, 22.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/16335", "repeat": 2, "values": [30.0, 32.0, 18.0, 20.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/16338", "repeat": 2, "values": [15.0, 38.0, 25.0, 22.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/16341", "repeat": 2, "values": [55.0, 22.0, 8.0, 15.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/16347", "repeat": 2, "values": [42.0, 18.0, 25.0, 15.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/16350", "repeat": 2, "values": [38.0, 32.0, 18.0, 12.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/16371", "repeat": 1, "values": [10.0, 25.0, 50.0, 15.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/16374", "repeat": 3, "values": [10.0, 18.0, 48.0, 24.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/16377", "repeat": 1, "values": [3.0, 12.0, 78.0, 7.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/16392", "repeat": 2, "values": [3.0, 8.0, 76.0, 13.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/16392", "repeat": 5, "values": [10.0, 20.0, 55.0, 15.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/16395", "repeat": 3, "values": [8.0, 17.0, 47.0, 28.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/16422", "repeat": 2, "values": [3.0, 20.0, 62.0, 15.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/16422", "repeat": 5, "values": [10.0, 20.0, 58.0, 12.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/16440", "repeat": 4, "values": [8.0, 22.0, 48.0, 22.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/16440", "repeat": 5, "values": [5.0, 22.0, 50.0, 23.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/1648", "repeat": 1, "values": [50.0, 37.0, 5.0, 8.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/1648", "repeat": 4, "values": [27.0, 62.0, 5.0, 6.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/1651", "repeat": 2, "values": [39.0, 45.0, 10.0, 6.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/16513", "repeat": 2, "values": [8.0, 12.0, 55.0, 25.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/1654", "repeat": 1, "values": [30.0, 52.0, 10.0, 8.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/16557", "repeat": 2, "values": [5.0, 20.0, 50.0, 25.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/1663", "repeat": 4, "values": [37.0, 50.0, 7.0, 6.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/16673", "repeat": 3, "values": [5.0, 22.0, 18.0, 55.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/16677", "repeat": 4, "values": [10.0, 18.0, 47.0, 25.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/16749", "repeat": 1, "values": [1.0, 68.0, 18.0, 2.0, 11.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/16753", "repeat": 1, "values": [18.0, 42.0, 20.0, 5.0, 15.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/16765", "repeat": 1, "values": [3.0, 62.0, 25.0, 3.0, 7.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/16765", "repeat": 4, "values": [3.0, 74.0, 14.0, 2.0, 7.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/16789", "repeat": 2, "values": [2.0, 68.0, 12.0, 1.0, 17.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/16821", "repeat": 1, "values": [55.0, 3.0, 28.0, 2.0, 12.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/16841", "repeat": 3, "values": [52.0, 3.0, 30.0, 2.0, 13.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/16877", "repeat": 1, "values": [22.0, 3.0, 60.0, 3.0, 12.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/17037", "repeat": 1, "values": [8.0, 3.0, 42.0, 3.0, 44.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/17069", "repeat": 4, "values": [3.0, 4.0, 78.0, 1.0, 14.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/17073", "repeat": 4, "values": [5.0, 2.0, 68.0, 1.0, 24.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/17105", "repeat": 3, "values": [30.0, 8.0, 42.0, 3.0, 17.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/17113", "repeat": 1, "values": [12.0, 5.0, 52.0, 3.0, 28.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/17129", "repeat": 1, "values": [48.0, 5.0, 30.0, 7.0, 10.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/17133", "repeat": 3, "values": [8.0, 2.0, 74.0, 1.0, 15.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/17137", "repeat": 4, "values": [3.0, 2.0, 82.0, 1.0, 12.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/17141", "repeat": 3, "values": [4.0, 3.0, 68.0, 2.0, 23.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/17301", "repeat": 3, "values": [62.0, 30.0, 2.0, 6.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/17325", "repeat": 4, "values": [28.0, 52.0, 4.0, 16.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/17385", "repeat": 3, "values": [50.0, 38.0, 3.0, 9.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/17405", "repeat": 4, "values": [33.0, 48.0, 5.0, 14.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/17425", "repeat": 4, "values": [48.0, 38.0, 3.0, 11.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/17437", "repeat": 2, "values": [28.0, 48.0, 5.0, 19.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/17441", "repeat": 2, "values": [3.0, 84.0, 2.0, 11.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/1746", "repeat": 2, "values": [69.0, 19.0, 7.0, 5.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/17469", "repeat": 3, "values": [22.0, 60.0, 3.0, 15.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/17481", "repeat": 2, "values": [32.0, 60.0, 2.0, 6.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/17485", "repeat": 1, "values": [28.0, 48.0, 5.0, 19.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/17553", "repeat": 2, "values": [3.0, 50.0, 42.0, 5.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/17617", "repeat": 4, "values": [49.0, 33.0, 10.0, 8.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/17709", "repeat": 1, "values": [3.0, 76.0, 12.0, 9.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/17757", "repeat": 1, "values": [33.0, 50.0, 5.0, 12.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/17837", "repeat": 3, "values": [8.0, 78.0, 3.0, 11.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/17857", "repeat": 1, "values": [18.0, 66.0, 3.0, 13.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/17865", "repeat": 2, "values": [5.0, 70.0, 3.0, 22.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/17873", "repeat": 1, "values": [62.0, 27.0, 3.0, 8.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/17889", "repeat": 5, "values": [32.0, 54.0, 3.0, 11.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/17897", "repeat": 3, "values": [18.0, 62.0, 3.0, 17.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/17901", "repeat": 3, "values": [30.0, 45.0, 5.0, 20.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/17921", "repeat": 1, "values": [35.0, 45.0, 3.0, 17.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/17921", "repeat": 5, "values": [22.0, 65.0, 4.0, 9.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/17925", "repeat": 3, "values": [42.0, 43.0, 3.0, 12.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/17925", "repeat": 4, "values": [30.0, 52.0, 4.0, 14.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/17933", "repeat": 3, "values": [22.0, 50.0, 5.0, 23.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/18069", "repeat": 4, "values": [2.0, 90.0, 2.0, 6.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/18093", "repeat": 1, "values": [2.0, 88.0, 2.0, 8.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/18093", "repeat": 2, "values": [2.0, 74.0, 4.0, 20.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/18093", "repeat": 4, "values": [2.0, 82.0, 3.0, 13.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/18093", "repeat": 5, "values": [2.0, 89.0, 2.0, 7.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/18113", "repeat": 1, "values": [63.0, 9.0, 11.0, 17.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/18113", "repeat": 4, "values": [5.0, 78.0, 5.0, 12.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/18113", "repeat": 5, "values": [2.0, 82.0, 6.0, 10.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/18117", "repeat": 4, "values": [5.0, 42.0, 35.0, 18.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/18125", "repeat": 3, "values": [2.0, 85.0, 3.0, 10.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/18125", "repeat": 5, "values": [2.0, 62.0, 2.0, 34.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/18133", "repeat": 1, "values": [3.0, 60.0, 30.0, 7.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/18133", "repeat": 4, "values": [6.0, 74.0, 5.0, 15.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/18137", "repeat": 5, "values": [2.0, 83.0, 2.0, 13.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/18149", "repeat": 5, "values": [4.0, 79.0, 4.0, 13.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/18153", "repeat": 5, "values": [10.0, 38.0, 35.0, 17.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/18157", "repeat": 4, "values": [10.0, 58.0, 18.0, 14.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/18157", "repeat": 5, "values": [12.0, 60.0, 17.0, 11.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/18169", "repeat": 4, "values": [74.0, 18.0, 4.0, 4.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/18177", "repeat": 1, "values": [5.0, 78.0, 8.0, 9.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/18177", "repeat": 5, "values": [2.0, 78.0, 3.0, 17.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/18181", "repeat": 5, "values": [8.0, 50.0, 35.0, 7.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/18265", "repeat": 4, "values": [1.0, 5.0, 85.0, 9.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/18305", "repeat": 1, "values": [18.0, 17.0, 55.0, 10.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/18341", "repeat": 4, "values": [12.0, 18.0, 62.0, 8.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/18345", "repeat": 4, "values": [5.0, 10.0, 78.0, 7.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/18377", "repeat": 1, "values": [8.0, 17.0, 65.0, 10.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/18381", "repeat": 5, "values": [3.0, 12.0, 78.0, 7.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/18389", "repeat": 1, "values": [4.0, 10.0, 80.0, 6.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/18389", "repeat": 4, "values": [1.0, 6.0, 90.0, 3.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/18393", "repeat": 5, "values": [3.0, 7.0, 85.0, 5.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/18433", "repeat": 1, "values": [12.0, 10.0, 70.0, 8.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/18437", "repeat": 1, "values": [30.0, 22.0, 40.0, 8.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/18481", "repeat": 1, "values": [22.0, 14.0, 56.0, 8.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/18513", "repeat": 2, "values": [5.0, 10.0, 78.0, 7.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/18513", "repeat": 5, "values": [2.0, 5.0, 89.0, 4.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/18557", "repeat": 3, "values": [1.0, 4.0, 90.0, 5.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/18605", "repeat": 1, "values": [5.0, 12.0, 78.0, 5.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/18609", "repeat": 2, "values": [3.0, 12.0, 80.0, 5.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/18609", "repeat": 4, "values": [2.0, 5.0, 88.0, 5.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/18621", "repeat": 4, "values": [2.0, 5.0, 87.0, 6.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/18697", "repeat": 2, "values": [18.0, 27.0, 48.0, 7.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/18697", "repeat": 4, "values": [18.0, 17.0, 52.0, 13.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/18701", "repeat": 1, "values": [10.0, 15.0, 70.0, 5.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/18701", "repeat": 4, "values": [8.0, 18.0, 66.0, 8.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/18701", "repeat": 5, "values": [10.0, 25.0, 55.0, 10.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/18709", "repeat": 1, "values": [3.0, 10.0, 82.0, 5.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/18713", "repeat": 3, "values": [14.0, 28.0, 50.0, 8.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/18721", "repeat": 1, "values": [5.0, 10.0, 80.0, 5.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/18725", "repeat": 5, "values": [4.0, 14.0, 74.0, 8.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/18737", "repeat": 1, "values": [14.0, 18.0, 55.0, 13.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/18741", "repeat": 4, "values": [2.0, 5.0, 88.0, 5.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/18877", "repeat": 4, "values": [3.0, 7.0, 85.0, 5.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/18901", "repeat": 1, "values": [2.0, 7.0, 82.0, 9.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/18901", "repeat": 2, "values": [5.0, 8.0, 82.0, 5.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/18909", "repeat": 4, "values": [10.0, 15.0, 68.0, 7.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/18917", "repeat": 1, "values": [3.0, 7.0, 82.0, 8.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/18921", "repeat": 2, "values": [2.0, 5.0, 87.0, 6.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/18933", "repeat": 1, "values": [8.0, 10.0, 76.0, 6.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/18941", "repeat": 3, "values": [3.0, 8.0, 85.0, 4.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/18945", "repeat": 4, "values": [3.0, 8.0, 84.0, 5.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/18949", "repeat": 4, "values": [3.0, 12.0, 78.0, 7.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/18969", "repeat": 3, "values": [3.0, 8.0, 86.0, 3.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/19005", "repeat": 5, "values": [12.0, 18.0, 55.0, 15.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/19109", "repeat": 3, "values": [28.0, 18.0, 44.0, 10.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/19109", "repeat": 5, "values": [30.0, 18.0, 40.0, 12.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/19113", "repeat": 1, "values": [5.0, 14.0, 76.0, 5.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/19117", "repeat": 3, "values": [8.0, 14.0, 70.0, 8.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/1915", "repeat": 1, "values": [70.0, 4.0, 1.0, 15.0, 10.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/19153", "repeat": 1, "values": [10.0, 18.0, 62.0, 10.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/19153", "repeat": 3, "values": [12.0, 8.0, 72.0, 8.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/19157", "repeat": 5, "values": [8.0, 15.0, 68.0, 9.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/19161", "repeat": 1, "values": [18.0, 12.0, 62.0, 8.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/19169", "repeat": 1, "values": [6.0, 12.0, 72.0, 10.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/19185", "repeat": 1, "values": [3.0, 10.0, 80.0, 7.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/19193", "repeat": 5, "values": [12.0, 13.0, 68.0, 7.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/19197", "repeat": 4, "values": [5.0, 12.0, 73.0, 10.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/19201", "repeat": 3, "values": [10.0, 22.0, 58.0, 10.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/19273", "repeat": 2, "values": [4.0, 10.0, 82.0, 4.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/19309", "repeat": 4, "values": [2.0, 10.0, 83.0, 5.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/19353", "repeat": 4, "values": [14.0, 16.0, 62.0, 8.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/19385", "repeat": 4, "values": [8.0, 14.0, 72.0, 6.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/19413", "repeat": 4, "values": [10.0, 18.0, 64.0, 8.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/19461", "repeat": 3, "values": [5.0, 8.0, 83.0, 4.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/19473", "repeat": 1, "values": [10.0, 12.0, 72.0, 6.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/19477", "repeat": 1, "values": [3.0, 8.0, 84.0, 5.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/19485", "repeat": 4, "values": [10.0, 12.0, 72.0, 6.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/19485", "repeat": 5, "values": [8.0, 12.0, 72.0, 8.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/19489", "repeat": 2, "values": [1.0, 4.0, 85.0, 10.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/19509", "repeat": 4, "values": [4.0, 6.0, 86.0, 4.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/19525", "repeat": 5, "values": [2.0, 5.0, 88.0, 5.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/19533", "repeat": 4, "values": [3.0, 5.0, 86.0, 6.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/19541", "repeat": 2, "values": [2.0, 5.0, 89.0, 4.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/19541", "repeat": 4, "values": [3.0, 7.0, 85.0, 5.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/19625", "repeat": 2, "values": [12.0, 18.0, 62.0, 8.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/19793", "repeat": 5, "values": [38.0, 22.0, 28.0, 12.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/19921", "repeat": 1, "values": [34.0, 18.0, 36.0, 12.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/19949", "repeat": 4, "values": [50.0, 20.0, 12.0, 18.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/20165", "repeat": 1, "values": [28.0, 20.0, 42.0, 10.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/20173", "repeat": 5, "values": [10.0, 15.0, 68.0, 7.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/20197", "repeat": 1, "values": [5.0, 7.0, 78.0, 10.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/20217", "repeat": 4, "values": [3.0, 5.0, 83.0, 9.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/2023", "repeat": 1, "values": [63.0, 20.0, 11.0, 3.0, 3.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/20257", "repeat": 4, "values": [27.0, 12.0, 47.0, 14.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/20265", "repeat": 4, "values": [28.0, 12.0, 48.0, 12.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/20277", "repeat": 1, "values": [33.0, 27.0, 30.0, 10.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/20369", "repeat": 4, "values": [8.0, 12.0, 68.0, 12.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/20385", "repeat": 1, "values": [10.0, 12.0, 68.0, 10.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/20385", "repeat": 4, "values": [3.0, 8.0, 82.0, 7.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/20533", "repeat": 2, "values": [6.0, 14.0, 72.0, 8.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/20749", "repeat": 1, "values": [22.0, 25.0, 42.0, 11.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/20781", "repeat": 1, "values": [3.0, 7.0, 82.0, 8.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/20785", "repeat": 1, "values": [10.0, 22.0, 58.0, 10.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/2091", "repeat": 1, "values": [2.0, 62.0, 2.0, 8.0, 26.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/21029", "repeat": 1, "values": [10.0, 12.0, 55.0, 23.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/21053", "repeat": 1, "values": [12.0, 18.0, 55.0, 15.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/21093", "repeat": 4, "values": [58.0, 10.0, 17.0, 15.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/21125", "repeat": 1, "values": [8.0, 12.0, 68.0, 12.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/21129", "repeat": 5, "values": [10.0, 15.0, 55.0, 20.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/21137", "repeat": 4, "values": [8.0, 17.0, 52.0, 23.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/21141", "repeat": 2, "values": [10.0, 12.0, 74.0, 4.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/21141", "repeat": 5, "values": [38.0, 18.0, 35.0, 9.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/21145", "repeat": 1, "values": [18.0, 22.0, 48.0, 12.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/21149", "repeat": 5, "values": [12.0, 15.0, 68.0, 5.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/21161", "repeat": 5, "values": [28.0, 18.0, 42.0, 12.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/21165", "repeat": 3, "values": [20.0, 27.0, 43.0, 10.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/21177", "repeat": 1, "values": [22.0, 15.0, 50.0, 13.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/21213", "repeat": 4, "values": [32.0, 22.0, 42.0, 4.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/21229", "repeat": 1, "values": [40.0, 20.0, 35.0, 5.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/21289", "repeat": 5, "values": [5.0, 12.0, 75.0, 8.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/21361", "repeat": 1, "values": [5.0, 12.0, 78.0, 5.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/21673", "repeat": 1, "values": [12.0, 18.0, 62.0, 8.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/21849", "repeat": 5, "values": [2.0, 12.0, 3.0, 2.0, 72.0, 9.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/21853", "repeat": 4, "values": [1.0, 2.0, 17.0, 38.0, 22.0, 20.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/21857", "repeat": 2, "values": [2.0, 5.0, 3.0, 3.0, 72.0, 15.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/21857", "repeat": 4, "values": [2.0, 5.0, 3.0, 1.0, 55.0, 34.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/21857", "repeat": 5, "values": [4.0, 12.0, 4.0, 6.0, 55.0, 19.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/21869", "repeat": 3, "values": [5.0, 52.0, 5.0, 3.0, 30.0, 5.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/21877", "repeat": 1, "values": [0.0, 0.0, 2.0, 88.0, 2.0, 8.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/21877", "repeat": 2, "values": [1.0, 1.0, 5.0, 82.0, 6.0, 5.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/21881", "repeat": 1, "values": [30.0, 48.0, 2.0, 2.0, 12.0, 6.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/21881", "repeat": 2, "values": [44.0, 38.0, 3.0, 3.0, 8.0, 4.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/21973", "repeat": 1, "values": [11.0, 37.0, 25.0, 23.0, 4.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/2263", "repeat": 3, "values": [76.0, 14.0, 3.0, 2.0, 5.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/2267", "repeat": 5, "values": [5.0, 68.0, 12.0, 8.0, 7.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/2291", "repeat": 2, "values": [2.0, 65.0, 18.0, 3.0, 12.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/2295", "repeat": 1, "values": [7.0, 63.0, 8.0, 10.0, 12.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/2307", "repeat": 1, "values": [30.0, 38.0, 3.0, 2.0, 27.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/2307", "repeat": 5, "values": [22.0, 44.0, 5.0, 4.0, 25.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/2371", "repeat": 4, "values": [20.0, 42.0, 10.0, 10.0, 18.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/2455", "repeat": 4, "values": [12.0, 33.0, 10.0, 5.0, 40.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/2479", "repeat": 1, "values": [5.0, 52.0, 3.0, 8.0, 32.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/2495", "repeat": 5, "values": [30.0, 52.0, 12.0, 6.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/2591", "repeat": 4, "values": [4.0, 38.0, 22.0, 8.0, 28.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/289", "repeat": 2, "values": [78.0, 22.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/4211", "repeat": 1, "values": [30.0, 38.0, 12.0, 10.0, 10.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/4736", "repeat": 4, "values": [12.0, 22.0, 28.0, 25.0, 13.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/4765", "repeat": 2, "values": [18.0, 27.0, 17.0, 14.0, 24.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/4831", "repeat": 3, "values": [3.0, 12.0, 50.0, 35.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/4843", "repeat": 4, "values": [4.0, 5.0, 8.0, 10.0, 12.0, 16.0, 15.0, 12.0, 9.0, 9.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/4847", "repeat": 4, "values": [1.0, 1.0, 2.0, 3.0, 6.0, 10.0, 15.0, 20.0, 21.0, 21.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/4851", "repeat": 2, "values": [2.0, 3.0, 5.0, 7.0, 9.0, 11.0, 14.0, 16.0, 17.0, 16.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/4851", "repeat": 5, "values": [1.0, 1.0, 1.0, 2.0, 3.0, 5.0, 8.0, 16.0, 26.0, 37.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/4979", "repeat": 1, "values": [5.0, 10.0, 45.0, 40.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/4987", "repeat": 2, "values": [32.0, 18.0, 10.0, 6.0, 5.0, 4.0, 3.0, 3.0, 3.0, 16.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/5167", "repeat": 4, "values": [10.0, 16.0, 14.0, 32.0, 28.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/5187", "repeat": 2, "values": [5.0, 12.0, 33.0, 38.0, 12.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/5195", "repeat": 1, "values": [3.0, 7.0, 40.0, 50.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/5383", "repeat": 5, "values": [3.0, 7.0, 12.0, 43.0, 35.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/5407", "repeat": 3, "values": [1.0, 4.0, 40.0, 55.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/5407", "repeat": 5, "values": [3.0, 9.0, 53.0, 35.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/5459", "repeat": 1, "values": [30.0, 40.0, 15.0, 10.0, 5.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/5479", "repeat": 4, "values": [5.0, 8.0, 52.0, 35.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/5479", "repeat": 5, "values": [3.0, 5.0, 42.0, 50.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/55", "repeat": 1, "values": [70.0, 12.0, 5.0, 13.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/5551", "repeat": 1, "values": [14.0, 28.0, 38.0, 20.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/5551", "repeat": 2, "values": [14.0, 40.0, 33.0, 13.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/5551", "repeat": 4, "values": [12.0, 28.0, 38.0, 22.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/5555", "repeat": 1, "values": [3.0, 7.0, 45.0, 45.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/5555", "repeat": 3, "values": [3.0, 5.0, 27.0, 65.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/5623", "repeat": 3, "values": [8.0, 17.0, 45.0, 30.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/5627", "repeat": 1, "values": [4.0, 12.0, 48.0, 36.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/5627", "repeat": 5, "values": [2.0, 5.0, 38.0, 55.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/5635", "repeat": 5, "values": [22.0, 10.0, 7.0, 7.0, 7.0, 8.0, 10.0, 10.0, 8.0, 11.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/5707", "repeat": 1, "values": [3.0, 4.0, 6.0, 8.0, 10.0, 12.0, 14.0, 12.0, 10.0, 21.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/5707", "repeat": 5, "values": [3.0, 3.0, 5.0, 6.0, 8.0, 12.0, 18.0, 20.0, 15.0, 10.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/5815", "repeat": 2, "values": [12.0, 24.0, 13.0, 38.0, 13.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/5815", "repeat": 5, "values": [5.0, 12.0, 13.0, 42.0, 28.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/596", "repeat": 2, "values": [65.0, 22.0, 9.0, 4.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/5963", "repeat": 3, "values": [10.0, 22.0, 38.0, 22.0, 8.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/5971", "repeat": 1, "values": [8.0, 17.0, 45.0, 30.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/6183", "repeat": 1, "values": [4.0, 7.0, 54.0, 35.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/6183", "repeat": 4, "values": [8.0, 14.0, 42.0, 36.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/6227", "repeat": 5, "values": [2.0, 5.0, 13.0, 45.0, 35.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/6255", "repeat": 4, "values": [5.0, 12.0, 53.0, 30.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/6323", "repeat": 4, "values": [30.0, 38.0, 22.0, 10.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/6371", "repeat": 4, "values": [18.0, 32.0, 12.0, 25.0, 13.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/6375", "repeat": 2, "values": [18.0, 40.0, 17.0, 17.0, 8.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/6459", "repeat": 2, "values": [12.0, 28.0, 38.0, 22.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/6459", "repeat": 4, "values": [10.0, 22.0, 42.0, 26.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/6567", "repeat": 4, "values": [2.0, 14.0, 30.0, 36.0, 18.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/657", "repeat": 1, "values": [25.0, 42.0, 20.0, 13.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/6635", "repeat": 1, "values": [12.0, 22.0, 12.0, 38.0, 16.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/6659", "repeat": 2, "values": [28.0, 35.0, 25.0, 12.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/666", "repeat": 1, "values": [33.0, 42.0, 17.0, 8.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/6663", "repeat": 1, "values": [8.0, 17.0, 47.0, 28.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/6663", "repeat": 5, "values": [8.0, 14.0, 48.0, 30.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/669", "repeat": 2, "values": [22.0, 40.0, 28.0, 10.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/669", "repeat": 5, "values": [16.0, 48.0, 22.0, 14.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/6767", "repeat": 3, "values": [10.0, 22.0, 48.0, 20.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/6767", "repeat": 5, "values": [18.0, 35.0, 33.0, 14.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/6771", "repeat": 1, "values": [30.0, 40.0, 20.0, 10.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/6875", "repeat": 4, "values": [4.0, 12.0, 48.0, 36.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/6879", "repeat": 5, "values": [4.0, 10.0, 48.0, 38.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/6923", "repeat": 1, "values": [30.0, 33.0, 12.0, 17.0, 8.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/6923", "repeat": 4, "values": [22.0, 30.0, 14.0, 22.0, 12.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/7015", "repeat": 4, "values": [18.0, 35.0, 32.0, 15.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/7059", "repeat": 5, "values": [3.0, 7.0, 15.0, 38.0, 37.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/7063", "repeat": 5, "values": [10.0, 30.0, 25.0, 25.0, 10.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/7147", "repeat": 1, "values": [10.0, 22.0, 45.0, 18.0, 5.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/7155", "repeat": 4, "values": [5.0, 11.0, 44.0, 40.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/7159", "repeat": 4, "values": [35.0, 22.0, 12.0, 6.0, 3.0, 2.0, 2.0, 4.0, 4.0, 10.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/7167", "repeat": 4, "values": [50.0, 14.0, 7.0, 5.0, 3.0, 3.0, 3.0, 4.0, 4.0, 7.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/7223", "repeat": 3, "values": [14.0, 30.0, 38.0, 18.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/7227", "repeat": 2, "values": [5.0, 12.0, 48.0, 35.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/7227", "repeat": 3, "values": [7.0, 13.0, 45.0, 35.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/7299", "repeat": 3, "values": [5.0, 10.0, 47.0, 38.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/7343", "repeat": 4, "values": [10.0, 23.0, 17.0, 35.0, 15.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/7347", "repeat": 2, "values": [30.0, 45.0, 12.0, 8.0, 5.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/7367", "repeat": 1, "values": [18.0, 33.0, 32.0, 17.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/7367", "repeat": 2, "values": [15.0, 40.0, 35.0, 10.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/7371", "repeat": 1, "values": [8.0, 14.0, 48.0, 30.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/7443", "repeat": 1, "values": [3.0, 7.0, 42.0, 48.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/7443", "repeat": 2, "values": [5.0, 10.0, 45.0, 40.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/7443", "repeat": 4, "values": [3.0, 6.0, 46.0, 45.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/748", "repeat": 2, "values": [35.0, 20.0, 33.0, 12.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/7655", "repeat": 2, "values": [10.0, 35.0, 40.0, 15.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/7655", "repeat": 4, "values": [18.0, 35.0, 33.0, 14.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/7795", "repeat": 1, "values": [2.0, 5.0, 28.0, 65.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/7799", "repeat": 1, "values": [3.0, 7.0, 42.0, 48.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/7863", "repeat": 3, "values": [2.0, 5.0, 18.0, 48.0, 27.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/7871", "repeat": 1, "values": [2.0, 5.0, 38.0, 55.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/7871", "repeat": 5, "values": [3.0, 8.0, 49.0, 40.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/8007", "repeat": 1, "values": [10.0, 18.0, 38.0, 25.0, 9.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/8007", "repeat": 4, "values": [22.0, 28.0, 30.0, 15.0, 5.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/8075", "repeat": 1, "values": [14.0, 40.0, 25.0, 16.0, 5.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/8079", "repeat": 4, "values": [10.0, 18.0, 40.0, 25.0, 7.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/8083", "repeat": 1, "values": [18.0, 37.0, 33.0, 12.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/8083", "repeat": 2, "values": [12.0, 30.0, 35.0, 23.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/8087", "repeat": 1, "values": [4.0, 6.0, 45.0, 45.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/812", "repeat": 4, "values": [36.0, 28.0, 22.0, 14.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/8139", "repeat": 4, "values": [10.0, 20.0, 18.0, 35.0, 17.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/8231", "repeat": 1, "values": [3.0, 7.0, 42.0, 48.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/8275", "repeat": 3, "values": [6.0, 18.0, 20.0, 37.0, 19.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/8303", "repeat": 1, "values": [7.0, 18.0, 46.0, 29.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/8419", "repeat": 4, "values": [10.0, 28.0, 12.0, 35.0, 15.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/8423", "repeat": 4, "values": [30.0, 42.0, 12.0, 10.0, 6.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/8447", "repeat": 2, "values": [4.0, 14.0, 48.0, 34.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/8451", "repeat": 1, "values": [28.0, 20.0, 14.0, 10.0, 7.0, 5.0, 4.0, 4.0, 3.0, 5.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/8455", "repeat": 3, "values": [12.0, 8.0, 7.0, 8.0, 9.0, 10.0, 12.0, 13.0, 11.0, 10.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/8587", "repeat": 1, "values": [18.0, 30.0, 35.0, 17.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/8591", "repeat": 3, "values": [3.0, 7.0, 40.0, 50.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/8591", "repeat": 4, "values": [14.0, 22.0, 38.0, 26.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/8615", "repeat": 3, "values": [30.0, 35.0, 25.0, 10.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/8651", "repeat": 2, "values": [10.0, 22.0, 38.0, 22.0, 8.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/8655", "repeat": 1, "values": [12.0, 38.0, 35.0, 15.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/8655", "repeat": 5, "values": [35.0, 33.0, 22.0, 10.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/87", "repeat": 2, "values": [37.0, 13.0, 30.0, 20.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/8791", "repeat": 5, "values": [17.0, 27.0, 31.0, 25.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/8795", "repeat": 4, "values": [10.0, 17.0, 40.0, 33.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/8939", "repeat": 1, "values": [6.0, 12.0, 44.0, 38.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/9011", "repeat": 2, "values": [2.0, 5.0, 35.0, 58.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/9011", "repeat": 4, "values": [2.0, 5.0, 48.0, 45.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/9131", "repeat": 5, "values": [28.0, 38.0, 12.0, 15.0, 7.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/9151", "repeat": 2, "values": [22.0, 38.0, 28.0, 12.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/9199", "repeat": 2, "values": [3.0, 8.0, 10.0, 42.0, 37.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/9199", "repeat": 4, "values": [12.0, 22.0, 14.0, 33.0, 19.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/9215", "repeat": 4, "values": [8.0, 28.0, 14.0, 38.0, 12.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/9223", "repeat": 1, "values": [5.0, 13.0, 48.0, 34.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/9227", "repeat": 2, "values": [3.0, 7.0, 55.0, 35.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/9235", "repeat": 1, "values": [38.0, 22.0, 12.0, 7.0, 5.0, 4.0, 3.0, 3.0, 2.0, 4.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/9331", "repeat": 1, "values": [72.0, 18.0, 10.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/9339", "repeat": 4, "values": [68.0, 24.0, 8.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/9351", "repeat": 4, "values": [72.0, 14.0, 14.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/9359", "repeat": 4, "values": [72.0, 16.0, 12.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/9375", "repeat": 4, "values": [67.0, 17.0, 16.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/9395", "repeat": 1, "values": [80.0, 10.0, 10.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/9423", "repeat": 2, "values": [76.0, 10.0, 14.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/9423", "repeat": 3, "values": [84.0, 7.0, 9.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/9439", "repeat": 1, "values": [74.0, 14.0, 12.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/9451", "repeat": 5, "values": [82.0, 11.0, 7.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/9487", "repeat": 1, "values": [57.0, 35.0, 8.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/9543", "repeat": 2, "values": [89.0, 5.0, 6.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/9543", "repeat": 3, "values": [87.0, 5.0, 8.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/9551", "repeat": 1, "values": [82.0, 10.0, 8.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/9551", "repeat": 3, "values": [88.0, 4.0, 8.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/9555", "repeat": 4, "values": [79.0, 12.0, 9.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/9631", "repeat": 1, "values": [57.0, 25.0, 18.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/9639", "repeat": 1, "values": [67.0, 18.0, 15.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/9639", "repeat": 4, "values": [78.0, 12.0, 10.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/9651", "repeat": 4, "values": [62.0, 24.0, 14.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/976", "repeat": 1, "values": [3.0, 88.0, 6.0, 3.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/982", "repeat": 4, "values": [2.0, 88.0, 6.0, 4.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/9951", "repeat": 2, "values": [86.0, 7.0, 7.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/9951", "repeat": 3, "values": [82.0, 8.0, 10.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/9951", "repeat": 4, "values": [87.0, 4.0, 9.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/9963", "repeat": 1, "values": [72.0, 18.0, 10.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/9967", "repeat": 3, "values": [82.0, 10.0, 8.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/9967", "repeat": 4, "values": [84.0, 8.0, 8.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/9975", "repeat": 5, "values": [78.0, 10.0, 12.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/9987", "repeat": 1, "values": [80.0, 8.0, 12.0], "attempt": 1}
+{"model": "qwen4-35b-a3b", "task": "v5/9987", "repeat": 3, "values": [87.0, 5.0, 8.0], "attempt": 2}
+{"model": "qwen4-35b-a3b", "task": "v5/9995", "repeat": 1, "values": [72.0, 19.0, 9.0], "attempt": 1}
+{"model": "sea-lion-v5-9b", "task": "v5/5487", "repeat": 4, "values": [10.0, 10.0, 10.0, 10.0, 10.0, 10.0, 10.0, 10.0, 10.0, 10.0], "attempt": 1}
+{"model": "sea-lion-v5-9b", "task": "v5/5975", "repeat": 1, "values": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 100.0], "attempt": 1}
+{"model": "sea-lion-v5-9b", "task": "v5/7947", "repeat": 1, "values": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 100.0], "attempt": 1}
