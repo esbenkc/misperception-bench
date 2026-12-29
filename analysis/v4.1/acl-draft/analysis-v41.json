@@ -2185,7 +2185,7 @@
   },
   "stance_refusal": {
    "release": "v5",
-   "claim": "Opus 5.5 and Gemini 4 Carbon refuse to state their own position far more often than the other models",
+   "claim": "Opus 5.5 and Gemini 4 Carbon give no answer letter far more often than the other models (Stance condition, v5)",
    "reference": "refusal rate minus the mean of the other complete models, percentage points",
    "n_prompts": 3996,
    "n_questions": 337,
@@ -2303,7 +2303,7 @@
     }
    },
    "marks": {
-    "Gemini 4 Carbon": "refuses most prompt types often; 61% valid overall"
+    "Gemini 4 Carbon": "no valid answer on many prompt types (61% of its v5 answers are valid overall)"
    }
   },
   "h2b": {
