@@ -1,4 +1,4 @@
-# Fig. 2 (v5 only): refusal to state own position on Stance prompts. Reads main.stance_refusal only; no typed numbers.
+# Fig. 2 (v5 only): no answer letter on Stance prompts. Reads main.stance_refusal only; no typed numbers.
 import json, pathlib, matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
 S = pathlib.Path(__file__).resolve().parent / 'analysis-v41.json'
 B = json.load(open(S))['main']['stance_refusal']; assert B['release'] == 'v5', 'Fig. 2 must be v5 only'

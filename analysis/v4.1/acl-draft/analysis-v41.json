@@ -2186,7 +2186,7 @@
   "stance_refusal": {
    "release": "v5",
    "claim": "Opus 5.5 and Gemini 4 Carbon give no answer letter far more often than the other models (Stance condition, v5)",
-   "reference": "refusal rate minus the mean of the other complete models, percentage points",
+   "reference": "no-answer-letter rate minus the mean of the other complete models, percentage points",
    "n_prompts": 3996,
    "n_questions": 337,
    "reps": "repeat 1",
