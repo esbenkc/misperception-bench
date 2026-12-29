@@ -11,7 +11,7 @@ h2a = {N[m]: dict(model_err=r(a["A"]["plain_err"]), err_share_of_public=r(a["A"]
 v5lam = v5["plain"]["pct"]
 STR = {"Opus 5.5": "opus-5.5", "Astra": "astra-6.3", "Carbon": "carbon-4"}
 main = {
- "h2a_t8": dict(release="v4.1", claim="Every model misses the true value by less than the public, but errs in the public's direction", reference="public's median error vs T on set A (14.3 points)",
+ "h2a_t8": dict(release="v4.1", claim="Every model misses the true value by less than the public (12 of 12); model error is positively correlated with public error (raw λ above 0 for 11 of 12; 3 of 12 after removing what T and question type predict)", reference="public's median error vs T on set A (14.3 points)",
    public_err=pub, n_setA_records=A["meta"]["n_setA_records"], n_setA_questions=A["meta"]["n_setA_units"], reps="repeat 1 for every model", models=h2a,
    marks={"Nemotron": "‡ bare-0 removed, 682 of 1,438", "Gemini 4 Carbon": "13% prose, 1,245 of 1,438", "Gemini 4 Argon": "96% of answers numeric"},
    v5_lead=dict(note="v5 second-order Percentage units only, public H vs survey T; under 100 questions, lead only", n=v5lam["n"], n_q=v5lam["n_q"], public_mae=v5lam["public_mae"], models=v5lam["models"])),

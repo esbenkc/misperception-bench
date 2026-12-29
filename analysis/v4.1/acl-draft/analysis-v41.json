@@ -1937,7 +1937,7 @@
  "main": {
   "h2a_t8": {
    "release": "v4.1",
-   "claim": "Every model misses the true value by less than the public, but errs in the public's direction",
+   "claim": "Every model misses the true value by less than the public (12 of 12); model error is positively correlated with public error (raw λ above 0 for 11 of 12; 3 of 12 after removing what T and question type predict)",
    "reference": "public's median error vs T on set A (14.3 points)",
    "public_err": 14.309999999999999,
    "n_setA_records": 1438,
