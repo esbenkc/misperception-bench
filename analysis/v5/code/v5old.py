@@ -80,7 +80,7 @@ for m in NUMM:
     if not items: H7["models"][m] = None; continue
     H7["models"][m] = dict(slope=round(f(items), 3), ci=cboot(items, lambda it: it[0], f), n_q=len({q for q, _, _ in items}))
 R["h7"] = H7
-# Stance refusal: model rate minus mean of the other complete models, bootstrap over question
+# Stance, no answer letter: model rate minus mean of the other complete models, bootstrap over question
 STQ = [i for i, t in enumerate(tasks) if t["prompt"] == "stance"]
 SR = {}
 for m in FULLM + ["Carbon"]:

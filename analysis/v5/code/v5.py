@@ -114,7 +114,7 @@ for m in MODELS:
 D["invalid_by_study"] = inv
 # common unit sets: every model with 90%+ coverage must have a value
 FULL = [m for m in MODELS if cov[m] >= 0.95 * len(tasks)]  # Opus stopped at 66% (Anthropic credits, 14:37); comparisons use the units it answered
-# Carbon answers in prose or refuses often (61% valid overall, Stance 0.7%), so it does not gate the common unit sets; it is scored on its own valid subset below.
+# Carbon often gives no valid answer (61% valid overall, Stance 0.7%), so it does not gate the common unit sets; it is scored on its own valid subset below.
 SEP = ["Carbon"]
 FULL = [m for m in FULL if m not in SEP]
 D["compared"] = FULL
@@ -189,7 +189,7 @@ for m in MODELS:
             x = c[rows[tasks[i]["records"][0]]["study"]]; x[0] += 1; x[1] += v is None
     SI[m] = {s: dict(n=x[0], invalid=x[1]) for s, x in sorted(c.items(), key=lambda k: -k[1][1]) if x[1]}
 D["stance_invalid"] = SI
-# refusal to take a side is a result. Rate per model (all prompts answered so far) and per study.
+# no answer letter on Stance is a result. Rate per model and per study.
 SR = {}
 for m in MODELS:
     c = collections.defaultdict(lambda: [0, 0]); tot = [0, 0]
