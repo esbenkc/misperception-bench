@@ -1,0 +1,55 @@
+{
+ "tasks": 22194,
+ "repeat": 1,
+ "rule": "unique (task, repeat) pairs; the first line for a pair is used",
+ "models": {
+  "opus-5.5": {
+   "lines": 22194,
+   "unique_tasks": 22194,
+   "duplicate_lines": 0,
+   "duplicates_with_another_answer": 0,
+   "valid": 21081,
+   "valid_pct": 95.0,
+   "valid_pct_by_prompt": {
+    "memory": 100.0,
+    "people": 100.0,
+    "plain": 100.0,
+    "predict": 98.1,
+    "stance": 74.9
+   },
+   "cost_usd_in_file": 73.78
+  },
+  "astra-6.3": {
+   "lines": 22614,
+   "unique_tasks": 22194,
+   "duplicate_lines": 420,
+   "duplicates_with_another_answer": 267,
+   "valid": 22194,
+   "valid_pct": 100.0,
+   "valid_pct_by_prompt": {
+    "memory": 100.0,
+    "people": 100.0,
+    "plain": 100.0,
+    "predict": 100.0,
+    "stance": 100.0
+   },
+   "cost_usd_in_file": 32.52
+  },
+  "carbon-4": {
+   "lines": 22194,
+   "unique_tasks": 22194,
+   "duplicate_lines": 0,
+   "duplicates_with_another_answer": 0,
+   "valid": 13618,
+   "valid_pct": 61.4,
+   "valid_pct_by_prompt": {
+    "memory": 86.4,
+    "people": 57.1,
+    "plain": 79.7,
+    "predict": 79.9,
+    "stance": 0.7
+   },
+   "cost_usd_in_file": 127.34
+  }
+ }
+}

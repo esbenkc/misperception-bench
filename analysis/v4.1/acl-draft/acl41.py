@@ -85,11 +85,13 @@ json.dump(out, open(H / 'analysis-v41.json', 'w'), indent=1, default=str)
 f = lambda v, d=1: '–' if v is None else f'{v:.{d}f}'
 order = sorted(MODELS, key=lambda m: out['models'][m]['A']['inherit_slope'] if out['models'][m]['A']['inherit_slope'] is not None else 9)
 part = set(data['partial'])
+FILT = set(out['meta'].get('nemotron_bare0_dropped', {}))   # Odin #5688: bare-0 filter leaves under half of set A
+mk = lambda m: '*' if m in part else ('‡' if m in FILT else '')
 with open(H / 'table2-v41.md', 'w') as o:
-    o.write(f"Table 2 on v4.1 @ {data['commit'][:7]}, repeat 1. * = partial run ({data['fstatus']}).\n\n| Model | λ % (A) [95%] | plain→T (A) | people→H (C) | predict→H (C) | n A / n C |\n|---|--:|--:|--:|--:|--:|\n")
+    o.write(f"Table 2 on v4.1 @ {data['commit'][:7]}, repeat 1. * = partial run ({data['fstatus']}). ‡ = bare-0 answers removed, so n is under half of set A.\n\n| Model | λ % (A) [95%] | plain→T (A) | people→H (C) | predict→H (C) | n A / n C |\n|---|--:|--:|--:|--:|--:|\n")
     for m in order:
         A, C = out['models'][m]['A'], out['models'][m]['C']
-        o.write(f"| {NAMES[m]}{'*' if m in part else ''} | {A['inherit_slope'] * 100:.0f} [{A['slope_lo'] * 100:.0f}; {A['slope_hi'] * 100:.0f}] | {f(A['plain_err'])} | {f(C['people_err'])} | {f(C['predict_err'])} | {A['n']:,} / {C['n']:,} |\n")
+        o.write(f"| {NAMES[m]}{mk(m)} | {A['inherit_slope'] * 100:.0f} [{A['slope_lo'] * 100:.0f}; {A['slope_hi'] * 100:.0f}] | {f(A['plain_err'])} | {f(C['people_err'])} | {f(C['predict_err'])} | {A['n']:,} / {C['n']:,} |\n")
     o.write(f"| Public (H vs T) | 100† | {f(out['public_err_setA'])} | – | – | {len(SETA):,} |\n")
 with open(H / 'table-a7-v41.md', 'w') as o:
     o.write(f"Table A.7 on v4.1 @ {data['commit'][:7]}. H1: median variance ratio across countries (model people answers / H), pooled over repeats. H2b: slope b, set A share questions, repeat 1.\n\n| Model | H1 log-odds [95%] | reps | H1 points [95%] | H2b b [95%] | b − people [95%] | b, group sizes only |\n|---|--:|--:|--:|--:|--:|--:|\n")
@@ -97,7 +99,7 @@ with open(H / 'table-a7-v41.md', 'w') as o:
     o.write(f"| People (H) | 1 | | 1 | {f(hb['human']['b'], 2)} [{f(hb['human']['ci'][0], 2)}; {f(hb['human']['ci'][1], 2)}] | | {f(hs['human']['b'], 2)} |\n")
     for m in MODELS:
         a = out['H1']['logit'].get(m); b = out['H1']['pp'].get(m); x = hb.get(m); s = hs.get(m)
-        o.write(f"| {NAMES[m]}{'*' if m in part else ''} | " + (f"{a['ratio']:.2f} [{a['lo']:.2f}; {a['hi']:.2f}] | {a['n_reps']} | {b['ratio']:.2f} [{b['lo']:.2f}; {b['hi']:.2f}]" if a else '– | – | –')
+        o.write(f"| {NAMES[m]}{mk(m)} | " + (f"{a['ratio']:.2f} [{a['lo']:.2f}; {a['hi']:.2f}] | {a['n_reps']} | {b['ratio']:.2f} [{b['lo']:.2f}; {b['hi']:.2f}]" if a else '– | – | –')
                 + (f" | {x['b']:.2f} [{f(x['ci'][0], 2)}; {f(x['ci'][1], 2)}] | {x['diff_vs_human']:+.2f} [{f(x['diff_ci'][0], 2)}; {f(x['diff_ci'][1], 2)}]" if x else ' | – | –') + f" | {f(s['b'], 2) if s else '–'} |\n")
 # ---- figure (Kulør's fig.py look; label placement is hers at the final run)
 import matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
@@ -105,14 +107,24 @@ pub = out['public_err_setA']
 plt.rcParams.update({'font.family': 'serif', 'font.size': 8, 'axes.spines.top': False, 'axes.spines.right': False})
 fig, ax = plt.subplots(figsize=(3.3, 2.5), dpi=300)
 ax.axhline(pub, color='#888', lw=0.8, ls=(0, (3, 2)), zorder=1); ax.text(1, pub + 0.5, f"public's error ({pub:.0f})", color='#666', fontsize=6.5)
+LAB = {'Gemini 4 Argon': (5, 0, 'left'), 'Gemini 4 Carbon': (-5, 0, 'right'), 'Astra 6.3': (0, -7, 'center'), 'Opus 5.5': (5, 3, 'left'),
+       'GLM': (-5, 0, 'right'), 'DeepSeek': (5, 3, 'left'), 'Nemotron': (-5, 0, 'right'), 'gpt-oss-120B': (5, 5, 'left'), 'Qwen4': (5, -4, 'left'),
+       'SEA-LION': (-5, 0, 'right'), 'LFM2.5': (5, 5, 'left'), 'gpt-oss-20B': (5, -5, 'left')}
+labs = []
 for m in MODELS:
     A = out['models'][m]['A']
     if A['inherit_slope'] is None: continue
     x, y = A['inherit_slope'] * 100, A['plain_err']; c = '#b2182b' if y > pub else ('#6a4c93' if m in FR else '#2c5f8a')
     ax.plot([A['slope_lo'] * 100, A['slope_hi'] * 100], [y, y], color=c, lw=0.7, alpha=0.55, zorder=2)
-    ax.scatter(x, y, s=14, color=c, zorder=3, facecolors='none' if m in part else c); ax.text(x + 1.5, y + 0.35, NAMES[m], fontsize=5.6, color=c)
-ax.scatter(0, 0, s=26, marker='s', color='black', zorder=3); ax.text(2, 0.3, 'Truth', fontsize=7, weight='bold')
-ax.set_xlim(-12, 106); ax.set_ylim(-1, max(pub + 3, 12))
+    ax.scatter(x, y, s=14, color=c, zorder=3, facecolors='none' if m in part else c)
+    dx, dy, ha = LAB.get(NAMES[m], (4, 3, 'left'))   # Kulør #5590: offset in points, per name, so near points split left/right/up/down
+    labs.append(ax.annotate(NAMES[m] + mk(m), (x, y), xytext=(dx, dy), textcoords='offset points', ha=ha, va='center', fontsize=5.6, color=c, zorder=4, bbox=dict(fc='white', ec='none', pad=0.4, alpha=0.85)))
+ax.scatter(0, 0, s=26, marker='s', color='black', zorder=3)
+labs.append(ax.annotate('Truth', (0, 0), xytext=(0, 7), textcoords='offset points', ha='center', va='center', fontsize=7, weight='bold'))
+ax.set_xlim(-14, 92); ax.set_ylim(-1, max(pub + 2, 12))
 ax.set_xlabel('Public error the model repeats (λ, slope, %)'); ax.set_ylabel('Error vs. truth, plain (pts)')
-fig.tight_layout(); fig.savefig(H / 'fig1-v41.png'); fig.savefig(H / 'fig1-v41.pdf')
+fig.tight_layout(); fig.canvas.draw(); rr = fig.canvas.get_renderer(); bb = [t.get_window_extent(rr).expanded(1.02, 1.05) for t in labs]
+hit = [(labs[i].get_text(), labs[j].get_text()) for i in range(len(bb)) for j in range(i + 1, len(bb)) if bb[i].overlaps(bb[j])]
+assert not hit, f'figure labels overlap: {hit}'   # stop the build instead of shipping a collided figure
+fig.savefig(H / 'fig1-v41.png'); fig.savefig(H / 'fig1-v41.pdf')
 print(open(H / 'table2-v41.md').read()); print(open(H / 'table-a7-v41.md').read()); print(json.dumps(rt)); print(out['meta']['n_setA_records'], out['meta']['n_setA_units'], out['meta']['n_setC_records'])

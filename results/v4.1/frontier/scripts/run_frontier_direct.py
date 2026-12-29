@@ -1,7 +1,7 @@
 # Full v4 run for the 3 frontier models, one rep at a time, resume-safe. Ovn 2026-12-27 (#4531/#4541/#4548).
 # Logs spend from OpenRouter usage.cost to ../api-spend.csv every 250 calls. Stops on 402 (key limit) or total >= $900.
 import time,sys,os,json,csv,datetime,pathlib,threading,concurrent.futures as cf
-P=pathlib.Path.home()/'odin-context/kontor/agents/odin/work/predict2642';OUT=pathlib.Path(__file__).resolve().parent
+P=pathlib.Path('predict2642');OUT=pathlib.Path(__file__).resolve().parent
 SPEND=OUT.parent/'api-spend.csv'
 os.chdir(P);sys.path.insert(0,str(P))
 sys.path.insert(0,str(OUT.parent));import direct as D

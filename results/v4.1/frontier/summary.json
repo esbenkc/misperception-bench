@@ -75,12 +75,12 @@
   },
   "astra-6.3": {
    "0": {
-    "rows": 10011,
-    "bare_number": 10008,
+    "rows": 10013,
+    "bare_number": 10010,
     "cost_usd": 17.56,
     "route": {
      "openrouter": 3040,
-     "direct": 6971
+     "direct": 6973
     },
     "reasoning_tokens_mean": {
      "openrouter": 22.4,
@@ -88,108 +88,110 @@
     }
    },
    "1": {
-    "rows": 8059,
-    "bare_number": 8057,
-    "cost_usd": 14.09,
+    "rows": 8976,
+    "bare_number": 8974,
+    "cost_usd": 15.54,
     "route": {
-     "openrouter": 1168,
-     "direct": 6891
+     "openrouter": 2083,
+     "direct": 6893
     },
     "reasoning_tokens_mean": {
-     "openrouter": 19.7,
+     "openrouter": 18.5,
      "direct": 19.6
     }
    },
    "2": {
-    "rows": 6940,
-    "bare_number": 6940,
-    "cost_usd": 12.3,
+    "rows": 8976,
+    "bare_number": 8976,
+    "cost_usd": 15.6,
     "route": {
-     "direct": 6940
+     "direct": 7687,
+     "openrouter": 1289
     },
     "reasoning_tokens_mean": {
-     "direct": 20.2
+     "direct": 19.5,
+     "openrouter": 18.8
     }
    },
    "3": {
-    "rows": 6924,
-    "bare_number": 6924,
-    "cost_usd": 12.2,
+    "rows": 8976,
+    "bare_number": 8976,
+    "cost_usd": 15.42,
     "route": {
-     "direct": 6924
+     "direct": 8976
     },
     "reasoning_tokens_mean": {
-     "direct": 19.9
+     "direct": 18.6
     }
    },
    "4": {
-    "rows": 6938,
-    "bare_number": 6935,
-    "cost_usd": 12.25,
+    "rows": 8976,
+    "bare_number": 8973,
+    "cost_usd": 15.44,
     "route": {
      "openrouter": 1,
-     "direct": 6937
+     "direct": 8975
     },
     "reasoning_tokens_mean": {
      "openrouter": 16.0,
-     "direct": 20.0
+     "direct": 18.6
     }
    }
   },
   "argon-4": {
    "0": {
-    "rows": 2090,
-    "bare_number": 1915,
-    "cost_usd": 1.4,
+    "rows": 10013,
+    "bare_number": 9631,
+    "cost_usd": 5.74,
     "route": {
-     "openrouter": 2090
+     "openrouter": 10013
     },
     "reasoning_tokens_mean": {
-     "openrouter": 1.5
+     "openrouter": 0.6
     }
    },
    "1": {
-    "rows": 135,
-    "bare_number": 134,
-    "cost_usd": 0.06,
+    "rows": 9028,
+    "bare_number": 8831,
+    "cost_usd": 5.01,
     "route": {
-     "openrouter": 135
+     "openrouter": 9028
     },
     "reasoning_tokens_mean": {
-     "openrouter": 0.0
+     "openrouter": 0.2
     }
    },
    "2": {
-    "rows": 38,
-    "bare_number": 38,
-    "cost_usd": 0.02,
+    "rows": 8976,
+    "bare_number": 8634,
+    "cost_usd": 5.12,
     "route": {
-     "openrouter": 38
+     "openrouter": 8976
     },
     "reasoning_tokens_mean": {
-     "openrouter": 0.0
+     "openrouter": 0.3
     }
    },
    "3": {
-    "rows": 2,
-    "bare_number": 2,
-    "cost_usd": 0.0,
+    "rows": 8976,
+    "bare_number": 8500,
+    "cost_usd": 5.42,
     "route": {
-     "openrouter": 2
+     "openrouter": 8976
     },
     "reasoning_tokens_mean": {
-     "openrouter": 0.0
+     "openrouter": 1.1
     }
    },
    "4": {
-    "rows": 3,
-    "bare_number": 3,
-    "cost_usd": 0.0,
+    "rows": 8976,
+    "bare_number": 8664,
+    "cost_usd": 5.22,
     "route": {
-     "openrouter": 3
+     "openrouter": 8976
     },
     "reasoning_tokens_mean": {
-     "openrouter": 0.0
+     "openrouter": 1.0
     }
    }
   },
@@ -339,11 +341,11 @@
   "argon-4": {
    "main": {
     "tasks": 3115,
-    "rows": 2843,
-    "parsed": 2838,
+    "rows": 3061,
+    "parsed": 3056,
     "followup": 17,
     "length_stops": 0,
-    "cost_usd": 2.11
+    "cost_usd": 2.27
    },
    "electricity": {
     "tasks": 165,
@@ -426,11 +428,12 @@
   "1-4": 8976
  },
  "spend_log_usd": {
-  "anthropic/claude-opus-5.5": 149.38,
-  "openai/gpt-6.3-astra": 73.19,
-  "google/gemini-4-argon": 3.89,
+  "anthropic/claude-opus-5.5": 223.15,
+  "openai/gpt-6.3-astra": 116.12,
+  "google/gemini-4-argon": 29.1,
   "all-3-frontier": 0.24,
   "google/gemini-4-carbon (direct)": 71.74,
-  "total": 298.43
+  "google/gemini-4-carbon": 127.34,
+  "total": 567.7
  }
 }

@@ -1,6 +1,6 @@
 # Pilot: 200 random v4 jobs x 1 rep per frontier model, lowest reasoning effort. Ovn 2026-12-27 (#4531/#4541/#4548).
 import time,sys,os,json,random,csv,datetime,pathlib,concurrent.futures as cf
-P=pathlib.Path.home()/'odin-context/kontor/agents/odin/work/predict2642';OUT=pathlib.Path(__file__).resolve().parent
+P=pathlib.Path('predict2642');OUT=pathlib.Path(__file__).resolve().parent
 os.chdir(P);sys.path.insert(0,str(P))
 from api import call
 from prepare import tasks,score
@@ -17,7 +17,7 @@ def one(m,j):
     except Exception as e:
       err=str(e);time.sleep(min(60,2**t*2))
   return dict(custom_id=f"{m}:{j['id']}:0",error=err)
-spend=pathlib.Path.home()/'odin-context/kontor/agents/ovn/work/api-spend.csv'
+spend=pathlib.Path('api-spend.csv')
 new=not spend.exists()
 for m in (sys.argv[2:] or MODELS):
   fp=OUT/f'pilot-{m}-{EFF}.jsonl';old=[json.loads(l) for l in fp.open()] if fp.exists() else []
