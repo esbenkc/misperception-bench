@@ -14,11 +14,11 @@ The code that computes all of them is in [`code/`](code/): `build.py` plus `iv.p
 | Folder | Hypothesis |
 |---|---|
 | [H1](H1-homogenization/) | Models flatten differences between countries |
-| [H2a](H2a-inherits-public-error/) | Models repeat the public's error |
+| [H2a](H2a-inherits-public-error/) | Model errors correlate with public errors |
 | [H2b](H2b-compression/) | Compression toward 50%, like people |
 | [H3](H3-predict-vs-roleplay/) | Predicting the public beats role-playing it |
 | [H4](H4-roleplay-caricature/) | Role-play exaggerates the public's error |
-| [H5](H5-anglosphere-advantage/) | More accurate about English-speaking countries |
+| [H5](H5-anglosphere-advantage/) | Models recall survey results better for English-speaking countries |
 | [H6](H6-us-default/) | Models answer other countries with the US number |
 | [H7](H7-partisan-roleplay/) | Partisan role-play: models get the party gaps right |
 | [H8](H8-training-cutoff-recall/) | Training cutoff: recall helps more for older surveys |

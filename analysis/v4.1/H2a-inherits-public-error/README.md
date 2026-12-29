@@ -1,6 +1,6 @@
-# H2a: Models repeat the public's error
+# H2a: Model errors correlate with public errors
 
-**Claim.** Where the public is wrong, models are wrong in the same direction.
+**Claim.** Models tend to err in the same direction as the public. This is mostly explained by the true value and the question type, and does not show that models inherit the public's bias.
 
 **How we test.** We measure `λ` as the OLS slope of `plain − T` on `H − T`: `0` ignores the public's error, `1` copies it.
 

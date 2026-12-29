@@ -12,7 +12,7 @@ _Valid_ means the answer parses under `scripts/v5/worker.py` (`selected`), after
 
 **Duplicates.** `astra-6.3.jsonl` has 420 duplicate lines: a second runner asked finished tasks again. 267 of them hold a different answer from the first line, so they are a second sample. Every count and analysis uses unique (task, repeat) pairs and the first line for a pair.
 
-**Refusals.** Most invalid answers are on Stance prompts, where the model must give its own position. `opus-5.5` gives no letter on 25.1% of them and `carbon-4` on 99.3%. These are in the analysis as a result (`analysis/v5/code/v5.json`, `stance_refusal`).
+**No answer letter.** Most invalid answers are on Stance prompts, where the model must give its own position. `opus-5.5` gives no letter on 25.1% of them and `carbon-4` on 99.3%. In the analysis as a result (`analysis/v5/code/v5.json`, key `stance_refusal`). Not coded by hand.
 
 **Format.** One JSON object per line with `task`, `repeat`, `answer`, `values`, `first`, `followup`, `cost`, `finish`, `usage`.
 

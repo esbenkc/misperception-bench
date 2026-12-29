@@ -1,6 +1,6 @@
-# H5: More accurate about English-speaking countries
+# H5: Models recall survey results better for English-speaking countries
 
-**Claim.** Models know the US, UK, Canada, Australia, New Zealand and Ireland better than other countries.
+**Claim.** Models err less for the US, UK, Canada, Australia, New Zealand and Ireland than for other countries on the same question. On v5 the memory prompt carries the result. Not a claim about accuracy in general.
 
 **How we test.** Within a question: mean |plain − T| in those six countries minus elsewhere.
 
