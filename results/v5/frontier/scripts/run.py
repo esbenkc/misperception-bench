@@ -15,9 +15,9 @@ from worker import parse  # Tanya's parser
 import direct
 
 SPEND = OVN / "api-spend.csv"
-CAPS = {"opus-5.5": 110.0, "astra-6.3": 70.0, "carbon-4": 160.0}
-TOTAL_CAP = 900.0
-SLUG = {"opus-5.5": "anthropic/claude-opus-5.5", "astra-6.3": "openai/gpt-6.3-astra", "carbon-4": "google/gemini-4-carbon"}
+CAPS = {"opus-5.5": 110.0, "astra-6.3": 70.0, "carbon-4": 160.0, "argon-4": 30.0}
+TOTAL_CAP = 1000.0
+SLUG = {"opus-5.5": "anthropic/claude-opus-5.5", "astra-6.3": "openai/gpt-6.3-astra", "carbon-4": "google/gemini-4-carbon", "argon-4": "google/gemini-4-argon"}
 m = sys.argv[1]
 limit = int(sys.argv[2]) if len(sys.argv) > 2 else None
 W = int(os.environ.get("W", "32"))
@@ -55,7 +55,7 @@ def call_or(messages):
 
 
 def call(messages):
-    if m == "astra-6.3":
+    if m in ("astra-6.3", "argon-4"):
         return call_or(messages)
     return direct.call(m, messages, repeat=1, max_tokens=1024)
 
@@ -107,7 +107,7 @@ def total():
 def flush():
     if not acc["n"]:
         return
-    note = "v5 frontier rep 1 " + ("openrouter" if m == "astra-6.3" else "DIRECT")
+    note = "v5 frontier rep 1 " + ("openrouter" if m in ("astra-6.3", "argon-4") else "DIRECT")
     with SPEND.open("a", newline="") as f:
         csv.writer(f).writerow([datetime.date.today().isoformat(), SLUG[m], acc["n"], acc["ti"], acc["to"], round(acc["c"], 6), note])
     acc.update(n=0, ti=0, to=0, c=0.0)
