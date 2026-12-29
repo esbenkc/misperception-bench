@@ -7,15 +7,15 @@
 import sys, os, json, csv, time, random, datetime, pathlib, threading, hashlib, http.client, concurrent.futures as cf
 
 REPO = pathlib.Path(__file__).resolve().parents[4]
-OVN = REPO / "results/v4.1/frontier/scripts"
+FRONTIER_SCRIPTS = REPO / "results/v4.1/frontier/scripts"
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(REPO / "scripts/v5"))
 sys.path.insert(0, str(REPO / "scripts"))
-sys.path.insert(0, str(OVN))
+sys.path.insert(0, str(FRONTIER_SCRIPTS))
 from worker import parse  # Tanya's parser
 import direct
 
-SPEND = OVN / "api-spend.csv"
+SPEND = FRONTIER_SCRIPTS / "api-spend.csv"
 CAPS = {"opus-5.5": 110.0, "astra-6.3": 70.0, "carbon-4": 55.0}
 TOTAL_CAP = 900.0
 SLUG = {"opus-5.5": "anthropic/claude-opus-5.5", "astra-6.3": "openai/gpt-6.3-astra", "carbon-4": "google/gemini-4-carbon"}
