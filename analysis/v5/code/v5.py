@@ -116,7 +116,7 @@ for m in MODELS:
     inv[m] = {s: dict(n=x[0], invalid=x[1]) for s, x in c.items()}
 D["invalid_by_study"] = inv
 # common unit sets: every model with 90%+ coverage must have a value
-FULL = [m for m in MODELS if cov[m] >= 0.95 * len(tasks)]  # Opus stopped at 66% (Anthropic credits, 14:37); comparisons use the units it answered
+FULL = [m for m in MODELS if cov[m] >= 0.95 * len(tasks)]
 # Carbon often gives no valid answer (61% valid overall, Stance 0.7%), so it does not gate the common unit sets; it is scored on its own valid subset below.
 SEP = ["Carbon"]
 # Argon has no full Stance run, so its coverage is below the 95% line and it is not in FULL; it is scored on its own block below.
