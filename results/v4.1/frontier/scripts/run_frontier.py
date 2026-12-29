@@ -1,4 +1,4 @@
-# Full v4 run for the 3 frontier models, one rep at a time, resume-safe. Ovn 2026-12-27 (#4531/#4541/#4548).
+# Full v4 run for the 3 frontier models, one rep at a time, resume-safe. 
 # Logs spend from OpenRouter usage.cost to ../api-spend.csv every 250 calls. Stops on 402 (key limit) or total >= $900.
 import time,sys,os,json,csv,datetime,pathlib,threading,concurrent.futures as cf
 P=pathlib.Path('predict2642');OUT=pathlib.Path(__file__).resolve().parent
@@ -17,7 +17,7 @@ if fp.exists():
     if l.endswith('\n'):
       x=json.loads(l)
       if 'usage' in x:done.add(x['custom_id'])
-SKIP=set(json.load((OUT/'skip-reps1-4.json').open())['ids']) if rep>=1 else set()  # #4881
+SKIP=set(json.load((OUT/'skip-reps1-4.json').open())['ids']) if rep>=1 else set()
 todo=[j for j in tasks() if f"{m}:{j['id']}:{rep}" not in done and j['id'] not in SKIP]
 def total():
   if not SPEND.exists():return 0.0

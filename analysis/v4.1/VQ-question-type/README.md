@@ -1,10 +1,10 @@
-# VQ: Question type: the edge over the public shrinks on second-order beliefs
+# VQ: The edge over the public shrinks on second-order beliefs
 
-**Claim.** Models beat the public by more on statistical facts than on second-order beliefs (what others think).
+**Claim.** Models outperform the public by a greater margin on statistical facts than on second-order beliefs.
 
-**How we test.** Edge = model median |plain − T| ÷ public median |H − T|, per type. Test: second-order edge minus statistical edge.
+**How we test.** For each type, we compute the model's edge as `median(|plain - T|) / median(|H - T|)` and subtract the statistical edge from the second-order edge.
 
-**Caveat.** Factual knowledge has no plain prompt, so it is not in this test. 95% cluster bootstrap over questions; the same draws for every model, so shared questions are in the interval.
+**Caveat.** Factual knowledge has no plain prompt, so it is not in this test. 95% cluster bootstrap over questions; the same bootstrap draws for every model, so the questions models share are inside the interval.
 
 **Data and code.** `result.json` holds the numbers behind this card (sliced from `../code/out/data.json`). Rebuild with `python3 analysis/v4.1/code/build.py` from the repo root.
 

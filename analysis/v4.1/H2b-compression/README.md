@@ -1,10 +1,10 @@
 # H2b: Compression toward 50%, like people
 
-**Claim.** Models push small shares up and large shares down, as people do.
+**Claim.** The models push small shares up and large shares down, as people do.
 
-**How we test.** Slope b of logit(answer) on logit(T), share questions only. b < 1 = compression.
+**How we test.** The test is the slope `b` of `logit(answer)` on `logit(T)`, computed on the share questions only. `b < 1` is compression.
 
-**Caveat.** Logit clips at 0.5% and 99.5%. 95% cluster bootstrap over questions; the same draws for every model, so shared questions are in the interval.
+**Caveat.** The logit clips at 0.5% and 99.5%. 95% cluster bootstrap over questions; the same bootstrap draws for every model, so the questions models share are inside the interval.
 
 **Data and code.** `result.json` holds the numbers behind this card (sliced from `../code/out/data.json`). Rebuild with `python3 analysis/v4.1/code/build.py` from the repo root.
 

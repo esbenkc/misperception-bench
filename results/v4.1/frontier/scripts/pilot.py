@@ -1,4 +1,4 @@
-# Pilot: 200 random v4 jobs x 1 rep per frontier model, lowest reasoning effort. Ovn 2026-12-27 (#4531/#4541/#4548).
+# Pilot: 200 random v4 jobs x 1 rep per frontier model, lowest reasoning effort. 
 import time,sys,os,json,random,csv,datetime,pathlib,concurrent.futures as cf
 P=pathlib.Path('predict2642');OUT=pathlib.Path(__file__).resolve().parent
 os.chdir(P);sys.path.insert(0,str(P))

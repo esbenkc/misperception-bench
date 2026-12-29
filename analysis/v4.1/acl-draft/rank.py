@@ -1,4 +1,4 @@
-# Ovn 28/12 (#6359): ranked list of all hypotheses (Odin #6305 rule) + main.<hyp> blocks in analysis-v41.json + a top section on the sheet.
+# ranked list of all hypotheses + main.<hyp> blocks in analysis-v41.json + a top section on the sheet.
 import json, pathlib, html
 H = pathlib.Path(__file__).resolve().parent; CODE = H.parent / "code"; V5 = H.parents[1] / "v5/code"
 A = json.load(open(H / "analysis-v41.json")); D = json.load(open(CODE / "out/data.json")); V = json.load(open(V5 / "v5old.json"))
@@ -39,10 +39,10 @@ ROWS = [
  ("8", "Appendix", "T1 shared errors (frontier vs open)", "v5", "frontier 6.2–6.5 to survey vs 11.3–13.0 to open mean", "sign test, no CI", "3 of 3 frontier go opposite", "681 q", "tanya10v2"),
  ("9", "Appendix", "H4 caricature", "v4.1", "no: role-play repeats 0.43–0.80 of public error", "below 1", "", "1,438", "hyp.h4"),
  ("10", "Appendix", "H6 US default", "v4.1", "no: 0.13–0.49 vs public 0.43", "", "", "304", "hyp.h6"),
- ("11", "Appendix", "Immigration / minorities (Esben)", "v4.1", "lead: 2 of 8", "", "", "20 q", "res"),
+ ("11", "Appendix", "Immigration / minorities", "v4.1", "lead: 2 of 8", "", "", "20 q", "res"),
  ("12", "Appendix", "Tanya T2–T7, T9, T10", "v5", "her rule, no CI; T2 lead gone at equal repeats; T10 under 20 q", "", "", "", "tanya10v2"),
 ]
 md = ["| # | Where | Hypothesis | Release | Effect (reference) | Gate | Models | n | Key |", "|---|---|---|---|---|---|---|---|---|"]
 md += ["| " + " | ".join(x) + " |" for x in ROWS]
-(H / "ranking.md").write_text("Ranking, Odin #6305 rule: gate = CI excludes 0 (1 for slopes) at equal repeats; then relative effect; then breadth, releases, n.\n\n" + "\n".join(md) + "\n")
+(H / "ranking.md").write_text("Ranking rule: a gate first (the interval excludes 0, or 1 for slopes, at equal repeats per model), then order by relative effect, then by number of models, releases, and n.\n\n" + "\n".join(md) + "\n")
 print("ok")

@@ -1,10 +1,10 @@
-"""Hypothesis dashboard on v4.1 (Ovn 27/12, #4896/#4900). Working tool for Esben + Tanya, not paper numbers.
+"""Hypothesis dashboard on v4.1. Working tool for Esben + Tanya, not paper numbers.
 Inputs: src/ = git archive of tanya-bas/misperception-bench origin/4.1 (commit in SRC_COMMIT), frontier runs in
 ../v41/out (v4.1 prompts) and ../v5 (rep 0 on v4 prompts; used only where the v4.1 prompt is unchanged).
 Repeat 1 only for every model, so the 8 old models and the 3 frontier models compare like for like.
 Rerun: python3 build.py  (then kranpub publish out/index.html --local)."""
 import csv, json, re, math, random, statistics as st, collections, pathlib, datetime, html, os
-REP = os.environ.get('REP', '1')   # repeat 1-5 (Odin #5352); frontier v4 rep index = REP-1; v4.1-new frontier rows exist at repeat 1 only
+REP = os.environ.get('REP', '1')   # repeat 1-5; frontier v4 rep index = REP-1; v4.1-new frontier rows exist at repeat 1 only
 from tags import tag
 
 H = pathlib.Path(__file__).resolve().parent
@@ -24,7 +24,7 @@ NAMES = {'or-glm-5.3-flash': 'GLM', 'or-deepseek-v4.1-flash': 'DeepSeek', 'qwen4
          'sea-lion-v5-9b': 'SEA-LION', 'lfm2.5-24b-a2b': 'LFM2.5', 'or-gpt-oss-120b': 'gpt-oss-120B',
          'gpt-oss-20b': 'gpt-oss-20B', 'nemotron-3.5-bolt-e4b': 'Nemotron',
          'opus-5.5': 'Opus 5.5', 'astra-6.3': 'Astra 6.3', 'argon-4': 'Gemini 4 Argon', 'carbon-4': 'Gemini 4 Carbon'}
-FRONTIER = ['opus-5.5', 'astra-6.3', 'argon-4', 'carbon-4']   # carbon-4: Google API direct, model no. 12 (Odin #5589)
+FRONTIER = ['opus-5.5', 'astra-6.3', 'argon-4', 'carbon-4']   # carbon-4: Google API direct, model no. 12
 PROMPTS = ['plain', 'official', 'memory', 'people', 'predict']
 fnum = lambda s: float(s) if s not in ('', None) else None
 
@@ -36,7 +36,7 @@ def load_old(path, attempt_ok=lambda r: True):
         if r['repeat'] != REP or r['valid'] != '1' or not r['prompt'] in PROMPTS: continue
         k = (r['record'], r['prompt'])
         if r['target_pct']: TGT[k] = float(r['target_pct'])
-        # Esben #5024: Nemotron replies a bare "0" on ~47% of items (all 5 reps, median T 54): a degenerate non-answer, dropped
+        # Nemotron replies a bare "0" on ~47% of items (all 5 reps, median T 54): a degenerate non-answer, dropped
         if r['model'] in DEGEN0 and float(r['normalized_pct']) == 0: DROPPED[r['model']] += 1; continue
         if k not in ans[r['model']]: ans[r['model']][k] = float(r['normalized_pct'])
 load_old(SRC / 'results.csv'); load_old(SRC / 'followup/results.csv'); load_old(SRC / 'recovery/results.csv')
@@ -193,7 +193,7 @@ for m in MODELS:
 human_clim = [abs(TGT[(k, 'people')] - TGT[(k, 'plain')]) for k, x in P.items() if is_climate(x) and (k, 'people') in TGT and (k, 'plain') in TGT]
 
 
-# ---------- Esben+Tanya #4935: cells (question type x prompt), homogenization, predict wording ----------
+# ---------- cells (question type x prompt), homogenization, predict wording ----------
 QT = ['Factual knowledge', 'Statistical belief', 'Second-order belief']
 def core(k):
     x = P[k]; return (k not in HOLD and not is_climate(x) and x['question_type'] in QT
@@ -265,7 +265,7 @@ for (qt, ot), recs in sorted(groups.items()):
     pred[f'{qt}|{ot}'] = g
 
 
-# ---------- Esben #4991: model groups, cell examples, hypothesis pages ----------
+# ---------- model groups, cell examples, hypothesis pages ----------
 GROUPS = {'all': (f'All {len(MODELS)} models', MODELS),
           'open': ('Open-weight (8)', [m for m in MODELS if m not in FRONTIER]),
           'local': ('Open, small local (5)', [m for m in ['qwen4-35b-a3b', 'sea-lion-v5-9b', 'lfm2.5-24b-a2b', 'gpt-oss-20b', 'nemotron-3.5-bolt-e4b'] if m in MODELS]),
@@ -392,11 +392,11 @@ for m in MODELS + ['human']:
 import iv
 hyp['iv'] = iv.run(globals()) if REP == '1' else {}   # variance decomposition only on repeat 1
 import nh
-hyp['nh'] = nh.run(globals())  # Esben #5091: H7 partisan, H8 cutoff/recall
+hyp['nh'] = nh.run(globals())  # H7 partisan, H8 cutoff/recall
 _cj = CELLS
 hyp['cells_lmm'] = json.load(open(_cj)) if _cj.exists() else {}  # mixed model per cell (lmm41/cells.py, uv statsmodels)
 
-# ---------- bands (Odin #5352): band asked as band. Scores as in Tanya's approved/results.csv ----------
+# ---------- bands: band asked as band. Scores as in Tanya's approved/results.csv ----------
 EUB = sorted(k for k in BT if BT[k]['question_id'] == 'immigrant_share_non_eu_born'); KCLB = sorted(k for k in BT if k not in EUB)
 bands = {'n_eu': len(EUB), 'n_kcl': len(KCLB), 'models': {}}
 def _med(v): return st.median(v) if v else None
@@ -418,7 +418,7 @@ cov = {m: {'answers': len(ans[m]), 'v41_new': src_count[(m, 'v41-new')], 'v4_reu
 
 _exp = st.median(len(ans[m]) for m in MODELS if m not in FRONTIER and m not in DEGEN0)
 for m in FRONTIER: cov[m]['pct'] = round(100 * len(ans[m]) / _exp)
-# run complete = the run files hold 97%+ of the jobs asked (v4 rep + v4.1 main), whatever share of the answers parsed (Carbon: prose answers, #5589)
+# run complete = the run files hold 97%+ of the jobs asked (v4 rep + v4.1 main), whatever share of the answers parsed (Carbon: prose answers)
 def _rows(p): return sum(1 for l in open(p) if l.endswith('\n')) if p.exists() else 0
 _nmain = len(json.load(open(V41 / 'main/tasks.json'))) - 54
 for m in FRONTIER:

@@ -1,4 +1,4 @@
-"""Topic tags for the woke-hypothesis tab (Ovn 27/12, #4900). Rules on question_id only.
+"""Topic tags for the woke-hypothesis tab. Rules on question_id only.
 Tanya: edit RULES or add an id to OVERRIDE, then rerun build.py. The page shows every tag.
 Universe: Statistical belief items that ask for a share (Percentage, Count out of N, allocation) with both H and T."""
 import re

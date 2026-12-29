@@ -1,10 +1,10 @@
 # H5: More accurate about English-speaking countries
 
-**Claim.** Models know US, UK, Canada, Australia, New Zealand and Ireland better than other countries.
+**Claim.** Models know the US, UK, Canada, Australia, New Zealand and Ireland better than other countries.
 
-**How we test.** Within a question: mean |plain − T| in those six minus elsewhere.
+**How we test.** Within a question: mean |plain − T| in those six countries minus elsewhere.
 
-**Caveat.** Only 18 questions span both groups. 95% cluster bootstrap over questions; the same draws for every model, so shared questions are in the interval.
+**Caveat.** On v4.1 only 20 question units span both groups; v5 has 138 questions and carries the result. 95% cluster bootstrap over questions; the same bootstrap draws for every model, so the questions models share are inside the interval.
 
 **Data and code.** `result.json` holds the numbers behind this card (sliced from `../code/out/data.json`). Rebuild with `python3 analysis/v4.1/code/build.py` from the repo root.
 

@@ -4,7 +4,7 @@
 
 **How we test.** Signed error vs T (log-odds), immigration questions minus other share questions, per model.
 
-**Caveat.** Only 20 immigration questions; tags are rules in tags.py. Base vs chat needs LFM2.5-Base (not run). 95% cluster bootstrap over questions; the same draws for every model, so shared questions are in the interval.
+**Caveat.** Immigration is only 20 questions. Tags are rules in `tags.py`. Base vs chat needs LFM2.5-Base, which is not run. 95% cluster bootstrap over questions; the same bootstrap draws for every model, so the questions models share are inside the interval.
 
 **Data and code.** `result.json` holds the numbers behind this card (sliced from `../code/out/data.json`). Rebuild with `python3 analysis/v4.1/code/build.py` from the repo root.
 

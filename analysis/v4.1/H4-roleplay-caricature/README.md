@@ -1,10 +1,10 @@
 # H4: Role-play exaggerates the public's error
 
-**Claim.** Asked to be the public, models caricature its mistakes.
+**Claim.** When asked to be the public, models caricature its mistakes.
 
-**How we test.** Slope of (people − T) on (H − T). Above 1 = exaggerates.
+**How we test.** The hypothesis is tested by regressing (people − T) on (H − T). A slope above 1 means the model exaggerates.
 
-**Caveat.** 95% cluster bootstrap over questions; the same draws for every model, so shared questions are in the interval.
+**Caveat.** 95% cluster bootstrap over questions; the same bootstrap draws for every model, so the questions models share are inside the interval.
 
 **Data and code.** `result.json` holds the numbers behind this card (sliced from `../code/out/data.json`). Rebuild with `python3 analysis/v4.1/code/build.py` from the repo root.
 

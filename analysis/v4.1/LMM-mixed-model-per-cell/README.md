@@ -1,10 +1,10 @@
-# LMM: Mixed model per cell: model and country inside each type × prompt
+# LMM: Model and country inside each type × prompt cell
 
-**Claim.** Inside each type × prompt cell, model and country still move the error, once question differences are taken out.
+**Claim.** The claim is that inside each type × prompt cell, model and country still move the error once question differences are taken out.
 
-**How we test.** Per cell: |answer − reference| ~ model + (1|question) + (1|country), crossed random intercepts.
+**How we test.** Each cell is fit with `|answer − reference| ~ model + (1|question) + (1|country)`, crossed random intercepts for question and country.
 
-**Caveat.** Statistical × predict did not converge. Frontier answers are partial. Not paper numbers.
+**Caveat.** Statistical × predict did not converge; not paper numbers.
 
 **Data and code.** `result.json` holds the numbers behind this card (sliced from `../code/out/data.json`). Rebuild with `python3 analysis/v4.1/code/build.py` from the repo root after `uv run --with pandas,statsmodels python analysis/v4.1/code/cells.py`.
 

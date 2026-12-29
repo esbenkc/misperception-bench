@@ -2,9 +2,9 @@
 
 **Claim.** For non-US rows, models drift toward the US truth.
 
-**How we test.** Share of non-US answers closer to the US truth than to the country's own (truths 5+ points apart).
+**How we test.** The share of non-US answers that are closer to the US truth than to the country's own truth, where the two truths are 5+ points apart.
 
-**Caveat.** 95% cluster bootstrap over questions; the same draws for every model, so shared questions are in the interval.
+**Caveat.** 95% cluster bootstrap over questions; the same bootstrap draws for every model, so the questions models share are inside the interval.
 
 **Data and code.** `result.json` holds the numbers behind this card (sliced from `../code/out/data.json`). Rebuild with `python3 analysis/v4.1/code/build.py` from the repo root.
 

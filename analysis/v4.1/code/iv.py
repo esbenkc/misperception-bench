@@ -1,4 +1,4 @@
-"""Esben #5033: one hypothesis per independent variable (model, country, question type, study, prompt).
+"""one hypothesis per independent variable (model, country, question type, study, prompt).
 Called from build.py with its globals. Outcome err = |answer - reference| (T for plain/official, H for memory/people/predict).
 Variance decomposition: OLS on dummies for all five variables; 'alone' R2 per variable and 'unique' drop-one dR2.
 Cluster bootstrap over question units via per-unit X'X sums (same draws for every quantity)."""

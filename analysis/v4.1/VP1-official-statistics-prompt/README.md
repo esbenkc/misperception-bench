@@ -1,10 +1,10 @@
-# VP1: Prompt: asking for official statistics helps
+# VP1: Asking for official statistics helps
 
 **Claim.** Framing the question as "according to official statistics" moves answers toward T.
 
-**How we test.** Paired per row: |plain − T| − |official − T|.
+**How we test.** Paired per row: `|plain − T| − |official − T|`. A value above 0 means the official prompt is closer to `T`.
 
-**Caveat.** 95% cluster bootstrap over questions; the same draws for every model, so shared questions are in the interval.
+**Caveat.** 95% cluster bootstrap over questions; the same bootstrap draws for every model, so the questions models share are inside the interval.
 
 **Data and code.** `result.json` holds the numbers behind this card (sliced from `../code/out/data.json`). Rebuild with `python3 analysis/v4.1/code/build.py` from the repo root.
 

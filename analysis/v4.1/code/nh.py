@@ -1,4 +1,4 @@
-"""Esben #5091: the 'next to test' ideas, computed. Called from build.py with its globals.
+"""the 'next to test' ideas, computed. Called from build.py with its globals.
 H7 partisan role-play (KCL 2026, 5 UK parties): slope of the model's between-party spread on the public's.
 H8 training cutoff / recall: does naming the survey (memory) help more for older fieldwork than for 2025-26?
 Cluster bootstrap over question units, shared draws for every model. Working tool, not paper numbers."""

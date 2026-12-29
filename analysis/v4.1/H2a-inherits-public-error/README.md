@@ -2,9 +2,9 @@
 
 **Claim.** Where the public is wrong, models are wrong in the same direction.
 
-**How we test.** λ = OLS slope of (plain − T) on (H − T). 0 = ignores the public's error; 1 = copies it.
+**How we test.** We measure `λ` as the OLS slope of `plain − T` on `H − T`: `0` ignores the public's error, `1` copies it.
 
-**Caveat.** Frontier rows are partial and may be the easy ones; check when the run ends. 95% cluster bootstrap over questions; the same draws for every model, so shared questions are in the interval.
+**Caveat.** Nemotron rests on 682 of 1,438 rows (bare "0" answers removed); Carbon rests on 1,245 of 1,438 rows. 95% cluster bootstrap over questions; the same bootstrap draws for every model, so the questions models share are inside the interval.
 
 **Data and code.** `result.json` holds the numbers behind this card (sliced from `../code/out/data.json`). Rebuild with `python3 analysis/v4.1/code/build.py` from the repo root.
 

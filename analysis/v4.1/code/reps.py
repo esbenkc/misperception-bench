@@ -1,4 +1,4 @@
-"""Odin #5352: pool the 5 repeats. Interval over questions AND repeats: resample question units (shared draws for
+"""pool the 5 repeats. Interval over questions AND repeats: resample question units (shared draws for
 every model), and for each drawn unit pick one of its repeats at random. Frontier v4.1-new rows exist at repeat 1 only
 (one_rep_share says how much of a model's H1 rows that is)."""
 import json, random, statistics as st

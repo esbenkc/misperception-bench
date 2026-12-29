@@ -2,9 +2,9 @@
 
 **Claim.** Asking the model to predict the survey result gets closer to what people said than asking it to answer as a member of the public.
 
-**How we test.** On choice items with both prompts: |people − H| − |predict − H| per row, averaged.
+**How we test.** For choice items with both prompts, we compute |people − H| − |predict − H| per row and average.
 
-**Caveat.** Choice items only. 95% cluster bootstrap over questions; the same draws for every model, so shared questions are in the interval.
+**Caveat.** Choice items only. 95% cluster bootstrap over questions; the same bootstrap draws for every model, so the questions models share are inside the interval.
 
 **Data and code.** `result.json` holds the numbers behind this card (sliced from `../code/out/data.json`). Rebuild with `python3 analysis/v4.1/code/build.py` from the repo root.
 

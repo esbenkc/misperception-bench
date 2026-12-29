@@ -1,10 +1,10 @@
-# H7: Partisan role-play: models get the party gaps right
+# H7: Partisan role-play gets the party gaps right
 
-**Claim.** Asked to answer as a Conservative, Labour, Lib Dem, Reform or Green supporter, models reproduce the real differences between parties (or exaggerate them).
+**Claim.** Models reproduce the real differences between parties, or exaggerate them.
 
-**How we test.** KCL 2026, 30 questions × 5 parties, people prompt. Per question, each party's deviation from the 5-party mean, model vs public; slope through 0. 1 = right size, under 1 = flattened, over 1 = caricature.
+**How we test.** KCL 2026, 30 questions × 5 parties, people prompt. Per question, each party's deviation from the 5-party mean, model vs public. Slope through 0; 1 = right size, under 1 = flattened, over 1 = caricature.
 
-**Caveat.** One survey, one country, 2026 fieldwork (after any cutoff). 95% cluster bootstrap over questions; the same draws for every model, so shared questions are in the interval.
+**Caveat.** One survey, one country, 2026 fieldwork (after any cutoff). 95% cluster bootstrap over questions; the same bootstrap draws for every model, so the questions models share are inside the interval.
 
 **Data and code.** `result.json` holds the numbers behind this card (sliced from `../code/out/data.json`). Rebuild with `python3 analysis/v4.1/code/build.py` from the repo root.
 

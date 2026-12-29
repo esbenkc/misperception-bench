@@ -1,4 +1,4 @@
-"""Esben #5091: mixed model per type x prompt cell (the design is not crossed, #4935).
+"""mixed model per type x prompt cell (the design is not crossed).
 err = |answer - reference| ~ model (fixed) + (1 | question unit) + country variance component. Repeat 1,
 held + climate rows out, Nemotron bare 0 out (build.py loader). Writes cells.json for the dashboard."""
 import sys, json, pathlib, warnings

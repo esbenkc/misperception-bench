@@ -1,5 +1,5 @@
 # Thin wrapper around Tanya's scripts/run_v41.py at e1ce5ee (exported to src/, her branch untouched).
-# Ovn 2026-12-27 (#4842/#4847). Reuses her parse()/infer() and JSONL layout so score_v41.py reads it unchanged.
+# Reuses her parse()/infer() and JSONL layout so score_v41.py reads it unchanged.
 # Changes only: frontier model ids, reasoning effort minimal, max_tokens 1024, usage.cost, finish_reason logged,
 # repeat 1 only, spend to ../api-spend.csv every 100 calls, stop on 402 or total >= $900.
 import sys, os, json, csv, datetime, pathlib, threading, time, random, http.client, concurrent.futures as cf

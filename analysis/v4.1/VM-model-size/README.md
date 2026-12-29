@@ -1,10 +1,10 @@
-# VM: Model: bigger models err less
+# VM: Bigger models err less
 
 **Claim.** Error falls with model size: frontier < large open (API) < small local.
 
-**How we test.** Model coefficients from the same OLS (controls: prompt, type, study, country), centred on the mean of the 8 open models.
+**How we test.** The model coefficients from the same OLS (controls: prompt, type, study, country), centred on the mean of the 8 open models.
 
-**Caveat.** Frontier models have ~15% of their answers; the effect may shrink when the run ends. 95% cluster bootstrap over questions; the same draws for every model, so shared questions are in the interval.
+**Caveat.** 95% cluster bootstrap over questions; the same bootstrap draws for every model, so the questions models share are inside the interval.
 
 **Data and code.** `result.json` holds the numbers behind this card (sliced from `../code/out/data.json`). Rebuild with `python3 analysis/v4.1/code/build.py` from the repo root.
 

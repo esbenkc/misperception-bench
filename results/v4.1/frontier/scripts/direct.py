@@ -1,9 +1,9 @@
-# Odin #5246/#5250: direct provider calls for Opus 5.5 (Anthropic) and Astra (OpenAI). OpenRouter caps new accounts at 20 rpm/model.
+# direct provider calls for Opus 5.5 (Anthropic) and Astra (OpenAI). OpenRouter caps new accounts at 20 rpm/model.
 # Settings match the OpenRouter runs as close as the APIs allow: Opus effort low (no 'minimal'; OR maps minimal->low), Astra reasoning_effort low (minimal unsupported).
 # Cost is computed from tokens x list price (Opus $4/$20, Astra $8/$40 per 1M; same as OpenRouter pass-through 27/12).
 import os,json,time,random,http.client
 PRICE={'opus-5.5':(4e-6,20e-6),'astra-6.3':(8e-6,40e-6),'carbon-4':(4e-6,20e-6)}  # carbon: aistudio.google.com/docs/pricing 27/12, standard tier; output incl. thinking
-# carbon-4 = gemini-4-carbon on Google's API (Odin #5589). thinkingLevel low (minimal is rejected by the model), temperature 1.0, seed as the others.
+# carbon-4 = gemini-4-carbon on Google's API. thinkingLevel low (minimal is rejected by the model), temperature 1.0, seed as the others.
 def _post(host,path,body,h):
   c=http.client.HTTPSConnection(host,timeout=120);c.request('POST',path,json.dumps(body),{**h,'Content-Type':'application/json'});r=c.getresponse();return r.status,r.read()
 def call(m,messages,repeat=0,max_tokens=1024):

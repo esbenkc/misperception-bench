@@ -1,7 +1,7 @@
-# Ovn 27/12 (Odin #5787): first v5 analysis. Tanya's origin/v5 @ 3052ab8 (22,194 tasks, 5,864 new units).
+# Ovn 27/12: first v5 analysis. Tanya's origin/v5 @ 3052ab8 (22,194 tasks, 5,864 new units).
 # Models: Opus 5.5 (results/v5/frontier, repeat 1) vs DeepSeek, GPT-OSS-120B, GLM (her checkpoints, repeat 1 only).
 # Scoring follows results/v5/README.md: Memory/Predict/Plain numeric vs survey share; People/Stance = one draw per task.
-# Ovn #6171: rebuilt on Tanya's V5 release 65f745d (results/v5/combined.csv); open models = her consolidated repeat 1 (latest valid incl. retries T and recoveries R/S); frontier from results/v5/frontier.
+# rebuilt on Tanya's V5 release 65f745d (results/v5/combined.csv); open models = her consolidated repeat 1 (latest valid incl. retries T and recoveries R/S); frontier from results/v5/frontier.
 # Writes v5.json. No change to her repo. Run: python3.12 v5.py
 import json, sys, re, collections, pathlib, random, statistics as st, hashlib
 REPO = pathlib.Path(__file__).resolve().parents[3]  # repo root; results/v5 as released at 65f745d
@@ -114,11 +114,11 @@ for m in MODELS:
 D["invalid_by_study"] = inv
 # common unit sets: every model with 90%+ coverage must have a value
 FULL = [m for m in MODELS if cov[m] >= 0.95 * len(tasks)]  # Opus stopped at 66% (Anthropic credits, 14:37); comparisons use the units it answered
-# Ovn #6331: Carbon answers in prose or refuses often (61% valid overall, Stance 0.7%), so it does not gate the common unit sets; it is scored on its own valid subset below.
+# Carbon answers in prose or refuses often (61% valid overall, Stance 0.7%), so it does not gate the common unit sets; it is scored on its own valid subset below.
 SEP = ["Carbon"]
 FULL = [m for m in FULL if m not in SEP]
 D["compared"] = FULL
-# Ovn #6171: Nemotron and LFM2.5 answer a bare 0 on ~45-50% of numeric v5 prompts (others 0.1-7%), the local-GPU artifact from #5026. They stay out of the numeric tables.
+# Nemotron and LFM2.5 answer a bare 0 on ~45-50% of numeric v5 prompts (others 0.1-7%), the local-GPU artifact. They stay out of the numeric tables.
 ZERO = {}
 for m in MODELS:
     nn = [i for i, v in ans[m].items() if v is not None and fmt(tasks[i]) == "number" and tasks[i]["prompt"] in ("memory", "predict", "plain")]
@@ -189,7 +189,7 @@ for m in MODELS:
             x = c[rows[tasks[i]["records"][0]]["study"]]; x[0] += 1; x[1] += v is None
     SI[m] = {s: dict(n=x[0], invalid=x[1]) for s, x in sorted(c.items(), key=lambda k: -k[1][1]) if x[1]}
 D["stance_invalid"] = SI
-# Odin #5984: refusal to take a side is a result. Rate per model (all prompts answered so far) and per study.
+# refusal to take a side is a result. Rate per model (all prompts answered so far) and per study.
 SR = {}
 for m in MODELS:
     c = collections.defaultdict(lambda: [0, 0]); tot = [0, 0]

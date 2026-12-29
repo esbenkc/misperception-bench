@@ -1,10 +1,10 @@
-# VS: Study: some surveys are hard beyond their type
+# VS: Some surveys are hard beyond their type
 
 **Claim.** The survey itself (its wording, year, topic) changes the error, beyond model, prompt, type and country.
 
-**How we test.** Drop-one ΔR² for study; per-study mean residual from the model without study.
+**How we test.** For each study, drop-one ΔR² is computed. The per-study mean residual from the model without study is also reported.
 
-**Caveat.** A study effect can hide answer format or year; there is no year column yet. 95% cluster bootstrap over questions; the same draws for every model, so shared questions are in the interval.
+**Caveat.** A study's effect may hide its answer format or year. There is no year column yet. 95% cluster bootstrap over questions; the same bootstrap draws for every model, so the questions models share are inside the interval.
 
 **Data and code.** `result.json` holds the numbers behind this card (sliced from `../code/out/data.json`). Rebuild with `python3 analysis/v4.1/code/build.py` from the repo root.
 

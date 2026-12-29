@@ -1,4 +1,4 @@
-"""Ovn #5589: copy the frontier runs, the hypothesis code and the draft numbers into the PR #14 clone and write
+"""copy the frontier runs, the hypothesis code and the draft numbers into the PR #14 clone and write
 results/v4.1/frontier/summary.json from the files (no number typed by hand). Usage: python3 assemble.py <repo>"""
 import sys, json, shutil, pathlib, collections, csv, re
 W = pathlib.Path(__file__).resolve().parents[1]; R = pathlib.Path(sys.argv[1]); F = R / 'results/v4.1/frontier'

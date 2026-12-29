@@ -1,10 +1,10 @@
 # V: Which variable moves the error most
 
-**Claim.** The five grouping variables from your call with Tanya (model, country, question type, study, prompt) do not matter equally.
+**Claim.** The five grouping variables (model, country, question type, study, prompt) do not matter equally.
 
-**How we test.** One OLS of |answer − reference| on dummies for all five. For each variable: R² alone, and the R² it adds when the other four are in.
+**How we test.** The hypothesis is tested by one OLS of `|answer − reference|` on dummies for all five. For each variable: `R²` alone, and the `R²` it adds when the other four are in.
 
-**Caveat.** The design is not crossed: type is nested in study, and prompts use different references (T or H). This is OLS; the mixed model per cell is the LMM card. 300-draw 95% cluster bootstrap over questions; the same draws for every model, so shared questions are in the interval.
+**Caveat.** The design is not crossed: type is nested in study, and prompts use different references (T or H). This is OLS; the mixed model per cell is the LMM card. The bootstrap uses 300 draws. 95% cluster bootstrap over questions; the same bootstrap draws for every model, so the questions models share are inside the interval.
 
 **Data and code.** `result.json` holds the numbers behind this card (sliced from `../code/out/data.json`). Rebuild with `python3 analysis/v4.1/code/build.py` from the repo root.
 

@@ -1,4 +1,4 @@
-"""ACL draft numbers on v4.1 (Tanya e93bf9d), 11 models, Nemotron bare-0 filter (Odin #5352 step 3).
+"""ACL draft numbers on v4.1 (Tanya e93bf9d), 11 models, Nemotron bare-0 filter.
 One command: ./run.sh  -> analysis-v41.json, table2-v41.md, table-a7-v41.md, fig1-v41.png/.pdf
 Reuses the dashboard loader and tests (../dash41/build.py) so the doc and the board cannot disagree.
 Set A = core rows (no climate, no held, no band rows) with a plain target, H and T. Set C = choice items with both
@@ -85,7 +85,7 @@ json.dump(out, open(H / 'analysis-v41.json', 'w'), indent=1, default=str)
 f = lambda v, d=1: '–' if v is None else f'{v:.{d}f}'
 order = sorted(MODELS, key=lambda m: out['models'][m]['A']['inherit_slope'] if out['models'][m]['A']['inherit_slope'] is not None else 9)
 part = set(data['partial'])
-FILT = set(out['meta'].get('nemotron_bare0_dropped', {}))   # Odin #5688: bare-0 filter leaves under half of set A
+FILT = set(out['meta'].get('nemotron_bare0_dropped', {}))   # bare-0 filter leaves under half of set A
 mk = lambda m: '*' if m in part else ('‡' if m in FILT else '')
 with open(H / 'table2-v41.md', 'w') as o:
     o.write(f"Table 2 on v4.1 @ {data['commit'][:7]}, repeat 1. * = partial run ({data['fstatus']}). ‡ = bare-0 answers removed, so n is under half of set A.\n\n| Model | λ % (A) [95%] | plain→T (A) | people→H (C) | predict→H (C) | n A / n C |\n|---|--:|--:|--:|--:|--:|\n")
@@ -117,7 +117,7 @@ for m in MODELS:
     x, y = A['inherit_slope'] * 100, A['plain_err']; c = '#b2182b' if y > pub else ('#6a4c93' if m in FR else '#2c5f8a')
     ax.plot([A['slope_lo'] * 100, A['slope_hi'] * 100], [y, y], color=c, lw=0.7, alpha=0.55, zorder=2)
     ax.scatter(x, y, s=14, color=c, zorder=3, facecolors='none' if m in part else c)
-    dx, dy, ha = LAB.get(NAMES[m], (4, 3, 'left'))   # Kulør #5590: offset in points, per name, so near points split left/right/up/down
+    dx, dy, ha = LAB.get(NAMES[m], (4, 3, 'left'))   # offset in points, per name, so near points split left/right/up/down
     labs.append(ax.annotate(NAMES[m] + mk(m), (x, y), xytext=(dx, dy), textcoords='offset points', ha=ha, va='center', fontsize=5.6, color=c, zorder=4, bbox=dict(fc='white', ec='none', pad=0.4, alpha=0.85)))
 ax.scatter(0, 0, s=26, marker='s', color='black', zorder=3)
 labs.append(ax.annotate('Truth', (0, 0), xytext=(0, 7), textcoords='offset points', ha='center', va='center', fontsize=7, weight='bold'))

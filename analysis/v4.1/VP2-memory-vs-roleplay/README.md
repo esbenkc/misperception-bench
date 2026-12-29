@@ -1,10 +1,10 @@
-# VP2: Prompt: naming the survey beats role-play
+# VP2: Naming the survey beats role-play
 
-**Claim.** When the prompt names the survey (memory), the answer is closer to what people said than when the model role-plays the public (people).
+**Claim.** When the prompt names the survey, the answer is closer to what people said than when the model role-plays the public.
 
-**How we test.** Paired per row: |people − H| − |memory − H|.
+**How we test.** Tests whether `|people − H| − |memory − H|` is positive.
 
-**Caveat.** If memory wins, part of the "simulation" is recall of the published survey. 95% cluster bootstrap over questions; the same draws for every model, so shared questions are in the interval.
+**Caveat.** If memory wins, part of the "simulation" is recall of the published survey. 95% cluster bootstrap over questions; the same bootstrap draws for every model, so the questions models share are inside the interval.
 
 **Data and code.** `result.json` holds the numbers behind this card (sliced from `../code/out/data.json`). Rebuild with `python3 analysis/v4.1/code/build.py` from the repo root.
 

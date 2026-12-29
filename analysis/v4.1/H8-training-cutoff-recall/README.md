@@ -1,10 +1,10 @@
-# H8: Training cutoff: recall helps more for older surveys
+# H8: Recall helps more for older surveys
 
-**Claim.** If models remember published surveys, naming the survey (memory prompt) should help more for surveys fielded before their training cutoff.
+**Claim.** Models that remember published surveys should benefit more from the memory prompt for surveys that were fielded before their training cutoff.
 
-**How we test.** Memory gain = |people − H| − |memory − H|. Compare surveys fielded by 2023 with 2025-26 (a proxy for after cutoff).
+**How we test.** We test this hypothesis by measuring memory gain, defined as `|people − H| − |memory − H|`. We compare surveys fielded by 2023 with surveys fielded in 2025-26, as a proxy for after the cutoff.
 
-**Caveat.** Recent surveys are only 4 studies, mostly KCL 2026, so year and study are confounded. Real cutoffs are not public. 95% cluster bootstrap over questions; the same draws for every model, so shared questions are in the interval.
+**Caveat.** Recent surveys are only 4 studies, mostly KCL 2026, so year and study are confounded. Real cutoffs are not public. 95% cluster bootstrap over questions; the same bootstrap draws for every model, so the questions models share are inside the interval.
 
 **Data and code.** `result.json` holds the numbers behind this card (sliced from `../code/out/data.json`). Rebuild with `python3 analysis/v4.1/code/build.py` from the repo root.
 

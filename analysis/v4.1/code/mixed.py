@@ -1,4 +1,4 @@
-"""Linear mixed model on v4.1 (Ovn 27/12, #4935): Esben+Tanya's grouping variables.
+"""Linear mixed model on v4.1: Esben+Tanya's grouping variables.
 Outcome: |answer - reference| in pp (reference = target_pct for that prompt: T for plain/official, H for memory/people/predict).
 Fixed: model, question_type, prompt (+ model x prompt). Random: study (survey_id) intercept, country as variance component.
 Excludes held records and climate surveys. Repeat 1 only. Working tool, not paper numbers."""

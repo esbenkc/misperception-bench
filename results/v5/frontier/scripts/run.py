@@ -1,4 +1,4 @@
-# Odin #5786: frontier models on Tanya's V5 tasks (origin/v5 @ 3052ab8), repeat 1 only.
+# frontier models on Tanya's V5 tasks (origin/v5 @ 3052ab8), repeat 1 only.
 # Uses her parse() and her guess follow-up from scripts/v5/worker.py unchanged; only the API call differs.
 # Opus 5.5 and Carbon go direct (Ovn's direct.py, effort low). Astra goes through OpenRouter (OpenAI account has no credits), effort minimal.
 # Output: out/<model>.jsonl in her worker row format plus usage. Resume-safe. Stops at the model cap or when api-spend.csv total >= $900.
