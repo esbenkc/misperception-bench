@@ -8,7 +8,8 @@ ZEROS = {}
 for m in MODELS:
     nn = [i for i, v in ans[m].items() if v is not None and fmt(tasks[i]) == "number" and tasks[i]["prompt"] in ("memory", "predict", "plain")]
     ZEROS[m] = sum(ans[m][i][0] == 0 for i in nn) / max(1, len(nn))
-NUMM = [m for m in FULLM if ZEROS[m] < 0.2]  # includes Carbon (its numeric answers are not bare zeros); Carbon flagged by its own n
+# Argon has no full Stance run, so it is below the 95% coverage line, but it ran every Memory task, and H1, H5 and H7 read only the Memory prompt.
+NUMM = [m for m in MODELS if (m in FULLM or m == "Argon") and ZEROS[m] < 0.2]  # includes Carbon (its numeric answers are not bare zeros); Carbon flagged by its own n
 SEED = 6359; B = 1000
 lg = lambda p: math.log(min(max(p, .5), 99.5) / (100 - min(max(p, .5), 99.5)))
 def ci(xs):
