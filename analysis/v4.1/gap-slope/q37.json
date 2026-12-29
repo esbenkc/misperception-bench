@@ -1,0 +1,35 @@
+{
+ "in_cut": 98,
+ "in_qtype": {
+  "Second-order belief": 13,
+  "Statistical belief": 85
+ },
+ "in_units_by_study": {
+  "annenberg_civics": 1,
+  "burden_ono_2020": 2,
+  "bursztyn_2024_gender_norms": 4,
+  "esri_2025_ireland": 5,
+  "ipsos_ageing_2025": 1,
+  "ipsos_perils_2020_causes_of_death_deck": 6,
+  "ipsos_perils_2024_report": 3,
+  "kcl_mistaken_britain_2026": 28,
+  "meta_gender_equality_2020_2021": 4,
+  "yougov_2022_group_shares": 44
+ },
+ "out": 37,
+ "out_qtype": {
+  "Second-order belief": 27,
+  "Statistical belief": 10
+ },
+ "out_rows_by_study": {
+  "esri_2025_ireland": 1,
+  "kcl_mistaken_britain_2026": 64,
+  "moreincommon": 51
+ },
+ "out_units_by_study": {
+  "esri_2025_ireland": 1,
+  "kcl_mistaken_britain_2026": 9,
+  "moreincommon": 27
+ },
+ "units": 135
+}

@@ -1,0 +1,194 @@
+{
+ "GLM": {
+  "all": {
+   "n": 1436,
+   "units": 136,
+   "slope": 0.286,
+   "ci": [
+    0.157,
+    0.438
+   ],
+   "excludes0": true,
+   "draws": 1000
+  },
+  "sub": {
+   "n": 1252,
+   "units": 98,
+   "slope": 0.255,
+   "ci": [
+    0.108,
+    0.404
+   ],
+   "excludes0": true,
+   "draws": 1000
+  }
+ },
+ "DeepSeek": {
+  "all": {
+   "n": 1438,
+   "units": 137,
+   "slope": 0.16,
+   "ci": [
+    -0.101,
+    0.449
+   ],
+   "excludes0": false,
+   "draws": 1000
+  },
+  "sub": {
+   "n": 1253,
+   "units": 98,
+   "slope": 0.151,
+   "ci": [
+    -0.152,
+    0.5
+   ],
+   "excludes0": false,
+   "draws": 1000
+  }
+ },
+ "Qwen4": {
+  "all": {
+   "n": 1436,
+   "units": 137,
+   "slope": -0.051,
+   "ci": [
+    -0.128,
+    0.077
+   ],
+   "excludes0": false,
+   "draws": 1000
+  },
+  "sub": {
+   "n": 1251,
+   "units": 98,
+   "slope": -0.062,
+   "ci": [
+    -0.142,
+    0.08
+   ],
+   "excludes0": false,
+   "draws": 1000
+  }
+ },
+ "SEA-LION": {
+  "all": {
+   "n": 1398,
+   "units": 132,
+   "slope": 0.151,
+   "ci": [
+    -0.036,
+    0.355
+   ],
+   "excludes0": false,
+   "draws": 1000
+  },
+  "sub": {
+   "n": 1253,
+   "units": 98,
+   "slope": 0.049,
+   "ci": [
+    -0.164,
+    0.241
+   ],
+   "excludes0": false,
+   "draws": 1000
+  }
+ },
+ "LFM2.5": {
+  "all": {
+   "n": 1384,
+   "units": 137,
+   "slope": 0.106,
+   "ci": [
+    -0.068,
+    0.272
+   ],
+   "excludes0": false,
+   "draws": 1000
+  },
+  "sub": {
+   "n": 1235,
+   "units": 98,
+   "slope": 0.09,
+   "ci": [
+    -0.068,
+    0.237
+   ],
+   "excludes0": false,
+   "draws": 1000
+  }
+ },
+ "gpt-oss-120B": {
+  "all": {
+   "n": 1427,
+   "units": 137,
+   "slope": 0.03,
+   "ci": [
+    -0.095,
+    0.173
+   ],
+   "excludes0": false,
+   "draws": 1000
+  },
+  "sub": {
+   "n": 1242,
+   "units": 98,
+   "slope": 0.037,
+   "ci": [
+    -0.08,
+    0.195
+   ],
+   "excludes0": false,
+   "draws": 1000
+  }
+ },
+ "gpt-oss-20B": {
+  "all": {
+   "n": 1433,
+   "units": 137,
+   "slope": 0.042,
+   "ci": [
+    -0.197,
+    0.306
+   ],
+   "excludes0": false,
+   "draws": 1000
+  },
+  "sub": {
+   "n": 1251,
+   "units": 97,
+   "slope": 0.043,
+   "ci": [
+    -0.257,
+    0.38
+   ],
+   "excludes0": false,
+   "draws": 1000
+  }
+ },
+ "Nemotron": {
+  "all": {
+   "n": 675,
+   "units": 95,
+   "slope": 0.105,
+   "ci": [
+    -0.037,
+    0.264
+   ],
+   "excludes0": false,
+   "draws": 1000
+  },
+  "sub": {
+   "n": 509,
+   "units": 64,
+   "slope": 0.049,
+   "ci": [
+    -0.102,
+    0.221
+   ],
+   "excludes0": false,
+   "draws": 1000
+  }
+ }
+}

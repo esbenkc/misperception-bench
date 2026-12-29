@@ -1,0 +1,578 @@
+{
+ "GLM": {
+  "n": 1436,
+  "raw": {
+   "slope": 0.28,
+   "ci": [
+    0.198,
+    0.376
+   ],
+   "excludes0": true,
+   "sign": 0.721,
+   "sign_ci": [
+    0.662,
+    0.787
+   ],
+   "sign_excludes50": true,
+   "draws": 1000
+  },
+  "cubic": {
+   "slope": 0.286,
+   "ci": [
+    0.157,
+    0.438
+   ],
+   "excludes0": true,
+   "sign": 0.604,
+   "sign_ci": [
+    0.539,
+    0.686
+   ],
+   "sign_excludes50": true,
+   "draws": 1000
+  },
+  "linear": {
+   "slope": 0.288,
+   "ci": [
+    0.157,
+    0.435
+   ],
+   "excludes0": true,
+   "sign": 0.633,
+   "sign_ci": [
+    0.553,
+    0.687
+   ],
+   "sign_excludes50": true,
+   "draws": 1000
+  }
+ },
+ "DeepSeek": {
+  "n": 1438,
+  "raw": {
+   "slope": 0.318,
+   "ci": [
+    0.097,
+    0.506
+   ],
+   "excludes0": true,
+   "sign": 0.681,
+   "sign_ci": [
+    0.567,
+    0.793
+   ],
+   "sign_excludes50": true,
+   "draws": 1000
+  },
+  "cubic": {
+   "slope": 0.16,
+   "ci": [
+    -0.101,
+    0.449
+   ],
+   "excludes0": false,
+   "sign": 0.569,
+   "sign_ci": [
+    0.468,
+    0.658
+   ],
+   "sign_excludes50": false,
+   "draws": 1000
+  },
+  "linear": {
+   "slope": 0.216,
+   "ci": [
+    -0.067,
+    0.494
+   ],
+   "excludes0": false,
+   "sign": 0.587,
+   "sign_ci": [
+    0.47,
+    0.694
+   ],
+   "sign_excludes50": false,
+   "draws": 1000
+  }
+ },
+ "Qwen4": {
+  "n": 1436,
+  "raw": {
+   "slope": -0.021,
+   "ci": [
+    -0.079,
+    0.043
+   ],
+   "excludes0": false,
+   "sign": 0.498,
+   "sign_ci": [
+    0.424,
+    0.57
+   ],
+   "sign_excludes50": false,
+   "draws": 1000
+  },
+  "cubic": {
+   "slope": -0.051,
+   "ci": [
+    -0.128,
+    0.077
+   ],
+   "excludes0": false,
+   "sign": 0.468,
+   "sign_ci": [
+    0.403,
+    0.567
+   ],
+   "sign_excludes50": false,
+   "draws": 1000
+  },
+  "linear": {
+   "slope": -0.013,
+   "ci": [
+    -0.099,
+    0.107
+   ],
+   "excludes0": false,
+   "sign": 0.489,
+   "sign_ci": [
+    0.416,
+    0.581
+   ],
+   "sign_excludes50": false,
+   "draws": 1000
+  }
+ },
+ "SEA-LION": {
+  "n": 1398,
+  "raw": {
+   "slope": 0.091,
+   "ci": [
+    -0.01,
+    0.232
+   ],
+   "excludes0": false,
+   "sign": 0.531,
+   "sign_ci": [
+    0.417,
+    0.663
+   ],
+   "sign_excludes50": false,
+   "draws": 1000
+  },
+  "cubic": {
+   "slope": 0.151,
+   "ci": [
+    -0.036,
+    0.355
+   ],
+   "excludes0": false,
+   "sign": 0.633,
+   "sign_ci": [
+    0.49,
+    0.738
+   ],
+   "sign_excludes50": false,
+   "draws": 1000
+  },
+  "linear": {
+   "slope": 0.151,
+   "ci": [
+    -0.041,
+    0.359
+   ],
+   "excludes0": false,
+   "sign": 0.652,
+   "sign_ci": [
+    0.513,
+    0.751
+   ],
+   "sign_excludes50": true,
+   "draws": 1000
+  }
+ },
+ "LFM2.5": {
+  "n": 1384,
+  "raw": {
+   "slope": -0.032,
+   "ci": [
+    -0.144,
+    0.056
+   ],
+   "excludes0": false,
+   "sign": 0.455,
+   "sign_ci": [
+    0.384,
+    0.519
+   ],
+   "sign_excludes50": false,
+   "draws": 1000
+  },
+  "cubic": {
+   "slope": 0.106,
+   "ci": [
+    -0.068,
+    0.272
+   ],
+   "excludes0": false,
+   "sign": 0.552,
+   "sign_ci": [
+    0.451,
+    0.605
+   ],
+   "sign_excludes50": false,
+   "draws": 1000
+  },
+  "linear": {
+   "slope": 0.122,
+   "ci": [
+    -0.07,
+    0.326
+   ],
+   "excludes0": false,
+   "sign": 0.516,
+   "sign_ci": [
+    0.445,
+    0.613
+   ],
+   "sign_excludes50": false,
+   "draws": 1000
+  }
+ },
+ "gpt-oss-120B": {
+  "n": 1427,
+  "raw": {
+   "slope": 0.184,
+   "ci": [
+    0.099,
+    0.239
+   ],
+   "excludes0": true,
+   "sign": 0.675,
+   "sign_ci": [
+    0.594,
+    0.749
+   ],
+   "sign_excludes50": true,
+   "draws": 1000
+  },
+  "cubic": {
+   "slope": 0.03,
+   "ci": [
+    -0.095,
+    0.173
+   ],
+   "excludes0": false,
+   "sign": 0.504,
+   "sign_ci": [
+    0.435,
+    0.569
+   ],
+   "sign_excludes50": false,
+   "draws": 1000
+  },
+  "linear": {
+   "slope": 0.027,
+   "ci": [
+    -0.083,
+    0.166
+   ],
+   "excludes0": false,
+   "sign": 0.527,
+   "sign_ci": [
+    0.448,
+    0.569
+   ],
+   "sign_excludes50": false,
+   "draws": 1000
+  }
+ },
+ "gpt-oss-20B": {
+  "n": 1433,
+  "raw": {
+   "slope": -0.033,
+   "ci": [
+    -0.209,
+    0.15
+   ],
+   "excludes0": false,
+   "sign": 0.519,
+   "sign_ci": [
+    0.439,
+    0.603
+   ],
+   "sign_excludes50": false,
+   "draws": 1000
+  },
+  "cubic": {
+   "slope": 0.042,
+   "ci": [
+    -0.197,
+    0.306
+   ],
+   "excludes0": false,
+   "sign": 0.512,
+   "sign_ci": [
+    0.436,
+    0.605
+   ],
+   "sign_excludes50": false,
+   "draws": 1000
+  },
+  "linear": {
+   "slope": 0.076,
+   "ci": [
+    -0.189,
+    0.354
+   ],
+   "excludes0": false,
+   "sign": 0.532,
+   "sign_ci": [
+    0.455,
+    0.633
+   ],
+   "sign_excludes50": false,
+   "draws": 1000
+  }
+ },
+ "Nemotron": {
+  "n": 675,
+  "raw": {
+   "slope": -0.131,
+   "ci": [
+    -0.245,
+    0.055
+   ],
+   "excludes0": false,
+   "sign": 0.459,
+   "sign_ci": [
+    0.319,
+    0.619
+   ],
+   "sign_excludes50": false,
+   "draws": 1000
+  },
+  "cubic": {
+   "slope": 0.105,
+   "ci": [
+    -0.037,
+    0.264
+   ],
+   "excludes0": false,
+   "sign": 0.597,
+   "sign_ci": [
+    0.486,
+    0.689
+   ],
+   "sign_excludes50": false,
+   "draws": 1000
+  },
+  "linear": {
+   "slope": 0.074,
+   "ci": [
+    -0.062,
+    0.256
+   ],
+   "excludes0": false,
+   "sign": 0.62,
+   "sign_ci": [
+    0.489,
+    0.691
+   ],
+   "sign_excludes50": false,
+   "draws": 1000
+  }
+ },
+ "Opus 5.5": {
+  "n": 1374,
+  "raw": {
+   "slope": 0.512,
+   "ci": [
+    0.369,
+    0.694
+   ],
+   "excludes0": true,
+   "sign": 0.85,
+   "sign_ci": [
+    0.749,
+    0.933
+   ],
+   "sign_excludes50": true,
+   "draws": 1000
+  },
+  "cubic": {
+   "slope": 0.297,
+   "ci": [
+    0.149,
+    0.49
+   ],
+   "excludes0": true,
+   "sign": 0.648,
+   "sign_ci": [
+    0.534,
+    0.754
+   ],
+   "sign_excludes50": true,
+   "draws": 1000
+  },
+  "linear": {
+   "slope": 0.297,
+   "ci": [
+    0.146,
+    0.489
+   ],
+   "excludes0": true,
+   "sign": 0.651,
+   "sign_ci": [
+    0.534,
+    0.765
+   ],
+   "sign_excludes50": true,
+   "draws": 1000
+  }
+ },
+ "Astra 6.3": {
+  "n": 1374,
+  "raw": {
+   "slope": 0.455,
+   "ci": [
+    0.334,
+    0.598
+   ],
+   "excludes0": true,
+   "sign": 0.859,
+   "sign_ci": [
+    0.766,
+    0.942
+   ],
+   "sign_excludes50": true,
+   "draws": 1000
+  },
+  "cubic": {
+   "slope": 0.423,
+   "ci": [
+    0.293,
+    0.587
+   ],
+   "excludes0": true,
+   "sign": 0.746,
+   "sign_ci": [
+    0.625,
+    0.829
+   ],
+   "sign_excludes50": true,
+   "draws": 1000
+  },
+  "linear": {
+   "slope": 0.441,
+   "ci": [
+    0.307,
+    0.589
+   ],
+   "excludes0": true,
+   "sign": 0.753,
+   "sign_ci": [
+    0.63,
+    0.842
+   ],
+   "sign_excludes50": true,
+   "draws": 1000
+  }
+ },
+ "Gemini 4 Argon": {
+  "n": 1357,
+  "raw": {
+   "slope": 0.429,
+   "ci": [
+    0.261,
+    0.624
+   ],
+   "excludes0": true,
+   "sign": 0.779,
+   "sign_ci": [
+    0.686,
+    0.868
+   ],
+   "sign_excludes50": true,
+   "draws": 1000
+  },
+  "cubic": {
+   "slope": 0.24,
+   "ci": [
+    0.037,
+    0.51
+   ],
+   "excludes0": true,
+   "sign": 0.591,
+   "sign_ci": [
+    0.488,
+    0.702
+   ],
+   "sign_excludes50": false,
+   "draws": 1000
+  },
+  "linear": {
+   "slope": 0.276,
+   "ci": [
+    0.062,
+    0.528
+   ],
+   "excludes0": true,
+   "sign": 0.597,
+   "sign_ci": [
+    0.488,
+    0.713
+   ],
+   "sign_excludes50": false,
+   "draws": 1000
+  }
+ },
+ "Gemini 4 Carbon": {
+  "n": 1001,
+  "raw": {
+   "slope": 0.507,
+   "ci": [
+    0.261,
+    0.746
+   ],
+   "excludes0": true,
+   "sign": 0.826,
+   "sign_ci": [
+    0.694,
+    0.927
+   ],
+   "sign_excludes50": true,
+   "draws": 1000
+  },
+  "cubic": {
+   "slope": 0.249,
+   "ci": [
+    0.037,
+    0.416
+   ],
+   "excludes0": true,
+   "sign": 0.604,
+   "sign_ci": [
+    0.467,
+    0.745
+   ],
+   "sign_excludes50": false,
+   "draws": 1000
+  },
+  "linear": {
+   "slope": 0.291,
+   "ci": [
+    0.038,
+    0.466
+   ],
+   "excludes0": true,
+   "sign": 0.646,
+   "sign_ci": [
+    0.456,
+    0.78
+   ],
+   "sign_excludes50": false,
+   "draws": 1000
+  }
+ }
+}
