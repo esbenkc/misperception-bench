@@ -1,4 +1,4 @@
-Table 2 on v4.1 @ e93bf9d, repeat 1. * = partial run (Opus 5.5 complete; Astra 6.3 complete; Gemini 4 Argon run complete, but only 96% of answers are a bare number (the rest are prose and do not count); Gemini 4 Carbon run complete, but only 87% of answers are a bare number (the rest are prose and do not count)). ‡ = bare-0 answers removed, so n is under half of set A.
+Table 2 on v4.1 @ e93bf9d, repeat 1. ‡ = bare-0 answers removed, so n is under half of set A.
 
 | Model | λ % (A) [95%] | plain→T (A) | people→H (C) | predict→H (C) | n A / n C |
 |---|--:|--:|--:|--:|--:|

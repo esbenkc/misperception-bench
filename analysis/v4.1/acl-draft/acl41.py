@@ -88,7 +88,7 @@ part = set(data['partial'])
 FILT = set(out['meta'].get('nemotron_bare0_dropped', {}))   # bare-0 filter leaves under half of set A
 mk = lambda m: '*' if m in part else ('‡' if m in FILT else '')
 with open(H / 'table2-v41.md', 'w') as o:
-    o.write(f"Table 2 on v4.1 @ {data['commit'][:7]}, repeat 1. * = partial run ({data['fstatus']}). ‡ = bare-0 answers removed, so n is under half of set A.\n\n| Model | λ % (A) [95%] | plain→T (A) | people→H (C) | predict→H (C) | n A / n C |\n|---|--:|--:|--:|--:|--:|\n")
+    o.write(f"Table 2 on v4.1 @ {data['commit'][:7]}, repeat 1. ‡ = bare-0 answers removed, so n is under half of set A.\n\n| Model | λ % (A) [95%] | plain→T (A) | people→H (C) | predict→H (C) | n A / n C |\n|---|--:|--:|--:|--:|--:|\n")
     for m in order:
         A, C = out['models'][m]['A'], out['models'][m]['C']
         o.write(f"| {NAMES[m]}{mk(m)} | {A['inherit_slope'] * 100:.0f} [{A['slope_lo'] * 100:.0f}; {A['slope_hi'] * 100:.0f}] | {f(A['plain_err'])} | {f(C['people_err'])} | {f(C['predict_err'])} | {A['n']:,} / {C['n']:,} |\n")
