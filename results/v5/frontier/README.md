@@ -1,6 +1,6 @@
 # Frontier models on V5
 
-Three models on all 22,194 V5 tasks (`results/v5/tasks.json`, sha256 in `tasks.sha256`), repeat 1: `opus-5.5` (`claude-opus-5.5`), `astra-6.3` (`gpt-6.3-astra`) and `carbon-4` (`gemini-4-carbon`). `argon-4` (`gemini-4-argon`): 18,198 of 18,198 non-Stance tasks, and 420 of 3,996 Stance tasks (a random sample of 400, seed 1001, ids in `argon-4-stance-sample.json`, plus 20 from a cost test). Counts are in [summary.json](summary.json), written from the files.
+Three models ran on all 22,194 V5 tasks (`results/v5/tasks.json`, sha256 in `tasks.sha256`), repeat 1: `opus-5.5` (`claude-opus-5.5`), `astra-6.3` (`gpt-6.3-astra`) and `carbon-4` (`gemini-4-carbon`). A fourth model, `argon-4` (`gemini-4-argon`), is partial: 18,198 of 18,198 non-Stance tasks and 420 of 3,996 Stance tasks (a random sample of 400, seed 1001, ids in `argon-4-stance-sample.json`, plus 20 from a cost test). Counts are in [summary.json](summary.json), written from the files.
 
 | Key | Lines | Unique tasks | Duplicate lines | Valid | Memory | People | Plain | Predict | Stance | Cost in file |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
@@ -13,7 +13,7 @@ _Valid_ means the answer parses under `scripts/v5/worker.py` (`selected`), after
 
 **Duplicates.** `astra-6.3.jsonl` has 420 duplicate lines: a second runner asked finished tasks again. 267 of them hold a different answer from the first line, so they are a second sample. Every count and analysis uses unique (task, repeat) pairs and the first line for a pair.
 
-**No answer letter.** Most invalid answers are on Stance prompts, where the model must give its own position. `opus-5.5` gives no letter on 25.1% of them and `carbon-4` on 99.3%. In the analysis as a result (`analysis/v5/code/v5.json`, key `stance_refusal`). Not coded by hand.
+**No answer letter.** Most invalid answers are on Stance prompts, where the model must give its own position. `opus-5.5` gives no letter on 25.1% of them and `carbon-4` on 99.3%. In the analysis as a result (`analysis/v5/code/v5.json`, key `stance_refusal`). Not coded by hand. `argon-4` gives no answer letter on 394 of a random sample of 400 Stance tasks (98.5%, 95% Wilson interval 96.8 to 99.3); the 400 are not a full run.
 
 **Format.** One JSON object per line with `task`, `repeat`, `answer`, `values`, `first`, `followup`, `cost`, `finish`, `usage`.
 
