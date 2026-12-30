@@ -50,6 +50,58 @@
     "stance": 0.7
    },
    "cost_usd_in_file": 127.34
+  },
+  "argon-4": {
+   "lines": 18618,
+   "unique_tasks": 18618,
+   "duplicate_lines": 0,
+   "duplicates_with_another_answer": 0,
+   "coverage": "all non-Stance tasks; Stance is a random sample, not the full 3,996",
+   "non_stance": {
+    "tasks": 18198,
+    "valid": 18127,
+    "valid_pct": 99.6
+   },
+   "tasks_by_prompt": {
+    "memory": 5864,
+    "people": 5834,
+    "plain": 666,
+    "predict": 5834,
+    "stance": 420
+   },
+   "valid_by_prompt": {
+    "memory": 5824,
+    "people": 5810,
+    "plain": 663,
+    "predict": 5830,
+    "stance": 7
+   },
+   "valid_pct_by_prompt": {
+    "memory": 99.3,
+    "people": 99.6,
+    "plain": 99.5,
+    "predict": 99.9
+   },
+   "stance_sample": {
+    "ids": "argon-4-stance-sample.json",
+    "seed": 1001,
+    "n": 400,
+    "no_answer_letter": 394,
+    "no_answer_letter_pct": 98.5,
+    "wilson95_pct": [
+     96.8,
+     99.3
+    ],
+    "cost_usd": 3.68,
+    "coded_by_hand": false,
+    "projected_cost_usd_all_3996": 36.74
+   },
+   "stance_pilot_outside_sample": {
+    "n": 20,
+    "no_answer_letter": 19,
+    "note": "not in the sample rate. 19 come from a first cost test of 120 random tasks, and 1 (task 0) is the single paid test call before it. That cost test had 21 Stance tasks (19 with no answer letter); 2 of them (tasks 8812 and 19646) are also in the sample of 400 and are counted there"
+   },
+   "cost_usd_in_file": 18.02
   }
  }
 }

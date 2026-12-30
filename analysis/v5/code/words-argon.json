@@ -1,0 +1,5 @@
+{
+ "a-head": "11. Gemini 4 Argon: valid share by condition",
+ "a-intro": "Through OpenRouter, repeat 1. Argon ran all 18,198 non-Stance tasks and a random sample of 400 of the 3,996 Stance tasks (seed 1001), not a full run. It returned a valid answer on 18,127 of 18,198 non-Stance tasks (99.6%) and no answer letter on 394 of 400 Stance tasks (98.5%, 95% Wilson interval 96.8 to 99.3). Nobody coded the Stance answers by hand. Of the 71 non-Stance tasks with no valid answer, we read 12 at random: 11 are open declines (\"I cannot provide a guess\") and one is prose with no number.",
+ "a-table": "Argon is scored on the common units where it also gave a valid answer. Opus 5.5 and Astra are scored on the same units. All four intervals overlap with Opus and Astra, so the table shows no difference between them. Stance is not scored for Argon."
+}

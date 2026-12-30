@@ -8,7 +8,7 @@ REP = os.environ.get('REP', '1')   # repeat 1-5; frontier v4 rep index = REP-1; 
 from tags import tag
 
 H = pathlib.Path(__file__).resolve().parent
-# Two layouts: Ovn's work folder (src/ = git archive of the repo) or inside the repo at analysis/v4.1/code/.
+# Two layouts: a work folder (src/ = git archive of the repo) or inside the repo at analysis/v4.1/code/.
 _REPO = H.parents[2] if (len(H.parents) > 2 and (H.parents[2] / 'results/v4.1/prompts.csv').exists() and not (H / 'src').exists()) else None
 if _REPO:
     SRC = _REPO / 'results/v4.1'; SRC_COMMIT = 'e93bf9d'

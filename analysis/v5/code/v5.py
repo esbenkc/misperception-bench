@@ -1,4 +1,4 @@
-# Ovn 27/12: first v5 analysis. Tanya's origin/v5 @ 3052ab8 (22,194 tasks, 5,864 new units).
+# First v5 analysis. Tanya's origin/v5 @ 3052ab8 (22,194 tasks, 5,864 new units).
 # Models: Opus 5.5 (results/v5/frontier, repeat 1) vs DeepSeek, GPT-OSS-120B, GLM (her checkpoints, repeat 1 only).
 # Scoring follows results/v5/README.md: Memory/Predict/Plain numeric vs survey share; People/Stance = one draw per task.
 # rebuilt on Tanya's V5 release 65f745d (results/v5/combined.csv); open models = her consolidated repeat 1 (latest valid incl. retries T and recoveries R/S); frontier from results/v5/frontier.
@@ -20,16 +20,19 @@ for i, t in enumerate(tasks):
         lk[u][t["prompt"]] = i
 OPEN = [("GLM", "or-glm-5.3-flash"), ("DeepSeek", "or-deepseek-v4.1-flash"), ("GPT-OSS-120B", "or-gpt-oss-120b"), ("GPT-OSS-20B", "gpt-oss-20b"),
         ("Qwen4", "qwen4-35b-a3b"), ("SEA-LION", "sea-lion-v5-9b"), ("LFM2.5", "lfm2.5-24b-a2b"), ("Nemotron", "nemotron-3.5-bolt-e4b")]
-MODELS = [("Opus 5.5", FR / "opus-5.5.jsonl"), ("Astra", FR / "astra-6.3.jsonl"), ("Carbon", FR / "carbon-4.jsonl")] + [(n, k) for n, k in OPEN]
+MODELS = [("Opus 5.5", FR / "opus-5.5.jsonl"), ("Astra", FR / "astra-6.3.jsonl"), ("Carbon", FR / "carbon-4.jsonl"), ("Argon", FR / "argon-4.jsonl")] + [(n, k) for n, k in OPEN]
+# Argon ran all non-Stance tasks and a random sample of 400 Stance tasks (seed 1001). Stance records outside the sample (a 20-task pilot) are not read.
+ARGON_STANCE = set(json.loads((FR / "argon-4-stance-sample.json").read_text()))
 def fmt(t): return "letter" if "letters" in t else "array" if "size" in t else "number"
 ans, att, cov = {}, {}, {}
-for m, p in MODELS[:3]:
+for m, p in MODELS[:4]:
     a, at = {}, {}
     if p.exists():
         for l in p.open():
             if not l.endswith("\n"): continue
             r = json.loads(l)
             if r["repeat"] != 1 or r["task"] in a: continue
+            if m == "Argon" and tasks[r["task"]]["prompt"] == "stance" and r["task"] not in ARGON_STANCE: continue
             v, k = selected(r, tasks[r["task"]])
             a[r["task"]] = v; at[r["task"]] = k
     ans[m], att[m] = a, at
@@ -113,9 +116,10 @@ for m in MODELS:
     inv[m] = {s: dict(n=x[0], invalid=x[1]) for s, x in c.items()}
 D["invalid_by_study"] = inv
 # common unit sets: every model with 90%+ coverage must have a value
-FULL = [m for m in MODELS if cov[m] >= 0.95 * len(tasks)]  # Opus stopped at 66% (Anthropic credits, 14:37); comparisons use the units it answered
+FULL = [m for m in MODELS if cov[m] >= 0.95 * len(tasks)]
 # Carbon often gives no valid answer (61% valid overall, Stance 0.7%), so it does not gate the common unit sets; it is scored on its own valid subset below.
 SEP = ["Carbon"]
+# Argon has no full Stance run, so its coverage is below the 95% line and it is not in FULL; it is scored on its own block below.
 FULL = [m for m in FULL if m not in SEP]
 D["compared"] = FULL
 # Nemotron and LFM2.5 answer a bare 0 on ~45-50% of numeric v5 prompts (others 0.1-7%), the local-GPU artifact. They stay out of the numeric tables.
@@ -197,18 +201,19 @@ for m in MODELS:
         if tasks[i]["prompt"] != "stance": continue
         x = c[rows[tasks[i]["records"][0]]["study"]]; x[0] += 1; x[1] += v is None; tot[0] += 1; tot[1] += v is None
     if tot[0]:
-        SR[m] = dict(n=tot[0], refused=tot[1], rate=round(100 * tot[1] / tot[0], 1),
+        SR[m] = dict(n=tot[0], refused=tot[1], rate=round(100 * tot[1] / tot[0], 1), **({"sample": "random 400 of 3,996 Stance tasks, seed 1001"} if m == "Argon" else {}),
                      by_study={s: dict(n=x[0], refused=x[1], rate=round(100 * x[1] / x[0], 1)) for s, x in c.items()})
 D["stance_refusal"] = SR
 # frontier files keep the raw text: how many invalid Predict answers hold a usable array inside prose; how many Stance follow-ups gave a letter
 RAWX = {}
-for m, f in (("Opus 5.5", "opus-5.5.jsonl"), ("Astra", "astra-6.3.jsonl"), ("Carbon", "carbon-4.jsonl")):
+for m, f in (("Opus 5.5", "opus-5.5.jsonl"), ("Astra", "astra-6.3.jsonl"), ("Carbon", "carbon-4.jsonl"), ("Argon", "argon-4.jsonl")):
     if not (FR / f).exists(): continue
     c = collections.Counter(); seen = set()
     for l in (FR / f).open():
         if not l.endswith("\n"): continue
         r = json.loads(l); t = tasks[r["task"]]
         if r["task"] in seen: continue
+        if m == "Argon" and t["prompt"] == "stance" and r["task"] not in ARGON_STANCE: continue
         seen.add(r["task"])
         if t["prompt"] == "stance":
             c["stance"] += 1; c["stance_followup"] += bool(r["followup"]); c["stance_followup_valid"] += bool(r["followup"]) and r["values"] is not None
@@ -222,13 +227,16 @@ for m, f in (("Opus 5.5", "opus-5.5.jsonl"), ("Astra", "astra-6.3.jsonl"), ("Car
                 if len(v) == t["size"] and abs(sum(v) - 100) < 1e-6: c["predict_invalid_array_in_prose"] += 1; break
     RAWX[m] = dict(c)
 D["raw_checks"] = RAWX
-# Carbon block: on each table's common units, the subset where Carbon also answered; Opus and Astra on the same subset
-CB = {}
-for p, ref, cond in (("memory", H, lambda u: True), ("predict", H, lambda u: True), ("plain", T, per)):
-    base = common(p, cond); us = [u for u in base if val("Carbon", u, p) is not None]
-    CB[p] = dict(base=len(base), n=len(us), n_q=len({Q(u) for u in us}), models={m: dict(mae=round(mean_abs(m, p, ref)(us), 2), mae_ci=boot(us, mean_abs(m, p, ref))) for m in ("Carbon", "Opus 5.5", "Astra")})
-base = common("people"); us = [u for u in base if val("Carbon", u, "people") is not None]
-CB["people"] = dict(base=len(base), n=len(us), n_q=len({Q(u) for u in us}), models={m: dict(bias=round(bias(m, "people", H)(us), 2), bias_ci=boot(us, bias(m, "people", H))) for m in ("Carbon", "Opus 5.5", "Astra")})
-D["carbon"] = CB
+# Carbon and Argon blocks: on each table's common units, the subset where the model also answered; Opus and Astra on the same subset
+def block(x):
+    CB = {}
+    for p, ref, cond in (("memory", H, lambda u: True), ("predict", H, lambda u: True), ("plain", T, per)):
+        base = common(p, cond); us = [u for u in base if val(x, u, p) is not None]
+        CB[p] = dict(base=len(base), n=len(us), n_q=len({Q(u) for u in us}), models={m: dict(mae=round(mean_abs(m, p, ref)(us), 2), mae_ci=boot(us, mean_abs(m, p, ref))) for m in (x, "Opus 5.5", "Astra")})
+    base = common("people"); us = [u for u in base if val(x, u, "people") is not None]
+    CB["people"] = dict(base=len(base), n=len(us), n_q=len({Q(u) for u in us}), models={m: dict(bias=round(bias(m, "people", H)(us), 2), bias_ci=boot(us, bias(m, "people", H))) for m in (x, "Opus 5.5", "Astra")})
+    return CB
+D["carbon"] = block("Carbon")
+D["argon"] = block("Argon")
 json.dump(D, open(pathlib.Path(__file__).parent / "v5.json", "w"), indent=1, ensure_ascii=False)
 print(json.dumps({k: D[k] for k in ("coverage", "compared")}))

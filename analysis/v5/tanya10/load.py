@@ -8,7 +8,8 @@ sys.path.insert(0, str(REPO / "scripts/v5"))
 from worker import selected
 tasks = json.loads((REPO / "results/v5/tasks.json").read_text())
 OPEN = ['gpt-oss-20b', 'nemotron-3.5-bolt-e4b', 'qwen4-35b-a3b', 'lfm2.5-24b-a2b', 'sea-lion-v5-9b', 'or-gpt-oss-120b', 'or-glm-5.3-flash', 'or-deepseek-v4.1-flash']
-FRONT = {"opus-5.5": "Opus 5.5", "astra-6.3": "Astra", "carbon-4": "Carbon"}
+FRONT = {"opus-5.5": "Opus 5.5", "astra-6.3": "Astra", "carbon-4": "Carbon", "argon-4": "Argon"}
+# Argon has Stance answers for a random sample of 400 tasks only (6 answer letters), so its Stance answers are not read here: T5 and T6 get no Argon row.
 fa, dups = {}, {}
 for k in FRONT:
     a, seen, d = {}, {}, collections.Counter()
@@ -22,6 +23,7 @@ for k in FRONT:
             if json.dumps(seen[key]) != json.dumps(sel): d["dup_differs"] += 1
             continue
         seen[key] = sel
+        if k == "argon-4" and tasks[r["task"]]["prompt"] == "stance": continue
         if r["repeat"] == 1: a[r["task"]] = sel
     fa[k], dups[k] = a, dict(d)
 # v4 / v4.1 rows: dash41 answers (repeat 1)
