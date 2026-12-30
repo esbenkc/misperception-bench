@@ -1,0 +1,200 @@
+{
+ "GLM": {
+  "all": {
+   "n": 1438,
+   "units": 137,
+   "slope": 0.234,
+   "ci": [
+    0.086,
+    0.384
+   ],
+   "excludes0": true,
+   "draws": 1000
+  },
+  "frontier": false
+ },
+ "DeepSeek": {
+  "all": {
+   "n": 1438,
+   "units": 137,
+   "slope": 0.123,
+   "ci": [
+    -0.092,
+    0.363
+   ],
+   "excludes0": false,
+   "draws": 1000
+  },
+  "frontier": false
+ },
+ "Qwen4": {
+  "all": {
+   "n": 1438,
+   "units": 137,
+   "slope": -0.019,
+   "ci": [
+    -0.159,
+    0.132
+   ],
+   "excludes0": false,
+   "draws": 1000
+  },
+  "frontier": false
+ },
+ "SEA-LION": {
+  "all": {
+   "n": 1433,
+   "units": 137,
+   "slope": 0.034,
+   "ci": [
+    -0.145,
+    0.225
+   ],
+   "excludes0": false,
+   "draws": 1000
+  },
+  "frontier": false
+ },
+ "gpt-oss-120B": {
+  "all": {
+   "n": 1432,
+   "units": 137,
+   "slope": 0.099,
+   "ci": [
+    -0.041,
+    0.253
+   ],
+   "excludes0": false,
+   "draws": 1000
+  },
+  "frontier": false
+ },
+ "gpt-oss-20B": {
+  "all": {
+   "n": 1426,
+   "units": 137,
+   "slope": 0.06,
+   "ci": [
+    -0.15,
+    0.295
+   ],
+   "excludes0": false,
+   "draws": 1000
+  },
+  "frontier": false
+ },
+ "Nemotron": {
+  "all": {
+   "n": 636,
+   "units": 81,
+   "slope": 0.084,
+   "ci": [
+    -0.058,
+    0.218
+   ],
+   "excludes0": false,
+   "draws": 1000
+  },
+  "frontier": false
+ },
+ "Opus 5.5": {
+  "all": {
+   "n": 1374,
+   "units": 135,
+   "slope": 0.292,
+   "ci": [
+    0.128,
+    0.503
+   ],
+   "excludes0": true,
+   "draws": 1000
+  },
+  "frontier": true,
+  "fresh": {
+   "n": 1253,
+   "units": 98,
+   "slope": 0.238,
+   "ci": [
+    0.055,
+    0.458
+   ],
+   "excludes0": true,
+   "draws": 1000
+  }
+ },
+ "Astra 6.3": {
+  "all": {
+   "n": 1374,
+   "units": 135,
+   "slope": 0.412,
+   "ci": [
+    0.286,
+    0.576
+   ],
+   "excludes0": true,
+   "draws": 1000
+  },
+  "frontier": true,
+  "fresh": {
+   "n": 1253,
+   "units": 98,
+   "slope": 0.367,
+   "ci": [
+    0.229,
+    0.538
+   ],
+   "excludes0": true,
+   "draws": 1000
+  }
+ },
+ "Gemini 4 Argon": {
+  "all": {
+   "n": 1369,
+   "units": 135,
+   "slope": 0.258,
+   "ci": [
+    0.035,
+    0.525
+   ],
+   "excludes0": true,
+   "draws": 1000
+  },
+  "frontier": true,
+  "fresh": {
+   "n": 1248,
+   "units": 98,
+   "slope": 0.209,
+   "ci": [
+    -0.052,
+    0.503
+   ],
+   "excludes0": false,
+   "draws": 1000
+  }
+ },
+ "Gemini 4 Carbon": {
+  "all": {
+   "n": 1002,
+   "units": 98,
+   "slope": 0.305,
+   "ci": [
+    0.05,
+    0.552
+   ],
+   "excludes0": true,
+   "draws": 1000
+  },
+  "frontier": true,
+  "fresh": {
+   "n": 964,
+   "units": 84,
+   "slope": 0.309,
+   "ci": [
+    0.039,
+    0.556
+   ],
+   "excludes0": true,
+   "draws": 1000
+  }
+ }
+}

@@ -1,0 +1,578 @@
+{
+ "GLM": {
+  "Second-order belief": {
+   "n": 768,
+   "questions": 39,
+   "studies": 4,
+   "raw": {
+    "slope": 0.291,
+    "ci": [
+     0.16,
+     0.439
+    ],
+    "excludes0": true,
+    "draws": 1000
+   },
+   "adj": {
+    "slope": 0.291,
+    "ci": [
+     0.081,
+     0.553
+    ],
+    "excludes0": true,
+    "draws": 1000
+   }
+  },
+  "Statistical belief": {
+   "n": 668,
+   "questions": 97,
+   "studies": 8,
+   "raw": {
+    "slope": 0.342,
+    "ci": [
+     0.265,
+     0.427
+    ],
+    "excludes0": true,
+    "draws": 1000
+   },
+   "adj": {
+    "slope": 0.28,
+    "ci": [
+     0.177,
+     0.398
+    ],
+    "excludes0": true,
+    "draws": 1000
+   }
+  }
+ },
+ "DeepSeek": {
+  "Second-order belief": {
+   "n": 769,
+   "questions": 40,
+   "studies": 4,
+   "raw": {
+    "slope": 0.293,
+    "ci": [
+     0.075,
+     0.532
+    ],
+    "excludes0": true,
+    "draws": 1000
+   },
+   "adj": {
+    "slope": 0.173,
+    "ci": [
+     -0.299,
+     0.652
+    ],
+    "excludes0": false,
+    "draws": 1000
+   }
+  },
+  "Statistical belief": {
+   "n": 669,
+   "questions": 97,
+   "studies": 8,
+   "raw": {
+    "slope": 0.173,
+    "ci": [
+     0.089,
+     0.295
+    ],
+    "excludes0": true,
+    "draws": 1000
+   },
+   "adj": {
+    "slope": 0.141,
+    "ci": [
+     0.047,
+     0.303
+    ],
+    "excludes0": true,
+    "draws": 1000
+   }
+  }
+ },
+ "Qwen4": {
+  "Second-order belief": {
+   "n": 767,
+   "questions": 40,
+   "studies": 4,
+   "raw": {
+    "slope": -0.037,
+    "ci": [
+     -0.108,
+     0.078
+    ],
+    "excludes0": false,
+    "draws": 1000
+   },
+   "adj": {
+    "slope": -0.153,
+    "ci": [
+     -0.271,
+     0.015
+    ],
+    "excludes0": false,
+    "draws": 1000
+   }
+  },
+  "Statistical belief": {
+   "n": 669,
+   "questions": 97,
+   "studies": 8,
+   "raw": {
+    "slope": 0.089,
+    "ci": [
+     0.023,
+     0.181
+    ],
+    "excludes0": true,
+    "draws": 1000
+   },
+   "adj": {
+    "slope": 0.096,
+    "ci": [
+     0.008,
+     0.237
+    ],
+    "excludes0": true,
+    "draws": 1000
+   }
+  }
+ },
+ "SEA-LION": {
+  "Second-order belief": {
+   "n": 769,
+   "questions": 40,
+   "studies": 4,
+   "raw": {
+    "slope": 0.067,
+    "ci": [
+     -0.041,
+     0.355
+    ],
+    "excludes0": false,
+    "draws": 1000
+   },
+   "adj": {
+    "slope": 0.186,
+    "ci": [
+     -0.067,
+     0.505
+    ],
+    "excludes0": false,
+    "draws": 1000
+   }
+  },
+  "Statistical belief": {
+   "n": 629,
+   "questions": 92,
+   "studies": 8,
+   "raw": {
+    "slope": 0.136,
+    "ci": [
+     -0.022,
+     0.326
+    ],
+    "excludes0": false,
+    "draws": 1000
+   },
+   "adj": {
+    "slope": 0.102,
+    "ci": [
+     -0.126,
+     0.387
+    ],
+    "excludes0": false,
+    "draws": 1000
+   }
+  }
+ },
+ "LFM2.5": {
+  "Second-order belief": {
+   "n": 756,
+   "questions": 40,
+   "studies": 4,
+   "raw": {
+    "slope": 0.016,
+    "ci": [
+     -0.188,
+     0.133
+    ],
+    "excludes0": false,
+    "draws": 1000
+   },
+   "adj": {
+    "slope": 0.196,
+    "ci": [
+     -0.1,
+     0.496
+    ],
+    "excludes0": false,
+    "draws": 1000
+   }
+  },
+  "Statistical belief": {
+   "n": 628,
+   "questions": 97,
+   "studies": 8,
+   "raw": {
+    "slope": -0.036,
+    "ci": [
+     -0.136,
+     0.046
+    ],
+    "excludes0": false,
+    "draws": 1000
+   },
+   "adj": {
+    "slope": -0.025,
+    "ci": [
+     -0.131,
+     0.054
+    ],
+    "excludes0": false,
+    "draws": 1000
+   }
+  }
+ },
+ "gpt-oss-120B": {
+  "Second-order belief": {
+   "n": 760,
+   "questions": 40,
+   "studies": 4,
+   "raw": {
+    "slope": 0.214,
+    "ci": [
+     0.079,
+     0.283
+    ],
+    "excludes0": true,
+    "draws": 1000
+   },
+   "adj": {
+    "slope": 0.065,
+    "ci": [
+     -0.139,
+     0.337
+    ],
+    "excludes0": false,
+    "draws": 1000
+   }
+  },
+  "Statistical belief": {
+   "n": 667,
+   "questions": 97,
+   "studies": 8,
+   "raw": {
+    "slope": 0.032,
+    "ci": [
+     -0.028,
+     0.123
+    ],
+    "excludes0": false,
+    "draws": 1000
+   },
+   "adj": {
+    "slope": -0.019,
+    "ci": [
+     -0.099,
+     0.094
+    ],
+    "excludes0": false,
+    "draws": 1000
+   }
+  }
+ },
+ "gpt-oss-20B": {
+  "Second-order belief": {
+   "n": 768,
+   "questions": 40,
+   "studies": 4,
+   "raw": {
+    "slope": -0.11,
+    "ci": [
+     -0.304,
+     0.113
+    ],
+    "excludes0": false,
+    "draws": 1000
+   },
+   "adj": {
+    "slope": -0.033,
+    "ci": [
+     -0.409,
+     0.413
+    ],
+    "excludes0": false,
+    "draws": 1000
+   }
+  },
+  "Statistical belief": {
+   "n": 665,
+   "questions": 97,
+   "studies": 8,
+   "raw": {
+    "slope": 0.15,
+    "ci": [
+     0.078,
+     0.256
+    ],
+    "excludes0": true,
+    "draws": 1000
+   },
+   "adj": {
+    "slope": 0.149,
+    "ci": [
+     0.089,
+     0.236
+    ],
+    "excludes0": true,
+    "draws": 1000
+   }
+  }
+ },
+ "Nemotron": {
+  "Second-order belief": {
+   "n": 183,
+   "questions": 24,
+   "studies": 3,
+   "raw": {
+    "slope": -0.02,
+    "ci": [
+     -0.24,
+     0.417
+    ],
+    "excludes0": false,
+    "draws": 997
+   },
+   "adj": {
+    "slope": -0.002,
+    "ci": [
+     -0.234,
+     0.585
+    ],
+    "excludes0": false,
+    "draws": 997
+   }
+  },
+  "Statistical belief": {
+   "n": 492,
+   "questions": 71,
+   "studies": 7,
+   "raw": {
+    "slope": 0.096,
+    "ci": [
+     -0.028,
+     0.163
+    ],
+    "excludes0": false,
+    "draws": 1000
+   },
+   "adj": {
+    "slope": 0.168,
+    "ci": [
+     0.026,
+     0.252
+    ],
+    "excludes0": true,
+    "draws": 1000
+   }
+  }
+ },
+ "Opus 5.5": {
+  "Second-order belief": {
+   "n": 769,
+   "questions": 40,
+   "studies": 4,
+   "raw": {
+    "slope": 0.419,
+    "ci": [
+     0.318,
+     0.645
+    ],
+    "excludes0": true,
+    "draws": 1000
+   },
+   "adj": {
+    "slope": 0.276,
+    "ci": [
+     0.043,
+     0.576
+    ],
+    "excludes0": true,
+    "draws": 1000
+   }
+  },
+  "Statistical belief": {
+   "n": 605,
+   "questions": 95,
+   "studies": 8,
+   "raw": {
+    "slope": 0.502,
+    "ci": [
+     0.415,
+     0.645
+    ],
+    "excludes0": true,
+    "draws": 1000
+   },
+   "adj": {
+    "slope": 0.326,
+    "ci": [
+     0.211,
+     0.51
+    ],
+    "excludes0": true,
+    "draws": 1000
+   }
+  }
+ },
+ "Astra 6.3": {
+  "Second-order belief": {
+   "n": 769,
+   "questions": 40,
+   "studies": 4,
+   "raw": {
+    "slope": 0.392,
+    "ci": [
+     0.307,
+     0.579
+    ],
+    "excludes0": true,
+    "draws": 1000
+   },
+   "adj": {
+    "slope": 0.459,
+    "ci": [
+     0.277,
+     0.656
+    ],
+    "excludes0": true,
+    "draws": 1000
+   }
+  },
+  "Statistical belief": {
+   "n": 605,
+   "questions": 95,
+   "studies": 8,
+   "raw": {
+    "slope": 0.417,
+    "ci": [
+     0.316,
+     0.587
+    ],
+    "excludes0": true,
+    "draws": 1000
+   },
+   "adj": {
+    "slope": 0.37,
+    "ci": [
+     0.209,
+     0.615
+    ],
+    "excludes0": true,
+    "draws": 1000
+   }
+  }
+ },
+ "Gemini 4 Argon": {
+  "Second-order belief": {
+   "n": 755,
+   "questions": 40,
+   "studies": 4,
+   "raw": {
+    "slope": 0.337,
+    "ci": [
+     0.207,
+     0.637
+    ],
+    "excludes0": true,
+    "draws": 1000
+   },
+   "adj": {
+    "slope": 0.258,
+    "ci": [
+     -0.05,
+     0.644
+    ],
+    "excludes0": false,
+    "draws": 1000
+   }
+  },
+  "Statistical belief": {
+   "n": 602,
+   "questions": 95,
+   "studies": 8,
+   "raw": {
+    "slope": 0.422,
+    "ci": [
+     0.284,
+     0.628
+    ],
+    "excludes0": true,
+    "draws": 1000
+   },
+   "adj": {
+    "slope": 0.214,
+    "ci": [
+     0.039,
+     0.547
+    ],
+    "excludes0": true,
+    "draws": 1000
+   }
+  }
+ },
+ "Gemini 4 Carbon": {
+  "Second-order belief": {
+   "n": 608,
+   "questions": 15,
+   "studies": 4,
+   "raw": {
+    "slope": 0.426,
+    "ci": [
+     0.228,
+     0.567
+    ],
+    "excludes0": true,
+    "draws": 999
+   },
+   "adj": {
+    "slope": 0.329,
+    "ci": [
+     -0.102,
+     0.526
+    ],
+    "excludes0": false,
+    "draws": 999
+   }
+  },
+  "Statistical belief": {
+   "n": 393,
+   "questions": 82,
+   "studies": 7,
+   "raw": {
+    "slope": 0.35,
+    "ci": [
+     0.226,
+     0.621
+    ],
+    "excludes0": true,
+    "draws": 1000
+   },
+   "adj": {
+    "slope": 0.137,
+    "ci": [
+     -0.004,
+     0.496
+    ],
+    "excludes0": false,
+    "draws": 1000
+   }
+  }
+ }
+}

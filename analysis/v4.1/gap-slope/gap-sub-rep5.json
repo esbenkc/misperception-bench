@@ -1,0 +1,170 @@
+{
+ "GLM": {
+  "all": {
+   "n": 1437,
+   "units": 137,
+   "slope": 0.269,
+   "ci": [
+    0.152,
+    0.403
+   ],
+   "excludes0": true,
+   "draws": 1000
+  },
+  "sub": {
+   "n": 1252,
+   "units": 98,
+   "slope": 0.226,
+   "ci": [
+    0.102,
+    0.353
+   ],
+   "excludes0": true,
+   "draws": 1000
+  }
+ },
+ "DeepSeek": {
+  "all": {
+   "n": 1437,
+   "units": 137,
+   "slope": 0.174,
+   "ci": [
+    -0.079,
+    0.463
+   ],
+   "excludes0": false,
+   "draws": 1000
+  },
+  "sub": {
+   "n": 1252,
+   "units": 98,
+   "slope": 0.17,
+   "ci": [
+    -0.126,
+    0.501
+   ],
+   "excludes0": false,
+   "draws": 1000
+  }
+ },
+ "Qwen4": {
+  "all": {
+   "n": 1433,
+   "units": 137,
+   "slope": -0.024,
+   "ci": [
+    -0.203,
+    0.157
+   ],
+   "excludes0": false,
+   "draws": 1000
+  },
+  "sub": {
+   "n": 1253,
+   "units": 98,
+   "slope": -0.046,
+   "ci": [
+    -0.24,
+    0.138
+   ],
+   "excludes0": false,
+   "draws": 1000
+  }
+ },
+ "SEA-LION": {
+  "all": {
+   "n": 1398,
+   "units": 132,
+   "slope": 0.041,
+   "ci": [
+    -0.12,
+    0.223
+   ],
+   "excludes0": false,
+   "draws": 1000
+  },
+  "sub": {
+   "n": 1253,
+   "units": 98,
+   "slope": 0.01,
+   "ci": [
+    -0.19,
+    0.206
+   ],
+   "excludes0": false,
+   "draws": 1000
+  }
+ },
+ "gpt-oss-120B": {
+  "all": {
+   "n": 1431,
+   "units": 137,
+   "slope": 0.025,
+   "ci": [
+    -0.113,
+    0.152
+   ],
+   "excludes0": false,
+   "draws": 1000
+  },
+  "sub": {
+   "n": 1246,
+   "units": 98,
+   "slope": 0.035,
+   "ci": [
+    -0.108,
+    0.174
+   ],
+   "excludes0": false,
+   "draws": 1000
+  }
+ },
+ "gpt-oss-20B": {
+  "all": {
+   "n": 1436,
+   "units": 137,
+   "slope": 0.008,
+   "ci": [
+    -0.325,
+    0.326
+   ],
+   "excludes0": false,
+   "draws": 1000
+  },
+  "sub": {
+   "n": 1253,
+   "units": 98,
+   "slope": -0.019,
+   "ci": [
+    -0.414,
+    0.356
+   ],
+   "excludes0": false,
+   "draws": 1000
+  }
+ },
+ "Nemotron": {
+  "all": {
+   "n": 653,
+   "units": 81,
+   "slope": 0.138,
+   "ci": [
+    0.012,
+    0.276
+   ],
+   "excludes0": true,
+   "draws": 1000
+  },
+  "sub": {
+   "n": 512,
+   "units": 63,
+   "slope": 0.069,
+   "ci": [
+    -0.073,
+    0.222
+   ],
+   "excludes0": false,
+   "draws": 1000
+  }
+ }
+}
