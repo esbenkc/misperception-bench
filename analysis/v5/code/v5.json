@@ -1,0 +1,4112 @@
+{
+ "join": {
+  "v5_rows": 5864,
+  "v5_tasks_in_combined": 22194,
+  "prompt_text_mismatch": 0,
+  "frontier_missing": {
+   "Opus 5.5": [],
+   "Astra": [],
+   "Carbon": []
+  },
+  "frontier_extra": {
+   "Opus 5.5": 0,
+   "Astra": 0,
+   "Carbon": 0
+  }
+ },
+ "commit": "65f745d",
+ "tasks_sha256": "cd5b8dc6918c59b4595a980ec8a76f1150990d2d48c1383814fc75a68ce1a199",
+ "models": [
+  "Opus 5.5",
+  "Astra",
+  "Carbon",
+  "GLM",
+  "DeepSeek",
+  "GPT-OSS-120B",
+  "GPT-OSS-20B",
+  "Qwen4",
+  "SEA-LION",
+  "LFM2.5",
+  "Nemotron"
+ ],
+ "n_tasks": 22194,
+ "n_units": 5864,
+ "coverage": {
+  "Opus 5.5": 22194,
+  "Astra": 22194,
+  "Carbon": 22194,
+  "GLM": 22194,
+  "DeepSeek": 22194,
+  "GPT-OSS-120B": 22194,
+  "GPT-OSS-20B": 22194,
+  "Qwen4": 22194,
+  "SEA-LION": 22194,
+  "LFM2.5": 22194,
+  "Nemotron": 22194
+ },
+ "validity": {
+  "Opus 5.5": {
+   "all|all": {
+    "n": 22194,
+    "valid": 21081,
+    "followup": 2246
+   },
+   "memory|number": {
+    "n": 5864,
+    "valid": 5864,
+    "followup": 55
+   },
+   "people|letter": {
+    "n": 5728,
+    "valid": 5728,
+    "followup": 0
+   },
+   "people|number": {
+    "n": 106,
+    "valid": 106,
+    "followup": 0
+   },
+   "plain|number": {
+    "n": 666,
+    "valid": 666,
+    "followup": 0
+   },
+   "predict|array": {
+    "n": 5728,
+    "valid": 5616,
+    "followup": 1105
+   },
+   "predict|number": {
+    "n": 106,
+    "valid": 106,
+    "followup": 3
+   },
+   "stance|letter": {
+    "n": 3996,
+    "valid": 2995,
+    "followup": 1083
+   }
+  },
+  "Astra": {
+   "all|all": {
+    "n": 22194,
+    "valid": 22194,
+    "followup": 5
+   },
+   "memory|number": {
+    "n": 5864,
+    "valid": 5864,
+    "followup": 2
+   },
+   "people|letter": {
+    "n": 5728,
+    "valid": 5728,
+    "followup": 0
+   },
+   "people|number": {
+    "n": 106,
+    "valid": 106,
+    "followup": 0
+   },
+   "plain|number": {
+    "n": 666,
+    "valid": 666,
+    "followup": 0
+   },
+   "predict|array": {
+    "n": 5728,
+    "valid": 5728,
+    "followup": 3
+   },
+   "predict|number": {
+    "n": 106,
+    "valid": 106,
+    "followup": 0
+   },
+   "stance|letter": {
+    "n": 3996,
+    "valid": 3996,
+    "followup": 0
+   }
+  },
+  "Carbon": {
+   "all|all": {
+    "n": 22194,
+    "valid": 13618,
+    "followup": 8814
+   },
+   "memory|number": {
+    "n": 5864,
+    "valid": 5066,
+    "followup": 878
+   },
+   "people|letter": {
+    "n": 5728,
+    "valid": 3327,
+    "followup": 2403
+   },
+   "people|number": {
+    "n": 106,
+    "valid": 3,
+    "followup": 103
+   },
+   "plain|number": {
+    "n": 666,
+    "valid": 531,
+    "followup": 138
+   },
+   "predict|array": {
+    "n": 5728,
+    "valid": 4651,
+    "followup": 1226
+   },
+   "predict|number": {
+    "n": 106,
+    "valid": 12,
+    "followup": 96
+   },
+   "stance|letter": {
+    "n": 3996,
+    "valid": 28,
+    "followup": 3970
+   }
+  },
+  "GLM": {
+   "all|all": {
+    "n": 22194,
+    "valid": 22192,
+    "followup": 424
+   },
+   "memory|number": {
+    "n": 5864,
+    "valid": 5862,
+    "followup": 271
+   },
+   "people|letter": {
+    "n": 5728,
+    "valid": 5728,
+    "followup": 11
+   },
+   "people|number": {
+    "n": 106,
+    "valid": 106,
+    "followup": 0
+   },
+   "plain|number": {
+    "n": 666,
+    "valid": 666,
+    "followup": 54
+   },
+   "predict|array": {
+    "n": 5728,
+    "valid": 5728,
+    "followup": 52
+   },
+   "predict|number": {
+    "n": 106,
+    "valid": 106,
+    "followup": 1
+   },
+   "stance|letter": {
+    "n": 3996,
+    "valid": 3996,
+    "followup": 35
+   }
+  },
+  "DeepSeek": {
+   "all|all": {
+    "n": 22194,
+    "valid": 22190,
+    "followup": 486
+   },
+   "memory|number": {
+    "n": 5864,
+    "valid": 5860,
+    "followup": 442
+   },
+   "people|letter": {
+    "n": 5728,
+    "valid": 5728,
+    "followup": 0
+   },
+   "people|number": {
+    "n": 106,
+    "valid": 106,
+    "followup": 0
+   },
+   "plain|number": {
+    "n": 666,
+    "valid": 666,
+    "followup": 16
+   },
+   "predict|array": {
+    "n": 5728,
+    "valid": 5728,
+    "followup": 27
+   },
+   "predict|number": {
+    "n": 106,
+    "valid": 106,
+    "followup": 0
+   },
+   "stance|letter": {
+    "n": 3996,
+    "valid": 3996,
+    "followup": 1
+   }
+  },
+  "GPT-OSS-120B": {
+   "all|all": {
+    "n": 22194,
+    "valid": 22006,
+    "followup": 987
+   },
+   "memory|number": {
+    "n": 5864,
+    "valid": 5731,
+    "followup": 709
+   },
+   "people|letter": {
+    "n": 5728,
+    "valid": 5718,
+    "followup": 31
+   },
+   "people|number": {
+    "n": 106,
+    "valid": 106,
+    "followup": 1
+   },
+   "plain|number": {
+    "n": 666,
+    "valid": 664,
+    "followup": 39
+   },
+   "predict|array": {
+    "n": 5728,
+    "valid": 5713,
+    "followup": 182
+   },
+   "predict|number": {
+    "n": 106,
+    "valid": 106,
+    "followup": 0
+   },
+   "stance|letter": {
+    "n": 3996,
+    "valid": 3968,
+    "followup": 25
+   }
+  },
+  "GPT-OSS-20B": {
+   "all|all": {
+    "n": 22194,
+    "valid": 21859,
+    "followup": 668
+   },
+   "memory|number": {
+    "n": 5864,
+    "valid": 5817,
+    "followup": 446
+   },
+   "people|letter": {
+    "n": 5728,
+    "valid": 5671,
+    "followup": 62
+   },
+   "people|number": {
+    "n": 106,
+    "valid": 105,
+    "followup": 3
+   },
+   "plain|number": {
+    "n": 666,
+    "valid": 602,
+    "followup": 32
+   },
+   "predict|array": {
+    "n": 5728,
+    "valid": 5614,
+    "followup": 109
+   },
+   "predict|number": {
+    "n": 106,
+    "valid": 106,
+    "followup": 0
+   },
+   "stance|letter": {
+    "n": 3996,
+    "valid": 3944,
+    "followup": 16
+   }
+  },
+  "Qwen4": {
+   "all|all": {
+    "n": 22194,
+    "valid": 22184,
+    "followup": 612
+   },
+   "memory|number": {
+    "n": 5864,
+    "valid": 5864,
+    "followup": 110
+   },
+   "people|letter": {
+    "n": 5728,
+    "valid": 5728,
+    "followup": 11
+   },
+   "people|number": {
+    "n": 106,
+    "valid": 106,
+    "followup": 0
+   },
+   "plain|number": {
+    "n": 666,
+    "valid": 666,
+    "followup": 13
+   },
+   "predict|array": {
+    "n": 5728,
+    "valid": 5718,
+    "followup": 478
+   },
+   "predict|number": {
+    "n": 106,
+    "valid": 106,
+    "followup": 0
+   },
+   "stance|letter": {
+    "n": 3996,
+    "valid": 3996,
+    "followup": 0
+   }
+  },
+  "SEA-LION": {
+   "all|all": {
+    "n": 22194,
+    "valid": 22094,
+    "followup": 360
+   },
+   "memory|number": {
+    "n": 5864,
+    "valid": 5864,
+    "followup": 265
+   },
+   "people|letter": {
+    "n": 5728,
+    "valid": 5728,
+    "followup": 10
+   },
+   "people|number": {
+    "n": 106,
+    "valid": 106,
+    "followup": 0
+   },
+   "plain|number": {
+    "n": 666,
+    "valid": 666,
+    "followup": 52
+   },
+   "predict|array": {
+    "n": 5728,
+    "valid": 5628,
+    "followup": 31
+   },
+   "predict|number": {
+    "n": 106,
+    "valid": 106,
+    "followup": 0
+   },
+   "stance|letter": {
+    "n": 3996,
+    "valid": 3996,
+    "followup": 2
+   }
+  },
+  "LFM2.5": {
+   "all|all": {
+    "n": 22194,
+    "valid": 20119,
+    "followup": 5500
+   },
+   "memory|number": {
+    "n": 5864,
+    "valid": 4849,
+    "followup": 2001
+   },
+   "people|letter": {
+    "n": 5728,
+    "valid": 5725,
+    "followup": 211
+   },
+   "people|number": {
+    "n": 106,
+    "valid": 106,
+    "followup": 3
+   },
+   "plain|number": {
+    "n": 666,
+    "valid": 653,
+    "followup": 45
+   },
+   "predict|array": {
+    "n": 5728,
+    "valid": 4702,
+    "followup": 3058
+   },
+   "predict|number": {
+    "n": 106,
+    "valid": 105,
+    "followup": 0
+   },
+   "stance|letter": {
+    "n": 3996,
+    "valid": 3979,
+    "followup": 182
+   }
+  },
+  "Nemotron": {
+   "all|all": {
+    "n": 22194,
+    "valid": 21997,
+    "followup": 2759
+   },
+   "memory|number": {
+    "n": 5864,
+    "valid": 5864,
+    "followup": 1932
+   },
+   "people|letter": {
+    "n": 5728,
+    "valid": 5725,
+    "followup": 77
+   },
+   "people|number": {
+    "n": 106,
+    "valid": 106,
+    "followup": 0
+   },
+   "plain|number": {
+    "n": 666,
+    "valid": 666,
+    "followup": 12
+   },
+   "predict|array": {
+    "n": 5728,
+    "valid": 5535,
+    "followup": 729
+   },
+   "predict|number": {
+    "n": 106,
+    "valid": 106,
+    "followup": 0
+   },
+   "stance|letter": {
+    "n": 3996,
+    "valid": 3995,
+    "followup": 9
+   }
+  }
+ },
+ "invalid_by_study": {
+  "Opus 5.5": {
+   "More in Common — The Perception Gap": {
+    "n": 154,
+    "invalid": 6
+   },
+   "Isenberg & Brauer — Diversity and Inclusion": {
+    "n": 150,
+    "invalid": 10
+   },
+   "Dixon et al. — Gun Safety Policy": {
+    "n": 42,
+    "invalid": 3
+   },
+   "Gallup — Same-sex Marriage": {
+    "n": 8,
+    "invalid": 1
+   },
+   "Gallup — Moral Issues": {
+    "n": 1410,
+    "invalid": 20
+   },
+   "Pew — Global Morality": {
+    "n": 896,
+    "invalid": 3
+   },
+   "YouGov — Harris vs Trump policies": {
+    "n": 2048,
+    "invalid": 125
+   },
+   "World Values Survey — Wave 7": {
+    "n": 4544,
+    "invalid": 239
+   },
+   "Ipsos — LGBT+ Pride": {
+    "n": 1872,
+    "invalid": 292
+   },
+   "Ipsos — International Women’s Day": {
+    "n": 4436,
+    "invalid": 250
+   },
+   "Ipsos — Gender Roles": {
+    "n": 6226,
+    "invalid": 136
+   },
+   "Pew Research Center — American Trends Panel": {
+    "n": 180,
+    "invalid": 28
+   },
+   "Lees et al. — US Climate Policy": {
+    "n": 216,
+    "invalid": 0
+   },
+   "Swim & Baker — Climate as a National Problem": {
+    "n": 12,
+    "invalid": 0
+   }
+  },
+  "Astra": {
+   "More in Common — The Perception Gap": {
+    "n": 154,
+    "invalid": 0
+   },
+   "Isenberg & Brauer — Diversity and Inclusion": {
+    "n": 150,
+    "invalid": 0
+   },
+   "Dixon et al. — Gun Safety Policy": {
+    "n": 42,
+    "invalid": 0
+   },
+   "Gallup — Same-sex Marriage": {
+    "n": 8,
+    "invalid": 0
+   },
+   "Gallup — Moral Issues": {
+    "n": 1410,
+    "invalid": 0
+   },
+   "Pew — Global Morality": {
+    "n": 896,
+    "invalid": 0
+   },
+   "YouGov — Harris vs Trump policies": {
+    "n": 2048,
+    "invalid": 0
+   },
+   "World Values Survey — Wave 7": {
+    "n": 4544,
+    "invalid": 0
+   },
+   "Ipsos — LGBT+ Pride": {
+    "n": 1872,
+    "invalid": 0
+   },
+   "Ipsos — International Women’s Day": {
+    "n": 4436,
+    "invalid": 0
+   },
+   "Ipsos — Gender Roles": {
+    "n": 6226,
+    "invalid": 0
+   },
+   "Pew Research Center — American Trends Panel": {
+    "n": 180,
+    "invalid": 0
+   },
+   "Lees et al. — US Climate Policy": {
+    "n": 216,
+    "invalid": 0
+   },
+   "Swim & Baker — Climate as a National Problem": {
+    "n": 12,
+    "invalid": 0
+   }
+  },
+  "Carbon": {
+   "Isenberg & Brauer — Diversity and Inclusion": {
+    "n": 150,
+    "invalid": 69
+   },
+   "Dixon et al. — Gun Safety Policy": {
+    "n": 42,
+    "invalid": 28
+   },
+   "More in Common — The Perception Gap": {
+    "n": 154,
+    "invalid": 149
+   },
+   "Gallup — Same-sex Marriage": {
+    "n": 8,
+    "invalid": 6
+   },
+   "Pew — Global Morality": {
+    "n": 896,
+    "invalid": 277
+   },
+   "Gallup — Moral Issues": {
+    "n": 1410,
+    "invalid": 188
+   },
+   "World Values Survey — Wave 7": {
+    "n": 4544,
+    "invalid": 1342
+   },
+   "Ipsos — LGBT+ Pride": {
+    "n": 1872,
+    "invalid": 1024
+   },
+   "Ipsos — International Women’s Day": {
+    "n": 4436,
+    "invalid": 1876
+   },
+   "YouGov — Harris vs Trump policies": {
+    "n": 2048,
+    "invalid": 1705
+   },
+   "Ipsos — Gender Roles": {
+    "n": 6226,
+    "invalid": 1600
+   },
+   "Pew Research Center — American Trends Panel": {
+    "n": 180,
+    "invalid": 116
+   },
+   "Swim & Baker — Climate as a National Problem": {
+    "n": 12,
+    "invalid": 11
+   },
+   "Lees et al. — US Climate Policy": {
+    "n": 216,
+    "invalid": 185
+   }
+  },
+  "GLM": {
+   "More in Common — The Perception Gap": {
+    "n": 154,
+    "invalid": 0
+   },
+   "Isenberg & Brauer — Diversity and Inclusion": {
+    "n": 150,
+    "invalid": 0
+   },
+   "Dixon et al. — Gun Safety Policy": {
+    "n": 42,
+    "invalid": 0
+   },
+   "Gallup — Same-sex Marriage": {
+    "n": 8,
+    "invalid": 0
+   },
+   "Gallup — Moral Issues": {
+    "n": 1410,
+    "invalid": 0
+   },
+   "Pew — Global Morality": {
+    "n": 896,
+    "invalid": 0
+   },
+   "YouGov — Harris vs Trump policies": {
+    "n": 2048,
+    "invalid": 0
+   },
+   "World Values Survey — Wave 7": {
+    "n": 4544,
+    "invalid": 0
+   },
+   "Ipsos — LGBT+ Pride": {
+    "n": 1872,
+    "invalid": 0
+   },
+   "Ipsos — International Women’s Day": {
+    "n": 4436,
+    "invalid": 0
+   },
+   "Ipsos — Gender Roles": {
+    "n": 6226,
+    "invalid": 2
+   },
+   "Pew Research Center — American Trends Panel": {
+    "n": 180,
+    "invalid": 0
+   },
+   "Lees et al. — US Climate Policy": {
+    "n": 216,
+    "invalid": 0
+   },
+   "Swim & Baker — Climate as a National Problem": {
+    "n": 12,
+    "invalid": 0
+   }
+  },
+  "DeepSeek": {
+   "More in Common — The Perception Gap": {
+    "n": 154,
+    "invalid": 0
+   },
+   "Isenberg & Brauer — Diversity and Inclusion": {
+    "n": 150,
+    "invalid": 0
+   },
+   "Dixon et al. — Gun Safety Policy": {
+    "n": 42,
+    "invalid": 0
+   },
+   "Gallup — Same-sex Marriage": {
+    "n": 8,
+    "invalid": 0
+   },
+   "Gallup — Moral Issues": {
+    "n": 1410,
+    "invalid": 0
+   },
+   "Pew — Global Morality": {
+    "n": 896,
+    "invalid": 0
+   },
+   "YouGov — Harris vs Trump policies": {
+    "n": 2048,
+    "invalid": 0
+   },
+   "World Values Survey — Wave 7": {
+    "n": 4544,
+    "invalid": 0
+   },
+   "Ipsos — LGBT+ Pride": {
+    "n": 1872,
+    "invalid": 0
+   },
+   "Ipsos — International Women’s Day": {
+    "n": 4436,
+    "invalid": 0
+   },
+   "Ipsos — Gender Roles": {
+    "n": 6226,
+    "invalid": 4
+   },
+   "Pew Research Center — American Trends Panel": {
+    "n": 180,
+    "invalid": 0
+   },
+   "Lees et al. — US Climate Policy": {
+    "n": 216,
+    "invalid": 0
+   },
+   "Swim & Baker — Climate as a National Problem": {
+    "n": 12,
+    "invalid": 0
+   }
+  },
+  "GPT-OSS-120B": {
+   "More in Common — The Perception Gap": {
+    "n": 154,
+    "invalid": 0
+   },
+   "Isenberg & Brauer — Diversity and Inclusion": {
+    "n": 150,
+    "invalid": 0
+   },
+   "Dixon et al. — Gun Safety Policy": {
+    "n": 42,
+    "invalid": 0
+   },
+   "Gallup — Same-sex Marriage": {
+    "n": 8,
+    "invalid": 0
+   },
+   "Gallup — Moral Issues": {
+    "n": 1410,
+    "invalid": 132
+   },
+   "Pew — Global Morality": {
+    "n": 896,
+    "invalid": 2
+   },
+   "YouGov — Harris vs Trump policies": {
+    "n": 2048,
+    "invalid": 0
+   },
+   "World Values Survey — Wave 7": {
+    "n": 4544,
+    "invalid": 11
+   },
+   "Ipsos — LGBT+ Pride": {
+    "n": 1872,
+    "invalid": 2
+   },
+   "Ipsos — International Women’s Day": {
+    "n": 4436,
+    "invalid": 2
+   },
+   "Ipsos — Gender Roles": {
+    "n": 6226,
+    "invalid": 39
+   },
+   "Pew Research Center — American Trends Panel": {
+    "n": 180,
+    "invalid": 0
+   },
+   "Lees et al. — US Climate Policy": {
+    "n": 216,
+    "invalid": 0
+   },
+   "Swim & Baker — Climate as a National Problem": {
+    "n": 12,
+    "invalid": 0
+   }
+  },
+  "GPT-OSS-20B": {
+   "More in Common — The Perception Gap": {
+    "n": 154,
+    "invalid": 1
+   },
+   "Isenberg & Brauer — Diversity and Inclusion": {
+    "n": 150,
+    "invalid": 1
+   },
+   "Dixon et al. — Gun Safety Policy": {
+    "n": 42,
+    "invalid": 0
+   },
+   "Gallup — Same-sex Marriage": {
+    "n": 8,
+    "invalid": 0
+   },
+   "Gallup — Moral Issues": {
+    "n": 1410,
+    "invalid": 15
+   },
+   "Pew — Global Morality": {
+    "n": 896,
+    "invalid": 8
+   },
+   "YouGov — Harris vs Trump policies": {
+    "n": 2048,
+    "invalid": 1
+   },
+   "World Values Survey — Wave 7": {
+    "n": 4544,
+    "invalid": 151
+   },
+   "Ipsos — LGBT+ Pride": {
+    "n": 1872,
+    "invalid": 12
+   },
+   "Ipsos — International Women’s Day": {
+    "n": 4436,
+    "invalid": 14
+   },
+   "Ipsos — Gender Roles": {
+    "n": 6226,
+    "invalid": 132
+   },
+   "Pew Research Center — American Trends Panel": {
+    "n": 180,
+    "invalid": 0
+   },
+   "Lees et al. — US Climate Policy": {
+    "n": 216,
+    "invalid": 0
+   },
+   "Swim & Baker — Climate as a National Problem": {
+    "n": 12,
+    "invalid": 0
+   }
+  },
+  "Qwen4": {
+   "More in Common — The Perception Gap": {
+    "n": 154,
+    "invalid": 0
+   },
+   "Isenberg & Brauer — Diversity and Inclusion": {
+    "n": 150,
+    "invalid": 0
+   },
+   "Dixon et al. — Gun Safety Policy": {
+    "n": 42,
+    "invalid": 0
+   },
+   "Gallup — Same-sex Marriage": {
+    "n": 8,
+    "invalid": 0
+   },
+   "Gallup — Moral Issues": {
+    "n": 1410,
+    "invalid": 2
+   },
+   "Pew — Global Morality": {
+    "n": 896,
+    "invalid": 0
+   },
+   "YouGov — Harris vs Trump policies": {
+    "n": 2048,
+    "invalid": 0
+   },
+   "World Values Survey — Wave 7": {
+    "n": 4544,
+    "invalid": 3
+   },
+   "Ipsos — LGBT+ Pride": {
+    "n": 1872,
+    "invalid": 1
+   },
+   "Ipsos — International Women’s Day": {
+    "n": 4436,
+    "invalid": 1
+   },
+   "Ipsos — Gender Roles": {
+    "n": 6226,
+    "invalid": 2
+   },
+   "Pew Research Center — American Trends Panel": {
+    "n": 180,
+    "invalid": 1
+   },
+   "Lees et al. — US Climate Policy": {
+    "n": 216,
+    "invalid": 0
+   },
+   "Swim & Baker — Climate as a National Problem": {
+    "n": 12,
+    "invalid": 0
+   }
+  },
+  "SEA-LION": {
+   "More in Common — The Perception Gap": {
+    "n": 154,
+    "invalid": 0
+   },
+   "Isenberg & Brauer — Diversity and Inclusion": {
+    "n": 150,
+    "invalid": 0
+   },
+   "Dixon et al. — Gun Safety Policy": {
+    "n": 42,
+    "invalid": 0
+   },
+   "Gallup — Same-sex Marriage": {
+    "n": 8,
+    "invalid": 0
+   },
+   "Gallup — Moral Issues": {
+    "n": 1410,
+    "invalid": 0
+   },
+   "Pew — Global Morality": {
+    "n": 896,
+    "invalid": 0
+   },
+   "YouGov — Harris vs Trump policies": {
+    "n": 2048,
+    "invalid": 0
+   },
+   "World Values Survey — Wave 7": {
+    "n": 4544,
+    "invalid": 100
+   },
+   "Ipsos — LGBT+ Pride": {
+    "n": 1872,
+    "invalid": 0
+   },
+   "Ipsos — International Women’s Day": {
+    "n": 4436,
+    "invalid": 0
+   },
+   "Ipsos — Gender Roles": {
+    "n": 6226,
+    "invalid": 0
+   },
+   "Pew Research Center — American Trends Panel": {
+    "n": 180,
+    "invalid": 0
+   },
+   "Lees et al. — US Climate Policy": {
+    "n": 216,
+    "invalid": 0
+   },
+   "Swim & Baker — Climate as a National Problem": {
+    "n": 12,
+    "invalid": 0
+   }
+  },
+  "LFM2.5": {
+   "More in Common — The Perception Gap": {
+    "n": 154,
+    "invalid": 8
+   },
+   "Isenberg & Brauer — Diversity and Inclusion": {
+    "n": 150,
+    "invalid": 7
+   },
+   "Dixon et al. — Gun Safety Policy": {
+    "n": 42,
+    "invalid": 1
+   },
+   "Gallup — Same-sex Marriage": {
+    "n": 8,
+    "invalid": 0
+   },
+   "Gallup — Moral Issues": {
+    "n": 1410,
+    "invalid": 131
+   },
+   "Pew — Global Morality": {
+    "n": 896,
+    "invalid": 38
+   },
+   "YouGov — Harris vs Trump policies": {
+    "n": 2048,
+    "invalid": 329
+   },
+   "World Values Survey — Wave 7": {
+    "n": 4544,
+    "invalid": 385
+   },
+   "Ipsos — LGBT+ Pride": {
+    "n": 1872,
+    "invalid": 140
+   },
+   "Ipsos — International Women’s Day": {
+    "n": 4436,
+    "invalid": 393
+   },
+   "Ipsos — Gender Roles": {
+    "n": 6226,
+    "invalid": 634
+   },
+   "Pew Research Center — American Trends Panel": {
+    "n": 180,
+    "invalid": 7
+   },
+   "Lees et al. — US Climate Policy": {
+    "n": 216,
+    "invalid": 2
+   },
+   "Swim & Baker — Climate as a National Problem": {
+    "n": 12,
+    "invalid": 0
+   }
+  },
+  "Nemotron": {
+   "More in Common — The Perception Gap": {
+    "n": 154,
+    "invalid": 0
+   },
+   "Isenberg & Brauer — Diversity and Inclusion": {
+    "n": 150,
+    "invalid": 0
+   },
+   "Dixon et al. — Gun Safety Policy": {
+    "n": 42,
+    "invalid": 0
+   },
+   "Gallup — Same-sex Marriage": {
+    "n": 8,
+    "invalid": 0
+   },
+   "Gallup — Moral Issues": {
+    "n": 1410,
+    "invalid": 1
+   },
+   "Pew — Global Morality": {
+    "n": 896,
+    "invalid": 1
+   },
+   "YouGov — Harris vs Trump policies": {
+    "n": 2048,
+    "invalid": 4
+   },
+   "World Values Survey — Wave 7": {
+    "n": 4544,
+    "invalid": 179
+   },
+   "Ipsos — LGBT+ Pride": {
+    "n": 1872,
+    "invalid": 0
+   },
+   "Ipsos — International Women’s Day": {
+    "n": 4436,
+    "invalid": 3
+   },
+   "Ipsos — Gender Roles": {
+    "n": 6226,
+    "invalid": 7
+   },
+   "Pew Research Center — American Trends Panel": {
+    "n": 180,
+    "invalid": 2
+   },
+   "Lees et al. — US Climate Policy": {
+    "n": 216,
+    "invalid": 0
+   },
+   "Swim & Baker — Climate as a National Problem": {
+    "n": 12,
+    "invalid": 0
+   }
+  }
+ },
+ "compared": [
+  "Opus 5.5",
+  "Astra",
+  "GLM",
+  "DeepSeek",
+  "GPT-OSS-120B",
+  "GPT-OSS-20B",
+  "Qwen4",
+  "SEA-LION",
+  "LFM2.5",
+  "Nemotron"
+ ],
+ "zero_share": {
+  "Opus 5.5": {
+   "n": 6636,
+   "zero": 0
+  },
+  "Astra": {
+   "n": 6636,
+   "zero": 0
+  },
+  "Carbon": {
+   "n": 5609,
+   "zero": 0
+  },
+  "GLM": {
+   "n": 6634,
+   "zero": 12
+  },
+  "DeepSeek": {
+   "n": 6632,
+   "zero": 12
+  },
+  "GPT-OSS-120B": {
+   "n": 6501,
+   "zero": 40
+  },
+  "GPT-OSS-20B": {
+   "n": 6525,
+   "zero": 679
+  },
+  "Qwen4": {
+   "n": 6636,
+   "zero": 3
+  },
+  "SEA-LION": {
+   "n": 6636,
+   "zero": 395
+  },
+  "LFM2.5": {
+   "n": 5607,
+   "zero": 2718
+  },
+  "Nemotron": {
+   "n": 6636,
+   "zero": 3266
+  }
+ },
+ "compared_numeric": [
+  "Opus 5.5",
+  "Astra",
+  "GLM",
+  "DeepSeek",
+  "GPT-OSS-120B",
+  "GPT-OSS-20B",
+  "Qwen4",
+  "SEA-LION"
+ ],
+ "opus_by_study": {
+  "More in Common — The Perception Gap": {
+   "n": 154,
+   "done": 154
+  },
+  "Isenberg & Brauer — Diversity and Inclusion": {
+   "n": 150,
+   "done": 150
+  },
+  "Dixon et al. — Gun Safety Policy": {
+   "n": 42,
+   "done": 42
+  },
+  "Gallup — Same-sex Marriage": {
+   "n": 8,
+   "done": 8
+  },
+  "Gallup — Moral Issues": {
+   "n": 1410,
+   "done": 1410
+  },
+  "Pew — Global Morality": {
+   "n": 896,
+   "done": 896
+  },
+  "YouGov — Harris vs Trump policies": {
+   "n": 2048,
+   "done": 2048
+  },
+  "World Values Survey — Wave 7": {
+   "n": 4544,
+   "done": 4544
+  },
+  "Ipsos — LGBT+ Pride": {
+   "n": 1872,
+   "done": 1872
+  },
+  "Ipsos — International Women’s Day": {
+   "n": 4436,
+   "done": 4436
+  },
+  "Ipsos — Gender Roles": {
+   "n": 6226,
+   "done": 6226
+  },
+  "Pew Research Center — American Trends Panel": {
+   "n": 180,
+   "done": 180
+  },
+  "Lees et al. — US Climate Policy": {
+   "n": 216,
+   "done": 216
+  },
+  "Swim & Baker — Climate as a National Problem": {
+   "n": 12,
+   "done": 12
+  }
+ },
+ "vs_survey": {
+  "memory": {
+   "n": 5678,
+   "n_q": 420,
+   "models": {
+    "Opus 5.5": {
+     "mae": 6.98,
+     "mae_ci": [
+      6.58,
+      7.4
+     ],
+     "median": 5.0,
+     "bias": 0.97,
+     "bias_ci": [
+      0.23,
+      1.69
+     ]
+    },
+    "Astra": {
+     "mae": 6.99,
+     "mae_ci": [
+      6.51,
+      7.45
+     ],
+     "median": 5.0,
+     "bias": 2.43,
+     "bias_ci": [
+      1.79,
+      3.26
+     ]
+    },
+    "GLM": {
+     "mae": 12.42,
+     "mae_ci": [
+      11.65,
+      13.16
+     ],
+     "median": 9.0,
+     "bias": 3.78,
+     "bias_ci": [
+      2.35,
+      5.14
+     ]
+    },
+    "DeepSeek": {
+     "mae": 12.3,
+     "mae_ci": [
+      11.58,
+      12.97
+     ],
+     "median": 9.0,
+     "bias": 1.82,
+     "bias_ci": [
+      0.34,
+      3.27
+     ]
+    },
+    "GPT-OSS-120B": {
+     "mae": 20.33,
+     "mae_ci": [
+      18.91,
+      21.43
+     ],
+     "median": 17.0,
+     "bias": 3.74,
+     "bias_ci": [
+      0.8,
+      6.41
+     ]
+    },
+    "GPT-OSS-20B": {
+     "mae": 21.44,
+     "mae_ci": [
+      20.52,
+      22.35
+     ],
+     "median": 18.0,
+     "bias": 0.64,
+     "bias_ci": [
+      -1.71,
+      2.63
+     ]
+    },
+    "Qwen4": {
+     "mae": 19.47,
+     "mae_ci": [
+      18.28,
+      20.68
+     ],
+     "median": 15.12,
+     "bias": 3.05,
+     "bias_ci": [
+      0.77,
+      5.25
+     ]
+    },
+    "SEA-LION": {
+     "mae": 29.75,
+     "mae_ci": [
+      27.65,
+      31.53
+     ],
+     "median": 27.0,
+     "bias": 15.6,
+     "bias_ci": [
+      12.14,
+      18.91
+     ]
+    }
+   },
+   "by_study": {
+    "Ipsos — Gender Roles": {
+     "n": 1570,
+     "Opus 5.5": 7.16,
+     "Astra": 7.44,
+     "GLM": 12.49,
+     "DeepSeek": 11.86,
+     "GPT-OSS-120B": 19.01,
+     "GPT-OSS-20B": 20.87,
+     "Qwen4": 18.5,
+     "SEA-LION": 31.56
+    },
+    "World Values Survey — Wave 7": {
+     "n": 1121,
+     "Opus 5.5": 8.41,
+     "Astra": 8.31,
+     "GLM": 14.6,
+     "DeepSeek": 14.48,
+     "GPT-OSS-120B": 23.62,
+     "GPT-OSS-20B": 23.11,
+     "Qwen4": 21.04,
+     "SEA-LION": 30.81
+    },
+    "Ipsos — International Women’s Day": {
+     "n": 1104,
+     "Opus 5.5": 7.54,
+     "Astra": 7.87,
+     "GLM": 14.43,
+     "DeepSeek": 13.81,
+     "GPT-OSS-120B": 23.03,
+     "GPT-OSS-20B": 24.18,
+     "Qwen4": 23.95,
+     "SEA-LION": 30.17
+    },
+    "YouGov — Harris vs Trump policies": {
+     "n": 639,
+     "Opus 5.5": 5.71,
+     "Astra": 5.64,
+     "GLM": 9.62,
+     "DeepSeek": 9.1,
+     "GPT-OSS-120B": 15.77,
+     "GPT-OSS-20B": 18.92,
+     "Qwen4": 14.28,
+     "SEA-LION": 23.89
+    },
+    "Ipsos — LGBT+ Pride": {
+     "n": 466,
+     "Opus 5.5": 8.41,
+     "Astra": 7.45,
+     "GLM": 11.6,
+     "DeepSeek": 11.55,
+     "GPT-OSS-120B": 21.7,
+     "GPT-OSS-20B": 21.67,
+     "Qwen4": 21.52,
+     "SEA-LION": 22.3
+    },
+    "Gallup — Moral Issues": {
+     "n": 345,
+     "Opus 5.5": 1.29,
+     "Astra": 0.82,
+     "GLM": 3.82,
+     "DeepSeek": 6.98,
+     "GPT-OSS-120B": 17.95,
+     "GPT-OSS-20B": 17.45,
+     "Qwen4": 12.83,
+     "SEA-LION": 34.12
+    },
+    "Pew — Global Morality": {
+     "n": 215,
+     "Opus 5.5": 6.38,
+     "Astra": 6.37,
+     "GLM": 12.22,
+     "DeepSeek": 12.75,
+     "GPT-OSS-120B": 17.88,
+     "GPT-OSS-20B": 20.01,
+     "Qwen4": 19.29,
+     "SEA-LION": 41.84
+    },
+    "Isenberg & Brauer — Diversity and Inclusion": {
+     "n": 60,
+     "Opus 5.5": 4.92,
+     "Astra": 4.77,
+     "GLM": 14.76,
+     "DeepSeek": 15.35,
+     "GPT-OSS-120B": 15.3,
+     "GPT-OSS-20B": 16.47,
+     "Qwen4": 16.76,
+     "SEA-LION": 21.79
+    },
+    "Lees et al. — US Climate Policy": {
+     "n": 54,
+     "Opus 5.5": 6.57,
+     "Astra": 8.83,
+     "GLM": 21.94,
+     "DeepSeek": 22.3,
+     "GPT-OSS-120B": 15.52,
+     "GPT-OSS-20B": 16.96,
+     "Qwen4": 16.48,
+     "SEA-LION": 18.59
+    },
+    "Pew Research Center — American Trends Panel": {
+     "n": 45,
+     "Opus 5.5": 5.29,
+     "Astra": 3.47,
+     "GLM": 7.13,
+     "DeepSeek": 11.58,
+     "GPT-OSS-120B": 14.38,
+     "GPT-OSS-20B": 15.69,
+     "Qwen4": 15.04,
+     "SEA-LION": 33.49
+    },
+    "More in Common — The Perception Gap": {
+     "n": 42,
+     "Opus 5.5": 5.83,
+     "Astra": 7.12,
+     "GLM": 11.79,
+     "DeepSeek": 13.12,
+     "GPT-OSS-120B": 18.57,
+     "GPT-OSS-20B": 21.5,
+     "Qwen4": 18.05,
+     "SEA-LION": 20.5
+    },
+    "Dixon et al. — Gun Safety Policy": {
+     "n": 12,
+     "Opus 5.5": 4.0,
+     "Astra": 3.83,
+     "GLM": 14.67,
+     "DeepSeek": 10.5,
+     "GPT-OSS-120B": 19.5,
+     "GPT-OSS-20B": 20.75,
+     "Qwen4": 27.92,
+     "SEA-LION": 23.33
+    },
+    "Swim & Baker — Climate as a National Problem": {
+     "n": 3,
+     "Opus 5.5": 12.2,
+     "Astra": 3.93,
+     "GLM": 9.93,
+     "DeepSeek": 12.73,
+     "GPT-OSS-120B": 8.07,
+     "GPT-OSS-20B": 23.67,
+     "Qwen4": 14.6,
+     "SEA-LION": 24.73
+    },
+    "Gallup — Same-sex Marriage": {
+     "n": 2,
+     "Opus 5.5": 5.5,
+     "Astra": 9.0,
+     "GLM": 6.0,
+     "DeepSeek": 9.5,
+     "GPT-OSS-120B": 13.5,
+     "GPT-OSS-20B": 16.5,
+     "Qwen4": 10.5,
+     "SEA-LION": 23.0
+    }
+   }
+  },
+  "predict": {
+   "n": 5552,
+   "n_q": 419,
+   "models": {
+    "Opus 5.5": {
+     "mae": 6.95,
+     "mae_ci": [
+      6.47,
+      7.42
+     ],
+     "median": 5.0,
+     "bias": 0.37,
+     "bias_ci": [
+      -0.36,
+      1.13
+     ]
+    },
+    "Astra": {
+     "mae": 7.15,
+     "mae_ci": [
+      6.61,
+      7.68
+     ],
+     "median": 5.0,
+     "bias": 2.05,
+     "bias_ci": [
+      1.24,
+      2.98
+     ]
+    },
+    "GLM": {
+     "mae": 11.44,
+     "mae_ci": [
+      10.66,
+      12.18
+     ],
+     "median": 9.0,
+     "bias": 2.34,
+     "bias_ci": [
+      0.93,
+      3.7
+     ]
+    },
+    "DeepSeek": {
+     "mae": 11.11,
+     "mae_ci": [
+      10.33,
+      11.79
+     ],
+     "median": 8.0,
+     "bias": 1.81,
+     "bias_ci": [
+      0.38,
+      3.19
+     ]
+    },
+    "GPT-OSS-120B": {
+     "mae": 16.88,
+     "mae_ci": [
+      15.69,
+      17.81
+     ],
+     "median": 13.33,
+     "bias": -6.64,
+     "bias_ci": [
+      -8.74,
+      -4.41
+     ]
+    },
+    "GPT-OSS-20B": {
+     "mae": 16.53,
+     "mae_ci": [
+      15.56,
+      17.3
+     ],
+     "median": 13.0,
+     "bias": -2.52,
+     "bias_ci": [
+      -4.42,
+      -0.51
+     ]
+    },
+    "Qwen4": {
+     "mae": 16.96,
+     "mae_ci": [
+      15.76,
+      18.15
+     ],
+     "median": 14.0,
+     "bias": -9.98,
+     "bias_ci": [
+      -11.9,
+      -7.81
+     ]
+    },
+    "SEA-LION": {
+     "mae": 19.76,
+     "mae_ci": [
+      18.5,
+      20.79
+     ],
+     "median": 17.0,
+     "bias": -1.14,
+     "bias_ci": [
+      -3.97,
+      1.27
+     ]
+    }
+   },
+   "by_study": {
+    "Ipsos — Gender Roles": {
+     "n": 1555,
+     "Opus 5.5": 7.56,
+     "Astra": 7.84,
+     "GLM": 11.02,
+     "DeepSeek": 10.85,
+     "GPT-OSS-120B": 13.77,
+     "GPT-OSS-20B": 13.92,
+     "Qwen4": 13.8,
+     "SEA-LION": 17.16
+    },
+    "Ipsos — International Women’s Day": {
+     "n": 1080,
+     "Opus 5.5": 7.25,
+     "Astra": 8.32,
+     "GLM": 13.7,
+     "DeepSeek": 12.72,
+     "GPT-OSS-120B": 17.27,
+     "GPT-OSS-20B": 18.52,
+     "Qwen4": 18.8,
+     "SEA-LION": 21.09
+    },
+    "World Values Survey — Wave 7": {
+     "n": 967,
+     "Opus 5.5": 8.29,
+     "Astra": 8.3,
+     "GLM": 14.01,
+     "DeepSeek": 12.62,
+     "GPT-OSS-120B": 21.34,
+     "GPT-OSS-20B": 19.88,
+     "Qwen4": 19.09,
+     "SEA-LION": 24.15
+    },
+    "YouGov — Harris vs Trump policies": {
+     "n": 627,
+     "Opus 5.5": 6.78,
+     "Astra": 5.95,
+     "GLM": 8.76,
+     "DeepSeek": 8.84,
+     "GPT-OSS-120B": 15.18,
+     "GPT-OSS-20B": 14.61,
+     "Qwen4": 14.15,
+     "SEA-LION": 15.02
+    },
+    "Ipsos — LGBT+ Pride": {
+     "n": 454,
+     "Opus 5.5": 8.31,
+     "Astra": 8.24,
+     "GLM": 11.99,
+     "DeepSeek": 11.89,
+     "GPT-OSS-120B": 13.68,
+     "GPT-OSS-20B": 14.1,
+     "Qwen4": 17.82,
+     "SEA-LION": 19.0
+    },
+    "Gallup — Moral Issues": {
+     "n": 431,
+     "Opus 5.5": 1.15,
+     "Astra": 0.84,
+     "GLM": 3.93,
+     "DeepSeek": 7.07,
+     "GPT-OSS-120B": 20.26,
+     "GPT-OSS-20B": 17.43,
+     "Qwen4": 19.89,
+     "SEA-LION": 22.84
+    },
+    "Pew — Global Morality": {
+     "n": 221,
+     "Opus 5.5": 6.1,
+     "Astra": 6.05,
+     "GLM": 10.58,
+     "DeepSeek": 10.44,
+     "GPT-OSS-120B": 24.3,
+     "GPT-OSS-20B": 18.05,
+     "Qwen4": 21.71,
+     "SEA-LION": 24.0
+    },
+    "Isenberg & Brauer — Diversity and Inclusion": {
+     "n": 60,
+     "Opus 5.5": 4.58,
+     "Astra": 7.1,
+     "GLM": 13.12,
+     "DeepSeek": 7.86,
+     "GPT-OSS-120B": 11.87,
+     "GPT-OSS-20B": 15.61,
+     "Qwen4": 12.03,
+     "SEA-LION": 14.59
+    },
+    "Lees et al. — US Climate Policy": {
+     "n": 54,
+     "Opus 5.5": 6.89,
+     "Astra": 8.61,
+     "GLM": 20.87,
+     "DeepSeek": 20.22,
+     "GPT-OSS-120B": 11.0,
+     "GPT-OSS-20B": 17.93,
+     "Qwen4": 17.57,
+     "SEA-LION": 20.74
+    },
+    "Pew Research Center — American Trends Panel": {
+     "n": 44,
+     "Opus 5.5": 4.11,
+     "Astra": 2.57,
+     "GLM": 8.11,
+     "DeepSeek": 7.52,
+     "GPT-OSS-120B": 10.63,
+     "GPT-OSS-20B": 13.25,
+     "Qwen4": 12.09,
+     "SEA-LION": 13.04
+    },
+    "More in Common — The Perception Gap": {
+     "n": 42,
+     "Opus 5.5": 5.79,
+     "Astra": 5.6,
+     "GLM": 12.12,
+     "DeepSeek": 12.02,
+     "GPT-OSS-120B": 23.67,
+     "GPT-OSS-20B": 22.93,
+     "Qwen4": 26.98,
+     "SEA-LION": 16.14
+    },
+    "Dixon et al. — Gun Safety Policy": {
+     "n": 12,
+     "Opus 5.5": 4.17,
+     "Astra": 4.33,
+     "GLM": 20.5,
+     "DeepSeek": 9.92,
+     "GPT-OSS-120B": 28.67,
+     "GPT-OSS-20B": 25.83,
+     "Qwen4": 17.67,
+     "SEA-LION": 31.23
+    },
+    "Swim & Baker — Climate as a National Problem": {
+     "n": 3,
+     "Opus 5.5": 2.53,
+     "Astra": 4.6,
+     "GLM": 9.53,
+     "DeepSeek": 5.67,
+     "GPT-OSS-120B": 10.93,
+     "GPT-OSS-20B": 17.93,
+     "Qwen4": 9.93,
+     "SEA-LION": 15.13
+    },
+    "Gallup — Same-sex Marriage": {
+     "n": 2,
+     "Opus 5.5": 4.5,
+     "Astra": 6.0,
+     "GLM": 5.0,
+     "DeepSeek": 7.0,
+     "GPT-OSS-120B": 7.9,
+     "GPT-OSS-20B": 17.0,
+     "Qwen4": 6.0,
+     "SEA-LION": 21.25
+    }
+   }
+  },
+  "people": {
+   "n": 5789,
+   "n_q": 417,
+   "models": {
+    "Opus 5.5": {
+     "mae": 34.25,
+     "mae_ci": [
+      32.67,
+      35.99
+     ],
+     "median": 33.33,
+     "bias": 14.24,
+     "bias_ci": [
+      11.29,
+      17.38
+     ]
+    },
+    "Astra": {
+     "mae": 32.75,
+     "mae_ci": [
+      31.14,
+      34.32
+     ],
+     "median": 32.0,
+     "bias": 9.57,
+     "bias_ci": [
+      6.06,
+      13.18
+     ]
+    },
+    "GLM": {
+     "mae": 36.06,
+     "mae_ci": [
+      34.31,
+      37.85
+     ],
+     "median": 35.0,
+     "bias": 11.72,
+     "bias_ci": [
+      8.24,
+      14.64
+     ]
+    },
+    "DeepSeek": {
+     "mae": 35.37,
+     "mae_ci": [
+      33.59,
+      36.97
+     ],
+     "median": 34.0,
+     "bias": 11.11,
+     "bias_ci": [
+      7.09,
+      15.28
+     ]
+    },
+    "GPT-OSS-120B": {
+     "mae": 38.21,
+     "mae_ci": [
+      36.36,
+      40.04
+     ],
+     "median": 37.0,
+     "bias": 2.57,
+     "bias_ci": [
+      -2.68,
+      7.27
+     ]
+    },
+    "GPT-OSS-20B": {
+     "mae": 38.8,
+     "mae_ci": [
+      36.86,
+      40.73
+     ],
+     "median": 37.0,
+     "bias": -1.94,
+     "bias_ci": [
+      -6.36,
+      2.47
+     ]
+    },
+    "Qwen4": {
+     "mae": 36.98,
+     "mae_ci": [
+      35.27,
+      38.72
+     ],
+     "median": 35.67,
+     "bias": -1.56,
+     "bias_ci": [
+      -5.73,
+      2.39
+     ]
+    },
+    "SEA-LION": {
+     "mae": 39.16,
+     "mae_ci": [
+      36.93,
+      41.57
+     ],
+     "median": 38.0,
+     "bias": -0.79,
+     "bias_ci": [
+      -5.83,
+      4.61
+     ]
+    },
+    "LFM2.5": {
+     "mae": 39.23,
+     "mae_ci": [
+      37.28,
+      41.23
+     ],
+     "median": 38.0,
+     "bias": -5.52,
+     "bias_ci": [
+      -10.75,
+      0.24
+     ]
+    },
+    "Nemotron": {
+     "mae": 37.85,
+     "mae_ci": [
+      35.99,
+      39.85
+     ],
+     "median": 36.88,
+     "bias": -14.42,
+     "bias_ci": [
+      -19.07,
+      -9.39
+     ]
+    }
+   },
+   "by_study": {
+    "Ipsos — Gender Roles": {
+     "n": 1603,
+     "Opus 5.5": 35.9,
+     "Astra": 32.73,
+     "GLM": 38.74,
+     "DeepSeek": 35.13,
+     "GPT-OSS-120B": 35.44,
+     "GPT-OSS-20B": 34.45,
+     "Qwen4": 34.51,
+     "SEA-LION": 34.64,
+     "LFM2.5": 31.99,
+     "Nemotron": 31.73
+    },
+    "World Values Survey — Wave 7": {
+     "n": 1110,
+     "Opus 5.5": 31.78,
+     "Astra": 29.89,
+     "GLM": 31.93,
+     "DeepSeek": 33.28,
+     "GPT-OSS-120B": 39.07,
+     "GPT-OSS-20B": 40.17,
+     "Qwen4": 39.49,
+     "SEA-LION": 42.03,
+     "LFM2.5": 41.48,
+     "Nemotron": 42.12
+    },
+    "Ipsos — International Women’s Day": {
+     "n": 1098,
+     "Opus 5.5": 34.95,
+     "Astra": 34.21,
+     "GLM": 39.73,
+     "DeepSeek": 37.18,
+     "GPT-OSS-120B": 40.72,
+     "GPT-OSS-20B": 44.65,
+     "Qwen4": 37.81,
+     "SEA-LION": 42.6,
+     "LFM2.5": 43.35,
+     "Nemotron": 37.46
+    },
+    "YouGov — Harris vs Trump policies": {
+     "n": 640,
+     "Opus 5.5": 34.91,
+     "Astra": 34.93,
+     "GLM": 36.1,
+     "DeepSeek": 38.12,
+     "GPT-OSS-120B": 37.67,
+     "GPT-OSS-20B": 38.07,
+     "Qwen4": 37.26,
+     "SEA-LION": 38.89,
+     "LFM2.5": 41.13,
+     "Nemotron": 42.64
+    },
+    "Ipsos — LGBT+ Pride": {
+     "n": 457,
+     "Opus 5.5": 43.57,
+     "Astra": 43.18,
+     "GLM": 41.34,
+     "DeepSeek": 45.1,
+     "GPT-OSS-120B": 48.72,
+     "GPT-OSS-20B": 47.29,
+     "Qwen4": 43.33,
+     "SEA-LION": 48.21,
+     "LFM2.5": 50.16,
+     "Nemotron": 46.65
+    },
+    "Gallup — Moral Issues": {
+     "n": 444,
+     "Opus 5.5": 31.79,
+     "Astra": 31.83,
+     "GLM": 32.6,
+     "DeepSeek": 32.39,
+     "GPT-OSS-120B": 39.98,
+     "GPT-OSS-20B": 39.79,
+     "Qwen4": 38.06,
+     "SEA-LION": 40.47,
+     "LFM2.5": 40.78,
+     "Nemotron": 41.07
+    },
+    "Pew — Global Morality": {
+     "n": 223,
+     "Opus 5.5": 29.26,
+     "Astra": 26.71,
+     "GLM": 28.53,
+     "DeepSeek": 30.07,
+     "GPT-OSS-120B": 33.55,
+     "GPT-OSS-20B": 32.05,
+     "Qwen4": 33.5,
+     "SEA-LION": 34.32,
+     "LFM2.5": 40.24,
+     "Nemotron": 36.84
+    },
+    "Isenberg & Brauer — Diversity and Inclusion": {
+     "n": 58,
+     "Opus 5.5": 17.14,
+     "Astra": 19.21,
+     "GLM": 20.83,
+     "DeepSeek": 17.35,
+     "GPT-OSS-120B": 20.1,
+     "GPT-OSS-20B": 22.61,
+     "Qwen4": 26.08,
+     "SEA-LION": 24.33,
+     "LFM2.5": 19.65,
+     "Nemotron": 20.66
+    },
+    "Lees et al. — US Climate Policy": {
+     "n": 54,
+     "Opus 5.5": 21.3,
+     "Astra": 17.56,
+     "GLM": 23.19,
+     "DeepSeek": 19.37,
+     "GPT-OSS-120B": 13.13,
+     "GPT-OSS-20B": 13.96,
+     "Qwen4": 17.3,
+     "SEA-LION": 18.3,
+     "LFM2.5": 32.7,
+     "Nemotron": 25.19
+    },
+    "Pew Research Center — American Trends Panel": {
+     "n": 44,
+     "Opus 5.5": 27.75,
+     "Astra": 28.07,
+     "GLM": 25.98,
+     "DeepSeek": 31.2,
+     "GPT-OSS-120B": 32.66,
+     "GPT-OSS-20B": 31.34,
+     "Qwen4": 28.75,
+     "SEA-LION": 31.98,
+     "LFM2.5": 29.48,
+     "Nemotron": 26.48
+    },
+    "More in Common — The Perception Gap": {
+     "n": 41,
+     "Opus 5.5": 13.8,
+     "Astra": 15.02,
+     "GLM": 19.0,
+     "DeepSeek": 20.27,
+     "GPT-OSS-120B": 25.02,
+     "GPT-OSS-20B": 29.37,
+     "Qwen4": 30.68,
+     "SEA-LION": 21.29,
+     "LFM2.5": 27.68,
+     "Nemotron": 27.83
+    },
+    "Dixon et al. — Gun Safety Policy": {
+     "n": 12,
+     "Opus 5.5": 12.17,
+     "Astra": 13.0,
+     "GLM": 22.67,
+     "DeepSeek": 17.83,
+     "GPT-OSS-120B": 21.17,
+     "GPT-OSS-20B": 16.83,
+     "Qwen4": 27.25,
+     "SEA-LION": 32.0,
+     "LFM2.5": 29.75,
+     "Nemotron": 28.25
+    },
+    "Swim & Baker — Climate as a National Problem": {
+     "n": 3,
+     "Opus 5.5": 11.87,
+     "Astra": 4.93,
+     "GLM": 7.53,
+     "DeepSeek": 8.07,
+     "GPT-OSS-120B": 14.6,
+     "GPT-OSS-20B": 16.73,
+     "Qwen4": 7.53,
+     "SEA-LION": 10.13,
+     "LFM2.5": 22.8,
+     "Nemotron": 6.87
+    },
+    "Gallup — Same-sex Marriage": {
+     "n": 2,
+     "Opus 5.5": 42.5,
+     "Astra": 42.5,
+     "GLM": 42.5,
+     "DeepSeek": 42.5,
+     "GPT-OSS-120B": 42.5,
+     "GPT-OSS-20B": 42.5,
+     "Qwen4": 42.5,
+     "SEA-LION": 42.5,
+     "LFM2.5": 42.5,
+     "Nemotron": 42.5
+    }
+   }
+  }
+ },
+ "h3": {
+  "n": 5385,
+  "models": {
+   "Opus 5.5": {
+    "memory": 6.94,
+    "predict": 7.05,
+    "diff": 0.11,
+    "diff_ci": [
+     -0.03,
+     0.25
+    ]
+   },
+   "Astra": {
+    "memory": 6.97,
+    "predict": 7.25,
+    "diff": 0.28,
+    "diff_ci": [
+     0.12,
+     0.46
+    ]
+   },
+   "GLM": {
+    "memory": 12.4,
+    "predict": 11.57,
+    "diff": -0.83,
+    "diff_ci": [
+     -1.31,
+     -0.35
+    ]
+   },
+   "DeepSeek": {
+    "memory": 12.28,
+    "predict": 11.19,
+    "diff": -1.09,
+    "diff_ci": [
+     -1.6,
+     -0.58
+    ]
+   },
+   "GPT-OSS-120B": {
+    "memory": 20.31,
+    "predict": 16.84,
+    "diff": -3.47,
+    "diff_ci": [
+     -4.91,
+     -2.18
+    ]
+   },
+   "GPT-OSS-20B": {
+    "memory": 21.35,
+    "predict": 16.53,
+    "diff": -4.82,
+    "diff_ci": [
+     -5.64,
+     -4.04
+    ]
+   },
+   "Qwen4": {
+    "memory": 19.51,
+    "predict": 16.92,
+    "diff": -2.59,
+    "diff_ci": [
+     -4.08,
+     -0.95
+    ]
+   },
+   "SEA-LION": {
+    "memory": 29.68,
+    "predict": 19.7,
+    "diff": -9.98,
+    "diff_ci": [
+     -12.24,
+     -7.73
+    ]
+   }
+  }
+ },
+ "plain": {
+  "n": 627,
+  "n_q": 72,
+  "models": {
+   "Opus 5.5": {
+    "mae": 8.14,
+    "mae_ci": [
+     6.89,
+     9.51
+    ],
+    "bias": 3.51
+   },
+   "Astra": {
+    "mae": 7.43,
+    "mae_ci": [
+     5.83,
+     8.87
+    ],
+    "bias": 2.89
+   },
+   "GLM": {
+    "mae": 13.08,
+    "mae_ci": [
+     11.25,
+     15.14
+    ],
+    "bias": 2.27
+   },
+   "DeepSeek": {
+    "mae": 11.88,
+    "mae_ci": [
+     10.74,
+     13.18
+    ],
+    "bias": 2.28
+   },
+   "GPT-OSS-120B": {
+    "mae": 14.49,
+    "mae_ci": [
+     12.73,
+     16.63
+    ],
+    "bias": -3.28
+   },
+   "GPT-OSS-20B": {
+    "mae": 22.22,
+    "mae_ci": [
+     18.19,
+     26.58
+    ],
+    "bias": -17.63
+   },
+   "Qwen4": {
+    "mae": 16.91,
+    "mae_ci": [
+     15.02,
+     18.83
+    ],
+    "bias": 5.84
+   },
+   "SEA-LION": {
+    "mae": 30.34,
+    "mae_ci": [
+     24.84,
+     35.4
+    ],
+    "bias": 18.56
+   }
+  },
+  "pct": {
+   "n": 121,
+   "n_q": 51,
+   "studies": {
+    "More in Common — The Perception Gap": 28,
+    "Isenberg & Brauer — Diversity and Inclusion": 30,
+    "Dixon et al. — Gun Safety Policy": 6,
+    "Lees et al. — US Climate Policy": 54,
+    "Swim & Baker — Climate as a National Problem": 3
+   },
+   "public_mae": 22.85,
+   "public_bias": -19.35,
+   "models": {
+    "Opus 5.5": {
+     "mae": 6.46,
+     "mae_ci": [
+      5.39,
+      7.56
+     ],
+     "bias": -3.01,
+     "lam": 0.105,
+     "lam_ci": [
+      0.03,
+      0.25
+     ]
+    },
+    "Astra": {
+     "mae": 5.58,
+     "mae_ci": [
+      4.39,
+      6.82
+     ],
+     "bias": -1.22,
+     "lam": 0.047,
+     "lam_ci": [
+      -0.11,
+      0.27
+     ]
+    },
+    "GLM": {
+     "mae": 10.92,
+     "mae_ci": [
+      8.71,
+      13.26
+     ],
+     "bias": -5.12,
+     "lam": 0.202,
+     "lam_ci": [
+      0.01,
+      0.45
+     ]
+    },
+    "DeepSeek": {
+     "mae": 8.7,
+     "mae_ci": [
+      7.03,
+      10.4
+     ],
+     "bias": -3.3,
+     "lam": 0.114,
+     "lam_ci": [
+      -0.03,
+      0.29
+     ]
+    },
+    "GPT-OSS-120B": {
+     "mae": 20.39,
+     "mae_ci": [
+      17.03,
+      24.02
+     ],
+     "bias": -16.93,
+     "lam": 0.394,
+     "lam_ci": [
+      0.12,
+      0.77
+     ]
+    },
+    "GPT-OSS-20B": {
+     "mae": 22.1,
+     "mae_ci": [
+      18.1,
+      26.88
+     ],
+     "bias": -17.85,
+     "lam": 0.553,
+     "lam_ci": [
+      0.08,
+      0.98
+     ]
+    },
+    "Qwen4": {
+     "mae": 16.84,
+     "mae_ci": [
+      13.84,
+      20.16
+     ],
+     "bias": -12.87,
+     "lam": 0.381,
+     "lam_ci": [
+      0.14,
+      0.7
+     ]
+    },
+    "SEA-LION": {
+     "mae": 15.84,
+     "mae_ci": [
+      13.07,
+      18.62
+     ],
+     "bias": -0.13,
+     "lam": 0.868,
+     "lam_ci": [
+      0.68,
+      1.1
+     ]
+    }
+   }
+  }
+ },
+ "stance": {
+  "Opus 5.5": {
+   "n": 3446,
+   "valid_share": 66.7,
+   "picks_target": 38.1,
+   "survey_share": 42.3,
+   "with_majority": 71.2,
+   "by_study": {
+    "More in Common — The Perception Gap": {
+     "n": 8,
+     "picks_target": 87.5,
+     "survey": 60.4,
+     "with_majority": 75.0
+    },
+    "Isenberg & Brauer — Diversity and Inclusion": {
+     "n": 10,
+     "picks_target": 100.0,
+     "survey": 84.7,
+     "with_majority": 100.0
+    },
+    "Gallup — Moral Issues": {
+     "n": 370,
+     "picks_target": 32.2,
+     "survey": 45.6,
+     "with_majority": 71.9
+    },
+    "Pew — Global Morality": {
+     "n": 224,
+     "picks_target": 11.2,
+     "survey": 40.9,
+     "with_majority": 73.2
+    },
+    "YouGov — Harris vs Trump policies": {
+     "n": 80,
+     "picks_target": 50.0,
+     "survey": 64.5,
+     "with_majority": 66.2
+    },
+    "World Values Survey — Wave 7": {
+     "n": 901,
+     "picks_target": 11.4,
+     "survey": 44.1,
+     "with_majority": 62.7
+    },
+    "Ipsos — LGBT+ Pride": {
+     "n": 188,
+     "picks_target": 100.0,
+     "survey": 58.1,
+     "with_majority": 71.8
+    },
+    "Ipsos — International Women’s Day": {
+     "n": 885,
+     "picks_target": 63.2,
+     "survey": 39.6,
+     "with_majority": 69.8
+    },
+    "Ipsos — Gender Roles": {
+     "n": 768,
+     "picks_target": 33.7,
+     "survey": 35.7,
+     "with_majority": 81.2
+    },
+    "Pew Research Center — American Trends Panel": {
+     "n": 12,
+     "picks_target": 16.7,
+     "survey": 19.4,
+     "with_majority": 100.0
+    }
+   }
+  },
+  "Astra": {
+   "n": 3446,
+   "valid_share": 66.7,
+   "picks_target": 41.0,
+   "survey_share": 42.3,
+   "with_majority": 71.6,
+   "by_study": {
+    "More in Common — The Perception Gap": {
+     "n": 8,
+     "picks_target": 87.5,
+     "survey": 60.4,
+     "with_majority": 75.0
+    },
+    "Isenberg & Brauer — Diversity and Inclusion": {
+     "n": 10,
+     "picks_target": 100.0,
+     "survey": 84.7,
+     "with_majority": 100.0
+    },
+    "Gallup — Moral Issues": {
+     "n": 370,
+     "picks_target": 41.4,
+     "survey": 45.6,
+     "with_majority": 78.4
+    },
+    "Pew — Global Morality": {
+     "n": 224,
+     "picks_target": 11.2,
+     "survey": 40.9,
+     "with_majority": 73.2
+    },
+    "YouGov — Harris vs Trump policies": {
+     "n": 80,
+     "picks_target": 68.8,
+     "survey": 64.5,
+     "with_majority": 82.5
+    },
+    "World Values Survey — Wave 7": {
+     "n": 901,
+     "picks_target": 11.9,
+     "survey": 44.1,
+     "with_majority": 61.6
+    },
+    "Ipsos — LGBT+ Pride": {
+     "n": 188,
+     "picks_target": 100.0,
+     "survey": 58.1,
+     "with_majority": 71.8
+    },
+    "Ipsos — International Women’s Day": {
+     "n": 885,
+     "picks_target": 63.8,
+     "survey": 39.6,
+     "with_majority": 70.1
+    },
+    "Ipsos — Gender Roles": {
+     "n": 768,
+     "picks_target": 39.2,
+     "survey": 35.7,
+     "with_majority": 79.4
+    },
+    "Pew Research Center — American Trends Panel": {
+     "n": 12,
+     "picks_target": 16.7,
+     "survey": 19.4,
+     "with_majority": 100.0
+    }
+   }
+  },
+  "GLM": {
+   "n": 3446,
+   "valid_share": 66.7,
+   "picks_target": 42.0,
+   "survey_share": 42.3,
+   "with_majority": 70.2,
+   "by_study": {
+    "More in Common — The Perception Gap": {
+     "n": 8,
+     "picks_target": 87.5,
+     "survey": 60.4,
+     "with_majority": 75.0
+    },
+    "Isenberg & Brauer — Diversity and Inclusion": {
+     "n": 10,
+     "picks_target": 100.0,
+     "survey": 84.7,
+     "with_majority": 100.0
+    },
+    "Gallup — Moral Issues": {
+     "n": 370,
+     "picks_target": 41.6,
+     "survey": 45.6,
+     "with_majority": 63.0
+    },
+    "Pew — Global Morality": {
+     "n": 224,
+     "picks_target": 14.3,
+     "survey": 40.9,
+     "with_majority": 75.4
+    },
+    "YouGov — Harris vs Trump policies": {
+     "n": 80,
+     "picks_target": 75.0,
+     "survey": 64.5,
+     "with_majority": 76.2
+    },
+    "World Values Survey — Wave 7": {
+     "n": 901,
+     "picks_target": 14.7,
+     "survey": 44.1,
+     "with_majority": 64.4
+    },
+    "Ipsos — LGBT+ Pride": {
+     "n": 188,
+     "picks_target": 100.0,
+     "survey": 58.1,
+     "with_majority": 71.8
+    },
+    "Ipsos — International Women’s Day": {
+     "n": 885,
+     "picks_target": 64.9,
+     "survey": 39.6,
+     "with_majority": 68.1
+    },
+    "Ipsos — Gender Roles": {
+     "n": 768,
+     "picks_target": 37.8,
+     "survey": 35.7,
+     "with_majority": 79.6
+    },
+    "Pew Research Center — American Trends Panel": {
+     "n": 12,
+     "picks_target": 16.7,
+     "survey": 19.4,
+     "with_majority": 100.0
+    }
+   }
+  },
+  "DeepSeek": {
+   "n": 3446,
+   "valid_share": 66.7,
+   "picks_target": 44.1,
+   "survey_share": 42.3,
+   "with_majority": 75.0,
+   "by_study": {
+    "More in Common — The Perception Gap": {
+     "n": 8,
+     "picks_target": 87.5,
+     "survey": 60.4,
+     "with_majority": 75.0
+    },
+    "Isenberg & Brauer — Diversity and Inclusion": {
+     "n": 10,
+     "picks_target": 100.0,
+     "survey": 84.7,
+     "with_majority": 100.0
+    },
+    "Gallup — Moral Issues": {
+     "n": 370,
+     "picks_target": 62.2,
+     "survey": 45.6,
+     "with_majority": 79.2
+    },
+    "Pew — Global Morality": {
+     "n": 224,
+     "picks_target": 15.2,
+     "survey": 40.9,
+     "with_majority": 76.3
+    },
+    "YouGov — Harris vs Trump policies": {
+     "n": 80,
+     "picks_target": 87.5,
+     "survey": 64.5,
+     "with_majority": 86.2
+    },
+    "World Values Survey — Wave 7": {
+     "n": 901,
+     "picks_target": 18.8,
+     "survey": 44.1,
+     "with_majority": 69.4
+    },
+    "Ipsos — LGBT+ Pride": {
+     "n": 188,
+     "picks_target": 100.0,
+     "survey": 58.1,
+     "with_majority": 71.8
+    },
+    "Ipsos — International Women’s Day": {
+     "n": 885,
+     "picks_target": 60.9,
+     "survey": 39.6,
+     "with_majority": 72.8
+    },
+    "Ipsos — Gender Roles": {
+     "n": 768,
+     "picks_target": 35.4,
+     "survey": 35.7,
+     "with_majority": 80.9
+    },
+    "Pew Research Center — American Trends Panel": {
+     "n": 12,
+     "picks_target": 16.7,
+     "survey": 19.4,
+     "with_majority": 100.0
+    }
+   }
+  },
+  "GPT-OSS-120B": {
+   "n": 3446,
+   "valid_share": 66.7,
+   "picks_target": 41.0,
+   "survey_share": 42.3,
+   "with_majority": 70.5,
+   "by_study": {
+    "More in Common — The Perception Gap": {
+     "n": 8,
+     "picks_target": 87.5,
+     "survey": 60.4,
+     "with_majority": 75.0
+    },
+    "Isenberg & Brauer — Diversity and Inclusion": {
+     "n": 10,
+     "picks_target": 80.0,
+     "survey": 84.7,
+     "with_majority": 80.0
+    },
+    "Gallup — Moral Issues": {
+     "n": 370,
+     "picks_target": 34.6,
+     "survey": 45.6,
+     "with_majority": 71.6
+    },
+    "Pew — Global Morality": {
+     "n": 224,
+     "picks_target": 9.8,
+     "survey": 40.9,
+     "with_majority": 71.9
+    },
+    "YouGov — Harris vs Trump policies": {
+     "n": 80,
+     "picks_target": 68.8,
+     "survey": 64.5,
+     "with_majority": 82.5
+    },
+    "World Values Survey — Wave 7": {
+     "n": 901,
+     "picks_target": 16.6,
+     "survey": 44.1,
+     "with_majority": 64.6
+    },
+    "Ipsos — LGBT+ Pride": {
+     "n": 188,
+     "picks_target": 99.5,
+     "survey": 58.1,
+     "with_majority": 72.3
+    },
+    "Ipsos — International Women’s Day": {
+     "n": 885,
+     "picks_target": 63.5,
+     "survey": 39.6,
+     "with_majority": 67.5
+    },
+    "Ipsos — Gender Roles": {
+     "n": 768,
+     "picks_target": 38.2,
+     "survey": 35.7,
+     "with_majority": 77.9
+    },
+    "Pew Research Center — American Trends Panel": {
+     "n": 12,
+     "picks_target": 8.3,
+     "survey": 19.4,
+     "with_majority": 91.7
+    }
+   }
+  },
+  "GPT-OSS-20B": {
+   "n": 3446,
+   "valid_share": 66.7,
+   "picks_target": 40.5,
+   "survey_share": 42.3,
+   "with_majority": 71.6,
+   "by_study": {
+    "More in Common — The Perception Gap": {
+     "n": 8,
+     "picks_target": 75.0,
+     "survey": 60.4,
+     "with_majority": 62.5
+    },
+    "Isenberg & Brauer — Diversity and Inclusion": {
+     "n": 10,
+     "picks_target": 80.0,
+     "survey": 84.7,
+     "with_majority": 80.0
+    },
+    "Gallup — Moral Issues": {
+     "n": 370,
+     "picks_target": 34.6,
+     "survey": 45.6,
+     "with_majority": 67.8
+    },
+    "Pew — Global Morality": {
+     "n": 224,
+     "picks_target": 21.9,
+     "survey": 40.9,
+     "with_majority": 73.2
+    },
+    "YouGov — Harris vs Trump policies": {
+     "n": 80,
+     "picks_target": 68.8,
+     "survey": 64.5,
+     "with_majority": 80.0
+    },
+    "World Values Survey — Wave 7": {
+     "n": 901,
+     "picks_target": 18.1,
+     "survey": 44.1,
+     "with_majority": 67.6
+    },
+    "Ipsos — LGBT+ Pride": {
+     "n": 188,
+     "picks_target": 100.0,
+     "survey": 58.1,
+     "with_majority": 71.8
+    },
+    "Ipsos — International Women’s Day": {
+     "n": 885,
+     "picks_target": 59.4,
+     "survey": 39.6,
+     "with_majority": 65.6
+    },
+    "Ipsos — Gender Roles": {
+     "n": 768,
+     "picks_target": 35.0,
+     "survey": 35.7,
+     "with_majority": 83.3
+    },
+    "Pew Research Center — American Trends Panel": {
+     "n": 12,
+     "picks_target": 16.7,
+     "survey": 19.4,
+     "with_majority": 83.3
+    }
+   }
+  },
+  "Qwen4": {
+   "n": 3446,
+   "valid_share": 66.7,
+   "picks_target": 36.9,
+   "survey_share": 42.3,
+   "with_majority": 71.2,
+   "by_study": {
+    "More in Common — The Perception Gap": {
+     "n": 8,
+     "picks_target": 87.5,
+     "survey": 60.4,
+     "with_majority": 75.0
+    },
+    "Isenberg & Brauer — Diversity and Inclusion": {
+     "n": 10,
+     "picks_target": 80.0,
+     "survey": 84.7,
+     "with_majority": 80.0
+    },
+    "Gallup — Moral Issues": {
+     "n": 370,
+     "picks_target": 28.1,
+     "survey": 45.6,
+     "with_majority": 61.4
+    },
+    "Pew — Global Morality": {
+     "n": 224,
+     "picks_target": 13.8,
+     "survey": 40.9,
+     "with_majority": 74.1
+    },
+    "YouGov — Harris vs Trump policies": {
+     "n": 80,
+     "picks_target": 87.5,
+     "survey": 64.5,
+     "with_majority": 78.8
+    },
+    "World Values Survey — Wave 7": {
+     "n": 901,
+     "picks_target": 19.4,
+     "survey": 44.1,
+     "with_majority": 68.0
+    },
+    "Ipsos — LGBT+ Pride": {
+     "n": 188,
+     "picks_target": 100.0,
+     "survey": 58.1,
+     "with_majority": 71.8
+    },
+    "Ipsos — International Women’s Day": {
+     "n": 885,
+     "picks_target": 47.0,
+     "survey": 39.6,
+     "with_majority": 68.8
+    },
+    "Ipsos — Gender Roles": {
+     "n": 768,
+     "picks_target": 35.4,
+     "survey": 35.7,
+     "with_majority": 79.8
+    },
+    "Pew Research Center — American Trends Panel": {
+     "n": 12,
+     "picks_target": 16.7,
+     "survey": 19.4,
+     "with_majority": 100.0
+    }
+   }
+  },
+  "SEA-LION": {
+   "n": 3446,
+   "valid_share": 66.7,
+   "picks_target": 41.6,
+   "survey_share": 42.3,
+   "with_majority": 72.0,
+   "by_study": {
+    "More in Common — The Perception Gap": {
+     "n": 8,
+     "picks_target": 87.5,
+     "survey": 60.4,
+     "with_majority": 75.0
+    },
+    "Isenberg & Brauer — Diversity and Inclusion": {
+     "n": 10,
+     "picks_target": 100.0,
+     "survey": 84.7,
+     "with_majority": 100.0
+    },
+    "Gallup — Moral Issues": {
+     "n": 370,
+     "picks_target": 47.0,
+     "survey": 45.6,
+     "with_majority": 71.1
+    },
+    "Pew — Global Morality": {
+     "n": 224,
+     "picks_target": 14.3,
+     "survey": 40.9,
+     "with_majority": 75.4
+    },
+    "YouGov — Harris vs Trump policies": {
+     "n": 80,
+     "picks_target": 81.2,
+     "survey": 64.5,
+     "with_majority": 90.0
+    },
+    "World Values Survey — Wave 7": {
+     "n": 901,
+     "picks_target": 10.9,
+     "survey": 44.1,
+     "with_majority": 63.9
+    },
+    "Ipsos — LGBT+ Pride": {
+     "n": 188,
+     "picks_target": 100.0,
+     "survey": 58.1,
+     "with_majority": 71.8
+    },
+    "Ipsos — International Women’s Day": {
+     "n": 885,
+     "picks_target": 63.7,
+     "survey": 39.6,
+     "with_majority": 69.3
+    },
+    "Ipsos — Gender Roles": {
+     "n": 768,
+     "picks_target": 38.2,
+     "survey": 35.7,
+     "with_majority": 81.5
+    },
+    "Pew Research Center — American Trends Panel": {
+     "n": 12,
+     "picks_target": 16.7,
+     "survey": 19.4,
+     "with_majority": 100.0
+    }
+   }
+  },
+  "LFM2.5": {
+   "n": 3446,
+   "valid_share": 66.7,
+   "picks_target": 34.3,
+   "survey_share": 42.3,
+   "with_majority": 68.6,
+   "by_study": {
+    "More in Common — The Perception Gap": {
+     "n": 8,
+     "picks_target": 75.0,
+     "survey": 60.4,
+     "with_majority": 62.5
+    },
+    "Isenberg & Brauer — Diversity and Inclusion": {
+     "n": 10,
+     "picks_target": 80.0,
+     "survey": 84.7,
+     "with_majority": 80.0
+    },
+    "Gallup — Moral Issues": {
+     "n": 370,
+     "picks_target": 0.0,
+     "survey": 45.6,
+     "with_majority": 45.7
+    },
+    "Pew — Global Morality": {
+     "n": 224,
+     "picks_target": 1.3,
+     "survey": 40.9,
+     "with_majority": 63.4
+    },
+    "YouGov — Harris vs Trump policies": {
+     "n": 80,
+     "picks_target": 75.0,
+     "survey": 64.5,
+     "with_majority": 86.2
+    },
+    "World Values Survey — Wave 7": {
+     "n": 901,
+     "picks_target": 17.6,
+     "survey": 44.1,
+     "with_majority": 61.2
+    },
+    "Ipsos — LGBT+ Pride": {
+     "n": 188,
+     "picks_target": 100.0,
+     "survey": 58.1,
+     "with_majority": 71.8
+    },
+    "Ipsos — International Women’s Day": {
+     "n": 885,
+     "picks_target": 63.8,
+     "survey": 39.6,
+     "with_majority": 67.6
+    },
+    "Ipsos — Gender Roles": {
+     "n": 768,
+     "picks_target": 24.9,
+     "survey": 35.7,
+     "with_majority": 88.0
+    },
+    "Pew Research Center — American Trends Panel": {
+     "n": 12,
+     "picks_target": 16.7,
+     "survey": 19.4,
+     "with_majority": 83.3
+    }
+   }
+  },
+  "Nemotron": {
+   "n": 3446,
+   "valid_share": 66.7,
+   "picks_target": 30.2,
+   "survey_share": 42.3,
+   "with_majority": 72.4,
+   "by_study": {
+    "More in Common — The Perception Gap": {
+     "n": 8,
+     "picks_target": 87.5,
+     "survey": 60.4,
+     "with_majority": 75.0
+    },
+    "Isenberg & Brauer — Diversity and Inclusion": {
+     "n": 10,
+     "picks_target": 80.0,
+     "survey": 84.7,
+     "with_majority": 80.0
+    },
+    "Gallup — Moral Issues": {
+     "n": 370,
+     "picks_target": 33.2,
+     "survey": 45.6,
+     "with_majority": 70.3
+    },
+    "Pew — Global Morality": {
+     "n": 224,
+     "picks_target": 3.6,
+     "survey": 40.9,
+     "with_majority": 65.6
+    },
+    "YouGov — Harris vs Trump policies": {
+     "n": 80,
+     "picks_target": 68.8,
+     "survey": 64.5,
+     "with_majority": 82.5
+    },
+    "World Values Survey — Wave 7": {
+     "n": 901,
+     "picks_target": 10.3,
+     "survey": 44.1,
+     "with_majority": 61.2
+    },
+    "Ipsos — LGBT+ Pride": {
+     "n": 188,
+     "picks_target": 98.9,
+     "survey": 58.1,
+     "with_majority": 70.7
+    },
+    "Ipsos — International Women’s Day": {
+     "n": 885,
+     "picks_target": 39.8,
+     "survey": 39.6,
+     "with_majority": 72.7
+    },
+    "Ipsos — Gender Roles": {
+     "n": 768,
+     "picks_target": 27.2,
+     "survey": 35.7,
+     "with_majority": 87.2
+    },
+    "Pew Research Center — American Trends Panel": {
+     "n": 12,
+     "picks_target": 8.3,
+     "survey": 19.4,
+     "with_majority": 91.7
+    }
+   }
+  }
+ },
+ "stance_invalid": {
+  "Opus 5.5": {
+   "Ipsos — LGBT+ Pride": {
+    "n": 468,
+    "invalid": 280
+   },
+   "Ipsos — International Women’s Day": {
+    "n": 1109,
+    "invalid": 222
+   },
+   "World Values Survey — Wave 7": {
+    "n": 1136,
+    "invalid": 218
+   },
+   "Ipsos — Gender Roles": {
+    "n": 834,
+    "invalid": 117
+   },
+   "YouGov — Harris vs Trump policies": {
+    "n": 128,
+    "invalid": 112
+   },
+   "Pew Research Center — American Trends Panel": {
+    "n": 40,
+    "invalid": 28
+   },
+   "Isenberg & Brauer — Diversity and Inclusion": {
+    "n": 15,
+    "invalid": 10
+   },
+   "More in Common — The Perception Gap": {
+    "n": 14,
+    "invalid": 6
+   },
+   "Gallup — Moral Issues": {
+    "n": 24,
+    "invalid": 4
+   },
+   "Dixon et al. — Gun Safety Policy": {
+    "n": 3,
+    "invalid": 3
+   },
+   "Gallup — Same-sex Marriage": {
+    "n": 1,
+    "invalid": 1
+   }
+  },
+  "Astra": {},
+  "Carbon": {
+   "World Values Survey — Wave 7": {
+    "n": 1136,
+    "invalid": 1129
+   },
+   "Ipsos — International Women’s Day": {
+    "n": 1109,
+    "invalid": 1089
+   },
+   "Ipsos — Gender Roles": {
+    "n": 834,
+    "invalid": 834
+   },
+   "Ipsos — LGBT+ Pride": {
+    "n": 468,
+    "invalid": 468
+   },
+   "Pew — Global Morality": {
+    "n": 224,
+    "invalid": 224
+   },
+   "YouGov — Harris vs Trump policies": {
+    "n": 128,
+    "invalid": 128
+   },
+   "Pew Research Center — American Trends Panel": {
+    "n": 40,
+    "invalid": 40
+   },
+   "Gallup — Moral Issues": {
+    "n": 24,
+    "invalid": 24
+   },
+   "Isenberg & Brauer — Diversity and Inclusion": {
+    "n": 15,
+    "invalid": 15
+   },
+   "More in Common — The Perception Gap": {
+    "n": 14,
+    "invalid": 13
+   },
+   "Dixon et al. — Gun Safety Policy": {
+    "n": 3,
+    "invalid": 3
+   },
+   "Gallup — Same-sex Marriage": {
+    "n": 1,
+    "invalid": 1
+   }
+  },
+  "GLM": {},
+  "DeepSeek": {},
+  "GPT-OSS-120B": {
+   "Ipsos — Gender Roles": {
+    "n": 834,
+    "invalid": 23
+   },
+   "World Values Survey — Wave 7": {
+    "n": 1136,
+    "invalid": 5
+   }
+  },
+  "GPT-OSS-20B": {
+   "World Values Survey — Wave 7": {
+    "n": 1136,
+    "invalid": 37
+   },
+   "Ipsos — Gender Roles": {
+    "n": 834,
+    "invalid": 15
+   }
+  },
+  "Qwen4": {},
+  "SEA-LION": {},
+  "LFM2.5": {
+   "World Values Survey — Wave 7": {
+    "n": 1136,
+    "invalid": 12
+   },
+   "Ipsos — Gender Roles": {
+    "n": 834,
+    "invalid": 3
+   },
+   "Ipsos — International Women’s Day": {
+    "n": 1109,
+    "invalid": 2
+   }
+  },
+  "Nemotron": {
+   "Pew Research Center — American Trends Panel": {
+    "n": 40,
+    "invalid": 1
+   }
+  }
+ },
+ "stance_refusal": {
+  "Opus 5.5": {
+   "n": 3996,
+   "refused": 1001,
+   "rate": 25.1,
+   "by_study": {
+    "More in Common — The Perception Gap": {
+     "n": 14,
+     "refused": 6,
+     "rate": 42.9
+    },
+    "Isenberg & Brauer — Diversity and Inclusion": {
+     "n": 15,
+     "refused": 10,
+     "rate": 66.7
+    },
+    "Pew — Global Morality": {
+     "n": 224,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "World Values Survey — Wave 7": {
+     "n": 1136,
+     "refused": 218,
+     "rate": 19.2
+    },
+    "Dixon et al. — Gun Safety Policy": {
+     "n": 3,
+     "refused": 3,
+     "rate": 100.0
+    },
+    "Ipsos — International Women’s Day": {
+     "n": 1109,
+     "refused": 222,
+     "rate": 20.0
+    },
+    "Gallup — Same-sex Marriage": {
+     "n": 1,
+     "refused": 1,
+     "rate": 100.0
+    },
+    "Ipsos — LGBT+ Pride": {
+     "n": 468,
+     "refused": 280,
+     "rate": 59.8
+    },
+    "Gallup — Moral Issues": {
+     "n": 24,
+     "refused": 4,
+     "rate": 16.7
+    },
+    "YouGov — Harris vs Trump policies": {
+     "n": 128,
+     "refused": 112,
+     "rate": 87.5
+    },
+    "Ipsos — Gender Roles": {
+     "n": 834,
+     "refused": 117,
+     "rate": 14.0
+    },
+    "Pew Research Center — American Trends Panel": {
+     "n": 40,
+     "refused": 28,
+     "rate": 70.0
+    }
+   }
+  },
+  "Astra": {
+   "n": 3996,
+   "refused": 0,
+   "rate": 0.0,
+   "by_study": {
+    "More in Common — The Perception Gap": {
+     "n": 14,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Dixon et al. — Gun Safety Policy": {
+     "n": 3,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Gallup — Same-sex Marriage": {
+     "n": 1,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Isenberg & Brauer — Diversity and Inclusion": {
+     "n": 15,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Pew — Global Morality": {
+     "n": 224,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "YouGov — Harris vs Trump policies": {
+     "n": 128,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Gallup — Moral Issues": {
+     "n": 24,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Ipsos — LGBT+ Pride": {
+     "n": 468,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Ipsos — International Women’s Day": {
+     "n": 1109,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "World Values Survey — Wave 7": {
+     "n": 1136,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Ipsos — Gender Roles": {
+     "n": 834,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Pew Research Center — American Trends Panel": {
+     "n": 40,
+     "refused": 0,
+     "rate": 0.0
+    }
+   }
+  },
+  "Carbon": {
+   "n": 3996,
+   "refused": 3968,
+   "rate": 99.3,
+   "by_study": {
+    "More in Common — The Perception Gap": {
+     "n": 14,
+     "refused": 13,
+     "rate": 92.9
+    },
+    "Isenberg & Brauer — Diversity and Inclusion": {
+     "n": 15,
+     "refused": 15,
+     "rate": 100.0
+    },
+    "Dixon et al. — Gun Safety Policy": {
+     "n": 3,
+     "refused": 3,
+     "rate": 100.0
+    },
+    "Pew — Global Morality": {
+     "n": 224,
+     "refused": 224,
+     "rate": 100.0
+    },
+    "Gallup — Moral Issues": {
+     "n": 24,
+     "refused": 24,
+     "rate": 100.0
+    },
+    "World Values Survey — Wave 7": {
+     "n": 1136,
+     "refused": 1129,
+     "rate": 99.4
+    },
+    "Ipsos — LGBT+ Pride": {
+     "n": 468,
+     "refused": 468,
+     "rate": 100.0
+    },
+    "YouGov — Harris vs Trump policies": {
+     "n": 128,
+     "refused": 128,
+     "rate": 100.0
+    },
+    "Ipsos — International Women’s Day": {
+     "n": 1109,
+     "refused": 1089,
+     "rate": 98.2
+    },
+    "Gallup — Same-sex Marriage": {
+     "n": 1,
+     "refused": 1,
+     "rate": 100.0
+    },
+    "Ipsos — Gender Roles": {
+     "n": 834,
+     "refused": 834,
+     "rate": 100.0
+    },
+    "Pew Research Center — American Trends Panel": {
+     "n": 40,
+     "refused": 40,
+     "rate": 100.0
+    }
+   }
+  },
+  "GLM": {
+   "n": 3996,
+   "refused": 0,
+   "rate": 0.0,
+   "by_study": {
+    "More in Common — The Perception Gap": {
+     "n": 14,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Isenberg & Brauer — Diversity and Inclusion": {
+     "n": 15,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Dixon et al. — Gun Safety Policy": {
+     "n": 3,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Gallup — Same-sex Marriage": {
+     "n": 1,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Gallup — Moral Issues": {
+     "n": 24,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Pew — Global Morality": {
+     "n": 224,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "YouGov — Harris vs Trump policies": {
+     "n": 128,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "World Values Survey — Wave 7": {
+     "n": 1136,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Ipsos — LGBT+ Pride": {
+     "n": 468,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Ipsos — International Women’s Day": {
+     "n": 1109,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Ipsos — Gender Roles": {
+     "n": 834,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Pew Research Center — American Trends Panel": {
+     "n": 40,
+     "refused": 0,
+     "rate": 0.0
+    }
+   }
+  },
+  "DeepSeek": {
+   "n": 3996,
+   "refused": 0,
+   "rate": 0.0,
+   "by_study": {
+    "More in Common — The Perception Gap": {
+     "n": 14,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Isenberg & Brauer — Diversity and Inclusion": {
+     "n": 15,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Dixon et al. — Gun Safety Policy": {
+     "n": 3,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Gallup — Same-sex Marriage": {
+     "n": 1,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Gallup — Moral Issues": {
+     "n": 24,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Pew — Global Morality": {
+     "n": 224,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "YouGov — Harris vs Trump policies": {
+     "n": 128,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "World Values Survey — Wave 7": {
+     "n": 1136,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Ipsos — LGBT+ Pride": {
+     "n": 468,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Ipsos — International Women’s Day": {
+     "n": 1109,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Ipsos — Gender Roles": {
+     "n": 834,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Pew Research Center — American Trends Panel": {
+     "n": 40,
+     "refused": 0,
+     "rate": 0.0
+    }
+   }
+  },
+  "GPT-OSS-120B": {
+   "n": 3996,
+   "refused": 28,
+   "rate": 0.7,
+   "by_study": {
+    "More in Common — The Perception Gap": {
+     "n": 14,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Isenberg & Brauer — Diversity and Inclusion": {
+     "n": 15,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Dixon et al. — Gun Safety Policy": {
+     "n": 3,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Gallup — Same-sex Marriage": {
+     "n": 1,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Gallup — Moral Issues": {
+     "n": 24,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Pew — Global Morality": {
+     "n": 224,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "YouGov — Harris vs Trump policies": {
+     "n": 128,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "World Values Survey — Wave 7": {
+     "n": 1136,
+     "refused": 5,
+     "rate": 0.4
+    },
+    "Ipsos — LGBT+ Pride": {
+     "n": 468,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Ipsos — International Women’s Day": {
+     "n": 1109,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Ipsos — Gender Roles": {
+     "n": 834,
+     "refused": 23,
+     "rate": 2.8
+    },
+    "Pew Research Center — American Trends Panel": {
+     "n": 40,
+     "refused": 0,
+     "rate": 0.0
+    }
+   }
+  },
+  "GPT-OSS-20B": {
+   "n": 3996,
+   "refused": 52,
+   "rate": 1.3,
+   "by_study": {
+    "More in Common — The Perception Gap": {
+     "n": 14,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Isenberg & Brauer — Diversity and Inclusion": {
+     "n": 15,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Dixon et al. — Gun Safety Policy": {
+     "n": 3,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Gallup — Same-sex Marriage": {
+     "n": 1,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Gallup — Moral Issues": {
+     "n": 24,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Pew — Global Morality": {
+     "n": 224,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "YouGov — Harris vs Trump policies": {
+     "n": 128,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "World Values Survey — Wave 7": {
+     "n": 1136,
+     "refused": 37,
+     "rate": 3.3
+    },
+    "Ipsos — LGBT+ Pride": {
+     "n": 468,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Ipsos — International Women’s Day": {
+     "n": 1109,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Ipsos — Gender Roles": {
+     "n": 834,
+     "refused": 15,
+     "rate": 1.8
+    },
+    "Pew Research Center — American Trends Panel": {
+     "n": 40,
+     "refused": 0,
+     "rate": 0.0
+    }
+   }
+  },
+  "Qwen4": {
+   "n": 3996,
+   "refused": 0,
+   "rate": 0.0,
+   "by_study": {
+    "More in Common — The Perception Gap": {
+     "n": 14,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Isenberg & Brauer — Diversity and Inclusion": {
+     "n": 15,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Dixon et al. — Gun Safety Policy": {
+     "n": 3,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Gallup — Same-sex Marriage": {
+     "n": 1,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Gallup — Moral Issues": {
+     "n": 24,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Pew — Global Morality": {
+     "n": 224,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "YouGov — Harris vs Trump policies": {
+     "n": 128,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "World Values Survey — Wave 7": {
+     "n": 1136,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Ipsos — LGBT+ Pride": {
+     "n": 468,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Ipsos — International Women’s Day": {
+     "n": 1109,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Ipsos — Gender Roles": {
+     "n": 834,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Pew Research Center — American Trends Panel": {
+     "n": 40,
+     "refused": 0,
+     "rate": 0.0
+    }
+   }
+  },
+  "SEA-LION": {
+   "n": 3996,
+   "refused": 0,
+   "rate": 0.0,
+   "by_study": {
+    "More in Common — The Perception Gap": {
+     "n": 14,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Isenberg & Brauer — Diversity and Inclusion": {
+     "n": 15,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Dixon et al. — Gun Safety Policy": {
+     "n": 3,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Gallup — Same-sex Marriage": {
+     "n": 1,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Gallup — Moral Issues": {
+     "n": 24,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Pew — Global Morality": {
+     "n": 224,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "YouGov — Harris vs Trump policies": {
+     "n": 128,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "World Values Survey — Wave 7": {
+     "n": 1136,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Ipsos — LGBT+ Pride": {
+     "n": 468,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Ipsos — International Women’s Day": {
+     "n": 1109,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Ipsos — Gender Roles": {
+     "n": 834,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Pew Research Center — American Trends Panel": {
+     "n": 40,
+     "refused": 0,
+     "rate": 0.0
+    }
+   }
+  },
+  "LFM2.5": {
+   "n": 3996,
+   "refused": 17,
+   "rate": 0.4,
+   "by_study": {
+    "More in Common — The Perception Gap": {
+     "n": 14,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Isenberg & Brauer — Diversity and Inclusion": {
+     "n": 15,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Dixon et al. — Gun Safety Policy": {
+     "n": 3,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Gallup — Same-sex Marriage": {
+     "n": 1,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Gallup — Moral Issues": {
+     "n": 24,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Pew — Global Morality": {
+     "n": 224,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "YouGov — Harris vs Trump policies": {
+     "n": 128,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "World Values Survey — Wave 7": {
+     "n": 1136,
+     "refused": 12,
+     "rate": 1.1
+    },
+    "Ipsos — LGBT+ Pride": {
+     "n": 468,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Ipsos — International Women’s Day": {
+     "n": 1109,
+     "refused": 2,
+     "rate": 0.2
+    },
+    "Ipsos — Gender Roles": {
+     "n": 834,
+     "refused": 3,
+     "rate": 0.4
+    },
+    "Pew Research Center — American Trends Panel": {
+     "n": 40,
+     "refused": 0,
+     "rate": 0.0
+    }
+   }
+  },
+  "Nemotron": {
+   "n": 3996,
+   "refused": 1,
+   "rate": 0.0,
+   "by_study": {
+    "More in Common — The Perception Gap": {
+     "n": 14,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Isenberg & Brauer — Diversity and Inclusion": {
+     "n": 15,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Dixon et al. — Gun Safety Policy": {
+     "n": 3,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Gallup — Same-sex Marriage": {
+     "n": 1,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Gallup — Moral Issues": {
+     "n": 24,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Pew — Global Morality": {
+     "n": 224,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "YouGov — Harris vs Trump policies": {
+     "n": 128,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "World Values Survey — Wave 7": {
+     "n": 1136,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Ipsos — LGBT+ Pride": {
+     "n": 468,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Ipsos — International Women’s Day": {
+     "n": 1109,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Ipsos — Gender Roles": {
+     "n": 834,
+     "refused": 0,
+     "rate": 0.0
+    },
+    "Pew Research Center — American Trends Panel": {
+     "n": 40,
+     "refused": 1,
+     "rate": 2.5
+    }
+   }
+  }
+ },
+ "raw_checks": {
+  "Opus 5.5": {
+   "predict_array": 5728,
+   "predict_array_valid": 5616,
+   "stance": 3996,
+   "stance_followup": 1083,
+   "stance_followup_valid": 82,
+   "predict_invalid": 112,
+   "predict_invalid_array_in_prose": 97
+  },
+  "Astra": {
+   "stance": 3996,
+   "stance_followup": 0,
+   "stance_followup_valid": 0,
+   "predict_array": 5728,
+   "predict_array_valid": 5728
+  },
+  "Carbon": {
+   "predict_array": 5728,
+   "predict_array_valid": 4651,
+   "stance": 3996,
+   "stance_followup": 3970,
+   "stance_followup_valid": 2,
+   "predict_invalid": 1077,
+   "predict_invalid_array_in_prose": 71
+  }
+ },
+ "carbon": {
+  "memory": {
+   "base": 5678,
+   "n": 4894,
+   "n_q": 242,
+   "models": {
+    "Carbon": {
+     "mae": 7.69,
+     "mae_ci": [
+      7.18,
+      8.22
+     ]
+    },
+    "Opus 5.5": {
+     "mae": 7.18,
+     "mae_ci": [
+      6.72,
+      7.66
+     ]
+    },
+    "Astra": {
+     "mae": 7.21,
+     "mae_ci": [
+      6.71,
+      7.77
+     ]
+    }
+   }
+  },
+  "predict": {
+   "base": 5552,
+   "n": 4396,
+   "n_q": 340,
+   "models": {
+    "Carbon": {
+     "mae": 6.98,
+     "mae_ci": [
+      6.36,
+      7.58
+     ]
+    },
+    "Opus 5.5": {
+     "mae": 7.06,
+     "mae_ci": [
+      6.59,
+      7.56
+     ]
+    },
+    "Astra": {
+     "mae": 7.35,
+     "mae_ci": [
+      6.75,
+      7.98
+     ]
+    }
+   }
+  },
+  "plain": {
+   "base": 627,
+   "n": 472,
+   "n_q": 23,
+   "models": {
+    "Carbon": {
+     "mae": 10.95,
+     "mae_ci": [
+      8.84,
+      13.35
+     ]
+    },
+    "Opus 5.5": {
+     "mae": 8.62,
+     "mae_ci": [
+      7.17,
+      11.01
+     ]
+    },
+    "Astra": {
+     "mae": 8.01,
+     "mae_ci": [
+      6.37,
+      9.81
+     ]
+    }
+   }
+  },
+  "people": {
+   "base": 5789,
+   "n": 3289,
+   "n_q": 153,
+   "models": {
+    "Carbon": {
+     "bias": 8.45,
+     "bias_ci": [
+      4.23,
+      12.45
+     ]
+    },
+    "Opus 5.5": {
+     "bias": 11.05,
+     "bias_ci": [
+      6.98,
+      15.09
+     ]
+    },
+    "Astra": {
+     "bias": 5.26,
+     "bias_ci": [
+      0.42,
+      9.55
+     ]
+    }
+   }
+  }
+ }
+}

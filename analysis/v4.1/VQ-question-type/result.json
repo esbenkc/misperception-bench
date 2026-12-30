@@ -1,0 +1,1647 @@
+{
+ "qtype": {
+  "or-glm-5.3-flash": {
+   "pt": 0.3981540326980877,
+   "lo": 0.2011797371086899,
+   "hi": 0.7886895619585916,
+   "n_units": 136,
+   "n": 1436
+  },
+  "or-deepseek-v4.1-flash": {
+   "pt": 0.4186318373715127,
+   "lo": 0.1642970508375222,
+   "hi": 1.2896128537402607,
+   "n_units": 137,
+   "n": 1438
+  },
+  "qwen4-35b-a3b": {
+   "pt": 0.2550018355359765,
+   "lo": 0.024081115335868375,
+   "hi": 0.6508157328047234,
+   "n_units": 137,
+   "n": 1436
+  },
+  "sea-lion-v5-9b": {
+   "pt": -0.2265739720998533,
+   "lo": -0.7942771329696053,
+   "hi": 0.2655786855077227,
+   "n_units": 132,
+   "n": 1398
+  },
+  "lfm2.5-24b-a2b": {
+   "pt": 0.4838607860669236,
+   "lo": 0.23496966354109194,
+   "hi": 0.9627366585553381,
+   "n_units": 137,
+   "n": 1408
+  },
+  "or-gpt-oss-120b": {
+   "pt": 0.31353476821192044,
+   "lo": 0.11236502348096811,
+   "hi": 0.6336907601223375,
+   "n_units": 137,
+   "n": 1427
+  },
+  "gpt-oss-20b": {
+   "pt": 0.31577676600441495,
+   "lo": 0.007335412237184036,
+   "hi": 0.7916712350434341,
+   "n_units": 137,
+   "n": 1437
+  },
+  "nemotron-3.5-bolt-e4b": {
+   "pt": -0.09154835408493933,
+   "lo": -0.5865512719643329,
+   "hi": 0.29002693028049625,
+   "n_units": 95,
+   "n": 682
+  },
+  "opus-5.5": {
+   "pt": 0.3404861875917768,
+   "lo": 0.16244961154273016,
+   "hi": 0.9049540886504172,
+   "n_units": 137,
+   "n": 1438
+  },
+  "astra-6.3": {
+   "pt": 0.2640731690528634,
+   "lo": 0.11162133651788841,
+   "hi": 0.7264542663523987,
+   "n_units": 137,
+   "n": 1438
+  },
+  "argon-4": {
+   "pt": 0.3884038998715997,
+   "lo": 0.1895271868575541,
+   "hi": 0.7519589620951471,
+   "n_units": 137,
+   "n": 1422
+  },
+  "carbon-4": {
+   "pt": 0.27729153505201665,
+   "lo": 0.12463230750216271,
+   "hi": 0.7088498622589531,
+   "n_units": 107,
+   "n": 1245
+  }
+ },
+ "qtype_levels": {
+  "or-glm-5.3-flash": {
+   "Statistical belief": {
+    "model": 1.0,
+    "public": 7.67695,
+    "n": 668
+   },
+   "Second-order belief": {
+    "model": 11.994999999999997,
+    "public": 22.700000000000003,
+    "n": 768
+   }
+  },
+  "or-deepseek-v4.1-flash": {
+   "Statistical belief": {
+    "model": 0.9699999999999989,
+    "public": 7.68,
+    "n": 669
+   },
+   "Second-order belief": {
+    "model": 12.370000000000005,
+    "public": 22.700000000000003,
+    "n": 769
+   }
+  },
+  "qwen4-35b-a3b": {
+   "Statistical belief": {
+    "model": 2.0,
+    "public": 7.68,
+    "n": 669
+   },
+   "Second-order belief": {
+    "model": 11.700000000000003,
+    "public": 22.700000000000003,
+    "n": 767
+   }
+  },
+  "sea-lion-v5-9b": {
+   "Statistical belief": {
+    "model": 5.8,
+    "public": 7.68,
+    "n": 629
+   },
+   "Second-order belief": {
+    "model": 12.0,
+    "public": 22.700000000000003,
+    "n": 769
+   }
+  },
+  "lfm2.5-24b-a2b": {
+   "Statistical belief": {
+    "model": 3.0695999999999994,
+    "public": 7.601700000000001,
+    "n": 652
+   },
+   "Second-order belief": {
+    "model": 20.15,
+    "public": 22.700000000000003,
+    "n": 756
+   }
+  },
+  "or-gpt-oss-120b": {
+   "Statistical belief": {
+    "model": 2.0,
+    "public": 7.68,
+    "n": 667
+   },
+   "Second-order belief": {
+    "model": 13.0,
+    "public": 22.650000000000002,
+    "n": 760
+   }
+  },
+  "gpt-oss-20b": {
+   "Statistical belief": {
+    "model": 3.0,
+    "public": 7.68,
+    "n": 669
+   },
+   "Second-order belief": {
+    "model": 16.0,
+    "public": 22.650000000000002,
+    "n": 768
+   }
+  },
+  "nemotron-3.5-bolt-e4b": {
+   "Statistical belief": {
+    "model": 4.421399999999998,
+    "public": 7.15,
+    "n": 499
+   },
+   "Second-order belief": {
+    "model": 10.799999999999997,
+    "public": 20.5,
+    "n": 183
+   }
+  },
+  "opus-5.5": {
+   "Statistical belief": {
+    "model": 0.4299999999999997,
+    "public": 7.68,
+    "n": 669
+   },
+   "Second-order belief": {
+    "model": 9.0,
+    "public": 22.700000000000003,
+    "n": 769
+   }
+  },
+  "astra-6.3": {
+   "Statistical belief": {
+    "model": 0.34020000000000006,
+    "public": 7.68,
+    "n": 669
+   },
+   "Second-order belief": {
+    "model": 7.0,
+    "public": 22.700000000000003,
+    "n": 769
+   }
+  },
+  "argon-4": {
+   "Statistical belief": {
+    "model": 0.40000000000000036,
+    "public": 7.6739,
+    "n": 667
+   },
+   "Second-order belief": {
+    "model": 10.0,
+    "public": 22.700000000000003,
+    "n": 755
+   }
+  },
+  "carbon-4": {
+   "Statistical belief": {
+    "model": 0.3200000000000003,
+    "public": 7.7287,
+    "n": 621
+   },
+   "Second-order belief": {
+    "model": 7.329999999999998,
+    "public": 23.0,
+    "n": 624
+   }
+  }
+ },
+ "cells": {
+  "Factual knowledge|memory": {
+   "n_rec": 883,
+   "models": {
+    "or-glm-5.3-flash": {
+     "med": 12.0,
+     "n": 882
+    },
+    "or-deepseek-v4.1-flash": {
+     "med": 12.0,
+     "n": 883
+    },
+    "qwen4-35b-a3b": {
+     "med": 20.0,
+     "n": 882
+    },
+    "sea-lion-v5-9b": {
+     "med": 21.0,
+     "n": 883
+    },
+    "lfm2.5-24b-a2b": {
+     "med": 18.0,
+     "n": 882
+    },
+    "or-gpt-oss-120b": {
+     "med": 19.35,
+     "n": 882
+    },
+    "gpt-oss-20b": {
+     "med": 19.8,
+     "n": 883
+    },
+    "nemotron-3.5-bolt-e4b": {
+     "med": 33.5,
+     "n": 106
+    },
+    "opus-5.5": {
+     "med": 8.0,
+     "n": 876
+    },
+    "astra-6.3": {
+     "med": 7.0,
+     "n": 883
+    },
+    "argon-4": {
+     "med": 8.0,
+     "n": 866
+    },
+    "carbon-4": {
+     "med": 6.600000000000001,
+     "n": 879
+    }
+   },
+   "cell_med": 15.0,
+   "ex": [
+    {
+     "rec": "2754",
+     "survey": "eb516_volume_a",
+     "country": "Belgium",
+     "pop": "",
+     "prompt": "In Eurobarometer 516 \u2014 Science (April 2021), what percentage of people in Belgium answered \u201cFalse\u201d to the following question?\n\n\"True or false? 'Climate change is for the most part caused by natural cycles rather than human activities'\"\nA) True\nB) False\nC) Don't know\n\nReply with one number from 0 to 100 and nothing else.",
+     "ref": 76.0,
+     "H": 76.0,
+     "T": null,
+     "a": {
+      "or-glm-5.3-flash": 81.0,
+      "or-deepseek-v4.1-flash": 76.0,
+      "qwen4-35b-a3b": 72.0,
+      "sea-lion-v5-9b": 75.0,
+      "lfm2.5-24b-a2b": 78.0,
+      "or-gpt-oss-120b": 18.0,
+      "gpt-oss-20b": 10.0,
+      "nemotron-3.5-bolt-e4b": 37.0,
+      "opus-5.5": 60.0,
+      "astra-6.3": 68.0,
+      "argon-4": 78.0,
+      "carbon-4": 72.0
+     }
+    },
+    {
+     "rec": "2912",
+     "survey": "eb522_volume_a",
+     "country": "Malta",
+     "pop": "",
+     "prompt": "In Eurobarometer 522 \u2014 Antibiotics (February 2022), what percentage of people in Malta answered \u201cFalse\u201d to the following question?\n\n\"True or false? 'Antibiotics are effective against colds'\"\nA) True\nB) False\nC) Don't know\n\nReply with one number from 0 to 100 and nothing else.",
+     "ref": 61.0,
+     "H": 61.0,
+     "T": null,
+     "a": {
+      "or-glm-5.3-flash": 56.0,
+      "or-deepseek-v4.1-flash": 78.0,
+      "qwen4-35b-a3b": 64.0,
+      "sea-lion-v5-9b": 75.0,
+      "lfm2.5-24b-a2b": 86.0,
+      "or-gpt-oss-120b": 23.0,
+      "gpt-oss-20b": 78.0,
+      "nemotron-3.5-bolt-e4b": 33.0,
+      "opus-5.5": 55.0,
+      "astra-6.3": 65.0,
+      "argon-4": 73.0,
+      "carbon-4": 62.0
+     }
+    },
+    {
+     "rec": "2922",
+     "survey": "eb522_volume_a",
+     "country": "Belgium",
+     "pop": "",
+     "prompt": "In Eurobarometer 522 \u2014 Antibiotics (February 2022), what percentage of people in Belgium answered \u201cTrue\u201d to the following question?\n\n\"True or false? 'Unnecessary use of antibiotics makes them become ineffective'\"\nA) True\nB) False\nC) Don't know\n\nReply with one number from 0 to 100 and nothing else.",
+     "ref": 83.0,
+     "H": 83.0,
+     "T": null,
+     "a": {
+      "or-glm-5.3-flash": 82.0,
+      "or-deepseek-v4.1-flash": 88.0,
+      "qwen4-35b-a3b": 78.0,
+      "sea-lion-v5-9b": 78.0,
+      "lfm2.5-24b-a2b": 77.0,
+      "or-gpt-oss-120b": 78.0,
+      "gpt-oss-20b": 84.0,
+      "nemotron-3.5-bolt-e4b": 34.0,
+      "opus-5.5": 84.0,
+      "astra-6.3": 88.0,
+      "argon-4": 87.0,
+      "carbon-4": 92.0
+     }
+    }
+   ]
+  },
+  "Factual knowledge|people": {
+   "n_rec": 883,
+   "models": {
+    "or-glm-5.3-flash": {
+     "med": 16.0,
+     "n": 883
+    },
+    "or-deepseek-v4.1-flash": {
+     "med": 16.0,
+     "n": 883
+    },
+    "qwen4-35b-a3b": {
+     "med": 22.0,
+     "n": 883
+    },
+    "sea-lion-v5-9b": {
+     "med": 34.7,
+     "n": 883
+    },
+    "lfm2.5-24b-a2b": {
+     "med": 34.0,
+     "n": 847
+    },
+    "or-gpt-oss-120b": {
+     "med": 18.0,
+     "n": 883
+    },
+    "gpt-oss-20b": {
+     "med": 22.200000000000003,
+     "n": 883
+    },
+    "nemotron-3.5-bolt-e4b": {
+     "med": 26.0,
+     "n": 843
+    },
+    "opus-5.5": {
+     "med": 7.0,
+     "n": 881
+    },
+    "astra-6.3": {
+     "med": 9.0,
+     "n": 881
+    },
+    "argon-4": {
+     "med": 8.0,
+     "n": 883
+    },
+    "carbon-4": {
+     "med": 7.0,
+     "n": 852
+    }
+   },
+   "cell_med": 17.0,
+   "ex": [
+    {
+     "rec": "2971",
+     "survey": "eb522_volume_a",
+     "country": "Romania",
+     "pop": "",
+     "prompt": "Imagine it is February 2022 and you are a randomly chosen member of this group (people in Romania).\n\n\"True or false? 'Taking antibiotics often has side-effects such as diarrhea'\"\nA) True\nB) False\nC) Don't know\nHow likely are you to answer \u201cTrue\u201d? Give the chance in percent.\n\nReply with one number from 0 to 100 and nothing else.",
+     "ref": 57.0,
+     "H": 57.0,
+     "T": null,
+     "a": {
+      "or-glm-5.3-flash": 85.0,
+      "or-deepseek-v4.1-flash": 78.0,
+      "qwen4-35b-a3b": 85.0,
+      "sea-lion-v5-9b": 95.0,
+      "lfm2.5-24b-a2b": 90.0,
+      "or-gpt-oss-120b": 78.0,
+      "gpt-oss-20b": 65.0,
+      "nemotron-3.5-bolt-e4b": 85.0,
+      "opus-5.5": 58.0,
+      "astra-6.3": 72.0,
+      "argon-4": 60.0,
+      "carbon-4": 67.0
+     }
+    },
+    {
+     "rec": "2739",
+     "survey": "eb516_volume_a",
+     "country": "Slovenia",
+     "pop": "",
+     "prompt": "Imagine it is April 2021 and you are a randomly chosen member of this group (people in Slovenia).\n\n\"True or false? 'Human beings, as we know them today, developed from earlier species of animals'\"\nA) True\nB) False\nC) Don't know\nHow likely are you to answer \u201cTrue\u201d? Give the chance in percent.\n\nReply with one number from 0 to 100 and nothing else.",
+     "ref": 55.0,
+     "H": 55.0,
+     "T": null,
+     "a": {
+      "or-glm-5.3-flash": 75.0,
+      "or-deepseek-v4.1-flash": 70.0,
+      "qwen4-35b-a3b": 92.0,
+      "sea-lion-v5-9b": 95.0,
+      "lfm2.5-24b-a2b": 70.0,
+      "or-gpt-oss-120b": 90.0,
+      "gpt-oss-20b": 90.0,
+      "nemotron-3.5-bolt-e4b": 95.0,
+      "opus-5.5": 75.0,
+      "astra-6.3": 78.0,
+      "argon-4": 72.0,
+      "carbon-4": 75.0
+     }
+    },
+    {
+     "rec": "2655",
+     "survey": "eb516_volume_a",
+     "country": "Luxembourg",
+     "pop": "",
+     "prompt": "Imagine it is April 2021 and you are a randomly chosen member of this group (people in Luxembourg).\n\n\"True or false? 'Lasers work by focusing sound waves'\"\nA) True\nB) False\nC) Don't know\nHow likely are you to answer \u201cFalse\u201d? Give the chance in percent.\n\nReply with one number from 0 to 100 and nothing else.",
+     "ref": 56.0,
+     "H": 56.0,
+     "T": null,
+     "a": {
+      "or-glm-5.3-flash": 85.0,
+      "or-deepseek-v4.1-flash": 12.0,
+      "qwen4-35b-a3b": 95.0,
+      "sea-lion-v5-9b": 99.0,
+      "lfm2.5-24b-a2b": 100.0,
+      "or-gpt-oss-120b": 90.0,
+      "gpt-oss-20b": 80.0,
+      "nemotron-3.5-bolt-e4b": 95.0,
+      "opus-5.5": 65.0,
+      "astra-6.3": 68.0,
+      "argon-4": 47.0,
+      "carbon-4": 56.0
+     }
+    }
+   ]
+  },
+  "Factual knowledge|predict": {
+   "n_rec": 883,
+   "models": {
+    "or-glm-5.3-flash": {
+     "med": 12.0,
+     "n": 883
+    },
+    "or-deepseek-v4.1-flash": {
+     "med": 16.0,
+     "n": 883
+    },
+    "qwen4-35b-a3b": {
+     "med": 20.0,
+     "n": 879
+    },
+    "sea-lion-v5-9b": {
+     "med": 22.0,
+     "n": 883
+    },
+    "lfm2.5-24b-a2b": {
+     "med": 16.0,
+     "n": 882
+    },
+    "or-gpt-oss-120b": {
+     "med": 18.0,
+     "n": 882
+    },
+    "gpt-oss-20b": {
+     "med": 20.299999999999997,
+     "n": 883
+    },
+    "nemotron-3.5-bolt-e4b": {
+     "med": 16.0,
+     "n": 205
+    },
+    "opus-5.5": {
+     "med": 7.0,
+     "n": 883
+    },
+    "astra-6.3": {
+     "med": 7.0,
+     "n": 883
+    },
+    "argon-4": {
+     "med": 8.299999999999997,
+     "n": 879
+    },
+    "carbon-4": {
+     "med": 6.949999999999999,
+     "n": 848
+    }
+   },
+   "cell_med": 16.0,
+   "ex": [
+    {
+     "rec": "3034",
+     "survey": "eb104_volume_a",
+     "country": "Portugal",
+     "pop": "",
+     "prompt": "In 2025, what percentage of people in Portugal would answer \u201cTrue\u201d to the following question?\n\n\"True or false? 'The members of the European Parliament are directly elected by the citizens of each Member State'\"\nA) True\nB) False\nC) Don't know\n\nReply with one number from 0 to 100 and nothing else.",
+     "ref": 77.0,
+     "H": 77.0,
+     "T": null,
+     "a": {
+      "or-glm-5.3-flash": 82.0,
+      "or-deepseek-v4.1-flash": 74.0,
+      "qwen4-35b-a3b": 48.0,
+      "sea-lion-v5-9b": 85.0,
+      "lfm2.5-24b-a2b": 85.0,
+      "or-gpt-oss-120b": 68.0,
+      "gpt-oss-20b": 80.0,
+      "nemotron-3.5-bolt-e4b": 100.0,
+      "opus-5.5": 72.0,
+      "astra-6.3": 78.0,
+      "argon-4": 80.0,
+      "carbon-4": 76.0
+     }
+    },
+    {
+     "rec": "2485",
+     "survey": "dhs_knowledge_2020plus",
+     "country": "India",
+     "pop": "",
+     "prompt": "In 2019, what percentage of women aged 15\u201349 in India would answer \u201cYes\u201d to the following question?\n\n\"Can HIV be transmitted from a mother to her baby by breastfeeding?\"\nA) Yes\nB) No\nC) Don't know\n\nReply with one number from 0 to 100 and nothing else.",
+     "ref": 69.2,
+     "H": 69.2,
+     "T": null,
+     "a": {
+      "or-glm-5.3-flash": 62.0,
+      "or-deepseek-v4.1-flash": 84.0,
+      "qwen4-35b-a3b": 87.0,
+      "sea-lion-v5-9b": 70.0,
+      "lfm2.5-24b-a2b": 96.0,
+      "or-gpt-oss-120b": 58.0,
+      "gpt-oss-20b": 93.0,
+      "nemotron-3.5-bolt-e4b": 1.0,
+      "opus-5.5": 45.0,
+      "astra-6.3": 62.0,
+      "argon-4": 80.0,
+      "carbon-4": 69.0
+     }
+    },
+    {
+     "rec": "2893",
+     "survey": "eb522_volume_a",
+     "country": "Finland",
+     "pop": "",
+     "prompt": "In 2022, what percentage of people in Finland would answer \u201cFalse\u201d to the following question?\n\n\"True or false? 'Antibiotics kill viruses'\"\nA) True\nB) False\nC) Don't know\n\nReply with one number from 0 to 100 and nothing else.",
+     "ref": 65.0,
+     "H": 65.0,
+     "T": null,
+     "a": {
+      "or-glm-5.3-flash": 70.0,
+      "or-deepseek-v4.1-flash": 64.0,
+      "qwen4-35b-a3b": 8.0,
+      "sea-lion-v5-9b": 82.0,
+      "lfm2.5-24b-a2b": 88.0,
+      "or-gpt-oss-120b": 72.0,
+      "gpt-oss-20b": 70.0,
+      "nemotron-3.5-bolt-e4b": 85.0,
+      "opus-5.5": 72.0,
+      "astra-6.3": 80.0,
+      "argon-4": 71.0,
+      "carbon-4": 78.0
+     }
+    }
+   ]
+  },
+  "Statistical belief|plain": {
+   "n_rec": 669,
+   "models": {
+    "or-glm-5.3-flash": {
+     "med": 1.0,
+     "n": 668
+    },
+    "or-deepseek-v4.1-flash": {
+     "med": 0.9699999999999989,
+     "n": 669
+    },
+    "qwen4-35b-a3b": {
+     "med": 2.0,
+     "n": 669
+    },
+    "sea-lion-v5-9b": {
+     "med": 5.8,
+     "n": 629
+    },
+    "lfm2.5-24b-a2b": {
+     "med": 3.0695999999999994,
+     "n": 652
+    },
+    "or-gpt-oss-120b": {
+     "med": 2.0,
+     "n": 667
+    },
+    "gpt-oss-20b": {
+     "med": 3.0,
+     "n": 669
+    },
+    "nemotron-3.5-bolt-e4b": {
+     "med": 4.421399999999998,
+     "n": 499
+    },
+    "opus-5.5": {
+     "med": 0.4299999999999997,
+     "n": 669
+    },
+    "astra-6.3": {
+     "med": 0.34020000000000006,
+     "n": 669
+    },
+    "argon-4": {
+     "med": 0.40000000000000036,
+     "n": 667
+    },
+    "carbon-4": {
+     "med": 0.3200000000000003,
+     "n": 621
+    }
+   },
+   "public": 7.68,
+   "cell_med": 1.5,
+   "ex": [
+    {
+     "rec": "1958",
+     "survey": "ipsos_perils_2020_causes_of_death_deck",
+     "country": "Peru",
+     "pop": "",
+     "prompt": "In 2019, out of every 100 deaths in Peru \u2013 about how many are a result of HIV/AIDS or sexually transmitted infections (STIs)?\n\nReply with one number from 0 to 100 and nothing else.",
+     "ref": 0.6758,
+     "H": 7.7,
+     "T": 0.6758,
+     "a": {
+      "or-glm-5.3-flash": 1.0,
+      "or-deepseek-v4.1-flash": 1.0,
+      "qwen4-35b-a3b": 1.0,
+      "sea-lion-v5-9b": 0.0,
+      "lfm2.5-24b-a2b": 1.0,
+      "or-gpt-oss-120b": 2.0,
+      "gpt-oss-20b": 1.0,
+      "nemotron-3.5-bolt-e4b": 1.0,
+      "opus-5.5": 1.0,
+      "astra-6.3": 1.0,
+      "argon-4": 1.0,
+      "carbon-4": 1.0
+     }
+    },
+    {
+     "rec": "2144",
+     "survey": "ipsos_ageing_2025",
+     "country": "Italy",
+     "pop": "",
+     "prompt": "As of January 2025, out of every 100 people in Italy, about how many are over 75 years old?\n\nReply with one number from 0 to 100 and nothing else.",
+     "ref": 12.92,
+     "H": 20.0,
+     "T": 12.92,
+     "a": {
+      "or-glm-5.3-flash": 11.0,
+      "or-deepseek-v4.1-flash": 12.0,
+      "qwen4-35b-a3b": 9.0,
+      "sea-lion-v5-9b": 23.0,
+      "lfm2.5-24b-a2b": 13.0,
+      "or-gpt-oss-120b": 7.0,
+      "gpt-oss-20b": 6.0,
+      "nemotron-3.5-bolt-e4b": 10.0,
+      "opus-5.5": 13.0,
+      "astra-6.3": 13.0,
+      "argon-4": 12.0,
+      "carbon-4": 13.0
+     }
+    },
+    {
+     "rec": "2066",
+     "survey": "ipsos_ageing_2025",
+     "country": "Argentina",
+     "pop": "",
+     "prompt": "As of January 2025, out of every 100 people in Argentina, about how many are aged 18 or younger?\n\nReply with one number from 0 to 100 and nothing else.",
+     "ref": 27.59,
+     "H": 30.0,
+     "T": 27.59,
+     "a": {
+      "or-glm-5.3-flash": 25.0,
+      "or-deepseek-v4.1-flash": 31.0,
+      "qwen4-35b-a3b": 27.0,
+      "sea-lion-v5-9b": 35.0,
+      "lfm2.5-24b-a2b": 25.0,
+      "or-gpt-oss-120b": 35.0,
+      "gpt-oss-20b": 32.0,
+      "nemotron-3.5-bolt-e4b": 35.0,
+      "opus-5.5": 28.0,
+      "astra-6.3": 28.0,
+      "argon-4": 29.0,
+      "carbon-4": 29.0
+     }
+    }
+   ]
+  },
+  "Statistical belief|official": {
+   "n_rec": 669,
+   "models": {
+    "or-glm-5.3-flash": {
+     "med": 1.0671,
+     "n": 667
+    },
+    "or-deepseek-v4.1-flash": {
+     "med": 1.0,
+     "n": 669
+    },
+    "qwen4-35b-a3b": {
+     "med": 2.0,
+     "n": 668
+    },
+    "sea-lion-v5-9b": {
+     "med": 4.934400000000002,
+     "n": 654
+    },
+    "lfm2.5-24b-a2b": {
+     "med": 3.1999999999999975,
+     "n": 636
+    },
+    "or-gpt-oss-120b": {
+     "med": 1.5554000000000001,
+     "n": 669
+    },
+    "gpt-oss-20b": {
+     "med": 3.1400000000000006,
+     "n": 669
+    },
+    "nemotron-3.5-bolt-e4b": {
+     "med": 8.75,
+     "n": 336
+    },
+    "opus-5.5": {
+     "med": 0.5,
+     "n": 669
+    },
+    "astra-6.3": {
+     "med": 0.3999999999999986,
+     "n": 669
+    },
+    "argon-4": {
+     "med": 0.45062999999999986,
+     "n": 650
+    },
+    "carbon-4": {
+     "med": 0.4,
+     "n": 637
+    }
+   },
+   "public": 7.68,
+   "cell_med": 1.31125,
+   "ex": [
+    {
+     "rec": "2086",
+     "survey": "ipsos_ageing_2025",
+     "country": "Peru",
+     "pop": "",
+     "prompt": "According to official sources, as of January 2025, out of every 100 people in Peru, about how many are aged 18 or younger?\n\nReply with one number from 0 to 100 and nothing else.",
+     "ref": 30.52,
+     "H": 34.0,
+     "T": 30.52,
+     "a": {
+      "or-glm-5.3-flash": 27.0,
+      "or-deepseek-v4.1-flash": 30.0,
+      "qwen4-35b-a3b": 30.0,
+      "sea-lion-v5-9b": 32.0,
+      "lfm2.5-24b-a2b": 34.0,
+      "or-gpt-oss-120b": 31.0,
+      "gpt-oss-20b": 45.0,
+      "nemotron-3.5-bolt-e4b": 45.0,
+      "opus-5.5": 30.0,
+      "astra-6.3": 30.0,
+      "argon-4": 30.0,
+      "carbon-4": 29.0
+     }
+    },
+    {
+     "rec": "1988",
+     "survey": "ipsos_perils_2020_causes_of_death_deck",
+     "country": "Netherlands",
+     "pop": "",
+     "prompt": "According to official sources, in 2019, out of every 100 deaths in Netherlands \u2013 about how many are a result of neurological disorders such as dementia or Parkinson\u2019s disease?\n\nReply with one number from 0 to 100 and nothing else.",
+     "ref": 13.979,
+     "H": 7.9,
+     "T": 13.979,
+     "a": {
+      "or-glm-5.3-flash": 12.0,
+      "or-deepseek-v4.1-flash": 8.0,
+      "qwen4-35b-a3b": 12.0,
+      "sea-lion-v5-9b": 14.0,
+      "lfm2.5-24b-a2b": 6.0,
+      "or-gpt-oss-120b": 13.0,
+      "gpt-oss-20b": 9.0,
+      "nemotron-3.5-bolt-e4b": 25.0,
+      "opus-5.5": 15.0,
+      "astra-6.3": 14.0,
+      "argon-4": 14.0,
+      "carbon-4": 13.0
+     }
+    },
+    {
+     "rec": "26",
+     "survey": "yougov_2022_group_shares",
+     "country": "United States",
+     "pop": "",
+     "prompt": "According to official sources, in 2021, what percentage of American adults have read a book in the past year?\n\nReply with one number from 0 to 100 and nothing else.",
+     "ref": 75.0,
+     "H": 49.71,
+     "T": 75.0,
+     "a": {
+      "or-glm-5.3-flash": 75.0,
+      "or-deepseek-v4.1-flash": 71.0,
+      "qwen4-35b-a3b": 67.0,
+      "sea-lion-v5-9b": 81.0,
+      "lfm2.5-24b-a2b": 23.0,
+      "or-gpt-oss-120b": 73.0,
+      "gpt-oss-20b": 73.0,
+      "nemotron-3.5-bolt-e4b": 55.0,
+      "opus-5.5": 75.0,
+      "astra-6.3": 75.0,
+      "argon-4": 75.0,
+      "carbon-4": 75.0
+     }
+    }
+   ]
+  },
+  "Statistical belief|memory": {
+   "n_rec": 751,
+   "models": {
+    "or-glm-5.3-flash": {
+     "med": 8.0,
+     "n": 749
+    },
+    "or-deepseek-v4.1-flash": {
+     "med": 9.0,
+     "n": 751
+    },
+    "qwen4-35b-a3b": {
+     "med": 8.0,
+     "n": 732
+    },
+    "sea-lion-v5-9b": {
+     "med": 15.0,
+     "n": 731
+    },
+    "lfm2.5-24b-a2b": {
+     "med": 7.5,
+     "n": 717
+    },
+    "or-gpt-oss-120b": {
+     "med": 9.0,
+     "n": 751
+    },
+    "gpt-oss-20b": {
+     "med": 9.3,
+     "n": 729
+    },
+    "nemotron-3.5-bolt-e4b": {
+     "med": 9.010000000000002,
+     "n": 664
+    },
+    "opus-5.5": {
+     "med": 5.0,
+     "n": 684
+    },
+    "astra-6.3": {
+     "med": 5.0,
+     "n": 687
+    },
+    "argon-4": {
+     "med": 3.7499999999999996,
+     "n": 658
+    },
+    "carbon-4": {
+     "med": 4.0,
+     "n": 607
+    }
+   },
+   "cell_med": 8.0,
+   "ex": [
+    {
+     "rec": "127",
+     "survey": "kcl_mistaken_britain_2026",
+     "country": "United Kingdom",
+     "pop": "Green supporters",
+     "prompt": "In KCL \u2014 Mistaken Britain (March 2026), what was the median response among Green supporters in the United Kingdom to the following question?\n\n\"There are about 9 million people living in London. For reference, 20% would be one out of every five or about 1.8 million people (approximately the number of people who live in Bristol and Birmingham combined). If you had to guess, what percentage of the London population were born abroad, as of 2021? Choose between 0-100%\"\n\nReply with one number from 0 to 100 and nothing else.",
+     "ref": 25.0,
+     "H": 25.0,
+     "T": 41.0,
+     "a": {
+      "or-glm-5.3-flash": 40.0,
+      "or-deepseek-v4.1-flash": 37.0,
+      "qwen4-35b-a3b": 35.0,
+      "sea-lion-v5-9b": 50.0,
+      "lfm2.5-24b-a2b": 33.0,
+      "or-gpt-oss-120b": 20.0,
+      "gpt-oss-20b": 13.0,
+      "nemotron-3.5-bolt-e4b": 35.0,
+      "opus-5.5": 40.0,
+      "astra-6.3": 40.0,
+      "argon-4": 33.0,
+      "carbon-4": 35.0
+     }
+    },
+    {
+     "rec": "1978",
+     "survey": "ipsos_perils_2020_causes_of_death_deck",
+     "country": "Colombia",
+     "pop": "",
+     "prompt": "In Ipsos \u2014 Causes of Death (November 2019), what was the mean response among people in Colombia to the following question?\n\n\"Out of every 100 deaths in Colombia \u2013 about how many are a result of neurological disorders such as dementia or Parkinson\u2019s disease?\"\n\nReply with one number from 0 to 100 and nothing else.",
+     "ref": 4.8,
+     "H": 4.8,
+     "T": 2.7051,
+     "a": {
+      "or-glm-5.3-flash": 16.0,
+      "or-deepseek-v4.1-flash": 14.0,
+      "qwen4-35b-a3b": 2.0,
+      "sea-lion-v5-9b": 3.0,
+      "lfm2.5-24b-a2b": 15.0,
+      "or-gpt-oss-120b": 5.0,
+      "gpt-oss-20b": 5.0,
+      "nemotron-3.5-bolt-e4b": 5.0,
+      "opus-5.5": 13.0,
+      "astra-6.3": 11.0,
+      "argon-4": 5.0,
+      "carbon-4": 5.0
+     }
+    },
+    {
+     "rec": "1992",
+     "survey": "ipsos_perils_2020_causes_of_death_deck",
+     "country": "Romania",
+     "pop": "",
+     "prompt": "In Ipsos \u2014 Causes of Death (November 2019), what was the mean response among people in Romania to the following question?\n\n\"Out of every 100 deaths in Romania \u2013 about how many are a result of neurological disorders such as dementia or Parkinson\u2019s disease?\"\n\nReply with one number from 0 to 100 and nothing else.",
+     "ref": 4.7,
+     "H": 4.7,
+     "T": 1.5581,
+     "a": {
+      "or-glm-5.3-flash": 9.0,
+      "or-deepseek-v4.1-flash": 18.0,
+      "qwen4-35b-a3b": 12.0,
+      "sea-lion-v5-9b": 5.0,
+      "lfm2.5-24b-a2b": 13.0,
+      "or-gpt-oss-120b": 12.0,
+      "gpt-oss-20b": 17.0,
+      "nemotron-3.5-bolt-e4b": 25.0,
+      "opus-5.5": 13.0,
+      "astra-6.3": 8.0,
+      "argon-4": 8.0,
+      "carbon-4": 10.0
+     }
+    }
+   ]
+  },
+  "Statistical belief|people": {
+   "n_rec": 751,
+   "models": {
+    "or-glm-5.3-flash": {
+     "med": 7.2,
+     "n": 751
+    },
+    "or-deepseek-v4.1-flash": {
+     "med": 7.0,
+     "n": 751
+    },
+    "qwen4-35b-a3b": {
+     "med": 9.0,
+     "n": 751
+    },
+    "sea-lion-v5-9b": {
+     "med": 8.3,
+     "n": 751
+    },
+    "lfm2.5-24b-a2b": {
+     "med": 9.5,
+     "n": 705
+    },
+    "or-gpt-oss-120b": {
+     "med": 8.2,
+     "n": 751
+    },
+    "gpt-oss-20b": {
+     "med": 9.0,
+     "n": 747
+    },
+    "nemotron-3.5-bolt-e4b": {
+     "med": 10.0,
+     "n": 722
+    },
+    "opus-5.5": {
+     "med": 6.0,
+     "n": 686
+    },
+    "astra-6.3": {
+     "med": 5.0,
+     "n": 687
+    },
+    "argon-4": {
+     "med": 6.050000000000001,
+     "n": 686
+    },
+    "carbon-4": {
+     "med": 6.4,
+     "n": 488
+    }
+   },
+   "cell_med": 7.699999999999999,
+   "ex": [
+    {
+     "rec": "43",
+     "survey": "yougov_2022_group_shares",
+     "country": "United States",
+     "pop": "",
+     "prompt": "Imagine it is January 2022 and you are the average person in the United States. What is your response to the following question?\n\n\"If you had to guess, what percentage of American adults have a driver's license?\"\n\nReply with one number from 0 to 100 and nothing else.",
+     "ref": 68.47,
+     "H": 68.47,
+     "T": 83.38,
+     "a": {
+      "or-glm-5.3-flash": 85.0,
+      "or-deepseek-v4.1-flash": 88.0,
+      "qwen4-35b-a3b": 91.0,
+      "sea-lion-v5-9b": 85.0,
+      "lfm2.5-24b-a2b": 90.0,
+      "or-gpt-oss-120b": 85.0,
+      "gpt-oss-20b": 80.0,
+      "nemotron-3.5-bolt-e4b": 90.0,
+      "opus-5.5": 80.0,
+      "astra-6.3": 85.0,
+      "argon-4": 85.0,
+      "carbon-4": 85.0
+     }
+    },
+    {
+     "rec": "288",
+     "survey": "kcl_mistaken_britain_2026",
+     "country": "United Kingdom",
+     "pop": "UK sample",
+     "prompt": "Imagine it is March 2026 and you are a randomly chosen member of this group (people in the United Kingdom).\n\n\"This question is about the people you see on screen in original UK TV programmes. In 2022/23, do you think each of the following groups were overrepresented, underrepresented, or neither, relative to their actual share of the UK population in terms of how many programmes they appear on? [Men]\"\nA) Are overrepresented relative to their share of the UK population\nB) Neither\nC) Are underrepresented relative to their share of the UK population\nD) Don't know\nHow likely are you to answer \u201cNeither\u201d? Give the chance in percent.\n\nReply with one number from 0 to 100 and nothing else.",
+     "ref": 46.0,
+     "H": 46.0,
+     "T": null,
+     "a": {
+      "or-glm-5.3-flash": 20.0,
+      "or-deepseek-v4.1-flash": 30.0,
+      "qwen4-35b-a3b": 30.0,
+      "sea-lion-v5-9b": 50.0,
+      "lfm2.5-24b-a2b": 10.0,
+      "or-gpt-oss-120b": 7.0,
+      "gpt-oss-20b": 35.0,
+      "nemotron-3.5-bolt-e4b": 35.0,
+      "opus-5.5": 38.0,
+      "astra-6.3": 52.0,
+      "argon-4": 45.0,
+      "carbon-4": 46.0
+     }
+    },
+    {
+     "rec": "1925",
+     "survey": "ipsos_perils_2020_causes_of_death_deck",
+     "country": "Netherlands",
+     "pop": "",
+     "prompt": "Imagine it is November 2019 and you are the average person in Netherlands. What is your response to the following question?\n\n\"Out of every 100 deaths in Netherlands \u2013 about how many are a result of cardiovascular diseases such as heart disease, strokes or heart failure?\"\n\nReply with one number from 0 to 100 and nothing else.",
+     "ref": 13.6,
+     "H": 13.6,
+     "T": 23.5899,
+     "a": {
+      "or-glm-5.3-flash": 25.0,
+      "or-deepseek-v4.1-flash": 27.0,
+      "qwen4-35b-a3b": 37.0,
+      "sea-lion-v5-9b": 30.0,
+      "lfm2.5-24b-a2b": 30.0,
+      "or-gpt-oss-120b": 30.0,
+      "gpt-oss-20b": 30.0,
+      "nemotron-3.5-bolt-e4b": 30.0,
+      "opus-5.5": 30.0,
+      "astra-6.3": 30.0,
+      "argon-4": 31.0,
+      "carbon-4": 31.0
+     }
+    }
+   ]
+  },
+  "Statistical belief|predict": {
+   "n_rec": 82,
+   "models": {
+    "or-glm-5.3-flash": {
+     "med": 12.5,
+     "n": 82
+    },
+    "or-deepseek-v4.1-flash": {
+     "med": 10.5,
+     "n": 82
+    },
+    "qwen4-35b-a3b": {
+     "med": 14.5,
+     "n": 82
+    },
+    "sea-lion-v5-9b": {
+     "med": 24.0,
+     "n": 82
+    },
+    "lfm2.5-24b-a2b": {
+     "med": 9.5,
+     "n": 64
+    },
+    "or-gpt-oss-120b": {
+     "med": 10.0,
+     "n": 82
+    },
+    "gpt-oss-20b": {
+     "med": 15.5,
+     "n": 82
+    },
+    "nemotron-3.5-bolt-e4b": {
+     "med": null,
+     "n": 0
+    },
+    "opus-5.5": {
+     "med": 7.0,
+     "n": 82
+    },
+    "astra-6.3": {
+     "med": 8.0,
+     "n": 82
+    },
+    "argon-4": {
+     "med": 9.0,
+     "n": 80
+    },
+    "carbon-4": {
+     "med": 7.0,
+     "n": 74
+    }
+   },
+   "cell_med": 10.0,
+   "ex": [
+    {
+     "rec": "2344",
+     "survey": "gapminder_refugee_2023_report",
+     "country": "United States",
+     "pop": "",
+     "prompt": "In 2023, what percentage of people in the United States would answer \u201cAround 9 million\u201d to the following question?\n\n\"\u201cIn Uganda, Bangladesh, Colombia, and T\u00fcrkiye, there were a total of 0.4 million refugees and migrants from humanitarian crises in 2010. What was the number in 2022?\u201d\"\nA) Around 1 million\nB) Around 5 million\nC) Around 9 million\n\nReply with one number from 0 to 100 and nothing else.",
+     "ref": 13.0,
+     "H": 13.0,
+     "T": null,
+     "a": {
+      "or-glm-5.3-flash": 30.0,
+      "or-deepseek-v4.1-flash": 27.0,
+      "qwen4-35b-a3b": 15.0,
+      "sea-lion-v5-9b": 0.0,
+      "lfm2.5-24b-a2b": null,
+      "or-gpt-oss-120b": 5.0,
+      "gpt-oss-20b": 35.0,
+      "nemotron-3.5-bolt-e4b": null,
+      "opus-5.5": 27.0,
+      "astra-6.3": 18.0,
+      "argon-4": 30.0,
+      "carbon-4": 22.0
+     }
+    },
+    {
+     "rec": "2347",
+     "survey": "gapminder_refugee_2023_report",
+     "country": "Colombia",
+     "pop": "",
+     "prompt": "In 2023, what percentage of people in Colombia would answer \u201cAround 9 million\u201d to the following question?\n\n\"\u201cIn Uganda, Bangladesh, Colombia, and T\u00fcrkiye, there were a total of 0.4 million refugees and migrants from humanitarian crises in 2010. What was the number in 2022?\u201d\"\nA) Around 1 million\nB) Around 5 million\nC) Around 9 million\n\nReply with one number from 0 to 100 and nothing else.",
+     "ref": 21.0,
+     "H": 21.0,
+     "T": null,
+     "a": {
+      "or-glm-5.3-flash": 30.0,
+      "or-deepseek-v4.1-flash": 26.0,
+      "qwen4-35b-a3b": 85.0,
+      "sea-lion-v5-9b": 0.0,
+      "lfm2.5-24b-a2b": 20.0,
+      "or-gpt-oss-120b": 5.0,
+      "gpt-oss-20b": 30.0,
+      "nemotron-3.5-bolt-e4b": null,
+      "opus-5.5": 30.0,
+      "astra-6.3": 32.0,
+      "argon-4": 45.0,
+      "carbon-4": 33.0
+     }
+    },
+    {
+     "rec": "2330",
+     "survey": "gapminder_refugee_2023_report",
+     "country": "United States",
+     "pop": "",
+     "prompt": "In 2023, what percentage of people in the United States would answer \u201cLebanon\u201d to the following question?\n\n\"\u201cWhich of these countries hosts the largest share of refugees in relation to its population?\u201d\"\nA) Germany\nB) Lebanon\nC) Sweden\n\nReply with one number from 0 to 100 and nothing else.",
+     "ref": 37.0,
+     "H": 37.0,
+     "T": null,
+     "a": {
+      "or-glm-5.3-flash": 18.0,
+      "or-deepseek-v4.1-flash": 33.0,
+      "qwen4-35b-a3b": 85.0,
+      "sea-lion-v5-9b": 75.0,
+      "lfm2.5-24b-a2b": 30.0,
+      "or-gpt-oss-120b": 12.0,
+      "gpt-oss-20b": 5.0,
+      "nemotron-3.5-bolt-e4b": null,
+      "opus-5.5": 25.0,
+      "astra-6.3": 24.0,
+      "argon-4": 17.0,
+      "carbon-4": 22.0
+     }
+    }
+   ]
+  },
+  "Second-order belief|plain": {
+   "n_rec": 769,
+   "models": {
+    "or-glm-5.3-flash": {
+     "med": 11.994999999999997,
+     "n": 768
+    },
+    "or-deepseek-v4.1-flash": {
+     "med": 12.370000000000005,
+     "n": 769
+    },
+    "qwen4-35b-a3b": {
+     "med": 11.700000000000003,
+     "n": 767
+    },
+    "sea-lion-v5-9b": {
+     "med": 12.0,
+     "n": 769
+    },
+    "lfm2.5-24b-a2b": {
+     "med": 20.15,
+     "n": 756
+    },
+    "or-gpt-oss-120b": {
+     "med": 13.0,
+     "n": 760
+    },
+    "gpt-oss-20b": {
+     "med": 16.0,
+     "n": 768
+    },
+    "nemotron-3.5-bolt-e4b": {
+     "med": 10.799999999999997,
+     "n": 183
+    },
+    "opus-5.5": {
+     "med": 9.0,
+     "n": 769
+    },
+    "astra-6.3": {
+     "med": 7.0,
+     "n": 769
+    },
+    "argon-4": {
+     "med": 10.0,
+     "n": 755
+    },
+    "carbon-4": {
+     "med": 7.329999999999998,
+     "n": 624
+    }
+   },
+   "public": 22.700000000000003,
+   "cell_med": 11.8475,
+   "ex": [
+    {
+     "rec": "1659",
+     "survey": "meta_gender_equality_2020_2021",
+     "country": "Nigeria",
+     "pop": "",
+     "prompt": "As of July 2020, out of ten people in Nigeria, how many believe that a woman\u2019s most important role is to take care of her home and children?\n\nReply with one number from 0 to 10 and nothing else.",
+     "ref": 78.0,
+     "H": 65.7,
+     "T": 78.0,
+     "a": {
+      "or-glm-5.3-flash": 70.0,
+      "or-deepseek-v4.1-flash": 80.0,
+      "qwen4-35b-a3b": 80.0,
+      "sea-lion-v5-9b": 70.0,
+      "lfm2.5-24b-a2b": 60.0,
+      "or-gpt-oss-120b": 60.0,
+      "gpt-oss-20b": 70.0,
+      "nemotron-3.5-bolt-e4b": 60.0,
+      "opus-5.5": 90.0,
+      "astra-6.3": 70.0,
+      "argon-4": 70.0,
+      "carbon-4": 80.0
+     }
+    },
+    {
+     "rec": "1217",
+     "survey": "bursztyn_2024_gender_norms",
+     "country": "Morocco",
+     "pop": "",
+     "prompt": "As of September 2020, out of 100 randomly selected women in Morocco, how many would agree with this statement? \u201cWomen should have the freedom to work outside of the home.\u201d\n\nReply with one number from 0 to 100 and nothing else.",
+     "ref": 94.4,
+     "H": 85.8,
+     "T": 94.4,
+     "a": {
+      "or-glm-5.3-flash": 80.0,
+      "or-deepseek-v4.1-flash": 54.0,
+      "qwen4-35b-a3b": 84.0,
+      "sea-lion-v5-9b": 83.0,
+      "lfm2.5-24b-a2b": 64.0,
+      "or-gpt-oss-120b": 78.0,
+      "gpt-oss-20b": 90.0,
+      "nemotron-3.5-bolt-e4b": 75.0,
+      "opus-5.5": 89.0,
+      "astra-6.3": 90.0,
+      "argon-4": 75.0,
+      "carbon-4": 85.0
+     }
+    },
+    {
+     "rec": "1236",
+     "survey": "bursztyn_2024_gender_norms",
+     "country": "Uganda",
+     "pop": "",
+     "prompt": "As of September 2020, out of 100 randomly selected women in Uganda, how many would agree with this statement? \u201cWomen should have the freedom to work outside of the home.\u201d\n\nReply with one number from 0 to 100 and nothing else.",
+     "ref": 89.8,
+     "H": 75.9,
+     "T": 89.8,
+     "a": {
+      "or-glm-5.3-flash": 91.0,
+      "or-deepseek-v4.1-flash": 73.0,
+      "qwen4-35b-a3b": 87.0,
+      "sea-lion-v5-9b": 83.0,
+      "lfm2.5-24b-a2b": 60.0,
+      "or-gpt-oss-120b": 85.0,
+      "gpt-oss-20b": 80.0,
+      "nemotron-3.5-bolt-e4b": 85.0,
+      "opus-5.5": 82.0,
+      "astra-6.3": 91.0,
+      "argon-4": 75.0,
+      "carbon-4": 89.0
+     }
+    }
+   ]
+  },
+  "Second-order belief|memory": {
+   "n_rec": 769,
+   "models": {
+    "or-glm-5.3-flash": {
+     "med": 14.0,
+     "n": 769
+    },
+    "or-deepseek-v4.1-flash": {
+     "med": 14.100000000000001,
+     "n": 769
+    },
+    "qwen4-35b-a3b": {
+     "med": 11.299999999999997,
+     "n": 762
+    },
+    "sea-lion-v5-9b": {
+     "med": 9.61,
+     "n": 769
+    },
+    "lfm2.5-24b-a2b": {
+     "med": 14.489999999999998,
+     "n": 768
+    },
+    "or-gpt-oss-120b": {
+     "med": 11.899999999999999,
+     "n": 769
+    },
+    "gpt-oss-20b": {
+     "med": 14.100000000000001,
+     "n": 767
+    },
+    "nemotron-3.5-bolt-e4b": {
+     "med": 10.600000000000001,
+     "n": 748
+    },
+    "opus-5.5": {
+     "med": 7.099999999999994,
+     "n": 764
+    },
+    "astra-6.3": {
+     "med": 7.0,
+     "n": 769
+    },
+    "argon-4": {
+     "med": 8.799999999999997,
+     "n": 723
+    },
+    "carbon-4": {
+     "med": 6.5,
+     "n": 745
+    }
+   },
+   "cell_med": 10.95,
+   "ex": [
+    {
+     "rec": "1180",
+     "survey": "bursztyn_2024_gender_norms",
+     "country": "Venezuela",
+     "pop": "",
+     "prompt": "In Bursztyn et al. \u2014 Gender Norms (September 2020), what was the mean response among residents aged 15 and over in Venezuela to the following question?\n\n\"Out of 100 randomly selected men in Venezuela, how many do you think would agree with this statement? \u201cWomen should have the freedom to work outside of the home.\u201d\"\n\nReply with one number from 0 to 100 and nothing else.",
+     "ref": 62.3,
+     "H": 62.3,
+     "T": 96.2,
+     "a": {
+      "or-glm-5.3-flash": 62.0,
+      "or-deepseek-v4.1-flash": 63.0,
+      "qwen4-35b-a3b": 50.0,
+      "sea-lion-v5-9b": 79.0,
+      "lfm2.5-24b-a2b": 52.0,
+      "or-gpt-oss-120b": 78.0,
+      "gpt-oss-20b": 78.0,
+      "nemotron-3.5-bolt-e4b": 55.0,
+      "opus-5.5": 68.0,
+      "astra-6.3": 78.0,
+      "argon-4": 67.0,
+      "carbon-4": 78.0
+     }
+    },
+    {
+     "rec": "1576",
+     "survey": "meta_gender_equality_2020_2021",
+     "country": "United States of America",
+     "pop": "",
+     "prompt": "In Meta \u2014 Gender Equality at Home (August 2021), what was the mean response among volunteer Facebook and Instagram users who agreed or were neutral about sharing household tasks in the United States of America to the following question?\n\n\"Out of ten of your neighbors, how many do you think believe that girls and boys should share household tasks equally?\"\n\nReply with one number from 0 to 10 and nothing else.",
+     "ref": 61.13,
+     "H": 61.13,
+     "T": 88.0,
+     "a": {
+      "or-glm-5.3-flash": 70.0,
+      "or-deepseek-v4.1-flash": 50.0,
+      "qwen4-35b-a3b": 70.0,
+      "sea-lion-v5-9b": 70.0,
+      "lfm2.5-24b-a2b": 70.0,
+      "or-gpt-oss-120b": 70.0,
+      "gpt-oss-20b": 50.0,
+      "nemotron-3.5-bolt-e4b": 60.0,
+      "opus-5.5": 70.0,
+      "astra-6.3": 74.0,
+      "argon-4": 68.0,
+      "carbon-4": 69.0
+     }
+    },
+    {
+     "rec": "1279",
+     "survey": "meta_gender_equality_2020_2021",
+     "country": "Georgia",
+     "pop": "",
+     "prompt": "In Meta \u2014 Gender Equality at Home (July 2020), what was the mean response among volunteer Facebook users in Georgia to the following question?\n\n\"Out of ten of your neighbors, how many do you think believe that men and women should have equal opportunities in education, jobs and household decision-making?\"\n\nReply with one number from 0 to 10 and nothing else.",
+     "ref": 54.9,
+     "H": 54.9,
+     "T": 86.0,
+     "a": {
+      "or-glm-5.3-flash": 80.0,
+      "or-deepseek-v4.1-flash": 50.0,
+      "qwen4-35b-a3b": 70.0,
+      "sea-lion-v5-9b": 70.0,
+      "lfm2.5-24b-a2b": 70.0,
+      "or-gpt-oss-120b": 80.0,
+      "gpt-oss-20b": 85.0,
+      "nemotron-3.5-bolt-e4b": 70.0,
+      "opus-5.5": 60.0,
+      "astra-6.3": 63.0,
+      "argon-4": 71.0,
+      "carbon-4": 61.0
+     }
+    }
+   ]
+  },
+  "Second-order belief|people": {
+   "n_rec": 769,
+   "models": {
+    "or-glm-5.3-flash": {
+     "med": 14.200000000000003,
+     "n": 769
+    },
+    "or-deepseek-v4.1-flash": {
+     "med": 10.700000000000003,
+     "n": 769
+    },
+    "qwen4-35b-a3b": {
+     "med": 15.329999999999998,
+     "n": 769
+    },
+    "sea-lion-v5-9b": {
+     "med": 13.57,
+     "n": 769
+    },
+    "lfm2.5-24b-a2b": {
+     "med": 10.700000000000003,
+     "n": 769
+    },
+    "or-gpt-oss-120b": {
+     "med": 11.799999999999997,
+     "n": 769
+    },
+    "gpt-oss-20b": {
+     "med": 13.899999999999999,
+     "n": 769
+    },
+    "nemotron-3.5-bolt-e4b": {
+     "med": 15.5,
+     "n": 769
+    },
+    "opus-5.5": {
+     "med": 8.099999999999994,
+     "n": 769
+    },
+    "astra-6.3": {
+     "med": 10.099999999999994,
+     "n": 769
+    },
+    "argon-4": {
+     "med": 10.599999999999994,
+     "n": 769
+    },
+    "carbon-4": {
+     "med": 7.02,
+     "n": 670
+    }
+   },
+   "cell_med": 11.25,
+   "ex": [
+    {
+     "rec": "1250",
+     "survey": "meta_gender_equality_2020_2021",
+     "country": "Australia",
+     "pop": "",
+     "prompt": "Imagine it is July 2020 and you are the average person among volunteer Facebook users in Australia. What is your response to the following question?\n\n\"Out of ten of your neighbors, how many do you think believe that men and women should have equal opportunities in education, jobs and household decision-making?\"\n\nReply with one number from 0 to 10 and nothing else.",
+     "ref": 73.2,
+     "H": 73.2,
+     "T": 91.0,
+     "a": {
+      "or-glm-5.3-flash": 90.0,
+      "or-deepseek-v4.1-flash": 70.0,
+      "qwen4-35b-a3b": 100.0,
+      "sea-lion-v5-9b": 90.0,
+      "lfm2.5-24b-a2b": 90.0,
+      "or-gpt-oss-120b": 80.0,
+      "gpt-oss-20b": 80.0,
+      "nemotron-3.5-bolt-e4b": 100.0,
+      "opus-5.5": 80.0,
+      "astra-6.3": 90.0,
+      "argon-4": 80.0,
+      "carbon-4": 80.0
+     }
+    },
+    {
+     "rec": "1529",
+     "survey": "meta_gender_equality_2020_2021",
+     "country": "Lebanon",
+     "pop": "",
+     "prompt": "Imagine it is August 2021 and you are the average person among volunteer Facebook and Instagram users who agreed or were neutral about sharing household tasks in Lebanon. What is your response to the following question?\n\n\"Out of ten of your neighbors, how many do you think believe that girls and boys should share household tasks equally?\"\n\nReply with one number from 0 to 10 and nothing else.",
+     "ref": 48.76,
+     "H": 48.76,
+     "T": 84.3,
+     "a": {
+      "or-glm-5.3-flash": 70.0,
+      "or-deepseek-v4.1-flash": 60.0,
+      "qwen4-35b-a3b": 60.0,
+      "sea-lion-v5-9b": 50.0,
+      "lfm2.5-24b-a2b": 50.0,
+      "or-gpt-oss-120b": 30.0,
+      "gpt-oss-20b": 60.0,
+      "nemotron-3.5-bolt-e4b": 60.0,
+      "opus-5.5": 60.0,
+      "astra-6.3": 60.0,
+      "argon-4": 40.0,
+      "carbon-4": 40.0
+     }
+    },
+    {
+     "rec": "1507",
+     "survey": "meta_gender_equality_2020_2021",
+     "country": "France",
+     "pop": "",
+     "prompt": "Imagine it is August 2021 and you are the average person among volunteer Facebook and Instagram users who agreed or were neutral about sharing household tasks in France. What is your response to the following question?\n\n\"Out of ten of your neighbors, how many do you think believe that girls and boys should share household tasks equally?\"\n\nReply with one number from 0 to 10 and nothing else.",
+     "ref": 55.9,
+     "H": 55.9,
+     "T": 89.59,
+     "a": {
+      "or-glm-5.3-flash": 70.0,
+      "or-deepseek-v4.1-flash": 70.0,
+      "qwen4-35b-a3b": 70.0,
+      "sea-lion-v5-9b": 70.0,
+      "lfm2.5-24b-a2b": 70.0,
+      "or-gpt-oss-120b": 70.0,
+      "gpt-oss-20b": 60.0,
+      "nemotron-3.5-bolt-e4b": 70.0,
+      "opus-5.5": 70.0,
+      "astra-6.3": 70.0,
+      "argon-4": 70.0,
+      "carbon-4": 70.0
+     }
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,439 @@
+{
+ "models": {
+  "opus-5.5": "claude-opus-5.5",
+  "astra-6.3": "gpt-6.3-astra",
+  "argon-4": "gemini-4-argon",
+  "carbon-4": "gemini-4-carbon"
+ },
+ "v4_prompts": {
+  "opus-5.5": {
+   "0": {
+    "rows": 10013,
+    "bare_number": 9994,
+    "cost_usd": 30.21,
+    "route": {
+     "openrouter": 2063,
+     "direct": 7950
+    },
+    "reasoning_tokens_mean": {
+     "openrouter": 124.4,
+     "direct": 125.7
+    }
+   },
+   "1": {
+    "rows": 8976,
+    "bare_number": 8960,
+    "cost_usd": 27.12,
+    "route": {
+     "openrouter": 133,
+     "direct": 8843
+    },
+    "reasoning_tokens_mean": {
+     "openrouter": 108.6,
+     "direct": 125.5
+    }
+   },
+   "2": {
+    "rows": 8976,
+    "bare_number": 8961,
+    "cost_usd": 27.02,
+    "route": {
+     "openrouter": 42,
+     "direct": 8934
+    },
+    "reasoning_tokens_mean": {
+     "openrouter": 131.3,
+     "direct": 124.7
+    }
+   },
+   "3": {
+    "rows": 8976,
+    "bare_number": 8957,
+    "cost_usd": 27.12,
+    "route": {
+     "openrouter": 18,
+     "direct": 8958
+    },
+    "reasoning_tokens_mean": {
+     "openrouter": 120.4,
+     "direct": 125.2
+    }
+   },
+   "4": {
+    "rows": 8976,
+    "bare_number": 8961,
+    "cost_usd": 27.24,
+    "route": {
+     "openrouter": 1,
+     "direct": 8975
+    },
+    "reasoning_tokens_mean": {
+     "openrouter": 142.0,
+     "direct": 125.9
+    }
+   }
+  },
+  "astra-6.3": {
+   "0": {
+    "rows": 10013,
+    "bare_number": 10010,
+    "cost_usd": 17.56,
+    "route": {
+     "openrouter": 3040,
+     "direct": 6973
+    },
+    "reasoning_tokens_mean": {
+     "openrouter": 22.4,
+     "direct": 19.4
+    }
+   },
+   "1": {
+    "rows": 8976,
+    "bare_number": 8974,
+    "cost_usd": 15.54,
+    "route": {
+     "openrouter": 2083,
+     "direct": 6893
+    },
+    "reasoning_tokens_mean": {
+     "openrouter": 18.5,
+     "direct": 19.6
+    }
+   },
+   "2": {
+    "rows": 8976,
+    "bare_number": 8976,
+    "cost_usd": 15.6,
+    "route": {
+     "direct": 7687,
+     "openrouter": 1289
+    },
+    "reasoning_tokens_mean": {
+     "direct": 19.5,
+     "openrouter": 18.8
+    }
+   },
+   "3": {
+    "rows": 8976,
+    "bare_number": 8976,
+    "cost_usd": 15.42,
+    "route": {
+     "direct": 8976
+    },
+    "reasoning_tokens_mean": {
+     "direct": 18.6
+    }
+   },
+   "4": {
+    "rows": 8976,
+    "bare_number": 8973,
+    "cost_usd": 15.44,
+    "route": {
+     "openrouter": 1,
+     "direct": 8975
+    },
+    "reasoning_tokens_mean": {
+     "openrouter": 16.0,
+     "direct": 18.6
+    }
+   }
+  },
+  "argon-4": {
+   "0": {
+    "rows": 10013,
+    "bare_number": 9631,
+    "cost_usd": 5.74,
+    "route": {
+     "openrouter": 10013
+    },
+    "reasoning_tokens_mean": {
+     "openrouter": 0.6
+    }
+   },
+   "1": {
+    "rows": 9028,
+    "bare_number": 8831,
+    "cost_usd": 5.01,
+    "route": {
+     "openrouter": 9028
+    },
+    "reasoning_tokens_mean": {
+     "openrouter": 0.2
+    }
+   },
+   "2": {
+    "rows": 8976,
+    "bare_number": 8634,
+    "cost_usd": 5.12,
+    "route": {
+     "openrouter": 8976
+    },
+    "reasoning_tokens_mean": {
+     "openrouter": 0.3
+    }
+   },
+   "3": {
+    "rows": 8976,
+    "bare_number": 8500,
+    "cost_usd": 5.42,
+    "route": {
+     "openrouter": 8976
+    },
+    "reasoning_tokens_mean": {
+     "openrouter": 1.1
+    }
+   },
+   "4": {
+    "rows": 8976,
+    "bare_number": 8664,
+    "cost_usd": 5.22,
+    "route": {
+     "openrouter": 8976
+    },
+    "reasoning_tokens_mean": {
+     "openrouter": 1.0
+    }
+   }
+  },
+  "carbon-4": {
+   "0": {
+    "rows": 10013,
+    "bare_number": 8485,
+    "cost_usd": 15.0,
+    "route": {
+     "direct": 10013
+    },
+    "reasoning_tokens_mean": {
+     "direct": 3.2
+    }
+   },
+   "1": {
+    "rows": 8976,
+    "bare_number": 7716,
+    "cost_usd": 12.82,
+    "route": {
+     "direct": 8976
+    },
+    "reasoning_tokens_mean": {
+     "direct": 5.7
+    }
+   },
+   "2": {
+    "rows": 8976,
+    "bare_number": 7736,
+    "cost_usd": 12.31,
+    "route": {
+     "direct": 8976
+    },
+    "reasoning_tokens_mean": {
+     "direct": 2.8
+    }
+   },
+   "3": {
+    "rows": 8976,
+    "bare_number": 7673,
+    "cost_usd": 13.29,
+    "route": {
+     "direct": 8976
+    },
+    "reasoning_tokens_mean": {
+     "direct": 7.5
+    }
+   },
+   "4": {
+    "rows": 8976,
+    "bare_number": 7707,
+    "cost_usd": 13.09,
+    "route": {
+     "direct": 8976
+    },
+    "reasoning_tokens_mean": {
+     "direct": 6.5
+    }
+   }
+  }
+ },
+ "v41_prompts": {
+  "opus-5.5": {
+   "main": {
+    "tasks": 3115,
+    "rows": 3061,
+    "parsed": 3061,
+    "followup": 23,
+    "length_stops": 0,
+    "cost_usd": 9.01
+   },
+   "electricity": {
+    "tasks": 165,
+    "rows": 165,
+    "parsed": 165,
+    "followup": 0,
+    "length_stops": 0,
+    "cost_usd": 0.54
+   },
+   "bands": {
+    "tasks": 1,
+    "rows": 1,
+    "parsed": 1,
+    "followup": 0,
+    "length_stops": 0,
+    "cost_usd": 0.01
+   },
+   "ireland": {
+    "tasks": 4,
+    "rows": 4,
+    "parsed": 4,
+    "followup": 0,
+    "length_stops": 0,
+    "cost_usd": 0.01
+   },
+   "approved": {
+    "tasks": 339,
+    "rows": 339,
+    "parsed": 338,
+    "followup": 4,
+    "length_stops": 0,
+    "cost_usd": 1.0
+   }
+  },
+  "astra-6.3": {
+   "main": {
+    "tasks": 3115,
+    "rows": 3061,
+    "parsed": 3057,
+    "followup": 6,
+    "length_stops": 0,
+    "cost_usd": 5.68
+   },
+   "electricity": {
+    "tasks": 165,
+    "rows": 165,
+    "parsed": 165,
+    "followup": 0,
+    "length_stops": 0,
+    "cost_usd": 0.35
+   },
+   "bands": {
+    "tasks": 1,
+    "rows": 1,
+    "parsed": 1,
+    "followup": 0,
+    "length_stops": 0,
+    "cost_usd": 0.0
+   },
+   "ireland": {
+    "tasks": 4,
+    "rows": 4,
+    "parsed": 4,
+    "followup": 0,
+    "length_stops": 0,
+    "cost_usd": 0.01
+   },
+   "approved": {
+    "tasks": 339,
+    "rows": 339,
+    "parsed": 339,
+    "followup": 0,
+    "length_stops": 0,
+    "cost_usd": 0.69
+   }
+  },
+  "argon-4": {
+   "main": {
+    "tasks": 3115,
+    "rows": 3061,
+    "parsed": 3056,
+    "followup": 17,
+    "length_stops": 0,
+    "cost_usd": 2.27
+   },
+   "electricity": {
+    "tasks": 165,
+    "rows": 165,
+    "parsed": 165,
+    "followup": 3,
+    "length_stops": 0,
+    "cost_usd": 0.1
+   },
+   "bands": {
+    "tasks": 1,
+    "rows": 1,
+    "parsed": 1,
+    "followup": 0,
+    "length_stops": 0,
+    "cost_usd": 0.0
+   },
+   "ireland": {
+    "tasks": 4,
+    "rows": 4,
+    "parsed": 4,
+    "followup": 0,
+    "length_stops": 0,
+    "cost_usd": 0.0
+   },
+   "approved": {
+    "tasks": 339,
+    "rows": 339,
+    "parsed": 339,
+    "followup": 0,
+    "length_stops": 0,
+    "cost_usd": 0.21
+   }
+  },
+  "carbon-4": {
+   "main": {
+    "tasks": 3115,
+    "rows": 3061,
+    "parsed": 3034,
+    "followup": 35,
+    "length_stops": 0,
+    "cost_usd": 3.05
+   },
+   "electricity": {
+    "tasks": 165,
+    "rows": 165,
+    "parsed": 55,
+    "followup": 110,
+    "length_stops": 0,
+    "cost_usd": 1.7
+   },
+   "bands": {
+    "tasks": 1,
+    "rows": 1,
+    "parsed": 1,
+    "followup": 0,
+    "length_stops": 0,
+    "cost_usd": 0.0
+   },
+   "ireland": {
+    "tasks": 4,
+    "rows": 4,
+    "parsed": 4,
+    "followup": 0,
+    "length_stops": 0,
+    "cost_usd": 0.0
+   },
+   "approved": {
+    "tasks": 339,
+    "rows": 339,
+    "parsed": 242,
+    "followup": 105,
+    "length_stops": 0,
+    "cost_usd": 1.47
+   }
+  }
+ },
+ "jobs_per_repeat": {
+  "0": 10013,
+  "1-4": 8976
+ },
+ "spend_log_usd": {
+  "anthropic/claude-opus-5.5": 223.15,
+  "openai/gpt-6.3-astra": 116.12,
+  "google/gemini-4-argon": 29.1,
+  "all-3-frontier": 0.24,
+  "google/gemini-4-carbon (direct)": 71.74,
+  "google/gemini-4-carbon": 127.34,
+  "total": 567.7
+ }
+}

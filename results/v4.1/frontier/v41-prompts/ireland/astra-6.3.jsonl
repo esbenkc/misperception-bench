@@ -1,0 +1,4 @@
+{"task": 0, "repeat": 1, "answer": "56", "values": [56.0], "first": "", "followup": "", "cost": 0.001808, "finish_reason": "stop", "reasoning_tokens": 28}
+{"task": 3, "repeat": 1, "answer": "45", "values": [45.0], "first": "", "followup": "", "cost": 0.000824, "finish_reason": "stop", "reasoning_tokens": 0}
+{"task": 2, "repeat": 1, "answer": "35", "values": [35.0], "first": "", "followup": "", "cost": 0.001984, "finish_reason": "stop", "reasoning_tokens": 26}
+{"task": 1, "repeat": 1, "answer": "59", "values": [59.0], "first": "", "followup": "", "cost": 0.002968, "finish_reason": "stop", "reasoning_tokens": 56}
