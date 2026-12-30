@@ -4,6 +4,7 @@
   "Opus 5.5",
   "Astra",
   "Carbon",
+  "Argon",
   "GLM",
   "DeepSeek",
   "GPT-OSS-120B",
@@ -15,6 +16,7 @@
   "Opus 5.5": 0.0,
   "Astra": 0.0,
   "Carbon": 0.0,
+  "Argon": 0.0,
   "GLM": 0.002,
   "DeepSeek": 0.002,
   "GPT-OSS-120B": 0.006,
@@ -28,6 +30,7 @@
   "Opus 5.5": 22194,
   "Astra": 22194,
   "Carbon": 22194,
+  "Argon": 18598,
   "GLM": 22194,
   "DeepSeek": 22194,
   "GPT-OSS-120B": 22194,
@@ -97,6 +100,26 @@
      "ci": [
       0.977,
       1.157
+     ],
+     "n_keys": 226,
+     "n_q": 138
+    }
+   },
+   "Argon": {
+    "logit": {
+     "ratio": 0.969,
+     "ci": [
+      0.905,
+      1.041
+     ],
+     "n_keys": 226,
+     "n_q": 138
+    },
+    "pp": {
+     "ratio": 1.0,
+     "ci": [
+      0.929,
+      1.078
      ],
      "n_keys": 226,
      "n_q": 138
@@ -253,6 +276,15 @@
     "n_keys": 190,
     "n_q": 138
    },
+   "Argon": {
+    "anglo_minus_other": -2.35,
+    "ci": [
+     -2.907,
+     -1.665
+    ],
+    "n_keys": 192,
+    "n_q": 138
+   },
    "GLM": {
     "anglo_minus_other": -3.61,
     "ci": [
@@ -340,6 +372,14 @@
     "n_q": 128
    },
    "Carbon": null,
+   "Argon": {
+    "slope": 0.962,
+    "ci": [
+     0.928,
+     0.998
+    ],
+    "n_q": 113
+   },
    "GLM": {
     "slope": 1.105,
     "ci": [
