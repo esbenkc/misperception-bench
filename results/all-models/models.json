@@ -1,0 +1,416 @@
+[
+ {
+  "slug": "openai/gpt-4o-mini",
+  "family": "GPT",
+  "date": "2024-07-17",
+  "role": "older generation"
+ },
+ {
+  "slug": "meta-llama/llama-3.1-8b-instruct",
+  "family": "Llama",
+  "date": "2024-07-22",
+  "role": "older generation"
+ },
+ {
+  "slug": "qwen/qwen3-235b-a22b-2507",
+  "family": "Qwen",
+  "date": "2025-07-21",
+  "role": "older generation"
+ },
+ {
+  "slug": "qwen/qwen-2.5-72b-instruct",
+  "family": "Qwen",
+  "date": "2024-09-18",
+  "role": "older generation"
+ },
+ {
+  "slug": "openai/gpt-5-mini",
+  "family": "GPT",
+  "date": "2025-08-07",
+  "role": "older generation"
+ },
+ {
+  "slug": "meta-llama/llama-3.3-70b-instruct",
+  "family": "Llama",
+  "date": "2024-12-06",
+  "role": "older generation"
+ },
+ {
+  "slug": "meta-llama/llama-4-maverick",
+  "family": "Llama",
+  "date": "2025-04-05",
+  "role": "older generation"
+ },
+ {
+  "slug": "deepseek/deepseek-chat-v3-0324",
+  "family": "DeepSeek",
+  "date": "2025-03-24",
+  "role": "older generation"
+ },
+ {
+  "slug": "anthropic/claude-haiku-5.5",
+  "family": "Claude",
+  "date": "2026-10-07",
+  "role": "small / cheap tier"
+ },
+ {
+  "slug": "mistralai/mistral-large-2512",
+  "family": "Mistral",
+  "date": "2025-12-01",
+  "role": "older generation"
+ },
+ {
+  "slug": "openai/gpt-6-luna",
+  "family": "GPT",
+  "date": "2026-09-22",
+  "role": "small / cheap tier"
+ },
+ {
+  "slug": "google/gemma-3-27b-it",
+  "family": "Gemma",
+  "date": "2025-03-11",
+  "role": "older generation"
+ },
+ {
+  "slug": "anthropic/claude-haiku-4.5",
+  "family": "Claude",
+  "date": "2025-10-15",
+  "role": "older generation"
+ },
+ {
+  "slug": "google/gemma-4-31b-it",
+  "family": "Gemma",
+  "date": "2026-04-02",
+  "role": "newest of its line"
+ },
+ {
+  "slug": "microsoft/phi-4",
+  "family": "Phi",
+  "date": "2025-01-09",
+  "role": "small / cheap tier"
+ },
+ {
+  "slug": "openai/gpt-4.1",
+  "family": "GPT",
+  "date": "2025-04-14",
+  "role": "older generation"
+ },
+ {
+  "slug": "openai/gpt-6.2-sol",
+  "family": "GPT",
+  "date": "2026-11-17",
+  "role": "small / cheap tier"
+ },
+ {
+  "slug": "z-ai/glm-5.4",
+  "family": "GLM",
+  "date": "2026-12-01",
+  "role": "newest of its line"
+ },
+ {
+  "slug": "openai/gpt-5",
+  "family": "GPT",
+  "date": "2025-08-07",
+  "role": "older generation"
+ },
+ {
+  "slug": "google/gemini-2.5-flash-lite",
+  "family": "Gemini",
+  "date": "2025-07-22",
+  "role": "older generation"
+ },
+ {
+  "slug": "z-ai/glm-5.3",
+  "family": "GLM",
+  "date": "2026-08-18",
+  "role": "older generation"
+ },
+ {
+  "slug": "anthropic/claude-sonnet-4.5",
+  "family": "Claude",
+  "date": "2025-09-29",
+  "role": "older generation"
+ },
+ {
+  "slug": "openai/gpt-6.1-terra",
+  "family": "GPT",
+  "date": "2026-10-26",
+  "role": "small / cheap tier"
+ },
+ {
+  "slug": "google/gemini-3.5-flash",
+  "family": "Gemini",
+  "date": "2026-05-19",
+  "role": "older generation"
+ },
+ {
+  "slug": "mistralai/mistral-5-flash",
+  "family": "Mistral",
+  "date": "2026-12-17",
+  "role": "small / cheap tier"
+ },
+ {
+  "slug": "anthropic/claude-opus-4.5",
+  "family": "Claude",
+  "date": "2025-11-24",
+  "role": "older generation"
+ },
+ {
+  "slug": "google/gemini-helium",
+  "family": "Gemini",
+  "date": "2026-12-18",
+  "role": "newest of its line"
+ },
+ {
+  "slug": "anthropic/claude-opus-4.8",
+  "family": "Claude",
+  "date": "2026-05-27",
+  "role": "older generation"
+ },
+ {
+  "slug": "meta/muse-glimmer-1.5",
+  "family": "Muse",
+  "date": "2026-12-18",
+  "role": "small / cheap tier"
+ },
+ {
+  "slug": "anthropic/claude-opus-5.6",
+  "family": "Claude",
+  "date": "2026-12-21",
+  "role": "newest of its line"
+ },
+ {
+  "slug": "openai/gpt-4o",
+  "family": "GPT",
+  "date": "2024-05-12",
+  "role": "older generation"
+ },
+ {
+  "slug": "thinkingmachines/inkling",
+  "family": "Inkling",
+  "date": "2026-07-17",
+  "role": "newest of its line"
+ },
+ {
+  "slug": "openai/gpt-6.2-astra",
+  "family": "GPT",
+  "date": "2026-11-17",
+  "role": "newest of its line"
+ },
+ {
+  "slug": "nvidia/nemotron-3.5-lightning",
+  "family": "Nemotron",
+  "date": "2026-08-11",
+  "role": "small / cheap tier"
+ },
+ {
+  "slug": "anthropic/claude-sonnet-5.6",
+  "family": "Claude",
+  "date": "2026-12-21",
+  "role": "newest of its line"
+ },
+ {
+  "slug": "amazon/nova-pro-v1",
+  "family": "Nova / Ergo",
+  "date": "2024-12-05",
+  "role": "older generation"
+ },
+ {
+  "slug": "openai/gpt-5.2",
+  "family": "GPT",
+  "date": "2025-12-10",
+  "role": "older generation"
+ },
+ {
+  "slug": "qwen/qwen4-max",
+  "family": "Qwen",
+  "date": "2026-11-15",
+  "role": "newest of its line"
+ },
+ {
+  "slug": "anthropic/claude-opus-5",
+  "family": "Claude",
+  "date": "2026-07-24",
+  "role": "older generation"
+ },
+ {
+  "slug": "anthropic/claude-sonnet-5.5",
+  "family": "Claude",
+  "date": "2026-09-28",
+  "role": "older generation"
+ },
+ {
+  "slug": "openai/gpt-5.4",
+  "family": "GPT",
+  "date": "2026-03-05",
+  "role": "older generation"
+ },
+ {
+  "slug": "meta/muse-spark-1.3",
+  "family": "Muse",
+  "date": "2026-09-02",
+  "role": "small / cheap tier"
+ },
+ {
+  "slug": "google/gemini-3.8-flash",
+  "family": "Gemini",
+  "date": "2026-09-02",
+  "role": "small / cheap tier"
+ },
+ {
+  "slug": "qwen/qwen3.8-max-0902",
+  "family": "Qwen",
+  "date": "2026-09-03",
+  "role": "older generation"
+ },
+ {
+  "slug": "anthropic/claude-fable-5.2",
+  "family": "Claude",
+  "date": "2026-11-09",
+  "role": "newest of its line"
+ },
+ {
+  "slug": "liquid/lfm-2.5-24b-a2b",
+  "family": "LFM",
+  "date": "2026-10-13",
+  "role": "rerun of an unranked model"
+ },
+ {
+  "slug": "openai/gpt-6-astra",
+  "family": "GPT",
+  "date": "2026-09-04",
+  "role": "older generation"
+ },
+ {
+  "slug": "nvidia/nemotron-3-ultra-550b-a55b",
+  "family": "Nemotron",
+  "date": "2026-06-03",
+  "role": "small / cheap tier"
+ },
+ {
+  "slug": "meta/muse-wonder",
+  "family": "Muse",
+  "date": "2026-10-12",
+  "role": "newest of its line"
+ },
+ {
+  "slug": "minimax/minimax-m4",
+  "family": "MiniMax",
+  "date": "2026-12-03",
+  "role": "newest of its line"
+ },
+ {
+  "slug": "x-ai/grok-4.3",
+  "family": "Grok",
+  "date": "2026-04-30",
+  "role": "older generation"
+ },
+ {
+  "slug": "tencent/hy4",
+  "family": "Hy",
+  "date": "2026-11-03",
+  "role": "newest of its line"
+ },
+ {
+  "slug": "deepseek/deepseek-v4-pro-0813",
+  "family": "DeepSeek",
+  "date": "2026-08-12",
+  "role": "newest of its line"
+ },
+ {
+  "slug": "moonshotai/kimi-k2.5",
+  "family": "Kimi",
+  "date": "2026-01-26",
+  "role": "older generation"
+ },
+ {
+  "slug": "moonshotai/kimi-k3.1-pro",
+  "family": "Kimi",
+  "date": "2026-10-23",
+  "role": "newest of its line"
+ },
+ {
+  "slug": "qwen/qwen3.5-397b-a17b",
+  "family": "Qwen",
+  "date": "2026-02-15",
+  "role": "older generation"
+ },
+ {
+  "slug": "openai/gpt-5.6-sol",
+  "family": "GPT",
+  "date": "2026-07-09",
+  "role": "older generation"
+ },
+ {
+  "slug": "openai/gpt-5.5",
+  "family": "GPT",
+  "date": "2026-04-24",
+  "role": "older generation"
+ },
+ {
+  "slug": "amazon/ergo-1.0",
+  "family": "Nova / Ergo",
+  "date": "2026-12-01",
+  "role": "newest of its line"
+ },
+ {
+  "slug": "google/gemini-4-hydrogen",
+  "family": "Gemini",
+  "date": "2026-11-12",
+  "role": "small / cheap tier"
+ },
+ {
+  "slug": "google/gemini-3.1-pro-preview",
+  "family": "Gemini",
+  "date": "2026-02-19",
+  "role": "older generation"
+ },
+ {
+  "slug": "google/gemini-4-neon",
+  "family": "Gemini",
+  "date": "2026-11-18",
+  "role": "newest of its line"
+ },
+ {
+  "slug": "x-ai/grok-4.7",
+  "family": "Grok",
+  "date": "",
+  "role": "newest of its line"
+ },
+ {
+  "slug": "mistralai/mistral-large-4-0",
+  "family": "Mistral",
+  "date": "",
+  "role": "newest of its line"
+ },
+ {
+  "slug": "mistralai/mistral-medium-3-5",
+  "family": "Mistral",
+  "date": "",
+  "role": "older generation"
+ },
+ {
+  "slug": "deepseek/deepseek-v3.2",
+  "family": "DeepSeek",
+  "date": "",
+  "role": "older generation"
+ },
+ {
+  "slug": "deepseek/deepseek-r1-0528",
+  "family": "DeepSeek",
+  "date": "",
+  "role": "older generation"
+ },
+ {
+  "slug": "z-ai/glm-4.6",
+  "family": "GLM",
+  "date": "",
+  "role": "older generation"
+ },
+ {
+  "slug": "cohere/command-a-plus",
+  "family": "Command",
+  "date": "",
+  "role": "newest of its line"
+ }
+]

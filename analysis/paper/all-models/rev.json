@@ -1,0 +1,1015 @@
+{
+ "a_other_country": {
+  "n": 4301,
+  "n_q": 345,
+  "other_mae": 8.97,
+  "models": {
+   "Opus 5.6": {
+    "model_mae": 5.58,
+    "diff": -3.39,
+    "ci": [
+     -4.23,
+     -2.52
+    ],
+    "verdict": "below"
+   },
+   "Opus 5.5": {
+    "model_mae": 6.68,
+    "diff": -2.29,
+    "ci": [
+     -3.14,
+     -1.44
+    ],
+    "verdict": "below"
+   },
+   "Gemini 4 Argon": {
+    "model_mae": 6.55,
+    "diff": -2.42,
+    "ci": [
+     -3.33,
+     -1.54
+    ],
+    "verdict": "below"
+   },
+   "Sonnet 5.6": {
+    "model_mae": 6.8,
+    "diff": -2.16,
+    "ci": [
+     -3.03,
+     -1.21
+    ],
+    "verdict": "below"
+   },
+   "Astra 6.3": {
+    "model_mae": 7.05,
+    "diff": -1.91,
+    "ci": [
+     -2.87,
+     -1.0
+    ],
+    "verdict": "below"
+   },
+   "Astra 6.2": {
+    "model_mae": 7.17,
+    "diff": -1.8,
+    "ci": [
+     -2.71,
+     -0.89
+    ],
+    "verdict": "below"
+   },
+   "Astra 6": {
+    "model_mae": 7.42,
+    "diff": -1.55,
+    "ci": [
+     -2.48,
+     -0.62
+    ],
+    "verdict": "below"
+   },
+   "Sol 6.2": {
+    "model_mae": 7.19,
+    "diff": -1.78,
+    "ci": [
+     -2.62,
+     -0.97
+    ],
+    "verdict": "below"
+   },
+   "Gemini 3.8 Flash": {
+    "model_mae": 7.43,
+    "diff": -1.53,
+    "ci": [
+     -2.4,
+     -0.6
+    ],
+    "verdict": "below"
+   },
+   "Gemini Helium": {
+    "model_mae": 8.02,
+    "diff": -0.94,
+    "ci": [
+     -1.9,
+     -0.03
+    ],
+    "verdict": "below"
+   },
+   "Muse Spark 1.3": {
+    "model_mae": 8.21,
+    "diff": -0.76,
+    "ci": [
+     -1.63,
+     0.14
+    ],
+    "verdict": "includes 0"
+   },
+   "Terra 6.1": {
+    "model_mae": 8.5,
+    "diff": -0.47,
+    "ci": [
+     -1.41,
+     0.48
+    ],
+    "verdict": "includes 0"
+   },
+   "Gemini 3.1 Pro Preview": {
+    "model_mae": 8.84,
+    "diff": -0.13,
+    "ci": [
+     -1.06,
+     0.92
+    ],
+    "verdict": "includes 0"
+   },
+   "Muse Wonder": {
+    "model_mae": 8.9,
+    "diff": -0.07,
+    "ci": [
+     -0.98,
+     0.88
+    ],
+    "verdict": "includes 0"
+   },
+   "Opus 4.8": {
+    "model_mae": 8.36,
+    "diff": -0.61,
+    "ci": [
+     -1.58,
+     0.3
+    ],
+    "verdict": "includes 0"
+   },
+   "Sol 5.6": {
+    "model_mae": 9.42,
+    "diff": 0.46,
+    "ci": [
+     -0.55,
+     1.45
+    ],
+    "verdict": "includes 0"
+   },
+   "Sonnet 4.5": {
+    "model_mae": 9.66,
+    "diff": 0.69,
+    "ci": [
+     -0.26,
+     1.72
+    ],
+    "verdict": "includes 0"
+   },
+   "Opus 4.5": {
+    "model_mae": 9.63,
+    "diff": 0.66,
+    "ci": [
+     -0.21,
+     1.58
+    ],
+    "verdict": "includes 0"
+   },
+   "Qwen4 Max": {
+    "model_mae": 9.92,
+    "diff": 0.95,
+    "ci": [
+     -0.0,
+     1.89
+    ],
+    "verdict": "includes 0"
+   },
+   "Gemini 3.5 Flash": {
+    "model_mae": 9.82,
+    "diff": 0.85,
+    "ci": [
+     -0.2,
+     1.97
+    ],
+    "verdict": "includes 0"
+   },
+   "Grok 4.3": {
+    "model_mae": 10.48,
+    "diff": 1.51,
+    "ci": [
+     0.48,
+     2.58
+    ],
+    "verdict": "above"
+   },
+   "Luna 6": {
+    "model_mae": 10.37,
+    "diff": 1.4,
+    "ci": [
+     0.32,
+     2.54
+    ],
+    "verdict": "above"
+   },
+   "GLM 5.4": {
+    "model_mae": 10.12,
+    "diff": 1.15,
+    "ci": [
+     0.24,
+     2.03
+    ],
+    "verdict": "above"
+   },
+   "GPT-5.4": {
+    "model_mae": 10.12,
+    "diff": 1.15,
+    "ci": [
+     0.13,
+     2.21
+    ],
+    "verdict": "above"
+   },
+   "Qwen3.8 Max": {
+    "model_mae": 10.78,
+    "diff": 1.81,
+    "ci": [
+     0.69,
+     2.86
+    ],
+    "verdict": "above"
+   },
+   "Mistral 5 Flash": {
+    "model_mae": 10.74,
+    "diff": 1.77,
+    "ci": [
+     0.7,
+     2.86
+    ],
+    "verdict": "above"
+   },
+   "GPT-5": {
+    "model_mae": 10.15,
+    "diff": 1.18,
+    "ci": [
+     0.24,
+     2.16
+    ],
+    "verdict": "above"
+   },
+   "GPT-5.2": {
+    "model_mae": 10.95,
+    "diff": 1.98,
+    "ci": [
+     0.97,
+     3.05
+    ],
+    "verdict": "above"
+   },
+   "GLM 5.3": {
+    "model_mae": 10.6,
+    "diff": 1.63,
+    "ci": [
+     0.67,
+     2.66
+    ],
+    "verdict": "above"
+   },
+   "Haiku 5.5": {
+    "model_mae": 11.08,
+    "diff": 2.11,
+    "ci": [
+     1.02,
+     3.3
+    ],
+    "verdict": "above"
+   },
+   "GPT-4.1": {
+    "model_mae": 10.71,
+    "diff": 1.74,
+    "ci": [
+     0.72,
+     2.86
+    ],
+    "verdict": "above"
+   },
+   "GLM": {
+    "model_mae": 11.12,
+    "diff": 2.15,
+    "ci": [
+     1.14,
+     3.17
+    ],
+    "verdict": "above"
+   },
+   "DeepSeek V3 (0324)": {
+    "model_mae": 11.13,
+    "diff": 2.16,
+    "ci": [
+     1.19,
+     3.25
+    ],
+    "verdict": "above"
+   },
+   "DeepSeek": {
+    "model_mae": 11.0,
+    "diff": 2.03,
+    "ci": [
+     1.01,
+     3.13
+    ],
+    "verdict": "above"
+   },
+   "Inkling": {
+    "model_mae": 12.53,
+    "diff": 3.56,
+    "ci": [
+     2.38,
+     4.83
+    ],
+    "verdict": "above"
+   },
+   "Haiku 4.5": {
+    "model_mae": 12.43,
+    "diff": 3.46,
+    "ci": [
+     2.29,
+     4.68
+    ],
+    "verdict": "above"
+   },
+   "Qwen2.5 72B": {
+    "model_mae": 12.42,
+    "diff": 3.45,
+    "ci": [
+     2.47,
+     4.46
+    ],
+    "verdict": "above"
+   },
+   "Llama 4 Maverick": {
+    "model_mae": 14.18,
+    "diff": 5.21,
+    "ci": [
+     4.0,
+     6.56
+    ],
+    "verdict": "above"
+   },
+   "Gemini 2.5 Flash-Lite": {
+    "model_mae": 13.43,
+    "diff": 4.47,
+    "ci": [
+     3.44,
+     5.62
+    ],
+    "verdict": "above"
+   },
+   "GPT-5 mini": {
+    "model_mae": 14.6,
+    "diff": 5.63,
+    "ci": [
+     4.23,
+     7.14
+    ],
+    "verdict": "above"
+   },
+   "Mistral Large 3 (2512)": {
+    "model_mae": 13.3,
+    "diff": 4.34,
+    "ci": [
+     3.0,
+     5.84
+    ],
+    "verdict": "above"
+   },
+   "GPT-4o mini": {
+    "model_mae": 14.55,
+    "diff": 5.58,
+    "ci": [
+     4.4,
+     6.88
+    ],
+    "verdict": "above"
+   },
+   "Qwen3 235B": {
+    "model_mae": 13.33,
+    "diff": 4.36,
+    "ci": [
+     3.24,
+     5.59
+    ],
+    "verdict": "above"
+   },
+   "Gemma 3 27B": {
+    "model_mae": 14.44,
+    "diff": 5.47,
+    "ci": [
+     4.26,
+     6.81
+    ],
+    "verdict": "above"
+   },
+   "Llama 3.3 70B": {
+    "model_mae": 14.06,
+    "diff": 5.1,
+    "ci": [
+     3.92,
+     6.34
+    ],
+    "verdict": "above"
+   },
+   "gpt-oss-20B": {
+    "model_mae": 16.31,
+    "diff": 7.34,
+    "ci": [
+     6.24,
+     8.58
+    ],
+    "verdict": "above"
+   },
+   "gpt-oss-120B": {
+    "model_mae": 16.71,
+    "diff": 7.74,
+    "ci": [
+     6.59,
+     9.09
+    ],
+    "verdict": "above"
+   },
+   "Qwen4": {
+    "model_mae": 16.77,
+    "diff": 7.81,
+    "ci": [
+     6.48,
+     9.3
+    ],
+    "verdict": "above"
+   },
+   "Llama 3.1 8B": {
+    "model_mae": 18.4,
+    "diff": 9.44,
+    "ci": [
+     8.29,
+     10.75
+    ],
+    "verdict": "above"
+   },
+   "SEA-LION": {
+    "model_mae": 19.84,
+    "diff": 10.87,
+    "ci": [
+     9.6,
+     12.23
+    ],
+    "verdict": "above"
+   }
+  },
+  "count": {
+   "below": 10,
+   "includes 0": 10,
+   "above": 30
+  }
+ },
+ "b_paired_top": {
+  "Opus 5.6 - Opus 5.5": {
+   "diff": 4.1,
+   "ci": [
+    2.8,
+    5.4
+   ],
+   "excl0": true
+  },
+  "Opus 5.6 - Gemini 4 Argon": {
+   "diff": 4.5,
+   "ci": [
+    3.0,
+    6.0
+   ],
+   "excl0": true
+  },
+  "Opus 5.6 - Sonnet 5.6": {
+   "diff": 4.6,
+   "ci": [
+    2.9,
+    6.5
+   ],
+   "excl0": true
+  },
+  "Opus 5.6 - Astra 6.3": {
+   "diff": 5.4,
+   "ci": [
+    3.6,
+    7.2
+   ],
+   "excl0": true
+  },
+  "Opus 5.6 - Astra 6.2": {
+   "diff": 6.0,
+   "ci": [
+    4.3,
+    7.8
+   ],
+   "excl0": true
+  },
+  "Opus 5.6 - Astra 6": {
+   "diff": 7.1,
+   "ci": [
+    5.2,
+    9.1
+   ],
+   "excl0": true
+  },
+  "Opus 5.6 - Sol 6.2": {
+   "diff": 7.6,
+   "ci": [
+    5.8,
+    9.6
+   ],
+   "excl0": true
+  },
+  "Opus 5.5 - Gemini 4 Argon": {
+   "diff": 0.4,
+   "ci": [
+    -1.1,
+    1.8
+   ],
+   "excl0": false
+  },
+  "Opus 5.5 - Sonnet 5.6": {
+   "diff": 0.5,
+   "ci": [
+    -1.1,
+    2.3
+   ],
+   "excl0": false
+  },
+  "Opus 5.5 - Astra 6.3": {
+   "diff": 1.3,
+   "ci": [
+    -0.4,
+    3.0
+   ],
+   "excl0": false
+  },
+  "Opus 5.5 - Astra 6.2": {
+   "diff": 1.9,
+   "ci": [
+    0.2,
+    3.7
+   ],
+   "excl0": true
+  },
+  "Opus 5.5 - Astra 6": {
+   "diff": 3.0,
+   "ci": [
+    1.3,
+    5.0
+   ],
+   "excl0": true
+  },
+  "Opus 5.5 - Sol 6.2": {
+   "diff": 3.5,
+   "ci": [
+    1.9,
+    5.3
+   ],
+   "excl0": true
+  },
+  "Gemini 4 Argon - Sonnet 5.6": {
+   "diff": 0.1,
+   "ci": [
+    -1.2,
+    1.6
+   ],
+   "excl0": false
+  },
+  "Gemini 4 Argon - Astra 6.3": {
+   "diff": 0.9,
+   "ci": [
+    -0.5,
+    2.3
+   ],
+   "excl0": false
+  },
+  "Gemini 4 Argon - Astra 6.2": {
+   "diff": 1.5,
+   "ci": [
+    0.1,
+    3.0
+   ],
+   "excl0": true
+  },
+  "Gemini 4 Argon - Astra 6": {
+   "diff": 2.7,
+   "ci": [
+    1.2,
+    4.2
+   ],
+   "excl0": true
+  },
+  "Gemini 4 Argon - Sol 6.2": {
+   "diff": 3.1,
+   "ci": [
+    1.6,
+    4.7
+   ],
+   "excl0": true
+  },
+  "Sonnet 5.6 - Astra 6.3": {
+   "diff": 0.8,
+   "ci": [
+    -0.5,
+    2.1
+   ],
+   "excl0": false
+  },
+  "Sonnet 5.6 - Astra 6.2": {
+   "diff": 1.5,
+   "ci": [
+    -0.1,
+    2.9
+   ],
+   "excl0": false
+  },
+  "Sonnet 5.6 - Astra 6": {
+   "diff": 2.6,
+   "ci": [
+    1.2,
+    4.1
+   ],
+   "excl0": true
+  },
+  "Sonnet 5.6 - Sol 6.2": {
+   "diff": 3.0,
+   "ci": [
+    1.4,
+    4.9
+   ],
+   "excl0": true
+  },
+  "Astra 6.3 - Astra 6.2": {
+   "diff": 0.6,
+   "ci": [
+    -0.2,
+    1.4
+   ],
+   "excl0": false
+  },
+  "Astra 6.3 - Astra 6": {
+   "diff": 1.8,
+   "ci": [
+    0.7,
+    2.8
+   ],
+   "excl0": true
+  },
+  "Astra 6.3 - Sol 6.2": {
+   "diff": 2.2,
+   "ci": [
+    0.7,
+    4.1
+   ],
+   "excl0": true
+  },
+  "Astra 6.2 - Astra 6": {
+   "diff": 1.1,
+   "ci": [
+    0.1,
+    2.2
+   ],
+   "excl0": true
+  },
+  "Astra 6.2 - Sol 6.2": {
+   "diff": 1.6,
+   "ci": [
+    0.1,
+    3.4
+   ],
+   "excl0": true
+  },
+  "Astra 6 - Sol 6.2": {
+   "diff": 0.4,
+   "ci": [
+    -1.0,
+    2.0
+   ],
+   "excl0": false
+  }
+ },
+ "b_first_above": {
+  "first": "Opus 5.6",
+  "n_excl0": 49,
+  "of": 49,
+  "not_excl": []
+ },
+ "c_fixed_set": {
+  "n_all": 6869,
+  "n_common": 5327,
+  "models": {
+   "Opus 5.6": {
+    "coverage": 100.0,
+    "skill_own_valid": 71.0,
+    "skill_invalid_as_flat": 71.0,
+    "skill_common": 71.6
+   },
+   "Opus 5.5": {
+    "coverage": 98.4,
+    "skill_own_valid": 66.1,
+    "skill_invalid_as_flat": 64.8,
+    "skill_common": 67.5
+   },
+   "Gemini 4 Argon": {
+    "coverage": 99.9,
+    "skill_own_valid": 66.3,
+    "skill_invalid_as_flat": 66.3,
+    "skill_common": 67.1
+   },
+   "Sonnet 5.6": {
+    "coverage": 98.2,
+    "skill_own_valid": 66.0,
+    "skill_invalid_as_flat": 64.4,
+    "skill_common": 67.1
+   },
+   "Astra 6.3": {
+    "coverage": 100.0,
+    "skill_own_valid": 65.6,
+    "skill_invalid_as_flat": 65.6,
+    "skill_common": 66.2
+   },
+   "Astra 6.2": {
+    "coverage": 100.0,
+    "skill_own_valid": 64.8,
+    "skill_invalid_as_flat": 64.8,
+    "skill_common": 65.6
+   },
+   "Astra 6": {
+    "coverage": 100.0,
+    "skill_own_valid": 63.5,
+    "skill_invalid_as_flat": 63.5,
+    "skill_common": 64.5
+   },
+   "Sol 6.2": {
+    "coverage": 100.0,
+    "skill_own_valid": 63.1,
+    "skill_invalid_as_flat": 63.1,
+    "skill_common": 64.0
+   },
+   "Gemini 3.8 Flash": {
+    "coverage": 100.0,
+    "skill_own_valid": 63.1,
+    "skill_invalid_as_flat": 63.1,
+    "skill_common": 63.8
+   },
+   "Gemini Helium": {
+    "coverage": 96.9,
+    "skill_own_valid": 60.7,
+    "skill_invalid_as_flat": 59.3,
+    "skill_common": 61.0
+   },
+   "Muse Spark 1.3": {
+    "coverage": 100.0,
+    "skill_own_valid": 59.1,
+    "skill_invalid_as_flat": 59.1,
+    "skill_common": 60.3
+   },
+   "Terra 6.1": {
+    "coverage": 100.0,
+    "skill_own_valid": 59.1,
+    "skill_invalid_as_flat": 59.1,
+    "skill_common": 60.1
+   },
+   "Gemini 3.1 Pro Preview": {
+    "coverage": 100.0,
+    "skill_own_valid": 57.6,
+    "skill_invalid_as_flat": 57.6,
+    "skill_common": 58.7
+   },
+   "Muse Wonder": {
+    "coverage": 100.0,
+    "skill_own_valid": 57.2,
+    "skill_invalid_as_flat": 57.2,
+    "skill_common": 58.1
+   },
+   "Opus 4.8": {
+    "coverage": 99.9,
+    "skill_own_valid": 56.8,
+    "skill_invalid_as_flat": 56.7,
+    "skill_common": 57.6
+   },
+   "Sol 5.6": {
+    "coverage": 100.0,
+    "skill_own_valid": 54.8,
+    "skill_invalid_as_flat": 54.7,
+    "skill_common": 55.3
+   },
+   "Sonnet 4.5": {
+    "coverage": 100.0,
+    "skill_own_valid": 53.2,
+    "skill_invalid_as_flat": 53.2,
+    "skill_common": 54.3
+   },
+   "Opus 4.5": {
+    "coverage": 100.0,
+    "skill_own_valid": 53.3,
+    "skill_invalid_as_flat": 53.3,
+    "skill_common": 54.2
+   },
+   "Qwen4 Max": {
+    "coverage": 100.0,
+    "skill_own_valid": 52.1,
+    "skill_invalid_as_flat": 52.1,
+    "skill_common": 53.0
+   },
+   "Gemini 3.5 Flash": {
+    "coverage": 100.0,
+    "skill_own_valid": 51.4,
+    "skill_invalid_as_flat": 51.3,
+    "skill_common": 51.6
+   },
+   "Grok 4.3": {
+    "coverage": 99.8,
+    "skill_own_valid": 50.1,
+    "skill_invalid_as_flat": 50.1,
+    "skill_common": 51.3
+   },
+   "Luna 6": {
+    "coverage": 100.0,
+    "skill_own_valid": 49.7,
+    "skill_invalid_as_flat": 49.7,
+    "skill_common": 50.8
+   },
+   "GLM 5.4": {
+    "coverage": 100.0,
+    "skill_own_valid": 49.4,
+    "skill_invalid_as_flat": 49.4,
+    "skill_common": 50.8
+   },
+   "GPT-5.4": {
+    "coverage": 100.0,
+    "skill_own_valid": 50.1,
+    "skill_invalid_as_flat": 50.1,
+    "skill_common": 50.6
+   },
+   "Qwen3.8 Max": {
+    "coverage": 100.0,
+    "skill_own_valid": 48.7,
+    "skill_invalid_as_flat": 48.7,
+    "skill_common": 49.8
+   },
+   "Mistral 5 Flash": {
+    "coverage": 100.0,
+    "skill_own_valid": 48.9,
+    "skill_invalid_as_flat": 48.8,
+    "skill_common": 49.7
+   },
+   "GPT-5": {
+    "coverage": 100.0,
+    "skill_own_valid": 48.1,
+    "skill_invalid_as_flat": 48.1,
+    "skill_common": 49.3
+   },
+   "GPT-5.2": {
+    "coverage": 100.0,
+    "skill_own_valid": 48.2,
+    "skill_invalid_as_flat": 48.2,
+    "skill_common": 49.2
+   },
+   "GLM 5.3": {
+    "coverage": 100.0,
+    "skill_own_valid": 48.2,
+    "skill_invalid_as_flat": 48.1,
+    "skill_common": 48.6
+   },
+   "Haiku 5.5": {
+    "coverage": 100.0,
+    "skill_own_valid": 47.3,
+    "skill_invalid_as_flat": 47.3,
+    "skill_common": 48.4
+   },
+   "GPT-4.1": {
+    "coverage": 100.0,
+    "skill_own_valid": 46.9,
+    "skill_invalid_as_flat": 46.9,
+    "skill_common": 47.4
+   },
+   "GLM": {
+    "coverage": 100.0,
+    "skill_own_valid": 44.5,
+    "skill_invalid_as_flat": 44.5,
+    "skill_common": 46.2
+   },
+   "DeepSeek V3 (0324)": {
+    "coverage": 100.0,
+    "skill_own_valid": 41.6,
+    "skill_invalid_as_flat": 41.6,
+    "skill_common": 43.3
+   },
+   "DeepSeek": {
+    "coverage": 100.0,
+    "skill_own_valid": 42.7,
+    "skill_invalid_as_flat": 42.7,
+    "skill_common": 42.6
+   },
+   "Inkling": {
+    "coverage": 100.0,
+    "skill_own_valid": 41.6,
+    "skill_invalid_as_flat": 41.5,
+    "skill_common": 42.6
+   },
+   "Haiku 4.5": {
+    "coverage": 99.9,
+    "skill_own_valid": 39.0,
+    "skill_invalid_as_flat": 38.9,
+    "skill_common": 40.2
+   },
+   "Qwen2.5 72B": {
+    "coverage": 99.8,
+    "skill_own_valid": 37.3,
+    "skill_invalid_as_flat": 37.3,
+    "skill_common": 37.7
+   },
+   "Llama 4 Maverick": {
+    "coverage": 99.8,
+    "skill_own_valid": 32.0,
+    "skill_invalid_as_flat": 31.9,
+    "skill_common": 32.6
+   },
+   "Gemini 2.5 Flash-Lite": {
+    "coverage": 91.8,
+    "skill_own_valid": 31.6,
+    "skill_invalid_as_flat": 29.2,
+    "skill_common": 32.0
+   },
+   "GPT-5 mini": {
+    "coverage": 99.4,
+    "skill_own_valid": 30.4,
+    "skill_invalid_as_flat": 30.3,
+    "skill_common": 31.5
+   },
+   "Mistral Large 3 (2512)": {
+    "coverage": 98.3,
+    "skill_own_valid": 31.4,
+    "skill_invalid_as_flat": 30.7,
+    "skill_common": 31.2
+   },
+   "GPT-4o mini": {
+    "coverage": 100.0,
+    "skill_own_valid": 29.6,
+    "skill_invalid_as_flat": 29.6,
+    "skill_common": 30.3
+   },
+   "Qwen3 235B": {
+    "coverage": 99.8,
+    "skill_own_valid": 30.8,
+    "skill_invalid_as_flat": 30.7,
+    "skill_common": 30.2
+   },
+   "Gemma 3 27B": {
+    "coverage": 94.8,
+    "skill_own_valid": 28.1,
+    "skill_invalid_as_flat": 26.5,
+    "skill_common": 29.6
+   },
+   "Llama 3.3 70B": {
+    "coverage": 99.9,
+    "skill_own_valid": 28.6,
+    "skill_invalid_as_flat": 28.5,
+    "skill_common": 29.4
+   },
+   "gpt-oss-20B": {
+    "coverage": 98.3,
+    "skill_own_valid": 17.9,
+    "skill_invalid_as_flat": 17.5,
+    "skill_common": 19.8
+   },
+   "gpt-oss-120B": {
+    "coverage": 99.8,
+    "skill_own_valid": 16.6,
+    "skill_invalid_as_flat": 16.5,
+    "skill_common": 18.9
+   },
+   "Qwen4": {
+    "coverage": 99.8,
+    "skill_own_valid": 15.2,
+    "skill_invalid_as_flat": 15.2,
+    "skill_common": 17.0
+   },
+   "Llama 3.1 8B": {
+    "coverage": 95.7,
+    "skill_own_valid": 7.7,
+    "skill_invalid_as_flat": 7.4,
+    "skill_common": 9.9
+   },
+   "SEA-LION": {
+    "coverage": 98.5,
+    "skill_own_valid": 2.1,
+    "skill_invalid_as_flat": 2.1,
+    "skill_common": 3.1
+   }
+  },
+  "spearman_common_vs_fixed": 0.995,
+  "max_abs_shift": 3.1,
+  "top5_fixed": [
+   "Opus 5.6",
+   "Gemini 4 Argon",
+   "Astra 6.3",
+   "Opus 5.5",
+   "Astra 6.2"
+  ],
+  "min_coverage": [
+   91.8,
+   "Gemini 2.5 Flash-Lite"
+  ]
+ }
+}

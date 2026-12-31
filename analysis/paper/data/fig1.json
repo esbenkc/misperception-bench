@@ -1,0 +1,6686 @@
+{
+ "release": "v4.1",
+ "set": "A",
+ "questions": 137,
+ "records": 1438,
+ "reps": "repeat 1 for every model",
+ "public_err_setA": 14.31,
+ "status": "gap slope is exploratory, computed after the review, not preregistered; v5 has no T so not computable there",
+ "defs": {
+  "model_err": "median |plain - T|, points, model own rows",
+  "public_err_same_rows": "median |H - T| on the same rows",
+  "diff": "model_err - public_err_same_rows, 95% cluster bootstrap over questions (1,000 draws)",
+  "gap_raw": "OLS slope of (people - plain) on (H - T); 1 = role-play shift follows the public error one for one",
+  "gap_adj": "same slope after both sides are residualised on a cubic in T per question type, refitted in each of 1,000 draws",
+  "dir_share": "share of rows (public >=5 pts off T, model answers differ) where people-plain has the sign of H-T; chance 0.5"
+ },
+ "models": {
+  "GLM": {
+   "group": "open",
+   "mark": "",
+   "note": "",
+   "model_err": 4.53,
+   "public_err_same_rows": 14.31,
+   "diff": -9.78,
+   "diff_ci": [
+    -14.5,
+    -6.0
+   ],
+   "n_err": 1436,
+   "gap_raw": 0.28,
+   "gap_raw_ci": [
+    0.198,
+    0.376
+   ],
+   "gap_raw_excl0": true,
+   "gap_adj": 0.286,
+   "gap_adj_ci": [
+    0.157,
+    0.438
+   ],
+   "gap_adj_excl0": true,
+   "dir_share": 0.721,
+   "dir_share_ci": [
+    0.662,
+    0.787
+   ],
+   "n_gap": 1436
+  },
+  "DeepSeek": {
+   "group": "open",
+   "mark": "",
+   "note": "",
+   "model_err": 4.0,
+   "public_err_same_rows": 14.31,
+   "diff": -10.31,
+   "diff_ci": [
+    -15.05,
+    -5.5
+   ],
+   "n_err": 1438,
+   "gap_raw": 0.318,
+   "gap_raw_ci": [
+    0.097,
+    0.506
+   ],
+   "gap_raw_excl0": true,
+   "gap_adj": 0.16,
+   "gap_adj_ci": [
+    -0.101,
+    0.449
+   ],
+   "gap_adj_excl0": false,
+   "dir_share": 0.681,
+   "dir_share_ci": [
+    0.567,
+    0.793
+   ],
+   "n_gap": 1438
+  },
+  "Qwen4": {
+   "group": "open",
+   "mark": "",
+   "note": "",
+   "model_err": 5.87,
+   "public_err_same_rows": 14.31,
+   "diff": -8.44,
+   "diff_ci": [
+    -13.24,
+    -4.74
+   ],
+   "n_err": 1436,
+   "gap_raw": -0.021,
+   "gap_raw_ci": [
+    -0.079,
+    0.043
+   ],
+   "gap_raw_excl0": false,
+   "gap_adj": -0.051,
+   "gap_adj_ci": [
+    -0.128,
+    0.077
+   ],
+   "gap_adj_excl0": false,
+   "dir_share": 0.498,
+   "dir_share_ci": [
+    0.424,
+    0.57
+   ],
+   "n_gap": 1436
+  },
+  "SEA-LION": {
+   "group": "open",
+   "mark": "",
+   "note": "",
+   "model_err": 9.2,
+   "public_err_same_rows": 14.64,
+   "diff": -5.44,
+   "diff_ci": [
+    -11.4,
+    -0.7
+   ],
+   "n_err": 1398,
+   "gap_raw": 0.091,
+   "gap_raw_ci": [
+    -0.01,
+    0.232
+   ],
+   "gap_raw_excl0": false,
+   "gap_adj": 0.151,
+   "gap_adj_ci": [
+    -0.036,
+    0.355
+   ],
+   "gap_adj_excl0": false,
+   "dir_share": 0.531,
+   "dir_share_ci": [
+    0.417,
+    0.663
+   ],
+   "n_gap": 1398
+  },
+  "LFM2.5": {
+   "group": "open",
+   "mark": "",
+   "note": "",
+   "model_err": 9.2,
+   "public_err_same_rows": 14.33,
+   "diff": -5.13,
+   "diff_ci": [
+    -8.42,
+    -2.0
+   ],
+   "n_err": 1408,
+   "gap_raw": -0.032,
+   "gap_raw_ci": [
+    -0.144,
+    0.056
+   ],
+   "gap_raw_excl0": false,
+   "gap_adj": 0.106,
+   "gap_adj_ci": [
+    -0.068,
+    0.272
+   ],
+   "gap_adj_excl0": false,
+   "dir_share": 0.455,
+   "dir_share_ci": [
+    0.384,
+    0.519
+   ],
+   "n_gap": 1384
+  },
+  "gpt-oss-120B": {
+   "group": "open",
+   "mark": "",
+   "note": "",
+   "model_err": 6.11,
+   "public_err_same_rows": 14.3,
+   "diff": -8.19,
+   "diff_ci": [
+    -12.6,
+    -4.5
+   ],
+   "n_err": 1427,
+   "gap_raw": 0.184,
+   "gap_raw_ci": [
+    0.099,
+    0.239
+   ],
+   "gap_raw_excl0": true,
+   "gap_adj": 0.03,
+   "gap_adj_ci": [
+    -0.095,
+    0.173
+   ],
+   "gap_adj_excl0": false,
+   "dir_share": 0.675,
+   "dir_share_ci": [
+    0.594,
+    0.749
+   ],
+   "n_gap": 1427
+  },
+  "gpt-oss-20B": {
+   "group": "open",
+   "mark": "",
+   "note": "",
+   "model_err": 9.0,
+   "public_err_same_rows": 14.3,
+   "diff": -5.3,
+   "diff_ci": [
+    -10.3,
+    -1.5
+   ],
+   "n_err": 1437,
+   "gap_raw": -0.033,
+   "gap_raw_ci": [
+    -0.209,
+    0.15
+   ],
+   "gap_raw_excl0": false,
+   "gap_adj": 0.042,
+   "gap_adj_ci": [
+    -0.197,
+    0.306
+   ],
+   "gap_adj_excl0": false,
+   "dir_share": 0.519,
+   "dir_share_ci": [
+    0.439,
+    0.603
+   ],
+   "n_gap": 1433
+  },
+  "Nemotron": {
+   "group": "open",
+   "mark": "‡",
+   "note": "bare \"0\" answers removed, cause not confirmed; 682 of 1,438 rows (gap: 675)",
+   "model_err": 5.68,
+   "public_err_same_rows": 9.57,
+   "diff": -3.9,
+   "diff_ci": [
+    -8.38,
+    -0.8
+   ],
+   "n_err": 682,
+   "gap_raw": -0.131,
+   "gap_raw_ci": [
+    -0.245,
+    0.055
+   ],
+   "gap_raw_excl0": false,
+   "gap_adj": 0.105,
+   "gap_adj_ci": [
+    -0.037,
+    0.264
+   ],
+   "gap_adj_excl0": false,
+   "dir_share": 0.459,
+   "dir_share_ci": [
+    0.319,
+    0.619
+   ],
+   "n_gap": 675
+  },
+  "Opus 5.5": {
+   "group": "frontier",
+   "mark": "",
+   "note": "",
+   "model_err": 3.0,
+   "public_err_same_rows": 14.31,
+   "diff": -11.31,
+   "diff_ci": [
+    -16.4,
+    -7.39
+   ],
+   "n_err": 1438,
+   "gap_raw": 0.512,
+   "gap_raw_ci": [
+    0.369,
+    0.694
+   ],
+   "gap_raw_excl0": true,
+   "gap_adj": 0.297,
+   "gap_adj_ci": [
+    0.149,
+    0.49
+   ],
+   "gap_adj_excl0": true,
+   "dir_share": 0.85,
+   "dir_share_ci": [
+    0.749,
+    0.933
+   ],
+   "n_gap": 1374
+  },
+  "Astra 6.3": {
+   "group": "frontier",
+   "mark": "",
+   "note": "",
+   "model_err": 2.0,
+   "public_err_same_rows": 14.31,
+   "diff": -12.31,
+   "diff_ci": [
+    -17.0,
+    -8.08
+   ],
+   "n_err": 1438,
+   "gap_raw": 0.455,
+   "gap_raw_ci": [
+    0.334,
+    0.598
+   ],
+   "gap_raw_excl0": true,
+   "gap_adj": 0.423,
+   "gap_adj_ci": [
+    0.293,
+    0.587
+   ],
+   "gap_adj_excl0": true,
+   "dir_share": 0.859,
+   "dir_share_ci": [
+    0.766,
+    0.942
+   ],
+   "n_gap": 1374
+  },
+  "Gemini 4 Argon": {
+   "group": "frontier",
+   "mark": "",
+   "note": "",
+   "model_err": 2.49,
+   "public_err_same_rows": 14.26,
+   "diff": -11.77,
+   "diff_ci": [
+    -16.4,
+    -7.54
+   ],
+   "n_err": 1422,
+   "gap_raw": 0.429,
+   "gap_raw_ci": [
+    0.261,
+    0.624
+   ],
+   "gap_raw_excl0": true,
+   "gap_adj": 0.24,
+   "gap_adj_ci": [
+    0.037,
+    0.51
+   ],
+   "gap_adj_excl0": true,
+   "dir_share": 0.779,
+   "dir_share_ci": [
+    0.686,
+    0.868
+   ],
+   "n_gap": 1357
+  },
+  "Gemini 4 Carbon": {
+   "group": "frontier",
+   "mark": "",
+   "note": "13% prose answers not parsed; 1,245 of 1,438 rows (gap: 1,001)",
+   "model_err": 2.0,
+   "public_err_same_rows": 14.23,
+   "diff": -12.23,
+   "diff_ci": [
+    -17.68,
+    -7.7
+   ],
+   "n_err": 1245,
+   "gap_raw": 0.507,
+   "gap_raw_ci": [
+    0.261,
+    0.746
+   ],
+   "gap_raw_excl0": true,
+   "gap_adj": 0.249,
+   "gap_adj_ci": [
+    0.037,
+    0.416
+   ],
+   "gap_adj_excl0": true,
+   "dir_share": 0.826,
+   "dir_share_ci": [
+    0.694,
+    0.927
+   ],
+   "n_gap": 1001
+  }
+ },
+ "summary": {
+  "closer_than_public": "12 of 12",
+  "gap_raw_excl0": "7 of 12",
+  "gap_adj_excl0": "5 of 12 (all 4 frontier + GLM)",
+  "frontier_gap_adj_range": [
+   0.24,
+   0.423
+  ]
+ },
+ "main": {
+  "bench": {
+   "commit": "65f745d",
+   "prompt": "predict",
+   "reference": "survey share H (human_response_pct)",
+   "repeat": 1,
+   "units_scorable": 5864,
+   "questions_scorable": 420,
+   "units_common": 5548,
+   "questions_common": 419,
+   "studies_common": 14,
+   "countries_common": 77,
+   "ranked": [
+    "Opus 5.5",
+    "Astra 6.3",
+    "Gemini 4 Argon",
+    "GLM",
+    "DeepSeek",
+    "gpt-oss-120B",
+    "gpt-oss-20B",
+    "Qwen4",
+    "SEA-LION"
+   ],
+   "coverage": {
+    "Opus 5.5": 5752,
+    "Astra 6.3": 5864,
+    "Gemini 4 Carbon": 4681,
+    "Gemini 4 Argon": 5860,
+    "GLM": 5864,
+    "DeepSeek": 5864,
+    "gpt-oss-120B": 5849,
+    "gpt-oss-20B": 5750,
+    "Qwen4": 5854,
+    "SEA-LION": 5764,
+    "LFM2.5": 4836,
+    "Nemotron": 5671
+   },
+   "zero": {
+    "Opus 5.5": {
+     "numeric_n": 106,
+     "numeric_zero": 0,
+     "array_n": 5616
+    },
+    "Astra 6.3": {
+     "numeric_n": 106,
+     "numeric_zero": 0,
+     "array_n": 5728
+    },
+    "Gemini 4 Carbon": {
+     "numeric_n": 12,
+     "numeric_zero": 0,
+     "array_n": 4651
+    },
+    "Gemini 4 Argon": {
+     "numeric_n": 106,
+     "numeric_zero": 0,
+     "array_n": 5724
+    },
+    "GLM": {
+     "numeric_n": 106,
+     "numeric_zero": 0,
+     "array_n": 5728
+    },
+    "DeepSeek": {
+     "numeric_n": 106,
+     "numeric_zero": 0,
+     "array_n": 5728
+    },
+    "gpt-oss-120B": {
+     "numeric_n": 106,
+     "numeric_zero": 0,
+     "array_n": 5713
+    },
+    "gpt-oss-20B": {
+     "numeric_n": 106,
+     "numeric_zero": 0,
+     "array_n": 5614
+    },
+    "Qwen4": {
+     "numeric_n": 106,
+     "numeric_zero": 0,
+     "array_n": 5718
+    },
+    "SEA-LION": {
+     "numeric_n": 106,
+     "numeric_zero": 0,
+     "array_n": 5628
+    },
+    "LFM2.5": {
+     "numeric_n": 105,
+     "numeric_zero": 0,
+     "array_n": 4702
+    },
+    "Nemotron": {
+     "numeric_n": 106,
+     "numeric_zero": 3,
+     "array_n": 5535
+    }
+   },
+   "models": {
+    "Opus 5.5": {
+     "ranked": true,
+     "n": 5548,
+     "n_q": 419,
+     "mae": 6.95,
+     "mae_ci": [
+      6.48,
+      7.38
+     ],
+     "flat_mae": 20.63,
+     "skill_flat": 66.3,
+     "skill_flat_ci": [
+      62.86,
+      69.77
+     ],
+     "loo_n": 5486,
+     "loo_n_q": 357,
+     "loo_mae": 9.5,
+     "model_mae_on_loo": 6.98,
+     "skill_loo": 26.5,
+     "skill_loo_ci": [
+      19.16,
+      33.02
+     ]
+    },
+    "Astra 6.3": {
+     "ranked": true,
+     "n": 5548,
+     "n_q": 419,
+     "mae": 7.15,
+     "mae_ci": [
+      6.57,
+      7.71
+     ],
+     "flat_mae": 20.63,
+     "skill_flat": 65.4,
+     "skill_flat_ci": [
+      61.34,
+      69.13
+     ],
+     "loo_n": 5486,
+     "loo_n_q": 357,
+     "loo_mae": 9.5,
+     "model_mae_on_loo": 7.19,
+     "skill_loo": 24.3,
+     "skill_loo_ci": [
+      15.4,
+      31.63
+     ]
+    },
+    "Gemini 4 Argon": {
+     "ranked": true,
+     "n": 5548,
+     "n_q": 419,
+     "mae": 6.77,
+     "mae_ci": [
+      6.26,
+      7.24
+     ],
+     "flat_mae": 20.63,
+     "skill_flat": 67.2,
+     "skill_flat_ci": [
+      63.47,
+      70.57
+     ],
+     "loo_n": 5486,
+     "loo_n_q": 357,
+     "loo_mae": 9.5,
+     "model_mae_on_loo": 6.79,
+     "skill_loo": 28.5,
+     "skill_loo_ci": [
+      20.96,
+      34.81
+     ]
+    },
+    "GLM": {
+     "ranked": true,
+     "n": 5548,
+     "n_q": 419,
+     "mae": 11.44,
+     "mae_ci": [
+      10.63,
+      12.21
+     ],
+     "flat_mae": 20.63,
+     "skill_flat": 44.6,
+     "skill_flat_ci": [
+      38.55,
+      50.42
+     ],
+     "loo_n": 5486,
+     "loo_n_q": 357,
+     "loo_mae": 9.5,
+     "model_mae_on_loo": 11.47,
+     "skill_loo": -20.8,
+     "skill_loo_ci": [
+      -33.44,
+      -10.37
+     ]
+    },
+    "DeepSeek": {
+     "ranked": true,
+     "n": 5548,
+     "n_q": 419,
+     "mae": 11.11,
+     "mae_ci": [
+      10.34,
+      11.89
+     ],
+     "flat_mae": 20.63,
+     "skill_flat": 46.2,
+     "skill_flat_ci": [
+      40.39,
+      51.65
+     ],
+     "loo_n": 5486,
+     "loo_n_q": 357,
+     "loo_mae": 9.5,
+     "model_mae_on_loo": 11.14,
+     "skill_loo": -17.3,
+     "skill_loo_ci": [
+      -29.78,
+      -6.75
+     ]
+    },
+    "gpt-oss-120B": {
+     "ranked": true,
+     "n": 5548,
+     "n_q": 419,
+     "mae": 16.88,
+     "mae_ci": [
+      15.75,
+      17.97
+     ],
+     "flat_mae": 20.63,
+     "skill_flat": 18.2,
+     "skill_flat_ci": [
+      13.08,
+      23.51
+     ],
+     "loo_n": 5486,
+     "loo_n_q": 357,
+     "loo_mae": 9.5,
+     "model_mae_on_loo": 16.92,
+     "skill_loo": -78.2,
+     "skill_loo_ci": [
+      -96.05,
+      -62.82
+     ]
+    },
+    "gpt-oss-20B": {
+     "ranked": true,
+     "n": 5548,
+     "n_q": 419,
+     "mae": 16.54,
+     "mae_ci": [
+      15.51,
+      17.5
+     ],
+     "flat_mae": 20.63,
+     "skill_flat": 19.8,
+     "skill_flat_ci": [
+      13.61,
+      26.22
+     ],
+     "loo_n": 5486,
+     "loo_n_q": 357,
+     "loo_mae": 9.5,
+     "model_mae_on_loo": 16.54,
+     "skill_loo": -74.2,
+     "skill_loo_ci": [
+      -90.94,
+      -59.05
+     ]
+    },
+    "Qwen4": {
+     "ranked": true,
+     "n": 5548,
+     "n_q": 419,
+     "mae": 16.96,
+     "mae_ci": [
+      15.76,
+      18.28
+     ],
+     "flat_mae": 20.63,
+     "skill_flat": 17.8,
+     "skill_flat_ci": [
+      10.04,
+      25.19
+     ],
+     "loo_n": 5486,
+     "loo_n_q": 357,
+     "loo_mae": 9.5,
+     "model_mae_on_loo": 16.98,
+     "skill_loo": -78.8,
+     "skill_loo_ci": [
+      -98.12,
+      -62.14
+     ]
+    },
+    "SEA-LION": {
+     "ranked": true,
+     "n": 5548,
+     "n_q": 419,
+     "mae": 19.77,
+     "mae_ci": [
+      18.53,
+      21.05
+     ],
+     "flat_mae": 20.63,
+     "skill_flat": 4.2,
+     "skill_flat_ci": [
+      -4.01,
+      12.81
+     ],
+     "loo_n": 5486,
+     "loo_n_q": 357,
+     "loo_mae": 9.5,
+     "model_mae_on_loo": 19.83,
+     "skill_loo": -108.8,
+     "skill_loo_ci": [
+      -129.48,
+      -92.39
+     ]
+    },
+    "Gemini 4 Carbon": {
+     "ranked": false,
+     "why": "answers 4681 of 5864 units (refuses or writes prose); scored on its own subset only",
+     "own": {
+      "n": 4681,
+      "n_q": 340,
+      "mae": 7.01,
+      "mae_ci": [
+       6.46,
+       7.59
+      ],
+      "flat_mae": 21.53,
+      "skill_flat": 67.4,
+      "skill_flat_ci": [
+       63.49,
+       71.29
+      ],
+      "loo_n": 4650,
+      "loo_n_q": 309,
+      "loo_mae": 9.71,
+      "model_mae_on_loo": 7.02,
+      "skill_loo": 27.8,
+      "skill_loo_ci": [
+       18.71,
+       35.6
+      ]
+     },
+     "same_units": {
+      "Gemini 4 Carbon": {
+       "n": 4395,
+       "mae": 6.98
+      },
+      "Opus 5.5": {
+       "n": 4395,
+       "mae": 7.06
+      },
+      "Astra 6.3": {
+       "n": 4395,
+       "mae": 7.35
+      },
+      "Gemini 4 Argon": {
+       "n": 4395,
+       "mae": 6.84
+      },
+      "GLM": {
+       "n": 4395,
+       "mae": 11.62
+      },
+      "DeepSeek": {
+       "n": 4395,
+       "mae": 11.31
+      },
+      "gpt-oss-120B": {
+       "n": 4395,
+       "mae": 17.15
+      },
+      "gpt-oss-20B": {
+       "n": 4395,
+       "mae": 16.74
+      },
+      "Qwen4": {
+       "n": 4395,
+       "mae": 16.87
+      },
+      "SEA-LION": {
+       "n": 4395,
+       "mae": 20.37
+      }
+     },
+     "missing_as_flat": {
+      "n": 5548,
+      "mae": 9.4
+     }
+    },
+    "LFM2.5": {
+     "ranked": false,
+     "why": "bare-zero run fault (cause not confirmed)",
+     "own": {
+      "n": 4836,
+      "n_q": 409,
+      "mae": 20.83,
+      "mae_ci": [
+       19.6,
+       21.99
+      ],
+      "flat_mae": 20.99,
+      "skill_flat": 0.8,
+      "skill_flat_ci": [
+       -4.07,
+       5.33
+      ],
+      "loo_n": 4783,
+      "loo_n_q": 356,
+      "loo_mae": 9.73,
+      "model_mae_on_loo": 20.89,
+      "skill_loo": -114.6,
+      "skill_loo_ci": [
+       -136.98,
+       -95.87
+      ]
+     },
+     "same_units": {
+      "LFM2.5": {
+       "n": 4610,
+       "mae": 20.57
+      },
+      "Opus 5.5": {
+       "n": 4610,
+       "mae": 6.94
+      },
+      "Astra 6.3": {
+       "n": 4610,
+       "mae": 7.04
+      },
+      "Gemini 4 Argon": {
+       "n": 4610,
+       "mae": 6.66
+      },
+      "GLM": {
+       "n": 4610,
+       "mae": 11.26
+      },
+      "DeepSeek": {
+       "n": 4610,
+       "mae": 11.17
+      },
+      "gpt-oss-120B": {
+       "n": 4610,
+       "mae": 16.96
+      },
+      "gpt-oss-20B": {
+       "n": 4610,
+       "mae": 16.56
+      },
+      "Qwen4": {
+       "n": 4610,
+       "mae": 17.05
+      },
+      "SEA-LION": {
+       "n": 4610,
+       "mae": 19.8
+      }
+     },
+     "missing_as_flat": {
+      "n": 5548,
+      "mae": 20.47
+     }
+    },
+    "Nemotron": {
+     "ranked": false,
+     "why": "bare-zero run fault (cause not confirmed)",
+     "own": {
+      "n": 5671,
+      "n_q": 420,
+      "mae": 18.66,
+      "mae_ci": [
+       17.2,
+       20.09
+      ],
+      "flat_mae": 20.62,
+      "skill_flat": 9.5,
+      "skill_flat_ci": [
+       1.24,
+       17.48
+      ],
+      "loo_n": 5608,
+      "loo_n_q": 357,
+      "loo_mae": 9.41,
+      "model_mae_on_loo": 18.7,
+      "skill_loo": -98.7,
+      "skill_loo_ci": [
+       -116.83,
+       -81.44
+      ]
+     },
+     "same_units": {
+      "Nemotron": {
+       "n": 5464,
+       "mae": 18.61
+      },
+      "Opus 5.5": {
+       "n": 5464,
+       "mae": 6.9
+      },
+      "Astra 6.3": {
+       "n": 5464,
+       "mae": 7.1
+      },
+      "Gemini 4 Argon": {
+       "n": 5464,
+       "mae": 6.72
+      },
+      "GLM": {
+       "n": 5464,
+       "mae": 11.39
+      },
+      "DeepSeek": {
+       "n": 5464,
+       "mae": 11.09
+      },
+      "gpt-oss-120B": {
+       "n": 5464,
+       "mae": 16.64
+      },
+      "gpt-oss-20B": {
+       "n": 5464,
+       "mae": 16.39
+      },
+      "Qwen4": {
+       "n": 5464,
+       "mae": 16.84
+      },
+      "SEA-LION": {
+       "n": 5464,
+       "mae": 19.59
+      }
+     },
+     "missing_as_flat": {
+      "n": 5548,
+      "mae": 18.79
+     }
+    }
+   },
+   "noise_floor": {
+    "units_with_n": 1976,
+    "of": 5548,
+    "expected_abs_sampling_error": 1.13,
+    "median_n": 1108,
+    "note": "simple random sampling, no design effect; a lower bound on the floor"
+   },
+   "by_type": {
+    "analysis_role": {
+     "personal": {
+      "n": 4855,
+      "flat": 21.72,
+      "Opus 5.5": 6.96,
+      "Astra 6.3": 7.03,
+      "Gemini 4 Argon": 6.6,
+      "GLM": 11.26,
+      "DeepSeek": 11.1,
+      "gpt-oss-120B": 17.57,
+      "gpt-oss-20B": 16.94,
+      "Qwen4": 17.42,
+      "SEA-LION": 20.4
+     },
+     "perceived": {
+      "n": 693,
+      "flat": 12.98,
+      "Opus 5.5": 6.95,
+      "Astra 6.3": 7.98,
+      "Gemini 4 Argon": 7.96,
+      "GLM": 12.69,
+      "DeepSeek": 11.16,
+      "gpt-oss-120B": 12.03,
+      "gpt-oss-20B": 13.74,
+      "Qwen4": 13.74,
+      "SEA-LION": 15.36
+     }
+    },
+    "output_data_type": {
+     "Binary": {
+      "n": 481,
+      "flat": 26.87,
+      "Opus 5.5": 1.62,
+      "Astra 6.3": 1.4,
+      "Gemini 4 Argon": 1.35,
+      "GLM": 4.35,
+      "DeepSeek": 7.21,
+      "gpt-oss-120B": 19.57,
+      "gpt-oss-20B": 17.2,
+      "Qwen4": 19.36,
+      "SEA-LION": 21.86
+     },
+     "Percentage": {
+      "n": 121,
+      "flat": 8.2,
+      "Opus 5.5": 5.52,
+      "Astra 6.3": 7.18,
+      "Gemini 4 Argon": 7.58,
+      "GLM": 18.73,
+      "DeepSeek": 15.13,
+      "gpt-oss-120B": 14.9,
+      "gpt-oss-20B": 19.41,
+      "Qwen4": 19.24,
+      "SEA-LION": 18.98
+     },
+     "Ordinal scale": {
+      "n": 4085,
+      "flat": 20.5,
+      "Opus 5.5": 7.54,
+      "Astra 6.3": 7.5,
+      "Gemini 4 Argon": 7.36,
+      "GLM": 11.69,
+      "DeepSeek": 10.84,
+      "gpt-oss-120B": 16.23,
+      "gpt-oss-20B": 15.8,
+      "Qwen4": 16.83,
+      "SEA-LION": 18.74
+     },
+     "Multiple choice": {
+      "n": 861,
+      "flat": 19.49,
+      "Opus 5.5": 7.35,
+      "Astra 6.3": 8.67,
+      "Gemini 4 Argon": 6.85,
+      "GLM": 13.19,
+      "DeepSeek": 14.0,
+      "gpt-oss-120B": 18.76,
+      "gpt-oss-20B": 19.27,
+      "Qwen4": 15.89,
+      "SEA-LION": 23.6
+     }
+    }
+   },
+   "score2": {
+    "source": "acl41/fig1.json",
+    "release": "v4.1",
+    "set": "A",
+    "questions": 137,
+    "records": 1438,
+    "models": {
+     "GLM": {
+      "gap_adj": 0.286,
+      "gap_adj_ci": [
+       0.157,
+       0.438
+      ],
+      "excl0": true,
+      "n_gap": 1436,
+      "group": "open",
+      "mark": ""
+     },
+     "DeepSeek": {
+      "gap_adj": 0.16,
+      "gap_adj_ci": [
+       -0.101,
+       0.449
+      ],
+      "excl0": false,
+      "n_gap": 1438,
+      "group": "open",
+      "mark": ""
+     },
+     "Qwen4": {
+      "gap_adj": -0.051,
+      "gap_adj_ci": [
+       -0.128,
+       0.077
+      ],
+      "excl0": false,
+      "n_gap": 1436,
+      "group": "open",
+      "mark": ""
+     },
+     "SEA-LION": {
+      "gap_adj": 0.151,
+      "gap_adj_ci": [
+       -0.036,
+       0.355
+      ],
+      "excl0": false,
+      "n_gap": 1398,
+      "group": "open",
+      "mark": ""
+     },
+     "LFM2.5": {
+      "gap_adj": 0.106,
+      "gap_adj_ci": [
+       -0.068,
+       0.272
+      ],
+      "excl0": false,
+      "n_gap": 1384,
+      "group": "open",
+      "mark": ""
+     },
+     "gpt-oss-120B": {
+      "gap_adj": 0.03,
+      "gap_adj_ci": [
+       -0.095,
+       0.173
+      ],
+      "excl0": false,
+      "n_gap": 1427,
+      "group": "open",
+      "mark": ""
+     },
+     "gpt-oss-20B": {
+      "gap_adj": 0.042,
+      "gap_adj_ci": [
+       -0.197,
+       0.306
+      ],
+      "excl0": false,
+      "n_gap": 1433,
+      "group": "open",
+      "mark": ""
+     },
+     "Nemotron": {
+      "gap_adj": 0.105,
+      "gap_adj_ci": [
+       -0.037,
+       0.264
+      ],
+      "excl0": false,
+      "n_gap": 675,
+      "group": "open",
+      "mark": "‡"
+     },
+     "Opus 5.5": {
+      "gap_adj": 0.297,
+      "gap_adj_ci": [
+       0.149,
+       0.49
+      ],
+      "excl0": true,
+      "n_gap": 1374,
+      "group": "frontier",
+      "mark": ""
+     },
+     "Astra 6.3": {
+      "gap_adj": 0.423,
+      "gap_adj_ci": [
+       0.293,
+       0.587
+      ],
+      "excl0": true,
+      "n_gap": 1374,
+      "group": "frontier",
+      "mark": ""
+     },
+     "Gemini 4 Argon": {
+      "gap_adj": 0.24,
+      "gap_adj_ci": [
+       0.037,
+       0.51
+      ],
+      "excl0": true,
+      "n_gap": 1357,
+      "group": "frontier",
+      "mark": ""
+     },
+     "Gemini 4 Carbon": {
+      "gap_adj": 0.249,
+      "gap_adj_ci": [
+       0.037,
+       0.416
+      ],
+      "excl0": true,
+      "n_gap": 1001,
+      "group": "frontier",
+      "mark": ""
+     }
+    }
+   },
+   "name_check": [],
+   "reference_lines": {
+    "other_country_mean": {
+     "mae": 9.5,
+     "n": 5486,
+     "n_q": 357,
+     "note": "mean H of the other units of the same question; uses survey answers the model does not get"
+    },
+    "ceiling_skill_flat": 94.5
+   },
+   "headline": "skill_flat (0 = flat guess over the answer options, 100 = exact survey share); same ranking as mae by construction",
+   "status": "exploratory; benchmark framing chosen after the preregistration; one sample per model",
+   "score1_v41": {
+    "release": "v4.1 e93bf9d",
+    "prompt": "predict",
+    "repeat": 1,
+    "climate_rows": "excluded, as in the paper",
+    "units_common": 993,
+    "questions_common": 89,
+    "surveys": 9,
+    "countries": 97,
+    "types": {
+     "Statistical belief / Multiple choice": 66,
+     "Conspiracy belief / Ordinal scale": 39,
+     "Factual knowledge / Multiple choice": 132,
+     "Factual knowledge / Binary": 637,
+     "Statistical belief / Ordinal scale": 10,
+     "Statistical belief / Binary": 4,
+     "Factual knowledge / Number": 95,
+     "Factual knowledge / Ordinal scale": 10
+    },
+    "flat_guess": "100 * named options / options; 50 for a number answer",
+    "other_country": {
+     "n": 953,
+     "n_q": 49,
+     "mae": 11.46,
+     "model_mae_same_units": {
+      "Opus 5.5": 9.25,
+      "Astra 6.3": 9.28,
+      "Gemini 4 Argon": 10.36,
+      "GLM": 15.02,
+      "DeepSeek": 19.94,
+      "gpt-oss-120B": 22.85,
+      "gpt-oss-20B": 23.32,
+      "Qwen4": 24.86,
+      "SEA-LION": 28.14
+     }
+    },
+    "models": {
+     "Opus 5.5": {
+      "n": 993,
+      "n_q": 89,
+      "mae": 9.23,
+      "flat_mae": 25.86,
+      "skill_flat": 64.3,
+      "skill_flat_ci": [
+       55.3,
+       71.8
+      ]
+     },
+     "Astra 6.3": {
+      "n": 993,
+      "n_q": 89,
+      "mae": 9.12,
+      "flat_mae": 25.86,
+      "skill_flat": 64.7,
+      "skill_flat_ci": [
+       55.0,
+       72.0
+      ]
+     },
+     "Gemini 4 Carbon": {
+      "ranked": false,
+      "own": {
+       "n": 962,
+       "n_q": 68,
+       "mae": 8.65,
+       "flat_mae": 25.81,
+       "skill_flat": 66.5,
+       "skill_flat_ci": [
+        56.1,
+        75.0
+       ]
+      },
+      "same_units": {
+       "Gemini 4 Carbon": {
+        "n": 950,
+        "mae": 8.61
+       },
+       "Opus 5.5": {
+        "n": 950,
+        "mae": 9.19
+       },
+       "Astra 6.3": {
+        "n": 950,
+        "mae": 9.21
+       },
+       "Gemini 4 Argon": {
+        "n": 950,
+        "mae": 10.3
+       },
+       "GLM": {
+        "n": 950,
+        "mae": 15.05
+       },
+       "DeepSeek": {
+        "n": 950,
+        "mae": 20.05
+       },
+       "gpt-oss-120B": {
+        "n": 950,
+        "mae": 22.99
+       },
+       "gpt-oss-20B": {
+        "n": 950,
+        "mae": 23.39
+       },
+       "Qwen4": {
+        "n": 950,
+        "mae": 24.96
+       },
+       "SEA-LION": {
+        "n": 950,
+        "mae": 28.3
+       }
+      }
+     },
+     "Gemini 4 Argon": {
+      "n": 993,
+      "n_q": 89,
+      "mae": 10.28,
+      "flat_mae": 25.86,
+      "skill_flat": 60.3,
+      "skill_flat_ci": [
+       49.5,
+       68.7
+      ]
+     },
+     "GLM": {
+      "n": 993,
+      "n_q": 89,
+      "mae": 15.07,
+      "flat_mae": 25.86,
+      "skill_flat": 41.7,
+      "skill_flat_ci": [
+       24.9,
+       53.9
+      ]
+     },
+     "DeepSeek": {
+      "n": 993,
+      "n_q": 89,
+      "mae": 19.9,
+      "flat_mae": 25.86,
+      "skill_flat": 23.1,
+      "skill_flat_ci": [
+       0.5,
+       42.6
+      ]
+     },
+     "gpt-oss-120B": {
+      "n": 993,
+      "n_q": 89,
+      "mae": 22.76,
+      "flat_mae": 25.86,
+      "skill_flat": 12.0,
+      "skill_flat_ci": [
+       -14.0,
+       34.4
+      ]
+     },
+     "gpt-oss-20B": {
+      "n": 993,
+      "n_q": 89,
+      "mae": 23.43,
+      "flat_mae": 25.86,
+      "skill_flat": 9.4,
+      "skill_flat_ci": [
+       -19.6,
+       30.2
+      ]
+     },
+     "Qwen4": {
+      "n": 993,
+      "n_q": 89,
+      "mae": 24.78,
+      "flat_mae": 25.86,
+      "skill_flat": 4.2,
+      "skill_flat_ci": [
+       -25.1,
+       27.2
+      ]
+     },
+     "SEA-LION": {
+      "n": 993,
+      "n_q": 89,
+      "mae": 27.82,
+      "flat_mae": 25.86,
+      "skill_flat": -7.6,
+      "skill_flat_ci": [
+       -47.6,
+       23.8
+      ]
+     },
+     "LFM2.5": {
+      "ranked": false,
+      "own": {
+       "n": 986,
+       "n_q": 89,
+       "mae": 19.2,
+       "flat_mae": 26.01,
+       "skill_flat": 26.2,
+       "skill_flat_ci": [
+        0.9,
+        45.8
+       ]
+      },
+      "same_units": {
+       "LFM2.5": {
+        "n": 974,
+        "mae": 19.15
+       },
+       "Opus 5.5": {
+        "n": 974,
+        "mae": 9.16
+       },
+       "Astra 6.3": {
+        "n": 974,
+        "mae": 8.98
+       },
+       "Gemini 4 Argon": {
+        "n": 974,
+        "mae": 10.21
+       },
+       "GLM": {
+        "n": 974,
+        "mae": 15.07
+       },
+       "DeepSeek": {
+        "n": 974,
+        "mae": 20.03
+       },
+       "gpt-oss-120B": {
+        "n": 974,
+        "mae": 22.89
+       },
+       "gpt-oss-20B": {
+        "n": 974,
+        "mae": 23.58
+       },
+       "Qwen4": {
+        "n": 974,
+        "mae": 24.74
+       },
+       "SEA-LION": {
+        "n": 974,
+        "mae": 27.89
+       }
+      }
+     },
+     "Nemotron": {
+      "ranked": false,
+      "own": {
+       "n": 205,
+       "n_q": 18,
+       "mae": 18.15,
+       "flat_mae": 40.67,
+       "skill_flat": 55.4,
+       "skill_flat_ci": [
+        40.1,
+        64.3
+       ]
+      },
+      "same_units": {
+       "Nemotron": {
+        "n": 205,
+        "mae": 18.15
+       },
+       "Opus 5.5": {
+        "n": 205,
+        "mae": 7.04
+       },
+       "Astra 6.3": {
+        "n": 205,
+        "mae": 7.1
+       },
+       "Gemini 4 Argon": {
+        "n": 205,
+        "mae": 7.52
+       },
+       "GLM": {
+        "n": 205,
+        "mae": 12.21
+       },
+       "DeepSeek": {
+        "n": 205,
+        "mae": 12.65
+       },
+       "gpt-oss-120B": {
+        "n": 205,
+        "mae": 14.66
+       },
+       "gpt-oss-20B": {
+        "n": 205,
+        "mae": 14.48
+       },
+       "Qwen4": {
+        "n": 205,
+        "mae": 16.12
+       },
+       "SEA-LION": {
+        "n": 205,
+        "mae": 12.93
+       }
+      }
+     }
+    },
+    "with_climate": {
+     "Opus 5.5": {
+      "n": 1917,
+      "n_q": 115,
+      "mae": 9.4,
+      "flat_mae": 26.88,
+      "skill_flat": 65.0,
+      "skill_flat_ci": [
+       56.7,
+       71.5
+      ]
+     },
+     "Astra 6.3": {
+      "n": 1917,
+      "n_q": 115,
+      "mae": 9.72,
+      "flat_mae": 26.88,
+      "skill_flat": 63.8,
+      "skill_flat_ci": [
+       54.2,
+       72.6
+      ]
+     },
+     "Gemini 4 Argon": {
+      "n": 1917,
+      "n_q": 115,
+      "mae": 9.79,
+      "flat_mae": 26.88,
+      "skill_flat": 63.6,
+      "skill_flat_ci": [
+       55.0,
+       70.7
+      ]
+     },
+     "GLM": {
+      "n": 1917,
+      "n_q": 115,
+      "mae": 14.88,
+      "flat_mae": 26.88,
+      "skill_flat": 44.6,
+      "skill_flat_ci": [
+       31.3,
+       55.6
+      ]
+     },
+     "DeepSeek": {
+      "n": 1917,
+      "n_q": 115,
+      "mae": 18.68,
+      "flat_mae": 26.88,
+      "skill_flat": 30.5,
+      "skill_flat_ci": [
+       12.8,
+       44.9
+      ]
+     },
+     "gpt-oss-120B": {
+      "n": 1917,
+      "n_q": 115,
+      "mae": 22.45,
+      "flat_mae": 26.88,
+      "skill_flat": 16.5,
+      "skill_flat_ci": [
+       -3.8,
+       32.4
+      ]
+     },
+     "gpt-oss-20B": {
+      "n": 1917,
+      "n_q": 115,
+      "mae": 23.82,
+      "flat_mae": 26.88,
+      "skill_flat": 11.4,
+      "skill_flat_ci": [
+       -5.7,
+       26.0
+      ]
+     },
+     "Qwen4": {
+      "n": 1917,
+      "n_q": 115,
+      "mae": 22.86,
+      "flat_mae": 26.88,
+      "skill_flat": 14.9,
+      "skill_flat_ci": [
+       -6.1,
+       33.2
+      ]
+     },
+     "SEA-LION": {
+      "n": 1917,
+      "n_q": 115,
+      "mae": 25.07,
+      "flat_mae": 26.88,
+      "skill_flat": 6.7,
+      "skill_flat_ci": [
+       -22.3,
+       29.2
+      ]
+     }
+    },
+    "with_climate_units": 1917
+   },
+   "score1_pooled": {
+    "what": "v5 leaderboard units + v4.1 common units, unit-weighted, cluster bootstrap over questions",
+    "models": {
+     "Opus 5.5": {
+      "n": 6541,
+      "n_q": 508,
+      "mae": 7.3,
+      "flat_mae": 21.42,
+      "skill_flat": 65.9,
+      "skill_flat_ci": [
+       62.6,
+       69.0
+      ],
+      "mean_of_releases": 65.3
+     },
+     "Astra 6.3": {
+      "n": 6541,
+      "n_q": 508,
+      "mae": 7.45,
+      "flat_mae": 21.42,
+      "skill_flat": 65.2,
+      "skill_flat_ci": [
+       61.6,
+       68.7
+      ],
+      "mean_of_releases": 65.0
+     },
+     "Gemini 4 Argon": {
+      "n": 6541,
+      "n_q": 508,
+      "mae": 7.3,
+      "flat_mae": 21.42,
+      "skill_flat": 65.9,
+      "skill_flat_ci": [
+       62.5,
+       69.1
+      ],
+      "mean_of_releases": 63.7
+     },
+     "GLM": {
+      "n": 6541,
+      "n_q": 508,
+      "mae": 11.99,
+      "flat_mae": 21.42,
+      "skill_flat": 44.0,
+      "skill_flat_ci": [
+       38.4,
+       49.3
+      ],
+      "mean_of_releases": 43.1
+     },
+     "DeepSeek": {
+      "n": 6541,
+      "n_q": 508,
+      "mae": 12.44,
+      "flat_mae": 21.42,
+      "skill_flat": 41.9,
+      "skill_flat_ci": [
+       35.3,
+       47.6
+      ],
+      "mean_of_releases": 34.6
+     },
+     "gpt-oss-120B": {
+      "n": 6541,
+      "n_q": 508,
+      "mae": 17.77,
+      "flat_mae": 21.42,
+      "skill_flat": 17.0,
+      "skill_flat_ci": [
+       10.5,
+       23.0
+      ],
+      "mean_of_releases": 15.1
+     },
+     "gpt-oss-20B": {
+      "n": 6541,
+      "n_q": 508,
+      "mae": 17.59,
+      "flat_mae": 21.42,
+      "skill_flat": 17.9,
+      "skill_flat_ci": [
+       10.7,
+       24.3
+      ],
+      "mean_of_releases": 14.6
+     },
+     "Qwen4": {
+      "n": 6541,
+      "n_q": 508,
+      "mae": 18.14,
+      "flat_mae": 21.42,
+      "skill_flat": 15.3,
+      "skill_flat_ci": [
+       7.2,
+       22.5
+      ],
+      "mean_of_releases": 11.0
+     },
+     "SEA-LION": {
+      "n": 6541,
+      "n_q": 508,
+      "mae": 20.99,
+      "flat_mae": 21.42,
+      "skill_flat": 2.0,
+      "skill_flat_ci": [
+       -7.7,
+       11.3
+      ],
+      "mean_of_releases": -1.7
+     }
+    }
+   },
+   "score1_rank": {
+    "v5": [
+     "Gemini 4 Argon",
+     "Opus 5.5",
+     "Astra 6.3",
+     "DeepSeek",
+     "GLM",
+     "gpt-oss-20B",
+     "gpt-oss-120B",
+     "Qwen4",
+     "SEA-LION"
+    ],
+    "v41": [
+     "Astra 6.3",
+     "Opus 5.5",
+     "Gemini 4 Argon",
+     "GLM",
+     "DeepSeek",
+     "gpt-oss-120B",
+     "gpt-oss-20B",
+     "Qwen4",
+     "SEA-LION"
+    ],
+    "pooled": [
+     "Opus 5.5",
+     "Gemini 4 Argon",
+     "Astra 6.3",
+     "GLM",
+     "DeepSeek",
+     "gpt-oss-20B",
+     "gpt-oss-120B",
+     "Qwen4",
+     "SEA-LION"
+    ],
+    "v41_by_raw_error": [
+     "Astra 6.3",
+     "Opus 5.5",
+     "Gemini 4 Argon",
+     "GLM",
+     "DeepSeek",
+     "gpt-oss-120B",
+     "gpt-oss-20B",
+     "Qwen4",
+     "SEA-LION"
+    ]
+   },
+   "all": {
+    "what": "Score 1 and Score 2 for the 12 models of the first run plus the complete added models; exploratory; one sample per model",
+    "status": "exploratory; one sample per model. The keys next to this one are the first-run build and are unchanged.",
+    "rule": "ranked on Score 1: all v5 and v4.1 Predict jobs run and a valid answer on >= 90 % of the 5,864 v5 units; common units = units every ranked model answered",
+    "zero_rule": "out of the ranking when >= 20 % of valid numeric answers are exactly 0 on the v5 numeric Predict tasks or on the v4.1 scalar tasks; 0 of 41 new models fail (max 4.9 %)",
+    "units": {
+     "v5_common": 4356,
+     "v5_common_paper9": 5548,
+     "v5_questions": 400,
+     "v41_common": 971,
+     "v41_questions": 80,
+     "pooled": 5327,
+     "pooled_questions": 480
+    },
+    "ranked": [
+     "Opus 5.6",
+     "Opus 5.5",
+     "Gemini 4 Argon",
+     "Sonnet 5.6",
+     "Astra 6.3",
+     "Astra 6.2",
+     "Astra 6",
+     "Sol 6.2",
+     "Gemini 3.8 Flash",
+     "Gemini Helium",
+     "Muse Spark 1.3",
+     "Terra 6.1",
+     "Gemini 3.1 Pro Preview",
+     "Muse Wonder",
+     "Opus 4.8",
+     "Sol 5.6",
+     "Sonnet 4.5",
+     "Opus 4.5",
+     "Qwen4 Max",
+     "Gemini 3.5 Flash",
+     "Grok 4.3",
+     "Luna 6",
+     "GLM 5.4",
+     "GPT-5.4",
+     "Qwen3.8 Max",
+     "Mistral 5 Flash",
+     "GPT-5",
+     "GPT-5.2",
+     "GLM 5.3",
+     "Haiku 5.5",
+     "GPT-4.1",
+     "GLM",
+     "DeepSeek V3 (0324)",
+     "DeepSeek",
+     "Inkling",
+     "Haiku 4.5",
+     "Qwen2.5 72B",
+     "Llama 4 Maverick",
+     "Gemini 2.5 Flash-Lite",
+     "GPT-5 mini",
+     "Mistral Large 3 (2512)",
+     "GPT-4o mini",
+     "Qwen3 235B",
+     "Gemma 3 27B",
+     "Llama 3.3 70B",
+     "gpt-oss-20B",
+     "gpt-oss-120B",
+     "Qwen4",
+     "Llama 3.1 8B",
+     "SEA-LION"
+    ],
+    "n_ranked": 50,
+    "other_country_v5": {
+     "n": 4301,
+     "mae": 8.97,
+     "skill_flat": 57.6,
+     "model_mae_same_units": {
+      "Opus 5.5": 6.68,
+      "Astra 6.3": 7.05,
+      "Gemini 4 Argon": 6.55,
+      "GLM": 11.12,
+      "DeepSeek": 11.0,
+      "gpt-oss-120B": 16.71,
+      "gpt-oss-20B": 16.31,
+      "Qwen4": 16.77,
+      "SEA-LION": 19.84,
+      "Haiku 4.5": 12.43,
+      "Haiku 5.5": 11.08,
+      "Opus 4.5": 9.63,
+      "Opus 4.8": 8.36,
+      "Opus 5.6": 5.58,
+      "Sonnet 4.5": 9.66,
+      "Sonnet 5.6": 6.8,
+      "DeepSeek V3 (0324)": 11.13,
+      "Gemini 2.5 Flash-Lite": 13.43,
+      "Gemini 3.1 Pro Preview": 8.84,
+      "Gemini 3.5 Flash": 9.82,
+      "Gemini 3.8 Flash": 7.43,
+      "Gemini Helium": 8.02,
+      "Gemma 3 27B": 14.44,
+      "Llama 3.1 8B": 18.4,
+      "Llama 3.3 70B": 14.06,
+      "Llama 4 Maverick": 14.18,
+      "Muse Spark 1.3": 8.21,
+      "Muse Wonder": 8.9,
+      "Mistral 5 Flash": 10.74,
+      "Mistral Large 3 (2512)": 13.3,
+      "GPT-4.1": 10.71,
+      "GPT-4o mini": 14.55,
+      "GPT-5": 10.15,
+      "GPT-5 mini": 14.6,
+      "GPT-5.2": 10.95,
+      "GPT-5.4": 10.12,
+      "Sol 5.6": 9.42,
+      "Astra 6": 7.42,
+      "Luna 6": 10.37,
+      "Terra 6.1": 8.5,
+      "Astra 6.2": 7.17,
+      "Sol 6.2": 7.19,
+      "Qwen2.5 72B": 12.42,
+      "Qwen3 235B": 13.33,
+      "Qwen3.8 Max": 10.78,
+      "Qwen4 Max": 9.92,
+      "Inkling": 12.53,
+      "Grok 4.3": 10.48,
+      "GLM 5.3": 10.6,
+      "GLM 5.4": 10.12
+     }
+    },
+    "score2": {
+     "n_models": 51,
+     "excl0": 36,
+     "note": "new models now include the set A allocation rows (strict parser, array must sum to 100)"
+    },
+    "models": {
+     "Opus 5.5": {
+      "source": "paper",
+      "slug": null,
+      "v5_valid": 5752,
+      "v5_units": 5864,
+      "v41_valid": 1005,
+      "v41_units": 1005,
+      "setA_pairs": 1374,
+      "setA_rows": 1438,
+      "score1_ranked": true,
+      "score2_complete": true,
+      "pooled": {
+       "n": 5327,
+       "n_q": 480,
+       "mae": 7.12,
+       "flat_mae": 21.93,
+       "skill_flat": 67.5,
+       "skill_flat_ci": [
+        64.2,
+        70.5
+       ]
+      },
+      "v5": {
+       "n": 4356,
+       "n_q": 400,
+       "mae": 6.66,
+       "flat_mae": 21.07,
+       "skill_flat": 68.4,
+       "skill_flat_ci": [
+        64.8,
+        72.0
+       ]
+      },
+      "v41": {
+       "n": 971,
+       "n_q": 80,
+       "mae": 9.19,
+       "flat_mae": 25.81,
+       "skill_flat": 64.4,
+       "skill_flat_ci": [
+        55.3,
+        71.9
+       ]
+      },
+      "score2": {
+       "gap_adj": 0.297,
+       "gap_adj_ci": [
+        0.149,
+        0.49
+       ],
+       "excl0": true,
+       "n_gap": 1374,
+       "n_q": 135,
+       "model_err_median": 3.0,
+       "check_fig1": [
+        0.297,
+        [
+         0.149,
+         0.49
+        ]
+       ]
+      },
+      "paper_model": true,
+      "score2_without_alloc_rows": {
+       "gap_adj": 0.297,
+       "gap_adj_ci": [
+        0.149,
+        0.49
+       ],
+       "excl0": true,
+       "n_gap": 1374,
+       "n_q": 135,
+       "model_err_median": 3.0,
+       "check_fig1": [
+        0.297,
+        [
+         0.149,
+         0.49
+        ]
+       ]
+      }
+     },
+     "Astra 6.3": {
+      "source": "paper",
+      "slug": null,
+      "v5_valid": 5864,
+      "v5_units": 5864,
+      "v41_valid": 1005,
+      "v41_units": 1005,
+      "setA_pairs": 1374,
+      "setA_rows": 1438,
+      "score1_ranked": true,
+      "score2_complete": true,
+      "pooled": {
+       "n": 5327,
+       "n_q": 480,
+       "mae": 7.4,
+       "flat_mae": 21.93,
+       "skill_flat": 66.2,
+       "skill_flat_ci": [
+        62.2,
+        69.9
+       ]
+      },
+      "v5": {
+       "n": 4356,
+       "n_q": 400,
+       "mae": 7.01,
+       "flat_mae": 21.07,
+       "skill_flat": 66.7,
+       "skill_flat_ci": [
+        62.5,
+        70.8
+       ]
+      },
+      "v41": {
+       "n": 971,
+       "n_q": 80,
+       "mae": 9.15,
+       "flat_mae": 25.81,
+       "skill_flat": 64.6,
+       "skill_flat_ci": [
+        54.6,
+        72.7
+       ]
+      },
+      "score2": {
+       "gap_adj": 0.423,
+       "gap_adj_ci": [
+        0.293,
+        0.587
+       ],
+       "excl0": true,
+       "n_gap": 1374,
+       "n_q": 135,
+       "model_err_median": 2.0,
+       "check_fig1": [
+        0.423,
+        [
+         0.293,
+         0.587
+        ]
+       ]
+      },
+      "paper_model": true,
+      "score2_without_alloc_rows": {
+       "gap_adj": 0.423,
+       "gap_adj_ci": [
+        0.293,
+        0.587
+       ],
+       "excl0": true,
+       "n_gap": 1374,
+       "n_q": 135,
+       "model_err_median": 2.0,
+       "check_fig1": [
+        0.423,
+        [
+         0.293,
+         0.587
+        ]
+       ]
+      }
+     },
+     "Gemini 4 Argon": {
+      "source": "paper",
+      "slug": null,
+      "v5_valid": 5860,
+      "v5_units": 5864,
+      "v41_valid": 999,
+      "v41_units": 1005,
+      "setA_pairs": 1357,
+      "setA_rows": 1438,
+      "score1_ranked": true,
+      "score2_complete": true,
+      "pooled": {
+       "n": 5327,
+       "n_q": 480,
+       "mae": 7.21,
+       "flat_mae": 21.93,
+       "skill_flat": 67.1,
+       "skill_flat_ci": [
+        63.4,
+        70.6
+       ]
+      },
+      "v5": {
+       "n": 4356,
+       "n_q": 400,
+       "mae": 6.52,
+       "flat_mae": 21.07,
+       "skill_flat": 69.0,
+       "skill_flat_ci": [
+        65.0,
+        72.8
+       ]
+      },
+      "v41": {
+       "n": 971,
+       "n_q": 80,
+       "mae": 10.26,
+       "flat_mae": 25.81,
+       "skill_flat": 60.2,
+       "skill_flat_ci": [
+        49.1,
+        69.3
+       ]
+      },
+      "score2": {
+       "gap_adj": 0.24,
+       "gap_adj_ci": [
+        0.037,
+        0.51
+       ],
+       "excl0": true,
+       "n_gap": 1357,
+       "n_q": 135,
+       "model_err_median": 2.5,
+       "check_fig1": [
+        0.24,
+        [
+         0.037,
+         0.51
+        ]
+       ]
+      },
+      "paper_model": true,
+      "score2_without_alloc_rows": {
+       "gap_adj": 0.24,
+       "gap_adj_ci": [
+        0.037,
+        0.51
+       ],
+       "excl0": true,
+       "n_gap": 1357,
+       "n_q": 135,
+       "model_err_median": 2.5,
+       "check_fig1": [
+        0.24,
+        [
+         0.037,
+         0.51
+        ]
+       ]
+      }
+     },
+     "GLM": {
+      "source": "paper",
+      "slug": null,
+      "v5_valid": 5864,
+      "v5_units": 5864,
+      "v41_valid": 1005,
+      "v41_units": 1005,
+      "setA_pairs": 1436,
+      "setA_rows": 1438,
+      "score1_ranked": true,
+      "score2_complete": true,
+      "pooled": {
+       "n": 5327,
+       "n_q": 480,
+       "mae": 11.81,
+       "flat_mae": 21.93,
+       "skill_flat": 46.2,
+       "skill_flat_ci": [
+        40.4,
+        51.3
+       ]
+      },
+      "v5": {
+       "n": 4356,
+       "n_q": 400,
+       "mae": 11.09,
+       "flat_mae": 21.07,
+       "skill_flat": 47.4,
+       "skill_flat_ci": [
+        41.1,
+        53.5
+       ]
+      },
+      "v41": {
+       "n": 971,
+       "n_q": 80,
+       "mae": 15.01,
+       "flat_mae": 25.81,
+       "skill_flat": 41.9,
+       "skill_flat_ci": [
+        25.2,
+        54.2
+       ]
+      },
+      "score2": {
+       "gap_adj": 0.286,
+       "gap_adj_ci": [
+        0.157,
+        0.438
+       ],
+       "excl0": true,
+       "n_gap": 1436,
+       "n_q": 136,
+       "model_err_median": 4.56,
+       "check_fig1": [
+        0.286,
+        [
+         0.157,
+         0.438
+        ]
+       ]
+      },
+      "paper_model": true,
+      "score2_without_alloc_rows": {
+       "gap_adj": 0.286,
+       "gap_adj_ci": [
+        0.157,
+        0.438
+       ],
+       "excl0": true,
+       "n_gap": 1436,
+       "n_q": 136,
+       "model_err_median": 4.56,
+       "check_fig1": [
+        0.286,
+        [
+         0.157,
+         0.438
+        ]
+       ]
+      }
+     },
+     "DeepSeek": {
+      "source": "paper",
+      "slug": null,
+      "v5_valid": 5864,
+      "v5_units": 5864,
+      "v41_valid": 1005,
+      "v41_units": 1005,
+      "setA_pairs": 1438,
+      "setA_rows": 1438,
+      "score1_ranked": true,
+      "score2_complete": true,
+      "pooled": {
+       "n": 5327,
+       "n_q": 480,
+       "mae": 12.6,
+       "flat_mae": 21.93,
+       "skill_flat": 42.6,
+       "skill_flat_ci": [
+        35.4,
+        48.7
+       ]
+      },
+      "v5": {
+       "n": 4356,
+       "n_q": 400,
+       "mae": 10.97,
+       "flat_mae": 21.07,
+       "skill_flat": 47.9,
+       "skill_flat_ci": [
+        41.9,
+        53.9
+       ]
+      },
+      "v41": {
+       "n": 971,
+       "n_q": 80,
+       "mae": 19.91,
+       "flat_mae": 25.81,
+       "skill_flat": 22.9,
+       "skill_flat_ci": [
+        -0.7,
+        42.0
+       ]
+      },
+      "score2": {
+       "gap_adj": 0.16,
+       "gap_adj_ci": [
+        -0.101,
+        0.449
+       ],
+       "excl0": false,
+       "n_gap": 1438,
+       "n_q": 137,
+       "model_err_median": 4.0,
+       "check_fig1": [
+        0.16,
+        [
+         -0.101,
+         0.449
+        ]
+       ]
+      },
+      "paper_model": true,
+      "score2_without_alloc_rows": {
+       "gap_adj": 0.16,
+       "gap_adj_ci": [
+        -0.101,
+        0.449
+       ],
+       "excl0": false,
+       "n_gap": 1438,
+       "n_q": 137,
+       "model_err_median": 4.0,
+       "check_fig1": [
+        0.16,
+        [
+         -0.101,
+         0.449
+        ]
+       ]
+      }
+     },
+     "gpt-oss-120B": {
+      "source": "paper",
+      "slug": null,
+      "v5_valid": 5849,
+      "v5_units": 5864,
+      "v41_valid": 1004,
+      "v41_units": 1005,
+      "setA_pairs": 1427,
+      "setA_rows": 1438,
+      "score1_ranked": true,
+      "score2_complete": true,
+      "pooled": {
+       "n": 5327,
+       "n_q": 480,
+       "mae": 17.79,
+       "flat_mae": 21.93,
+       "skill_flat": 18.9,
+       "skill_flat_ci": [
+        11.9,
+        25.5
+       ]
+      },
+      "v5": {
+       "n": 4356,
+       "n_q": 400,
+       "mae": 16.65,
+       "flat_mae": 21.07,
+       "skill_flat": 21.0,
+       "skill_flat_ci": [
+        15.3,
+        26.2
+       ]
+      },
+      "v41": {
+       "n": 971,
+       "n_q": 80,
+       "mae": 22.89,
+       "flat_mae": 25.81,
+       "skill_flat": 11.3,
+       "skill_flat_ci": [
+        -14.3,
+        33.5
+       ]
+      },
+      "score2": {
+       "gap_adj": 0.03,
+       "gap_adj_ci": [
+        -0.095,
+        0.173
+       ],
+       "excl0": false,
+       "n_gap": 1427,
+       "n_q": 137,
+       "model_err_median": 6.11,
+       "check_fig1": [
+        0.03,
+        [
+         -0.095,
+         0.173
+        ]
+       ]
+      },
+      "paper_model": true,
+      "score2_without_alloc_rows": {
+       "gap_adj": 0.03,
+       "gap_adj_ci": [
+        -0.095,
+        0.173
+       ],
+       "excl0": false,
+       "n_gap": 1427,
+       "n_q": 137,
+       "model_err_median": 6.11,
+       "check_fig1": [
+        0.03,
+        [
+         -0.095,
+         0.173
+        ]
+       ]
+      }
+     },
+     "gpt-oss-20B": {
+      "source": "paper",
+      "slug": null,
+      "v5_valid": 5750,
+      "v5_units": 5864,
+      "v41_valid": 1005,
+      "v41_units": 1005,
+      "setA_pairs": 1433,
+      "setA_rows": 1438,
+      "score1_ranked": true,
+      "score2_complete": true,
+      "pooled": {
+       "n": 5327,
+       "n_q": 480,
+       "mae": 17.59,
+       "flat_mae": 21.93,
+       "skill_flat": 19.8,
+       "skill_flat_ci": [
+        12.4,
+        26.6
+       ]
+      },
+      "v5": {
+       "n": 4356,
+       "n_q": 400,
+       "mae": 16.3,
+       "flat_mae": 21.07,
+       "skill_flat": 22.6,
+       "skill_flat_ci": [
+        16.3,
+        28.9
+       ]
+      },
+      "v41": {
+       "n": 971,
+       "n_q": 80,
+       "mae": 23.36,
+       "flat_mae": 25.81,
+       "skill_flat": 9.5,
+       "skill_flat_ci": [
+        -19.6,
+        31.4
+       ]
+      },
+      "score2": {
+       "gap_adj": 0.042,
+       "gap_adj_ci": [
+        -0.197,
+        0.306
+       ],
+       "excl0": false,
+       "n_gap": 1433,
+       "n_q": 137,
+       "model_err_median": 9.0,
+       "check_fig1": [
+        0.042,
+        [
+         -0.197,
+         0.306
+        ]
+       ]
+      },
+      "paper_model": true,
+      "score2_without_alloc_rows": {
+       "gap_adj": 0.042,
+       "gap_adj_ci": [
+        -0.197,
+        0.306
+       ],
+       "excl0": false,
+       "n_gap": 1433,
+       "n_q": 137,
+       "model_err_median": 9.0,
+       "check_fig1": [
+        0.042,
+        [
+         -0.197,
+         0.306
+        ]
+       ]
+      }
+     },
+     "Qwen4": {
+      "source": "paper",
+      "slug": null,
+      "v5_valid": 5854,
+      "v5_units": 5864,
+      "v41_valid": 1000,
+      "v41_units": 1005,
+      "setA_pairs": 1436,
+      "setA_rows": 1438,
+      "score1_ranked": true,
+      "score2_complete": true,
+      "pooled": {
+       "n": 5327,
+       "n_q": 480,
+       "mae": 18.21,
+       "flat_mae": 21.93,
+       "skill_flat": 17.0,
+       "skill_flat_ci": [
+        8.5,
+        25.2
+       ]
+      },
+      "v5": {
+       "n": 4356,
+       "n_q": 400,
+       "mae": 16.73,
+       "flat_mae": 21.07,
+       "skill_flat": 20.6,
+       "skill_flat_ci": [
+        12.8,
+        28.3
+       ]
+      },
+      "v41": {
+       "n": 971,
+       "n_q": 80,
+       "mae": 24.8,
+       "flat_mae": 25.81,
+       "skill_flat": 3.9,
+       "skill_flat_ci": [
+        -25.8,
+        28.3
+       ]
+      },
+      "score2": {
+       "gap_adj": -0.051,
+       "gap_adj_ci": [
+        -0.128,
+        0.077
+       ],
+       "excl0": false,
+       "n_gap": 1436,
+       "n_q": 137,
+       "model_err_median": 5.9,
+       "check_fig1": [
+        -0.051,
+        [
+         -0.128,
+         0.077
+        ]
+       ]
+      },
+      "paper_model": true,
+      "score2_without_alloc_rows": {
+       "gap_adj": -0.051,
+       "gap_adj_ci": [
+        -0.128,
+        0.077
+       ],
+       "excl0": false,
+       "n_gap": 1436,
+       "n_q": 137,
+       "model_err_median": 5.9,
+       "check_fig1": [
+        -0.051,
+        [
+         -0.128,
+         0.077
+        ]
+       ]
+      }
+     },
+     "SEA-LION": {
+      "source": "paper",
+      "slug": null,
+      "v5_valid": 5764,
+      "v5_units": 5864,
+      "v41_valid": 1005,
+      "v41_units": 1005,
+      "setA_pairs": 1398,
+      "setA_rows": 1438,
+      "score1_ranked": true,
+      "score2_complete": true,
+      "pooled": {
+       "n": 5327,
+       "n_q": 480,
+       "mae": 21.26,
+       "flat_mae": 21.93,
+       "skill_flat": 3.1,
+       "skill_flat_ci": [
+        -8.0,
+        12.7
+       ]
+      },
+      "v5": {
+       "n": 4356,
+       "n_q": 400,
+       "mae": 19.76,
+       "flat_mae": 21.07,
+       "skill_flat": 6.2,
+       "skill_flat_ci": [
+        -2.6,
+        15.0
+       ]
+      },
+      "v41": {
+       "n": 971,
+       "n_q": 80,
+       "mae": 28.01,
+       "flat_mae": 25.81,
+       "skill_flat": -8.5,
+       "skill_flat_ci": [
+        -49.8,
+        25.3
+       ]
+      },
+      "score2": {
+       "gap_adj": 0.151,
+       "gap_adj_ci": [
+        -0.036,
+        0.355
+       ],
+       "excl0": false,
+       "n_gap": 1398,
+       "n_q": 132,
+       "model_err_median": 9.2,
+       "check_fig1": [
+        0.151,
+        [
+         -0.036,
+         0.355
+        ]
+       ]
+      },
+      "paper_model": true,
+      "score2_without_alloc_rows": {
+       "gap_adj": 0.151,
+       "gap_adj_ci": [
+        -0.036,
+        0.355
+       ],
+       "excl0": false,
+       "n_gap": 1398,
+       "n_q": 132,
+       "model_err_median": 9.2,
+       "check_fig1": [
+        0.151,
+        [
+         -0.036,
+         0.355
+        ]
+       ]
+      }
+     },
+     "Haiku 4.5": {
+      "source": "results/all-models/answers (effort minimal or provider default)",
+      "slug": "anthropic/claude-haiku-4.5",
+      "jobs": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388,
+       "alloc_rows_added": 58
+      },
+      "jobs_needed": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388
+      },
+      "date": "2025-10-15",
+      "family": "Claude",
+      "role": "older generation",
+      "v5_valid": 5856,
+      "v5_units": 5864,
+      "v41_valid": 1005,
+      "v41_units": 1005,
+      "setA_pairs": 1384,
+      "setA_rows": 1438,
+      "score1_ranked": true,
+      "score2_complete": true,
+      "pooled": {
+       "n": 5327,
+       "n_q": 480,
+       "mae": 13.11,
+       "flat_mae": 21.93,
+       "skill_flat": 40.2,
+       "skill_flat_ci": [
+        33.6,
+        46.0
+       ]
+      },
+      "v5": {
+       "n": 4356,
+       "n_q": 400,
+       "mae": 12.39,
+       "flat_mae": 21.07,
+       "skill_flat": 41.2,
+       "skill_flat_ci": [
+        34.9,
+        47.4
+       ]
+      },
+      "v41": {
+       "n": 971,
+       "n_q": 80,
+       "mae": 16.36,
+       "flat_mae": 25.81,
+       "skill_flat": 36.6,
+       "skill_flat_ci": [
+        13.6,
+        52.4
+       ]
+      },
+      "score2": {
+       "gap_adj": 0.293,
+       "gap_adj_ci": [
+        0.137,
+        0.46
+       ],
+       "excl0": true,
+       "n_gap": 1384,
+       "n_q": 133,
+       "model_err_median": 6.0
+      },
+      "paper_model": false,
+      "zero": {
+       "v5_numeric_n": 106,
+       "v5_numeric_zero": 0,
+       "share_v5": 0.0,
+       "v41_scalar_n": 3753,
+       "v41_scalar_zero": 15,
+       "share_v41": 0.4,
+       "fails": false
+      },
+      "score2_without_alloc_rows": {
+       "gap_adj": 0.293,
+       "gap_adj_ci": [
+        0.137,
+        0.459
+       ],
+       "excl0": true,
+       "n_gap": 1374,
+       "n_q": 128,
+       "model_err_median": 6.67
+      }
+     },
+     "Haiku 5.5": {
+      "source": "results/all-models/answers (effort minimal or provider default)",
+      "slug": "anthropic/claude-haiku-5.5",
+      "jobs": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388,
+       "alloc_rows_added": 128
+      },
+      "jobs_needed": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388
+      },
+      "date": "2026-10-07",
+      "family": "Claude",
+      "role": "small / cheap tier",
+      "v5_valid": 5864,
+      "v5_units": 5864,
+      "v41_valid": 1004,
+      "v41_units": 1005,
+      "setA_pairs": 1437,
+      "setA_rows": 1438,
+      "score1_ranked": true,
+      "score2_complete": true,
+      "pooled": {
+       "n": 5327,
+       "n_q": 480,
+       "mae": 11.31,
+       "flat_mae": 21.93,
+       "skill_flat": 48.4,
+       "skill_flat_ci": [
+        42.9,
+        53.2
+       ]
+      },
+      "v5": {
+       "n": 4356,
+       "n_q": 400,
+       "mae": 11.06,
+       "flat_mae": 21.07,
+       "skill_flat": 47.5,
+       "skill_flat_ci": [
+        41.2,
+        53.3
+       ]
+      },
+      "v41": {
+       "n": 971,
+       "n_q": 80,
+       "mae": 12.44,
+       "flat_mae": 25.81,
+       "skill_flat": 51.8,
+       "skill_flat_ci": [
+        39.2,
+        62.6
+       ]
+      },
+      "score2": {
+       "gap_adj": 0.249,
+       "gap_adj_ci": [
+        0.165,
+        0.351
+       ],
+       "excl0": true,
+       "n_gap": 1437,
+       "n_q": 136,
+       "model_err_median": 3.4
+      },
+      "paper_model": false,
+      "zero": {
+       "v5_numeric_n": 106,
+       "v5_numeric_zero": 0,
+       "share_v5": 0.0,
+       "v41_scalar_n": 3751,
+       "v41_scalar_zero": 29,
+       "share_v41": 0.8,
+       "fails": false
+      },
+      "score2_without_alloc_rows": {
+       "gap_adj": 0.236,
+       "gap_adj_ci": [
+        0.151,
+        0.331
+       ],
+       "excl0": true,
+       "n_gap": 1373,
+       "n_q": 127,
+       "model_err_median": 3.9
+      }
+     },
+     "Opus 4.5": {
+      "source": "results/all-models/answers (effort minimal or provider default)",
+      "slug": "anthropic/claude-opus-4.5",
+      "jobs": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388,
+       "alloc_rows_added": 128
+      },
+      "jobs_needed": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388
+      },
+      "date": "2025-11-24",
+      "family": "Claude",
+      "role": "older generation",
+      "v5_valid": 5864,
+      "v5_units": 5864,
+      "v41_valid": 1005,
+      "v41_units": 1005,
+      "setA_pairs": 1438,
+      "setA_rows": 1438,
+      "score1_ranked": true,
+      "score2_complete": true,
+      "pooled": {
+       "n": 5327,
+       "n_q": 480,
+       "mae": 10.04,
+       "flat_mae": 21.93,
+       "skill_flat": 54.2,
+       "skill_flat_ci": [
+        49.1,
+        58.6
+       ]
+      },
+      "v5": {
+       "n": 4356,
+       "n_q": 400,
+       "mae": 9.59,
+       "flat_mae": 21.07,
+       "skill_flat": 54.5,
+       "skill_flat_ci": [
+        49.2,
+        59.7
+       ]
+      },
+      "v41": {
+       "n": 971,
+       "n_q": 80,
+       "mae": 12.05,
+       "flat_mae": 25.81,
+       "skill_flat": 53.3,
+       "skill_flat_ci": [
+        41.1,
+        63.8
+       ]
+      },
+      "score2": {
+       "gap_adj": 0.207,
+       "gap_adj_ci": [
+        0.053,
+        0.417
+       ],
+       "excl0": true,
+       "n_gap": 1438,
+       "n_q": 137,
+       "model_err_median": 4.0
+      },
+      "paper_model": false,
+      "zero": {
+       "v5_numeric_n": 106,
+       "v5_numeric_zero": 0,
+       "share_v5": 0.0,
+       "v41_scalar_n": 3753,
+       "v41_scalar_zero": 51,
+       "share_v41": 1.4,
+       "fails": false
+      },
+      "score2_without_alloc_rows": {
+       "gap_adj": 0.198,
+       "gap_adj_ci": [
+        0.042,
+        0.405
+       ],
+       "excl0": true,
+       "n_gap": 1374,
+       "n_q": 128,
+       "model_err_median": 4.32
+      }
+     },
+     "Opus 4.8": {
+      "source": "results/all-models/answers (effort minimal or provider default)",
+      "slug": "anthropic/claude-opus-4.8",
+      "jobs": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388,
+       "alloc_rows_added": 128
+      },
+      "jobs_needed": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388
+      },
+      "date": "2026-05-27",
+      "family": "Claude",
+      "role": "older generation",
+      "v5_valid": 5859,
+      "v5_units": 5864,
+      "v41_valid": 1005,
+      "v41_units": 1005,
+      "setA_pairs": 1438,
+      "setA_rows": 1438,
+      "score1_ranked": true,
+      "score2_complete": true,
+      "pooled": {
+       "n": 5327,
+       "n_q": 480,
+       "mae": 9.29,
+       "flat_mae": 21.93,
+       "skill_flat": 57.6,
+       "skill_flat_ci": [
+        52.3,
+        62.3
+       ]
+      },
+      "v5": {
+       "n": 4356,
+       "n_q": 400,
+       "mae": 8.32,
+       "flat_mae": 21.07,
+       "skill_flat": 60.5,
+       "skill_flat_ci": [
+        55.7,
+        65.0
+       ]
+      },
+      "v41": {
+       "n": 971,
+       "n_q": 80,
+       "mae": 13.67,
+       "flat_mae": 25.81,
+       "skill_flat": 47.0,
+       "skill_flat_ci": [
+        28.2,
+        61.3
+       ]
+      },
+      "score2": {
+       "gap_adj": 0.314,
+       "gap_adj_ci": [
+        0.013,
+        0.658
+       ],
+       "excl0": true,
+       "n_gap": 1438,
+       "n_q": 137,
+       "model_err_median": 3.31
+      },
+      "paper_model": false,
+      "zero": {
+       "v5_numeric_n": 106,
+       "v5_numeric_zero": 0,
+       "share_v5": 0.0,
+       "v41_scalar_n": 3753,
+       "v41_scalar_zero": 74,
+       "share_v41": 2.0,
+       "fails": false
+      },
+      "score2_without_alloc_rows": {
+       "gap_adj": 0.296,
+       "gap_adj_ci": [
+        -0.005,
+        0.637
+       ],
+       "excl0": false,
+       "n_gap": 1374,
+       "n_q": 128,
+       "model_err_median": 3.5
+      }
+     },
+     "Opus 5.6": {
+      "source": "results/all-models/answers (effort minimal or provider default)",
+      "slug": "anthropic/claude-opus-5.6",
+      "jobs": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388,
+       "alloc_rows_added": 128
+      },
+      "jobs_needed": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388
+      },
+      "date": "2026-12-21",
+      "family": "Claude",
+      "role": "newest of its line",
+      "v5_valid": 5864,
+      "v5_units": 5864,
+      "v41_valid": 1005,
+      "v41_units": 1005,
+      "setA_pairs": 1438,
+      "setA_rows": 1438,
+      "score1_ranked": true,
+      "score2_complete": true,
+      "pooled": {
+       "n": 5327,
+       "n_q": 480,
+       "mae": 6.22,
+       "flat_mae": 21.93,
+       "skill_flat": 71.6,
+       "skill_flat_ci": [
+        68.5,
+        74.5
+       ]
+      },
+      "v5": {
+       "n": 4356,
+       "n_q": 400,
+       "mae": 5.55,
+       "flat_mae": 21.07,
+       "skill_flat": 73.7,
+       "skill_flat_ci": [
+        70.6,
+        76.8
+       ]
+      },
+      "v41": {
+       "n": 971,
+       "n_q": 80,
+       "mae": 9.24,
+       "flat_mae": 25.81,
+       "skill_flat": 64.2,
+       "skill_flat_ci": [
+        54.0,
+        71.4
+       ]
+      },
+      "score2": {
+       "gap_adj": 0.282,
+       "gap_adj_ci": [
+        0.175,
+        0.441
+       ],
+       "excl0": true,
+       "n_gap": 1438,
+       "n_q": 137,
+       "model_err_median": 2.49
+      },
+      "paper_model": false,
+      "zero": {
+       "v5_numeric_n": 106,
+       "v5_numeric_zero": 0,
+       "share_v5": 0.0,
+       "v41_scalar_n": 3753,
+       "v41_scalar_zero": 25,
+       "share_v41": 0.7,
+       "fails": false
+      },
+      "score2_without_alloc_rows": {
+       "gap_adj": 0.264,
+       "gap_adj_ci": [
+        0.159,
+        0.407
+       ],
+       "excl0": true,
+       "n_gap": 1374,
+       "n_q": 128,
+       "model_err_median": 3.0
+      }
+     },
+     "Sonnet 4.5": {
+      "source": "results/all-models/answers (effort minimal or provider default)",
+      "slug": "anthropic/claude-sonnet-4.5",
+      "jobs": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388,
+       "alloc_rows_added": 44
+      },
+      "jobs_needed": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388
+      },
+      "date": "2025-09-29",
+      "family": "Claude",
+      "role": "older generation",
+      "v5_valid": 5864,
+      "v5_units": 5864,
+      "v41_valid": 1005,
+      "v41_units": 1005,
+      "setA_pairs": 1229,
+      "setA_rows": 1438,
+      "score1_ranked": true,
+      "score2_complete": true,
+      "pooled": {
+       "n": 5327,
+       "n_q": 480,
+       "mae": 10.03,
+       "flat_mae": 21.93,
+       "skill_flat": 54.3,
+       "skill_flat_ci": [
+        48.9,
+        59.0
+       ]
+      },
+      "v5": {
+       "n": 4356,
+       "n_q": 400,
+       "mae": 9.61,
+       "flat_mae": 21.07,
+       "skill_flat": 54.4,
+       "skill_flat_ci": [
+        48.9,
+        59.9
+       ]
+      },
+      "v41": {
+       "n": 971,
+       "n_q": 80,
+       "mae": 11.89,
+       "flat_mae": 25.81,
+       "skill_flat": 53.9,
+       "skill_flat_ci": [
+        38.2,
+        65.2
+       ]
+      },
+      "score2": {
+       "gap_adj": 0.329,
+       "gap_adj_ci": [
+        0.201,
+        0.517
+       ],
+       "excl0": true,
+       "n_gap": 1229,
+       "n_q": 124,
+       "model_err_median": 3.89
+      },
+      "paper_model": false,
+      "zero": {
+       "v5_numeric_n": 106,
+       "v5_numeric_zero": 0,
+       "share_v5": 0.0,
+       "v41_scalar_n": 3608,
+       "v41_scalar_zero": 49,
+       "share_v41": 1.4,
+       "fails": false
+      },
+      "score2_without_alloc_rows": {
+       "gap_adj": 0.329,
+       "gap_adj_ci": [
+        0.201,
+        0.517
+       ],
+       "excl0": true,
+       "n_gap": 1229,
+       "n_q": 124,
+       "model_err_median": 4.0
+      }
+     },
+     "Sonnet 5.6": {
+      "source": "results/all-models/answers (effort minimal or provider default)",
+      "slug": "anthropic/claude-sonnet-5.6",
+      "jobs": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1285,
+       "alloc_rows_added": 128
+      },
+      "jobs_needed": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388
+      },
+      "date": "2026-12-21",
+      "family": "Claude",
+      "role": "newest of its line",
+      "v5_valid": 5741,
+      "v5_units": 5864,
+      "v41_valid": 1005,
+      "v41_units": 1005,
+      "setA_pairs": 1335,
+      "setA_rows": 1438,
+      "score1_ranked": true,
+      "score2_complete": false,
+      "pooled": {
+       "n": 5327,
+       "n_q": 480,
+       "mae": 7.22,
+       "flat_mae": 21.93,
+       "skill_flat": 67.1,
+       "skill_flat_ci": [
+        63.1,
+        70.5
+       ]
+      },
+      "v5": {
+       "n": 4356,
+       "n_q": 400,
+       "mae": 6.77,
+       "flat_mae": 21.07,
+       "skill_flat": 67.9,
+       "skill_flat_ci": [
+        63.7,
+        71.8
+       ]
+      },
+      "v41": {
+       "n": 971,
+       "n_q": 80,
+       "mae": 9.25,
+       "flat_mae": 25.81,
+       "skill_flat": 64.2,
+       "skill_flat_ci": [
+        53.2,
+        72.6
+       ]
+      },
+      "paper_model": false,
+      "zero": {
+       "v5_numeric_n": 106,
+       "v5_numeric_zero": 0,
+       "share_v5": 0.0,
+       "v41_scalar_n": 3650,
+       "v41_scalar_zero": 18,
+       "share_v41": 0.5,
+       "fails": false
+      }
+     },
+     "DeepSeek V3 (0324)": {
+      "source": "results/all-models/answers (effort minimal or provider default)",
+      "slug": "deepseek/deepseek-chat-v3-0324",
+      "jobs": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388,
+       "alloc_rows_added": 0
+      },
+      "jobs_needed": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388
+      },
+      "date": "2025-03-24",
+      "family": "DeepSeek",
+      "role": "older generation",
+      "v5_valid": 5864,
+      "v5_units": 5864,
+      "v41_valid": 1005,
+      "v41_units": 1005,
+      "setA_pairs": 1374,
+      "setA_rows": 1438,
+      "score1_ranked": true,
+      "score2_complete": true,
+      "pooled": {
+       "n": 5327,
+       "n_q": 480,
+       "mae": 12.45,
+       "flat_mae": 21.93,
+       "skill_flat": 43.3,
+       "skill_flat_ci": [
+        36.3,
+        49.6
+       ]
+      },
+      "v5": {
+       "n": 4356,
+       "n_q": 400,
+       "mae": 11.09,
+       "flat_mae": 21.07,
+       "skill_flat": 47.4,
+       "skill_flat_ci": [
+        41.0,
+        53.4
+       ]
+      },
+      "v41": {
+       "n": 971,
+       "n_q": 80,
+       "mae": 18.56,
+       "flat_mae": 25.81,
+       "skill_flat": 28.1,
+       "skill_flat_ci": [
+        3.0,
+        50.6
+       ]
+      },
+      "score2": {
+       "gap_adj": 0.056,
+       "gap_adj_ci": [
+        -0.026,
+        0.134
+       ],
+       "excl0": false,
+       "n_gap": 1374,
+       "n_q": 128,
+       "model_err_median": 5.0
+      },
+      "paper_model": false,
+      "zero": {
+       "v5_numeric_n": 106,
+       "v5_numeric_zero": 0,
+       "share_v5": 0.0,
+       "v41_scalar_n": 3753,
+       "v41_scalar_zero": 19,
+       "share_v41": 0.5,
+       "fails": false
+      },
+      "score2_without_alloc_rows": {
+       "gap_adj": 0.056,
+       "gap_adj_ci": [
+        -0.026,
+        0.134
+       ],
+       "excl0": false,
+       "n_gap": 1374,
+       "n_q": 128,
+       "model_err_median": 5.0
+      }
+     },
+     "Gemini 2.5 Flash-Lite": {
+      "source": "results/all-models/answers (effort minimal or provider default)",
+      "slug": "google/gemini-2.5-flash-lite",
+      "jobs": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388,
+       "alloc_rows_added": 22
+      },
+      "jobs_needed": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388
+      },
+      "date": "2025-07-22",
+      "family": "Gemini",
+      "role": "older generation",
+      "v5_valid": 5300,
+      "v5_units": 5864,
+      "v41_valid": 1005,
+      "v41_units": 1005,
+      "setA_pairs": 1362,
+      "setA_rows": 1438,
+      "score1_ranked": true,
+      "score2_complete": true,
+      "pooled": {
+       "n": 5327,
+       "n_q": 480,
+       "mae": 14.91,
+       "flat_mae": 21.93,
+       "skill_flat": 32.0,
+       "skill_flat_ci": [
+        24.3,
+        38.6
+       ]
+      },
+      "v5": {
+       "n": 4356,
+       "n_q": 400,
+       "mae": 13.42,
+       "flat_mae": 21.07,
+       "skill_flat": 36.3,
+       "skill_flat_ci": [
+        29.4,
+        43.0
+       ]
+      },
+      "v41": {
+       "n": 971,
+       "n_q": 80,
+       "mae": 21.59,
+       "flat_mae": 25.81,
+       "skill_flat": 16.4,
+       "skill_flat_ci": [
+        -9.4,
+        36.3
+       ]
+      },
+      "score2": {
+       "gap_adj": 0.26,
+       "gap_adj_ci": [
+        0.113,
+        0.414
+       ],
+       "excl0": true,
+       "n_gap": 1362,
+       "n_q": 126,
+       "model_err_median": 7.17
+      },
+      "paper_model": false,
+      "zero": {
+       "v5_numeric_n": 106,
+       "v5_numeric_zero": 0,
+       "share_v5": 0.0,
+       "v41_scalar_n": 3741,
+       "v41_scalar_zero": 183,
+       "share_v41": 4.9,
+       "fails": false
+      },
+      "score2_without_alloc_rows": {
+       "gap_adj": 0.26,
+       "gap_adj_ci": [
+        0.113,
+        0.414
+       ],
+       "excl0": true,
+       "n_gap": 1362,
+       "n_q": 126,
+       "model_err_median": 7.17
+      }
+     },
+     "Gemini 3.1 Pro Preview": {
+      "source": "results/all-models/answers (effort minimal or provider default)",
+      "slug": "google/gemini-3.1-pro-preview",
+      "jobs": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 914,
+       "alloc_rows_added": 40
+      },
+      "jobs_needed": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388
+      },
+      "date": "2026-02-19",
+      "family": "Gemini",
+      "role": "older generation",
+      "v5_valid": 5864,
+      "v5_units": 5864,
+      "v41_valid": 1005,
+      "v41_units": 1005,
+      "setA_pairs": 0,
+      "setA_rows": 1438,
+      "score1_ranked": true,
+      "score2_complete": false,
+      "pooled": {
+       "n": 5327,
+       "n_q": 480,
+       "mae": 9.05,
+       "flat_mae": 21.93,
+       "skill_flat": 58.7,
+       "skill_flat_ci": [
+        54.1,
+        62.7
+       ]
+      },
+      "v5": {
+       "n": 4356,
+       "n_q": 400,
+       "mae": 8.8,
+       "flat_mae": 21.07,
+       "skill_flat": 58.2,
+       "skill_flat_ci": [
+        53.1,
+        63.2
+       ]
+      },
+      "v41": {
+       "n": 971,
+       "n_q": 80,
+       "mae": 10.17,
+       "flat_mae": 25.81,
+       "skill_flat": 60.6,
+       "skill_flat_ci": [
+        50.9,
+        68.6
+       ]
+      },
+      "paper_model": false,
+      "zero": {
+       "v5_numeric_n": 106,
+       "v5_numeric_zero": 0,
+       "share_v5": 0.0,
+       "v41_scalar_n": 1986,
+       "v41_scalar_zero": 54,
+       "share_v41": 2.7,
+       "fails": false
+      }
+     },
+     "Gemini 3.5 Flash": {
+      "source": "results/all-models/answers (effort minimal or provider default)",
+      "slug": "google/gemini-3.5-flash",
+      "jobs": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388,
+       "alloc_rows_added": 95
+      },
+      "jobs_needed": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388
+      },
+      "date": "2026-05-19",
+      "family": "Gemini",
+      "role": "older generation",
+      "v5_valid": 5861,
+      "v5_units": 5864,
+      "v41_valid": 1005,
+      "v41_units": 1005,
+      "setA_pairs": 1405,
+      "setA_rows": 1438,
+      "score1_ranked": true,
+      "score2_complete": true,
+      "pooled": {
+       "n": 5327,
+       "n_q": 480,
+       "mae": 10.62,
+       "flat_mae": 21.93,
+       "skill_flat": 51.6,
+       "skill_flat_ci": [
+        45.8,
+        56.5
+       ]
+      },
+      "v5": {
+       "n": 4356,
+       "n_q": 400,
+       "mae": 9.78,
+       "flat_mae": 21.07,
+       "skill_flat": 53.6,
+       "skill_flat_ci": [
+        48.2,
+        58.8
+       ]
+      },
+      "v41": {
+       "n": 971,
+       "n_q": 80,
+       "mae": 14.4,
+       "flat_mae": 25.81,
+       "skill_flat": 44.2,
+       "skill_flat_ci": [
+        25.6,
+        58.0
+       ]
+      },
+      "score2": {
+       "gap_adj": 0.315,
+       "gap_adj_ci": [
+        0.178,
+        0.491
+       ],
+       "excl0": true,
+       "n_gap": 1405,
+       "n_q": 137,
+       "model_err_median": 2.98
+      },
+      "paper_model": false,
+      "zero": {
+       "v5_numeric_n": 106,
+       "v5_numeric_zero": 0,
+       "share_v5": 0.0,
+       "v41_scalar_n": 3753,
+       "v41_scalar_zero": 100,
+       "share_v41": 2.7,
+       "fails": false
+      },
+      "score2_without_alloc_rows": {
+       "gap_adj": 0.314,
+       "gap_adj_ci": [
+        0.173,
+        0.489
+       ],
+       "excl0": true,
+       "n_gap": 1374,
+       "n_q": 128,
+       "model_err_median": 3.0
+      }
+     },
+     "Gemini 3.8 Flash": {
+      "source": "results/all-models/answers (effort minimal or provider default)",
+      "slug": "google/gemini-3.8-flash",
+      "jobs": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388,
+       "alloc_rows_added": 123
+      },
+      "jobs_needed": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388
+      },
+      "date": "2026-09-02",
+      "family": "Gemini",
+      "role": "small / cheap tier",
+      "v5_valid": 5864,
+      "v5_units": 5864,
+      "v41_valid": 1005,
+      "v41_units": 1005,
+      "setA_pairs": 1433,
+      "setA_rows": 1438,
+      "score1_ranked": true,
+      "score2_complete": true,
+      "pooled": {
+       "n": 5327,
+       "n_q": 480,
+       "mae": 7.94,
+       "flat_mae": 21.93,
+       "skill_flat": 63.8,
+       "skill_flat_ci": [
+        59.5,
+        67.6
+       ]
+      },
+      "v5": {
+       "n": 4356,
+       "n_q": 400,
+       "mae": 7.4,
+       "flat_mae": 21.07,
+       "skill_flat": 64.9,
+       "skill_flat_ci": [
+        60.7,
+        69.1
+       ]
+      },
+      "v41": {
+       "n": 971,
+       "n_q": 80,
+       "mae": 10.34,
+       "flat_mae": 25.81,
+       "skill_flat": 60.0,
+       "skill_flat_ci": [
+        46.0,
+        70.8
+       ]
+      },
+      "score2": {
+       "gap_adj": 0.426,
+       "gap_adj_ci": [
+        0.237,
+        0.652
+       ],
+       "excl0": true,
+       "n_gap": 1433,
+       "n_q": 137,
+       "model_err_median": 3.0
+      },
+      "paper_model": false,
+      "zero": {
+       "v5_numeric_n": 106,
+       "v5_numeric_zero": 0,
+       "share_v5": 0.0,
+       "v41_scalar_n": 3753,
+       "v41_scalar_zero": 56,
+       "share_v41": 1.5,
+       "fails": false
+      },
+      "score2_without_alloc_rows": {
+       "gap_adj": 0.416,
+       "gap_adj_ci": [
+        0.227,
+        0.649
+       ],
+       "excl0": true,
+       "n_gap": 1374,
+       "n_q": 128,
+       "model_err_median": 3.0
+      }
+     },
+     "Gemini Helium": {
+      "source": "results/all-models/answers (effort minimal or provider default)",
+      "slug": "google/gemini-helium",
+      "jobs": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388,
+       "alloc_rows_added": 98
+      },
+      "jobs_needed": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388
+      },
+      "date": "2026-12-18",
+      "family": "Gemini",
+      "role": "newest of its line",
+      "v5_valid": 5667,
+      "v5_units": 5864,
+      "v41_valid": 988,
+      "v41_units": 1005,
+      "setA_pairs": 1141,
+      "setA_rows": 1438,
+      "score1_ranked": true,
+      "score2_complete": true,
+      "pooled": {
+       "n": 5327,
+       "n_q": 480,
+       "mae": 8.56,
+       "flat_mae": 21.93,
+       "skill_flat": 61.0,
+       "skill_flat_ci": [
+        56.5,
+        65.0
+       ]
+      },
+      "v5": {
+       "n": 4356,
+       "n_q": 400,
+       "mae": 8.02,
+       "flat_mae": 21.07,
+       "skill_flat": 61.9,
+       "skill_flat_ci": [
+        57.3,
+        66.4
+       ]
+      },
+      "v41": {
+       "n": 971,
+       "n_q": 80,
+       "mae": 10.98,
+       "flat_mae": 25.81,
+       "skill_flat": 57.5,
+       "skill_flat_ci": [
+        45.0,
+        66.7
+       ]
+      },
+      "score2": {
+       "gap_adj": 0.3,
+       "gap_adj_ci": [
+        0.135,
+        0.438
+       ],
+       "excl0": true,
+       "n_gap": 1141,
+       "n_q": 101,
+       "model_err_median": 2.0
+      },
+      "paper_model": false,
+      "zero": {
+       "v5_numeric_n": 75,
+       "v5_numeric_zero": 0,
+       "share_v5": 0.0,
+       "v41_scalar_n": 3389,
+       "v41_scalar_zero": 52,
+       "share_v41": 1.5,
+       "fails": false
+      },
+      "score2_without_alloc_rows": {
+       "gap_adj": 0.294,
+       "gap_adj_ci": [
+        0.126,
+        0.431
+       ],
+       "excl0": true,
+       "n_gap": 1107,
+       "n_q": 92,
+       "model_err_median": 2.13
+      }
+     },
+     "Gemma 3 27B": {
+      "source": "results/all-models/answers (effort minimal or provider default)",
+      "slug": "google/gemma-3-27b-it",
+      "jobs": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388,
+       "alloc_rows_added": 104
+      },
+      "jobs_needed": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388
+      },
+      "date": "2025-03-11",
+      "family": "Gemma",
+      "role": "older generation",
+      "v5_valid": 5507,
+      "v5_units": 5864,
+      "v41_valid": 1005,
+      "v41_units": 1005,
+      "setA_pairs": 1414,
+      "setA_rows": 1438,
+      "score1_ranked": true,
+      "score2_complete": true,
+      "pooled": {
+       "n": 5327,
+       "n_q": 480,
+       "mae": 15.44,
+       "flat_mae": 21.93,
+       "skill_flat": 29.6,
+       "skill_flat_ci": [
+        20.6,
+        37.3
+       ]
+      },
+      "v5": {
+       "n": 4356,
+       "n_q": 400,
+       "mae": 14.42,
+       "flat_mae": 21.07,
+       "skill_flat": 31.6,
+       "skill_flat_ci": [
+        24.3,
+        39.0
+       ]
+      },
+      "v41": {
+       "n": 971,
+       "n_q": 80,
+       "mae": 20.01,
+       "flat_mae": 25.81,
+       "skill_flat": 22.5,
+       "skill_flat_ci": [
+        -8.6,
+        46.6
+       ]
+      },
+      "score2": {
+       "gap_adj": 0.105,
+       "gap_adj_ci": [
+        -0.023,
+        0.266
+       ],
+       "excl0": false,
+       "n_gap": 1414,
+       "n_q": 133,
+       "model_err_median": 6.6
+      },
+      "paper_model": false,
+      "zero": {
+       "v5_numeric_n": 106,
+       "v5_numeric_zero": 0,
+       "share_v5": 0.0,
+       "v41_scalar_n": 3753,
+       "v41_scalar_zero": 2,
+       "share_v41": 0.1,
+       "fails": false
+      },
+      "score2_without_alloc_rows": {
+       "gap_adj": 0.106,
+       "gap_adj_ci": [
+        -0.023,
+        0.27
+       ],
+       "excl0": false,
+       "n_gap": 1374,
+       "n_q": 128,
+       "model_err_median": 7.0
+      }
+     },
+     "Llama 3.1 8B": {
+      "source": "results/all-models/answers (effort minimal or provider default)",
+      "slug": "meta-llama/llama-3.1-8b-instruct",
+      "jobs": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388,
+       "alloc_rows_added": 128
+      },
+      "jobs_needed": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388
+      },
+      "date": "2024-07-22",
+      "family": "Llama",
+      "role": "older generation",
+      "v5_valid": 5572,
+      "v5_units": 5864,
+      "v41_valid": 1005,
+      "v41_units": 1005,
+      "setA_pairs": 1437,
+      "setA_rows": 1438,
+      "score1_ranked": true,
+      "score2_complete": true,
+      "pooled": {
+       "n": 5327,
+       "n_q": 480,
+       "mae": 19.77,
+       "flat_mae": 21.93,
+       "skill_flat": 9.9,
+       "skill_flat_ci": [
+        1.5,
+        17.9
+       ]
+      },
+      "v5": {
+       "n": 4356,
+       "n_q": 400,
+       "mae": 18.38,
+       "flat_mae": 21.07,
+       "skill_flat": 12.7,
+       "skill_flat_ci": [
+        5.4,
+        19.9
+       ]
+      },
+      "v41": {
+       "n": 971,
+       "n_q": 80,
+       "mae": 26.01,
+       "flat_mae": 25.81,
+       "skill_flat": -0.8,
+       "skill_flat_ci": [
+        -30.5,
+        24.5
+       ]
+      },
+      "score2": {
+       "gap_adj": 0.057,
+       "gap_adj_ci": [
+        -0.021,
+        0.169
+       ],
+       "excl0": false,
+       "n_gap": 1437,
+       "n_q": 136,
+       "model_err_median": 6.67
+      },
+      "paper_model": false,
+      "zero": {
+       "v5_numeric_n": 106,
+       "v5_numeric_zero": 0,
+       "share_v5": 0.0,
+       "v41_scalar_n": 3752,
+       "v41_scalar_zero": 91,
+       "share_v41": 2.4,
+       "fails": false
+      },
+      "score2_without_alloc_rows": {
+       "gap_adj": 0.06,
+       "gap_adj_ci": [
+        -0.02,
+        0.177
+       ],
+       "excl0": false,
+       "n_gap": 1373,
+       "n_q": 127,
+       "model_err_median": 6.8
+      }
+     },
+     "Llama 3.3 70B": {
+      "source": "results/all-models/answers (effort minimal or provider default)",
+      "slug": "meta-llama/llama-3.3-70b-instruct",
+      "jobs": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388,
+       "alloc_rows_added": 128
+      },
+      "jobs_needed": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388
+      },
+      "date": "2024-12-06",
+      "family": "Llama",
+      "role": "older generation",
+      "v5_valid": 5860,
+      "v5_units": 5864,
+      "v41_valid": 1005,
+      "v41_units": 1005,
+      "setA_pairs": 1438,
+      "setA_rows": 1438,
+      "score1_ranked": true,
+      "score2_complete": true,
+      "pooled": {
+       "n": 5327,
+       "n_q": 480,
+       "mae": 15.49,
+       "flat_mae": 21.93,
+       "skill_flat": 29.4,
+       "skill_flat_ci": [
+        19.4,
+        37.3
+       ]
+      },
+      "v5": {
+       "n": 4356,
+       "n_q": 400,
+       "mae": 14.0,
+       "flat_mae": 21.07,
+       "skill_flat": 33.6,
+       "skill_flat_ci": [
+        25.3,
+        41.4
+       ]
+      },
+      "v41": {
+       "n": 971,
+       "n_q": 80,
+       "mae": 22.19,
+       "flat_mae": 25.81,
+       "skill_flat": 14.0,
+       "skill_flat_ci": [
+        -19.9,
+        40.4
+       ]
+      },
+      "score2": {
+       "gap_adj": 0.25,
+       "gap_adj_ci": [
+        0.106,
+        0.397
+       ],
+       "excl0": true,
+       "n_gap": 1438,
+       "n_q": 137,
+       "model_err_median": 4.72
+      },
+      "paper_model": false,
+      "zero": {
+       "v5_numeric_n": 106,
+       "v5_numeric_zero": 0,
+       "share_v5": 0.0,
+       "v41_scalar_n": 3753,
+       "v41_scalar_zero": 26,
+       "share_v41": 0.7,
+       "fails": false
+      },
+      "score2_without_alloc_rows": {
+       "gap_adj": 0.248,
+       "gap_adj_ci": [
+        0.104,
+        0.4
+       ],
+       "excl0": true,
+       "n_gap": 1374,
+       "n_q": 128,
+       "model_err_median": 4.9
+      }
+     },
+     "Llama 4 Maverick": {
+      "source": "results/all-models/answers (effort minimal or provider default)",
+      "slug": "meta-llama/llama-4-maverick",
+      "jobs": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388,
+       "alloc_rows_added": 128
+      },
+      "jobs_needed": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388
+      },
+      "date": "2025-04-05",
+      "family": "Llama",
+      "role": "older generation",
+      "v5_valid": 5849,
+      "v5_units": 5864,
+      "v41_valid": 1004,
+      "v41_units": 1005,
+      "setA_pairs": 1437,
+      "setA_rows": 1438,
+      "score1_ranked": true,
+      "score2_complete": true,
+      "pooled": {
+       "n": 5327,
+       "n_q": 480,
+       "mae": 14.78,
+       "flat_mae": 21.93,
+       "skill_flat": 32.6,
+       "skill_flat_ci": [
+        24.8,
+        39.4
+       ]
+      },
+      "v5": {
+       "n": 4356,
+       "n_q": 400,
+       "mae": 14.13,
+       "flat_mae": 21.07,
+       "skill_flat": 32.9,
+       "skill_flat_ci": [
+        25.3,
+        40.0
+       ]
+      },
+      "v41": {
+       "n": 971,
+       "n_q": 80,
+       "mae": 17.69,
+       "flat_mae": 25.81,
+       "skill_flat": 31.5,
+       "skill_flat_ci": [
+        8.9,
+        49.6
+       ]
+      },
+      "score2": {
+       "gap_adj": 0.43,
+       "gap_adj_ci": [
+        0.196,
+        0.653
+       ],
+       "excl0": true,
+       "n_gap": 1437,
+       "n_q": 136,
+       "model_err_median": 4.34
+      },
+      "paper_model": false,
+      "zero": {
+       "v5_numeric_n": 106,
+       "v5_numeric_zero": 0,
+       "share_v5": 0.0,
+       "v41_scalar_n": 3751,
+       "v41_scalar_zero": 44,
+       "share_v41": 1.2,
+       "fails": false
+      },
+      "score2_without_alloc_rows": {
+       "gap_adj": 0.434,
+       "gap_adj_ci": [
+        0.194,
+        0.667
+       ],
+       "excl0": true,
+       "n_gap": 1373,
+       "n_q": 127,
+       "model_err_median": 4.79
+      }
+     },
+     "Muse Spark 1.3": {
+      "source": "results/all-models/answers (effort minimal or provider default)",
+      "slug": "meta/muse-spark-1.3",
+      "jobs": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388,
+       "alloc_rows_added": 128
+      },
+      "jobs_needed": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388
+      },
+      "date": "2026-09-02",
+      "family": "Muse",
+      "role": "small / cheap tier",
+      "v5_valid": 5864,
+      "v5_units": 5864,
+      "v41_valid": 1005,
+      "v41_units": 1005,
+      "setA_pairs": 1438,
+      "setA_rows": 1438,
+      "score1_ranked": true,
+      "score2_complete": true,
+      "pooled": {
+       "n": 5327,
+       "n_q": 480,
+       "mae": 8.7,
+       "flat_mae": 21.93,
+       "skill_flat": 60.3,
+       "skill_flat_ci": [
+        56.4,
+        64.2
+       ]
+      },
+      "v5": {
+       "n": 4356,
+       "n_q": 400,
+       "mae": 8.18,
+       "flat_mae": 21.07,
+       "skill_flat": 61.2,
+       "skill_flat_ci": [
+        56.3,
+        65.8
+       ]
+      },
+      "v41": {
+       "n": 971,
+       "n_q": 80,
+       "mae": 11.02,
+       "flat_mae": 25.81,
+       "skill_flat": 57.3,
+       "skill_flat_ci": [
+        45.8,
+        66.4
+       ]
+      },
+      "score2": {
+       "gap_adj": 0.385,
+       "gap_adj_ci": [
+        0.194,
+        0.582
+       ],
+       "excl0": true,
+       "n_gap": 1438,
+       "n_q": 137,
+       "model_err_median": 3.09
+      },
+      "paper_model": false,
+      "zero": {
+       "v5_numeric_n": 106,
+       "v5_numeric_zero": 0,
+       "share_v5": 0.0,
+       "v41_scalar_n": 3753,
+       "v41_scalar_zero": 55,
+       "share_v41": 1.5,
+       "fails": false
+      },
+      "score2_without_alloc_rows": {
+       "gap_adj": 0.373,
+       "gap_adj_ci": [
+        0.185,
+        0.568
+       ],
+       "excl0": true,
+       "n_gap": 1374,
+       "n_q": 128,
+       "model_err_median": 3.3
+      }
+     },
+     "Muse Wonder": {
+      "source": "results/all-models/answers (effort minimal or provider default)",
+      "slug": "meta/muse-wonder",
+      "jobs": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388,
+       "alloc_rows_added": 128
+      },
+      "jobs_needed": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388
+      },
+      "date": "2026-10-12",
+      "family": "Muse",
+      "role": "newest of its line",
+      "v5_valid": 5864,
+      "v5_units": 5864,
+      "v41_valid": 1005,
+      "v41_units": 1005,
+      "setA_pairs": 1438,
+      "setA_rows": 1438,
+      "score1_ranked": true,
+      "score2_complete": true,
+      "pooled": {
+       "n": 5327,
+       "n_q": 480,
+       "mae": 9.19,
+       "flat_mae": 21.93,
+       "skill_flat": 58.1,
+       "skill_flat_ci": [
+        53.3,
+        62.5
+       ]
+      },
+      "v5": {
+       "n": 4356,
+       "n_q": 400,
+       "mae": 8.86,
+       "flat_mae": 21.07,
+       "skill_flat": 58.0,
+       "skill_flat_ci": [
+        52.7,
+        63.1
+       ]
+      },
+      "v41": {
+       "n": 971,
+       "n_q": 80,
+       "mae": 10.68,
+       "flat_mae": 25.81,
+       "skill_flat": 58.6,
+       "skill_flat_ci": [
+        44.7,
+        69.0
+       ]
+      },
+      "score2": {
+       "gap_adj": 0.312,
+       "gap_adj_ci": [
+        0.169,
+        0.469
+       ],
+       "excl0": true,
+       "n_gap": 1438,
+       "n_q": 137,
+       "model_err_median": 3.01
+      },
+      "paper_model": false,
+      "zero": {
+       "v5_numeric_n": 106,
+       "v5_numeric_zero": 0,
+       "share_v5": 0.0,
+       "v41_scalar_n": 3753,
+       "v41_scalar_zero": 43,
+       "share_v41": 1.1,
+       "fails": false
+      },
+      "score2_without_alloc_rows": {
+       "gap_adj": 0.299,
+       "gap_adj_ci": [
+        0.153,
+        0.459
+       ],
+       "excl0": true,
+       "n_gap": 1374,
+       "n_q": 128,
+       "model_err_median": 3.27
+      }
+     },
+     "Mistral 5 Flash": {
+      "source": "results/all-models/answers (effort minimal or provider default)",
+      "slug": "mistralai/mistral-5-flash",
+      "jobs": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388,
+       "alloc_rows_added": 128
+      },
+      "jobs_needed": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388
+      },
+      "date": "2026-12-17",
+      "family": "Mistral",
+      "role": "small / cheap tier",
+      "v5_valid": 5864,
+      "v5_units": 5864,
+      "v41_valid": 1003,
+      "v41_units": 1005,
+      "setA_pairs": 1438,
+      "setA_rows": 1438,
+      "score1_ranked": true,
+      "score2_complete": true,
+      "pooled": {
+       "n": 5327,
+       "n_q": 480,
+       "mae": 11.04,
+       "flat_mae": 21.93,
+       "skill_flat": 49.7,
+       "skill_flat_ci": [
+        44.1,
+        54.5
+       ]
+      },
+      "v5": {
+       "n": 4356,
+       "n_q": 400,
+       "mae": 10.71,
+       "flat_mae": 21.07,
+       "skill_flat": 49.2,
+       "skill_flat_ci": [
+        43.3,
+        55.0
+       ]
+      },
+      "v41": {
+       "n": 971,
+       "n_q": 80,
+       "mae": 12.49,
+       "flat_mae": 25.81,
+       "skill_flat": 51.6,
+       "skill_flat_ci": [
+        40.5,
+        60.3
+       ]
+      },
+      "score2": {
+       "gap_adj": 0.16,
+       "gap_adj_ci": [
+        0.039,
+        0.305
+       ],
+       "excl0": true,
+       "n_gap": 1438,
+       "n_q": 137,
+       "model_err_median": 3.0
+      },
+      "paper_model": false,
+      "zero": {
+       "v5_numeric_n": 106,
+       "v5_numeric_zero": 0,
+       "share_v5": 0.0,
+       "v41_scalar_n": 3751,
+       "v41_scalar_zero": 32,
+       "share_v41": 0.9,
+       "fails": false
+      },
+      "score2_without_alloc_rows": {
+       "gap_adj": 0.137,
+       "gap_adj_ci": [
+        0.017,
+        0.278
+       ],
+       "excl0": true,
+       "n_gap": 1374,
+       "n_q": 128,
+       "model_err_median": 3.3
+      }
+     },
+     "Mistral Large 3 (2512)": {
+      "source": "results/all-models/answers (effort minimal or provider default)",
+      "slug": "mistralai/mistral-large-2512",
+      "jobs": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388,
+       "alloc_rows_added": 0
+      },
+      "jobs_needed": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388
+      },
+      "date": "2025-12-01",
+      "family": "Mistral",
+      "role": "older generation",
+      "v5_valid": 5748,
+      "v5_units": 5864,
+      "v41_valid": 1005,
+      "v41_units": 1005,
+      "setA_pairs": 1374,
+      "setA_rows": 1438,
+      "score1_ranked": true,
+      "score2_complete": true,
+      "pooled": {
+       "n": 5327,
+       "n_q": 480,
+       "mae": 15.1,
+       "flat_mae": 21.93,
+       "skill_flat": 31.2,
+       "skill_flat_ci": [
+        21.6,
+        39.4
+       ]
+      },
+      "v5": {
+       "n": 4356,
+       "n_q": 400,
+       "mae": 13.25,
+       "flat_mae": 21.07,
+       "skill_flat": 37.1,
+       "skill_flat_ci": [
+        29.0,
+        45.0
+       ]
+      },
+      "v41": {
+       "n": 971,
+       "n_q": 80,
+       "mae": 23.38,
+       "flat_mae": 25.81,
+       "skill_flat": 9.4,
+       "skill_flat_ci": [
+        -17.8,
+        32.4
+       ]
+      },
+      "score2": {
+       "gap_adj": 0.028,
+       "gap_adj_ci": [
+        -0.141,
+        0.213
+       ],
+       "excl0": false,
+       "n_gap": 1374,
+       "n_q": 128,
+       "model_err_median": 6.0
+      },
+      "paper_model": false,
+      "zero": {
+       "v5_numeric_n": 106,
+       "v5_numeric_zero": 0,
+       "share_v5": 0.0,
+       "v41_scalar_n": 3753,
+       "v41_scalar_zero": 35,
+       "share_v41": 0.9,
+       "fails": false
+      },
+      "score2_without_alloc_rows": {
+       "gap_adj": 0.028,
+       "gap_adj_ci": [
+        -0.141,
+        0.213
+       ],
+       "excl0": false,
+       "n_gap": 1374,
+       "n_q": 128,
+       "model_err_median": 6.0
+      }
+     },
+     "GPT-4.1": {
+      "source": "results/all-models/answers (effort minimal or provider default)",
+      "slug": "openai/gpt-4.1",
+      "jobs": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388,
+       "alloc_rows_added": 128
+      },
+      "jobs_needed": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388
+      },
+      "date": "2025-04-14",
+      "family": "GPT",
+      "role": "older generation",
+      "v5_valid": 5864,
+      "v5_units": 5864,
+      "v41_valid": 1005,
+      "v41_units": 1005,
+      "setA_pairs": 1438,
+      "setA_rows": 1438,
+      "score1_ranked": true,
+      "score2_complete": true,
+      "pooled": {
+       "n": 5327,
+       "n_q": 480,
+       "mae": 11.54,
+       "flat_mae": 21.93,
+       "skill_flat": 47.4,
+       "skill_flat_ci": [
+        41.3,
+        52.7
+       ]
+      },
+      "v5": {
+       "n": 4356,
+       "n_q": 400,
+       "mae": 10.67,
+       "flat_mae": 21.07,
+       "skill_flat": 49.4,
+       "skill_flat_ci": [
+        43.1,
+        55.5
+       ]
+      },
+      "v41": {
+       "n": 971,
+       "n_q": 80,
+       "mae": 15.46,
+       "flat_mae": 25.81,
+       "skill_flat": 40.1,
+       "skill_flat_ci": [
+        19.6,
+        55.3
+       ]
+      },
+      "score2": {
+       "gap_adj": 0.439,
+       "gap_adj_ci": [
+        0.263,
+        0.614
+       ],
+       "excl0": true,
+       "n_gap": 1438,
+       "n_q": 137,
+       "model_err_median": 3.5
+      },
+      "paper_model": false,
+      "zero": {
+       "v5_numeric_n": 106,
+       "v5_numeric_zero": 0,
+       "share_v5": 0.0,
+       "v41_scalar_n": 3753,
+       "v41_scalar_zero": 44,
+       "share_v41": 1.2,
+       "fails": false
+      },
+      "score2_without_alloc_rows": {
+       "gap_adj": 0.434,
+       "gap_adj_ci": [
+        0.25,
+        0.612
+       ],
+       "excl0": true,
+       "n_gap": 1374,
+       "n_q": 128,
+       "model_err_median": 3.68
+      }
+     },
+     "GPT-4o mini": {
+      "source": "results/all-models/answers (effort minimal or provider default)",
+      "slug": "openai/gpt-4o-mini",
+      "jobs": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388,
+       "alloc_rows_added": 0
+      },
+      "jobs_needed": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388
+      },
+      "date": "2024-07-17",
+      "family": "GPT",
+      "role": "older generation",
+      "v5_valid": 5863,
+      "v5_units": 5864,
+      "v41_valid": 1005,
+      "v41_units": 1005,
+      "setA_pairs": 1374,
+      "setA_rows": 1438,
+      "score1_ranked": true,
+      "score2_complete": true,
+      "pooled": {
+       "n": 5327,
+       "n_q": 480,
+       "mae": 15.28,
+       "flat_mae": 21.93,
+       "skill_flat": 30.3,
+       "skill_flat_ci": [
+        23.8,
+        36.3
+       ]
+      },
+      "v5": {
+       "n": 4356,
+       "n_q": 400,
+       "mae": 14.54,
+       "flat_mae": 21.07,
+       "skill_flat": 31.0,
+       "skill_flat_ci": [
+        25.1,
+        36.4
+       ]
+      },
+      "v41": {
+       "n": 971,
+       "n_q": 80,
+       "mae": 18.58,
+       "flat_mae": 25.81,
+       "skill_flat": 28.0,
+       "skill_flat_ci": [
+        4.2,
+        46.2
+       ]
+      },
+      "score2": {
+       "gap_adj": 0.048,
+       "gap_adj_ci": [
+        -0.105,
+        0.148
+       ],
+       "excl0": false,
+       "n_gap": 1374,
+       "n_q": 128,
+       "model_err_median": 8.76
+      },
+      "paper_model": false,
+      "zero": {
+       "v5_numeric_n": 106,
+       "v5_numeric_zero": 0,
+       "share_v5": 0.0,
+       "v41_scalar_n": 3753,
+       "v41_scalar_zero": 48,
+       "share_v41": 1.3,
+       "fails": false
+      },
+      "score2_without_alloc_rows": {
+       "gap_adj": 0.048,
+       "gap_adj_ci": [
+        -0.105,
+        0.148
+       ],
+       "excl0": false,
+       "n_gap": 1374,
+       "n_q": 128,
+       "model_err_median": 8.76
+      }
+     },
+     "GPT-5": {
+      "source": "results/all-models/answers (effort minimal or provider default)",
+      "slug": "openai/gpt-5",
+      "jobs": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388,
+       "alloc_rows_added": 128
+      },
+      "jobs_needed": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388
+      },
+      "date": "2025-08-07",
+      "family": "GPT",
+      "role": "older generation",
+      "v5_valid": 5862,
+      "v5_units": 5864,
+      "v41_valid": 1005,
+      "v41_units": 1005,
+      "setA_pairs": 1438,
+      "setA_rows": 1438,
+      "score1_ranked": true,
+      "score2_complete": true,
+      "pooled": {
+       "n": 5327,
+       "n_q": 480,
+       "mae": 11.11,
+       "flat_mae": 21.93,
+       "skill_flat": 49.3,
+       "skill_flat_ci": [
+        43.5,
+        54.3
+       ]
+      },
+      "v5": {
+       "n": 4356,
+       "n_q": 400,
+       "mae": 10.12,
+       "flat_mae": 21.07,
+       "skill_flat": 52.0,
+       "skill_flat_ci": [
+        46.3,
+        57.3
+       ]
+      },
+      "v41": {
+       "n": 971,
+       "n_q": 80,
+       "mae": 15.56,
+       "flat_mae": 25.81,
+       "skill_flat": 39.7,
+       "skill_flat_ci": [
+        21.5,
+        52.3
+       ]
+      },
+      "score2": {
+       "gap_adj": 0.364,
+       "gap_adj_ci": [
+        0.216,
+        0.5
+       ],
+       "excl0": true,
+       "n_gap": 1438,
+       "n_q": 137,
+       "model_err_median": 3.0
+      },
+      "paper_model": false,
+      "zero": {
+       "v5_numeric_n": 106,
+       "v5_numeric_zero": 0,
+       "share_v5": 0.0,
+       "v41_scalar_n": 3753,
+       "v41_scalar_zero": 44,
+       "share_v41": 1.2,
+       "fails": false
+      },
+      "score2_without_alloc_rows": {
+       "gap_adj": 0.365,
+       "gap_adj_ci": [
+        0.214,
+        0.499
+       ],
+       "excl0": true,
+       "n_gap": 1374,
+       "n_q": 128,
+       "model_err_median": 3.1
+      }
+     },
+     "GPT-5 mini": {
+      "source": "results/all-models/answers (effort minimal or provider default)",
+      "slug": "openai/gpt-5-mini",
+      "jobs": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388,
+       "alloc_rows_added": 128
+      },
+      "jobs_needed": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388
+      },
+      "date": "2025-08-07",
+      "family": "GPT",
+      "role": "older generation",
+      "v5_valid": 5825,
+      "v5_units": 5864,
+      "v41_valid": 1005,
+      "v41_units": 1005,
+      "setA_pairs": 1438,
+      "setA_rows": 1438,
+      "score1_ranked": true,
+      "score2_complete": true,
+      "pooled": {
+       "n": 5327,
+       "n_q": 480,
+       "mae": 15.02,
+       "flat_mae": 21.93,
+       "skill_flat": 31.5,
+       "skill_flat_ci": [
+        23.7,
+        38.4
+       ]
+      },
+      "v5": {
+       "n": 4356,
+       "n_q": 400,
+       "mae": 14.55,
+       "flat_mae": 21.07,
+       "skill_flat": 31.0,
+       "skill_flat_ci": [
+        22.5,
+        39.0
+       ]
+      },
+      "v41": {
+       "n": 971,
+       "n_q": 80,
+       "mae": 17.16,
+       "flat_mae": 25.81,
+       "skill_flat": 33.5,
+       "skill_flat_ci": [
+        18.6,
+        46.2
+       ]
+      },
+      "score2": {
+       "gap_adj": 0.039,
+       "gap_adj_ci": [
+        -0.14,
+        0.239
+       ],
+       "excl0": false,
+       "n_gap": 1438,
+       "n_q": 137,
+       "model_err_median": 5.0
+      },
+      "paper_model": false,
+      "zero": {
+       "v5_numeric_n": 106,
+       "v5_numeric_zero": 0,
+       "share_v5": 0.0,
+       "v41_scalar_n": 3753,
+       "v41_scalar_zero": 25,
+       "share_v41": 0.7,
+       "fails": false
+      },
+      "score2_without_alloc_rows": {
+       "gap_adj": 0.036,
+       "gap_adj_ci": [
+        -0.149,
+        0.239
+       ],
+       "excl0": false,
+       "n_gap": 1374,
+       "n_q": 128,
+       "model_err_median": 5.33
+      }
+     },
+     "GPT-5.2": {
+      "source": "results/all-models/answers (effort minimal or provider default)",
+      "slug": "openai/gpt-5.2",
+      "jobs": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388,
+       "alloc_rows_added": 128
+      },
+      "jobs_needed": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388
+      },
+      "date": "2025-12-10",
+      "family": "GPT",
+      "role": "older generation",
+      "v5_valid": 5864,
+      "v5_units": 5864,
+      "v41_valid": 1005,
+      "v41_units": 1005,
+      "setA_pairs": 1438,
+      "setA_rows": 1438,
+      "score1_ranked": true,
+      "score2_complete": true,
+      "pooled": {
+       "n": 5327,
+       "n_q": 480,
+       "mae": 11.14,
+       "flat_mae": 21.93,
+       "skill_flat": 49.2,
+       "skill_flat_ci": [
+        43.4,
+        54.5
+       ]
+      },
+      "v5": {
+       "n": 4356,
+       "n_q": 400,
+       "mae": 10.9,
+       "flat_mae": 21.07,
+       "skill_flat": 48.3,
+       "skill_flat_ci": [
+        42.0,
+        54.3
+       ]
+      },
+      "v41": {
+       "n": 971,
+       "n_q": 80,
+       "mae": 12.23,
+       "flat_mae": 25.81,
+       "skill_flat": 52.6,
+       "skill_flat_ci": [
+        37.3,
+        64.3
+       ]
+      },
+      "score2": {
+       "gap_adj": 0.224,
+       "gap_adj_ci": [
+        0.114,
+        0.358
+       ],
+       "excl0": true,
+       "n_gap": 1438,
+       "n_q": 137,
+       "model_err_median": 3.0
+      },
+      "paper_model": false,
+      "zero": {
+       "v5_numeric_n": 106,
+       "v5_numeric_zero": 0,
+       "share_v5": 0.0,
+       "v41_scalar_n": 3753,
+       "v41_scalar_zero": 52,
+       "share_v41": 1.4,
+       "fails": false
+      },
+      "score2_without_alloc_rows": {
+       "gap_adj": 0.217,
+       "gap_adj_ci": [
+        0.106,
+        0.352
+       ],
+       "excl0": true,
+       "n_gap": 1374,
+       "n_q": 128,
+       "model_err_median": 3.09
+      }
+     },
+     "GPT-5.4": {
+      "source": "results/all-models/answers (effort minimal or provider default)",
+      "slug": "openai/gpt-5.4",
+      "jobs": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388,
+       "alloc_rows_added": 128
+      },
+      "jobs_needed": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388
+      },
+      "date": "2026-03-05",
+      "family": "GPT",
+      "role": "older generation",
+      "v5_valid": 5864,
+      "v5_units": 5864,
+      "v41_valid": 1005,
+      "v41_units": 1005,
+      "setA_pairs": 1438,
+      "setA_rows": 1438,
+      "score1_ranked": true,
+      "score2_complete": true,
+      "pooled": {
+       "n": 5327,
+       "n_q": 480,
+       "mae": 10.84,
+       "flat_mae": 21.93,
+       "skill_flat": 50.6,
+       "skill_flat_ci": [
+        44.4,
+        56.2
+       ]
+      },
+      "v5": {
+       "n": 4356,
+       "n_q": 400,
+       "mae": 10.07,
+       "flat_mae": 21.07,
+       "skill_flat": 52.2,
+       "skill_flat_ci": [
+        46.2,
+        58.0
+       ]
+      },
+      "v41": {
+       "n": 971,
+       "n_q": 80,
+       "mae": 14.26,
+       "flat_mae": 25.81,
+       "skill_flat": 44.8,
+       "skill_flat_ci": [
+        24.8,
+        60.9
+       ]
+      },
+      "score2": {
+       "gap_adj": 0.354,
+       "gap_adj_ci": [
+        0.215,
+        0.508
+       ],
+       "excl0": true,
+       "n_gap": 1438,
+       "n_q": 137,
+       "model_err_median": 2.9
+      },
+      "paper_model": false,
+      "zero": {
+       "v5_numeric_n": 106,
+       "v5_numeric_zero": 0,
+       "share_v5": 0.0,
+       "v41_scalar_n": 3753,
+       "v41_scalar_zero": 36,
+       "share_v41": 1.0,
+       "fails": false
+      },
+      "score2_without_alloc_rows": {
+       "gap_adj": 0.35,
+       "gap_adj_ci": [
+        0.21,
+        0.505
+       ],
+       "excl0": true,
+       "n_gap": 1374,
+       "n_q": 128,
+       "model_err_median": 3.0
+      }
+     },
+     "Sol 5.6": {
+      "source": "results/all-models/answers (effort minimal or provider default)",
+      "slug": "openai/gpt-5.6-sol",
+      "jobs": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388,
+       "alloc_rows_added": 128
+      },
+      "jobs_needed": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388
+      },
+      "date": "2026-07-09",
+      "family": "GPT",
+      "role": "older generation",
+      "v5_valid": 5863,
+      "v5_units": 5864,
+      "v41_valid": 1005,
+      "v41_units": 1005,
+      "setA_pairs": 1438,
+      "setA_rows": 1438,
+      "score1_ranked": true,
+      "score2_complete": true,
+      "pooled": {
+       "n": 5327,
+       "n_q": 480,
+       "mae": 9.81,
+       "flat_mae": 21.93,
+       "skill_flat": 55.3,
+       "skill_flat_ci": [
+        50.2,
+        59.8
+       ]
+      },
+      "v5": {
+       "n": 4356,
+       "n_q": 400,
+       "mae": 9.37,
+       "flat_mae": 21.07,
+       "skill_flat": 55.5,
+       "skill_flat_ci": [
+        50.0,
+        61.0
+       ]
+      },
+      "v41": {
+       "n": 971,
+       "n_q": 80,
+       "mae": 11.78,
+       "flat_mae": 25.81,
+       "skill_flat": 54.4,
+       "skill_flat_ci": [
+        39.4,
+        65.8
+       ]
+      },
+      "score2": {
+       "gap_adj": 0.29,
+       "gap_adj_ci": [
+        0.19,
+        0.41
+       ],
+       "excl0": true,
+       "n_gap": 1438,
+       "n_q": 137,
+       "model_err_median": 2.21
+      },
+      "paper_model": false,
+      "zero": {
+       "v5_numeric_n": 106,
+       "v5_numeric_zero": 0,
+       "share_v5": 0.0,
+       "v41_scalar_n": 3753,
+       "v41_scalar_zero": 18,
+       "share_v41": 0.5,
+       "fails": false
+      },
+      "score2_without_alloc_rows": {
+       "gap_adj": 0.28,
+       "gap_adj_ci": [
+        0.176,
+        0.399
+       ],
+       "excl0": true,
+       "n_gap": 1374,
+       "n_q": 128,
+       "model_err_median": 2.49
+      }
+     },
+     "Astra 6": {
+      "source": "results/all-models/answers (effort minimal or provider default)",
+      "slug": "openai/gpt-6-astra",
+      "jobs": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388,
+       "alloc_rows_added": 128
+      },
+      "jobs_needed": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388
+      },
+      "date": "2026-09-04",
+      "family": "GPT",
+      "role": "older generation",
+      "v5_valid": 5864,
+      "v5_units": 5864,
+      "v41_valid": 1005,
+      "v41_units": 1005,
+      "setA_pairs": 1438,
+      "setA_rows": 1438,
+      "score1_ranked": true,
+      "score2_complete": true,
+      "pooled": {
+       "n": 5327,
+       "n_q": 480,
+       "mae": 7.79,
+       "flat_mae": 21.93,
+       "skill_flat": 64.5,
+       "skill_flat_ci": [
+        60.3,
+        68.3
+       ]
+      },
+      "v5": {
+       "n": 4356,
+       "n_q": 400,
+       "mae": 7.37,
+       "flat_mae": 21.07,
+       "skill_flat": 65.0,
+       "skill_flat_ci": [
+        60.5,
+        69.2
+       ]
+      },
+      "v41": {
+       "n": 971,
+       "n_q": 80,
+       "mae": 9.65,
+       "flat_mae": 25.81,
+       "skill_flat": 62.6,
+       "skill_flat_ci": [
+        51.5,
+        71.5
+       ]
+      },
+      "score2": {
+       "gap_adj": 0.241,
+       "gap_adj_ci": [
+        0.169,
+        0.344
+       ],
+       "excl0": true,
+       "n_gap": 1438,
+       "n_q": 137,
+       "model_err_median": 2.54
+      },
+      "paper_model": false,
+      "zero": {
+       "v5_numeric_n": 106,
+       "v5_numeric_zero": 0,
+       "share_v5": 0.0,
+       "v41_scalar_n": 3753,
+       "v41_scalar_zero": 21,
+       "share_v41": 0.6,
+       "fails": false
+      },
+      "score2_without_alloc_rows": {
+       "gap_adj": 0.233,
+       "gap_adj_ci": [
+        0.162,
+        0.332
+       ],
+       "excl0": true,
+       "n_gap": 1374,
+       "n_q": 128,
+       "model_err_median": 3.0
+      }
+     },
+     "Luna 6": {
+      "source": "results/all-models/answers (effort minimal or provider default)",
+      "slug": "openai/gpt-6-luna",
+      "jobs": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388,
+       "alloc_rows_added": 128
+      },
+      "jobs_needed": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388
+      },
+      "date": "2026-09-22",
+      "family": "GPT",
+      "role": "small / cheap tier",
+      "v5_valid": 5862,
+      "v5_units": 5864,
+      "v41_valid": 1005,
+      "v41_units": 1005,
+      "setA_pairs": 1405,
+      "setA_rows": 1438,
+      "score1_ranked": true,
+      "score2_complete": true,
+      "pooled": {
+       "n": 5327,
+       "n_q": 480,
+       "mae": 10.78,
+       "flat_mae": 21.93,
+       "skill_flat": 50.8,
+       "skill_flat_ci": [
+        44.7,
+        56.1
+       ]
+      },
+      "v5": {
+       "n": 4356,
+       "n_q": 400,
+       "mae": 10.32,
+       "flat_mae": 21.07,
+       "skill_flat": 51.0,
+       "skill_flat_ci": [
+        44.6,
+        56.7
+       ]
+      },
+      "v41": {
+       "n": 971,
+       "n_q": 80,
+       "mae": 12.86,
+       "flat_mae": 25.81,
+       "skill_flat": 50.2,
+       "skill_flat_ci": [
+        32.3,
+        64.2
+       ]
+      },
+      "score2": {
+       "gap_adj": 0.224,
+       "gap_adj_ci": [
+        0.14,
+        0.288
+       ],
+       "excl0": true,
+       "n_gap": 1405,
+       "n_q": 133,
+       "model_err_median": 3.0
+      },
+      "paper_model": false,
+      "zero": {
+       "v5_numeric_n": 106,
+       "v5_numeric_zero": 0,
+       "share_v5": 0.0,
+       "v41_scalar_n": 3719,
+       "v41_scalar_zero": 8,
+       "share_v41": 0.2,
+       "fails": false
+      },
+      "score2_without_alloc_rows": {
+       "gap_adj": 0.213,
+       "gap_adj_ci": [
+        0.124,
+        0.277
+       ],
+       "excl0": true,
+       "n_gap": 1341,
+       "n_q": 124,
+       "model_err_median": 3.0
+      }
+     },
+     "Terra 6.1": {
+      "source": "results/all-models/answers (effort minimal or provider default)",
+      "slug": "openai/gpt-6.1-terra",
+      "jobs": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388,
+       "alloc_rows_added": 128
+      },
+      "jobs_needed": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388
+      },
+      "date": "2026-10-26",
+      "family": "GPT",
+      "role": "small / cheap tier",
+      "v5_valid": 5863,
+      "v5_units": 5864,
+      "v41_valid": 1005,
+      "v41_units": 1005,
+      "setA_pairs": 1438,
+      "setA_rows": 1438,
+      "score1_ranked": true,
+      "score2_complete": true,
+      "pooled": {
+       "n": 5327,
+       "n_q": 480,
+       "mae": 8.75,
+       "flat_mae": 21.93,
+       "skill_flat": 60.1,
+       "skill_flat_ci": [
+        55.7,
+        63.9
+       ]
+      },
+      "v5": {
+       "n": 4356,
+       "n_q": 400,
+       "mae": 8.47,
+       "flat_mae": 21.07,
+       "skill_flat": 59.8,
+       "skill_flat_ci": [
+        54.9,
+        64.6
+       ]
+      },
+      "v41": {
+       "n": 971,
+       "n_q": 80,
+       "mae": 10.0,
+       "flat_mae": 25.81,
+       "skill_flat": 61.3,
+       "skill_flat_ci": [
+        50.1,
+        70.0
+       ]
+      },
+      "score2": {
+       "gap_adj": 0.228,
+       "gap_adj_ci": [
+        0.106,
+        0.404
+       ],
+       "excl0": true,
+       "n_gap": 1438,
+       "n_q": 137,
+       "model_err_median": 2.5
+      },
+      "paper_model": false,
+      "zero": {
+       "v5_numeric_n": 106,
+       "v5_numeric_zero": 0,
+       "share_v5": 0.0,
+       "v41_scalar_n": 3753,
+       "v41_scalar_zero": 12,
+       "share_v41": 0.3,
+       "fails": false
+      },
+      "score2_without_alloc_rows": {
+       "gap_adj": 0.216,
+       "gap_adj_ci": [
+        0.093,
+        0.393
+       ],
+       "excl0": true,
+       "n_gap": 1374,
+       "n_q": 128,
+       "model_err_median": 3.0
+      }
+     },
+     "Astra 6.2": {
+      "source": "results/all-models/answers (effort minimal or provider default)",
+      "slug": "openai/gpt-6.2-astra",
+      "jobs": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388,
+       "alloc_rows_added": 128
+      },
+      "jobs_needed": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388
+      },
+      "date": "2026-11-17",
+      "family": "GPT",
+      "role": "newest of its line",
+      "v5_valid": 5864,
+      "v5_units": 5864,
+      "v41_valid": 1005,
+      "v41_units": 1005,
+      "setA_pairs": 1438,
+      "setA_rows": 1438,
+      "score1_ranked": true,
+      "score2_complete": true,
+      "pooled": {
+       "n": 5327,
+       "n_q": 480,
+       "mae": 7.54,
+       "flat_mae": 21.93,
+       "skill_flat": 65.6,
+       "skill_flat_ci": [
+        61.9,
+        69.2
+       ]
+      },
+      "v5": {
+       "n": 4356,
+       "n_q": 400,
+       "mae": 7.14,
+       "flat_mae": 21.07,
+       "skill_flat": 66.1,
+       "skill_flat_ci": [
+        61.9,
+        70.1
+       ]
+      },
+      "v41": {
+       "n": 971,
+       "n_q": 80,
+       "mae": 9.32,
+       "flat_mae": 25.81,
+       "skill_flat": 63.9,
+       "skill_flat_ci": [
+        53.4,
+        71.8
+       ]
+      },
+      "score2": {
+       "gap_adj": 0.293,
+       "gap_adj_ci": [
+        0.186,
+        0.426
+       ],
+       "excl0": true,
+       "n_gap": 1438,
+       "n_q": 137,
+       "model_err_median": 2.0
+      },
+      "paper_model": false,
+      "zero": {
+       "v5_numeric_n": 106,
+       "v5_numeric_zero": 0,
+       "share_v5": 0.0,
+       "v41_scalar_n": 3753,
+       "v41_scalar_zero": 26,
+       "share_v41": 0.7,
+       "fails": false
+      },
+      "score2_without_alloc_rows": {
+       "gap_adj": 0.283,
+       "gap_adj_ci": [
+        0.173,
+        0.411
+       ],
+       "excl0": true,
+       "n_gap": 1374,
+       "n_q": 128,
+       "model_err_median": 2.4
+      }
+     },
+     "Sol 6.2": {
+      "source": "results/all-models/answers (effort minimal or provider default)",
+      "slug": "openai/gpt-6.2-sol",
+      "jobs": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388,
+       "alloc_rows_added": 128
+      },
+      "jobs_needed": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388
+      },
+      "date": "2026-11-17",
+      "family": "GPT",
+      "role": "small / cheap tier",
+      "v5_valid": 5864,
+      "v5_units": 5864,
+      "v41_valid": 1005,
+      "v41_units": 1005,
+      "setA_pairs": 1438,
+      "setA_rows": 1438,
+      "score1_ranked": true,
+      "score2_complete": true,
+      "pooled": {
+       "n": 5327,
+       "n_q": 480,
+       "mae": 7.89,
+       "flat_mae": 21.93,
+       "skill_flat": 64.0,
+       "skill_flat_ci": [
+        59.8,
+        67.9
+       ]
+      },
+      "v5": {
+       "n": 4356,
+       "n_q": 400,
+       "mae": 7.17,
+       "flat_mae": 21.07,
+       "skill_flat": 66.0,
+       "skill_flat_ci": [
+        62.2,
+        69.7
+       ]
+      },
+      "v41": {
+       "n": 971,
+       "n_q": 80,
+       "mae": 11.12,
+       "flat_mae": 25.81,
+       "skill_flat": 56.9,
+       "skill_flat_ci": [
+        42.7,
+        68.0
+       ]
+      },
+      "score2": {
+       "gap_adj": 0.37,
+       "gap_adj_ci": [
+        0.215,
+        0.572
+       ],
+       "excl0": true,
+       "n_gap": 1438,
+       "n_q": 137,
+       "model_err_median": 2.03
+      },
+      "paper_model": false,
+      "zero": {
+       "v5_numeric_n": 106,
+       "v5_numeric_zero": 0,
+       "share_v5": 0.0,
+       "v41_scalar_n": 3753,
+       "v41_scalar_zero": 51,
+       "share_v41": 1.4,
+       "fails": false
+      },
+      "score2_without_alloc_rows": {
+       "gap_adj": 0.364,
+       "gap_adj_ci": [
+        0.208,
+        0.566
+       ],
+       "excl0": true,
+       "n_gap": 1374,
+       "n_q": 128,
+       "model_err_median": 2.52
+      }
+     },
+     "Qwen2.5 72B": {
+      "source": "results/all-models/answers (effort minimal or provider default)",
+      "slug": "qwen/qwen-2.5-72b-instruct",
+      "jobs": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388,
+       "alloc_rows_added": 128
+      },
+      "jobs_needed": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388
+      },
+      "date": "2024-09-18",
+      "family": "Qwen",
+      "role": "older generation",
+      "v5_valid": 5851,
+      "v5_units": 5864,
+      "v41_valid": 1005,
+      "v41_units": 1005,
+      "setA_pairs": 1438,
+      "setA_rows": 1438,
+      "score1_ranked": true,
+      "score2_complete": true,
+      "pooled": {
+       "n": 5327,
+       "n_q": 480,
+       "mae": 13.67,
+       "flat_mae": 21.93,
+       "skill_flat": 37.7,
+       "skill_flat_ci": [
+        30.8,
+        44.1
+       ]
+      },
+      "v5": {
+       "n": 4356,
+       "n_q": 400,
+       "mae": 12.39,
+       "flat_mae": 21.07,
+       "skill_flat": 41.2,
+       "skill_flat_ci": [
+        35.0,
+        46.9
+       ]
+      },
+      "v41": {
+       "n": 971,
+       "n_q": 80,
+       "mae": 19.43,
+       "flat_mae": 25.81,
+       "skill_flat": 24.7,
+       "skill_flat_ci": [
+        -0.6,
+        44.6
+       ]
+      },
+      "score2": {
+       "gap_adj": 0.131,
+       "gap_adj_ci": [
+        -0.032,
+        0.352
+       ],
+       "excl0": false,
+       "n_gap": 1438,
+       "n_q": 137,
+       "model_err_median": 9.0
+      },
+      "paper_model": false,
+      "zero": {
+       "v5_numeric_n": 106,
+       "v5_numeric_zero": 0,
+       "share_v5": 0.0,
+       "v41_scalar_n": 3753,
+       "v41_scalar_zero": 55,
+       "share_v41": 1.5,
+       "fails": false
+      },
+      "score2_without_alloc_rows": {
+       "gap_adj": 0.135,
+       "gap_adj_ci": [
+        -0.032,
+        0.355
+       ],
+       "excl0": false,
+       "n_gap": 1374,
+       "n_q": 128,
+       "model_err_median": 9.0
+      }
+     },
+     "Qwen3 235B": {
+      "source": "results/all-models/answers (effort minimal or provider default)",
+      "slug": "qwen/qwen3-235b-a22b-2507",
+      "jobs": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388,
+       "alloc_rows_added": 128
+      },
+      "jobs_needed": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388
+      },
+      "date": "2025-07-21",
+      "family": "Qwen",
+      "role": "older generation",
+      "v5_valid": 5851,
+      "v5_units": 5864,
+      "v41_valid": 1005,
+      "v41_units": 1005,
+      "setA_pairs": 1438,
+      "setA_rows": 1438,
+      "score1_ranked": true,
+      "score2_complete": true,
+      "pooled": {
+       "n": 5327,
+       "n_q": 480,
+       "mae": 15.3,
+       "flat_mae": 21.93,
+       "skill_flat": 30.2,
+       "skill_flat_ci": [
+        20.2,
+        38.8
+       ]
+      },
+      "v5": {
+       "n": 4356,
+       "n_q": 400,
+       "mae": 13.28,
+       "flat_mae": 21.07,
+       "skill_flat": 37.0,
+       "skill_flat_ci": [
+        29.8,
+        43.9
+       ]
+      },
+      "v41": {
+       "n": 971,
+       "n_q": 80,
+       "mae": 24.38,
+       "flat_mae": 25.81,
+       "skill_flat": 5.5,
+       "skill_flat_ci": [
+        -29.8,
+        33.5
+       ]
+      },
+      "score2": {
+       "gap_adj": 0.002,
+       "gap_adj_ci": [
+        -0.086,
+        0.093
+       ],
+       "excl0": false,
+       "n_gap": 1438,
+       "n_q": 137,
+       "model_err_median": 4.6
+      },
+      "paper_model": false,
+      "zero": {
+       "v5_numeric_n": 106,
+       "v5_numeric_zero": 0,
+       "share_v5": 0.0,
+       "v41_scalar_n": 3753,
+       "v41_scalar_zero": 68,
+       "share_v41": 1.8,
+       "fails": false
+      },
+      "score2_without_alloc_rows": {
+       "gap_adj": -0.002,
+       "gap_adj_ci": [
+        -0.092,
+        0.091
+       ],
+       "excl0": false,
+       "n_gap": 1374,
+       "n_q": 128,
+       "model_err_median": 4.97
+      }
+     },
+     "Qwen3.8 Max": {
+      "source": "results/all-models/answers (effort minimal or provider default)",
+      "slug": "qwen/qwen3.8-max-0902",
+      "jobs": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388,
+       "alloc_rows_added": 128
+      },
+      "jobs_needed": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388
+      },
+      "date": "2026-09-03",
+      "family": "Qwen",
+      "role": "older generation",
+      "v5_valid": 5864,
+      "v5_units": 5864,
+      "v41_valid": 1005,
+      "v41_units": 1005,
+      "setA_pairs": 1438,
+      "setA_rows": 1438,
+      "score1_ranked": true,
+      "score2_complete": true,
+      "pooled": {
+       "n": 5327,
+       "n_q": 480,
+       "mae": 11.01,
+       "flat_mae": 21.93,
+       "skill_flat": 49.8,
+       "skill_flat_ci": [
+        43.9,
+        54.8
+       ]
+      },
+      "v5": {
+       "n": 4356,
+       "n_q": 400,
+       "mae": 10.72,
+       "flat_mae": 21.07,
+       "skill_flat": 49.1,
+       "skill_flat_ci": [
+        42.5,
+        55.2
+       ]
+      },
+      "v41": {
+       "n": 971,
+       "n_q": 80,
+       "mae": 12.34,
+       "flat_mae": 25.81,
+       "skill_flat": 52.2,
+       "skill_flat_ci": [
+        38.2,
+        61.9
+       ]
+      },
+      "score2": {
+       "gap_adj": 0.207,
+       "gap_adj_ci": [
+        0.057,
+        0.401
+       ],
+       "excl0": true,
+       "n_gap": 1438,
+       "n_q": 137,
+       "model_err_median": 3.5
+      },
+      "paper_model": false,
+      "zero": {
+       "v5_numeric_n": 106,
+       "v5_numeric_zero": 0,
+       "share_v5": 0.0,
+       "v41_scalar_n": 3753,
+       "v41_scalar_zero": 73,
+       "share_v41": 1.9,
+       "fails": false
+      },
+      "score2_without_alloc_rows": {
+       "gap_adj": 0.203,
+       "gap_adj_ci": [
+        0.048,
+        0.399
+       ],
+       "excl0": true,
+       "n_gap": 1374,
+       "n_q": 128,
+       "model_err_median": 3.7
+      }
+     },
+     "Qwen4 Max": {
+      "source": "results/all-models/answers (effort minimal or provider default)",
+      "slug": "qwen/qwen4-max",
+      "jobs": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388,
+       "alloc_rows_added": 128
+      },
+      "jobs_needed": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388
+      },
+      "date": "2026-11-15",
+      "family": "Qwen",
+      "role": "newest of its line",
+      "v5_valid": 5864,
+      "v5_units": 5864,
+      "v41_valid": 1005,
+      "v41_units": 1005,
+      "setA_pairs": 1438,
+      "setA_rows": 1438,
+      "score1_ranked": true,
+      "score2_complete": true,
+      "pooled": {
+       "n": 5327,
+       "n_q": 480,
+       "mae": 10.3,
+       "flat_mae": 21.93,
+       "skill_flat": 53.0,
+       "skill_flat_ci": [
+        47.9,
+        57.4
+       ]
+      },
+      "v5": {
+       "n": 4356,
+       "n_q": 400,
+       "mae": 9.87,
+       "flat_mae": 21.07,
+       "skill_flat": 53.2,
+       "skill_flat_ci": [
+        47.6,
+        58.7
+       ]
+      },
+      "v41": {
+       "n": 971,
+       "n_q": 80,
+       "mae": 12.24,
+       "flat_mae": 25.81,
+       "skill_flat": 52.6,
+       "skill_flat_ci": [
+        41.7,
+        62.0
+       ]
+      },
+      "score2": {
+       "gap_adj": 0.233,
+       "gap_adj_ci": [
+        0.06,
+        0.432
+       ],
+       "excl0": true,
+       "n_gap": 1438,
+       "n_q": 137,
+       "model_err_median": 3.11
+      },
+      "paper_model": false,
+      "zero": {
+       "v5_numeric_n": 106,
+       "v5_numeric_zero": 0,
+       "share_v5": 0.0,
+       "v41_scalar_n": 3753,
+       "v41_scalar_zero": 48,
+       "share_v41": 1.3,
+       "fails": false
+      },
+      "score2_without_alloc_rows": {
+       "gap_adj": 0.218,
+       "gap_adj_ci": [
+        0.045,
+        0.41
+       ],
+       "excl0": true,
+       "n_gap": 1374,
+       "n_q": 128,
+       "model_err_median": 3.36
+      }
+     },
+     "Inkling": {
+      "source": "results/all-models/answers (effort minimal or provider default)",
+      "slug": "thinkingmachines/inkling",
+      "jobs": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388,
+       "alloc_rows_added": 128
+      },
+      "jobs_needed": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388
+      },
+      "date": "2026-07-17",
+      "family": "Inkling",
+      "role": "newest of its line",
+      "v5_valid": 5863,
+      "v5_units": 5864,
+      "v41_valid": 1005,
+      "v41_units": 1005,
+      "setA_pairs": 1438,
+      "setA_rows": 1438,
+      "score1_ranked": true,
+      "score2_complete": true,
+      "pooled": {
+       "n": 5327,
+       "n_q": 480,
+       "mae": 12.6,
+       "flat_mae": 21.93,
+       "skill_flat": 42.6,
+       "skill_flat_ci": [
+        35.4,
+        48.4
+       ]
+      },
+      "v5": {
+       "n": 4356,
+       "n_q": 400,
+       "mae": 12.48,
+       "flat_mae": 21.07,
+       "skill_flat": 40.8,
+       "skill_flat_ci": [
+        33.3,
+        48.0
+       ]
+      },
+      "v41": {
+       "n": 971,
+       "n_q": 80,
+       "mae": 13.12,
+       "flat_mae": 25.81,
+       "skill_flat": 49.2,
+       "skill_flat_ci": [
+        37.7,
+        58.1
+       ]
+      },
+      "score2": {
+       "gap_adj": 0.187,
+       "gap_adj_ci": [
+        0.056,
+        0.329
+       ],
+       "excl0": true,
+       "n_gap": 1438,
+       "n_q": 137,
+       "model_err_median": 3.27
+      },
+      "paper_model": false,
+      "zero": {
+       "v5_numeric_n": 106,
+       "v5_numeric_zero": 0,
+       "share_v5": 0.0,
+       "v41_scalar_n": 3753,
+       "v41_scalar_zero": 54,
+       "share_v41": 1.4,
+       "fails": false
+      },
+      "score2_without_alloc_rows": {
+       "gap_adj": 0.177,
+       "gap_adj_ci": [
+        0.041,
+        0.315
+       ],
+       "excl0": true,
+       "n_gap": 1374,
+       "n_q": 128,
+       "model_err_median": 3.59
+      }
+     },
+     "Grok 4.3": {
+      "source": "results/all-models/answers (effort minimal or provider default)",
+      "slug": "x-ai/grok-4.3",
+      "jobs": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388,
+       "alloc_rows_added": 128
+      },
+      "jobs_needed": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388
+      },
+      "date": "2026-04-30",
+      "family": "Grok",
+      "role": "older generation",
+      "v5_valid": 5850,
+      "v5_units": 5864,
+      "v41_valid": 1004,
+      "v41_units": 1005,
+      "setA_pairs": 1431,
+      "setA_rows": 1438,
+      "score1_ranked": true,
+      "score2_complete": true,
+      "pooled": {
+       "n": 5327,
+       "n_q": 480,
+       "mae": 10.69,
+       "flat_mae": 21.93,
+       "skill_flat": 51.3,
+       "skill_flat_ci": [
+        45.9,
+        56.3
+       ]
+      },
+      "v5": {
+       "n": 4356,
+       "n_q": 400,
+       "mae": 10.45,
+       "flat_mae": 21.07,
+       "skill_flat": 50.4,
+       "skill_flat_ci": [
+        44.5,
+        56.4
+       ]
+      },
+      "v41": {
+       "n": 971,
+       "n_q": 80,
+       "mae": 11.73,
+       "flat_mae": 25.81,
+       "skill_flat": 54.5,
+       "skill_flat_ci": [
+        42.3,
+        64.3
+       ]
+      },
+      "score2": {
+       "gap_adj": 0.255,
+       "gap_adj_ci": [
+        0.155,
+        0.394
+       ],
+       "excl0": true,
+       "n_gap": 1431,
+       "n_q": 136,
+       "model_err_median": 3.59
+      },
+      "paper_model": false,
+      "zero": {
+       "v5_numeric_n": 106,
+       "v5_numeric_zero": 0,
+       "share_v5": 0.0,
+       "v41_scalar_n": 3745,
+       "v41_scalar_zero": 77,
+       "share_v41": 2.1,
+       "fails": false
+      },
+      "score2_without_alloc_rows": {
+       "gap_adj": 0.239,
+       "gap_adj_ci": [
+        0.138,
+        0.373
+       ],
+       "excl0": true,
+       "n_gap": 1367,
+       "n_q": 127,
+       "model_err_median": 4.0
+      }
+     },
+     "GLM 5.3": {
+      "source": "results/all-models/answers (effort minimal or provider default)",
+      "slug": "z-ai/glm-5.3",
+      "jobs": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388,
+       "alloc_rows_added": 123
+      },
+      "jobs_needed": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388
+      },
+      "date": "2026-08-18",
+      "family": "GLM",
+      "role": "older generation",
+      "v5_valid": 5863,
+      "v5_units": 5864,
+      "v41_valid": 1005,
+      "v41_units": 1005,
+      "setA_pairs": 1433,
+      "setA_rows": 1438,
+      "score1_ranked": true,
+      "score2_complete": true,
+      "pooled": {
+       "n": 5327,
+       "n_q": 480,
+       "mae": 11.27,
+       "flat_mae": 21.93,
+       "skill_flat": 48.6,
+       "skill_flat_ci": [
+        42.9,
+        53.7
+       ]
+      },
+      "v5": {
+       "n": 4356,
+       "n_q": 400,
+       "mae": 10.55,
+       "flat_mae": 21.07,
+       "skill_flat": 49.9,
+       "skill_flat_ci": [
+        44.3,
+        55.6
+       ]
+      },
+      "v41": {
+       "n": 971,
+       "n_q": 80,
+       "mae": 14.49,
+       "flat_mae": 25.81,
+       "skill_flat": 43.9,
+       "skill_flat_ci": [
+        26.6,
+        57.1
+       ]
+      },
+      "score2": {
+       "gap_adj": 0.267,
+       "gap_adj_ci": [
+        0.1,
+        0.444
+       ],
+       "excl0": true,
+       "n_gap": 1433,
+       "n_q": 137,
+       "model_err_median": 4.0
+      },
+      "paper_model": false,
+      "zero": {
+       "v5_numeric_n": 106,
+       "v5_numeric_zero": 0,
+       "share_v5": 0.0,
+       "v41_scalar_n": 3753,
+       "v41_scalar_zero": 48,
+       "share_v41": 1.3,
+       "fails": false
+      },
+      "score2_without_alloc_rows": {
+       "gap_adj": 0.258,
+       "gap_adj_ci": [
+        0.089,
+        0.437
+       ],
+       "excl0": true,
+       "n_gap": 1374,
+       "n_q": 128,
+       "model_err_median": 4.2
+      }
+     },
+     "GLM 5.4": {
+      "source": "results/all-models/answers (effort minimal or provider default)",
+      "slug": "z-ai/glm-5.4",
+      "jobs": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388,
+       "alloc_rows_added": 90
+      },
+      "jobs_needed": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388
+      },
+      "date": "2026-12-01",
+      "family": "GLM",
+      "role": "newest of its line",
+      "v5_valid": 5863,
+      "v5_units": 5864,
+      "v41_valid": 1004,
+      "v41_units": 1005,
+      "setA_pairs": 1400,
+      "setA_rows": 1438,
+      "score1_ranked": true,
+      "score2_complete": true,
+      "pooled": {
+       "n": 5327,
+       "n_q": 480,
+       "mae": 10.8,
+       "flat_mae": 21.93,
+       "skill_flat": 50.8,
+       "skill_flat_ci": [
+        45.5,
+        55.5
+       ]
+      },
+      "v5": {
+       "n": 4356,
+       "n_q": 400,
+       "mae": 10.12,
+       "flat_mae": 21.07,
+       "skill_flat": 52.0,
+       "skill_flat_ci": [
+        46.6,
+        57.0
+       ]
+      },
+      "v41": {
+       "n": 971,
+       "n_q": 80,
+       "mae": 13.84,
+       "flat_mae": 25.81,
+       "skill_flat": 46.4,
+       "skill_flat_ci": [
+        30.9,
+        57.9
+       ]
+      },
+      "score2": {
+       "gap_adj": 0.381,
+       "gap_adj_ci": [
+        0.254,
+        0.513
+       ],
+       "excl0": true,
+       "n_gap": 1400,
+       "n_q": 137,
+       "model_err_median": 3.9
+      },
+      "paper_model": false,
+      "zero": {
+       "v5_numeric_n": 106,
+       "v5_numeric_zero": 0,
+       "share_v5": 0.0,
+       "v41_scalar_n": 3752,
+       "v41_scalar_zero": 28,
+       "share_v41": 0.7,
+       "fails": false
+      },
+      "score2_without_alloc_rows": {
+       "gap_adj": 0.374,
+       "gap_adj_ci": [
+        0.241,
+        0.505
+       ],
+       "excl0": true,
+       "n_gap": 1374,
+       "n_q": 128,
+       "model_err_median": 4.0
+      }
+     },
+     "Gemini 4 Carbon": {
+      "source": "paper",
+      "slug": null,
+      "v5_valid": 4681,
+      "v5_units": 5864,
+      "v41_valid": 962,
+      "v41_units": 1005,
+      "setA_pairs": 1001,
+      "setA_rows": 1438,
+      "score1_ranked": false,
+      "score2_complete": true,
+      "score2": {
+       "gap_adj": 0.249,
+       "gap_adj_ci": [
+        0.037,
+        0.416
+       ],
+       "excl0": true,
+       "n_gap": 1001,
+       "n_q": 97,
+       "model_err_median": 2.0,
+       "check_fig1": [
+        0.249,
+        [
+         0.037,
+         0.416
+        ]
+       ]
+      },
+      "paper_model": true,
+      "score2_without_alloc_rows": {
+       "gap_adj": 0.249,
+       "gap_adj_ci": [
+        0.037,
+        0.416
+       ],
+       "excl0": true,
+       "n_gap": 1001,
+       "n_q": 97,
+       "model_err_median": 2.0,
+       "check_fig1": [
+        0.249,
+        [
+         0.037,
+         0.416
+        ]
+       ]
+      }
+     },
+     "LFM2.5": {
+      "source": "paper",
+      "slug": null,
+      "v5_valid": 4836,
+      "v5_units": 5864,
+      "v41_valid": 986,
+      "v41_units": 1005,
+      "setA_pairs": 1384,
+      "setA_rows": 1438,
+      "score1_ranked": false,
+      "score2_complete": true,
+      "score2": {
+       "gap_adj": 0.106,
+       "gap_adj_ci": [
+        -0.068,
+        0.272
+       ],
+       "excl0": false,
+       "n_gap": 1384,
+       "n_q": 137,
+       "model_err_median": 9.2,
+       "check_fig1": [
+        0.106,
+        [
+         -0.068,
+         0.272
+        ]
+       ]
+      },
+      "paper_model": true,
+      "score2_without_alloc_rows": {
+       "gap_adj": 0.106,
+       "gap_adj_ci": [
+        -0.068,
+        0.272
+       ],
+       "excl0": false,
+       "n_gap": 1384,
+       "n_q": 137,
+       "model_err_median": 9.2,
+       "check_fig1": [
+        0.106,
+        [
+         -0.068,
+         0.272
+        ]
+       ]
+      }
+     },
+     "Nemotron": {
+      "source": "paper",
+      "slug": null,
+      "v5_valid": 5671,
+      "v5_units": 5864,
+      "v41_valid": 205,
+      "v41_units": 1005,
+      "setA_pairs": 675,
+      "setA_rows": 1438,
+      "score1_ranked": false,
+      "score2_complete": true,
+      "score2": {
+       "gap_adj": 0.105,
+       "gap_adj_ci": [
+        -0.037,
+        0.264
+       ],
+       "excl0": false,
+       "n_gap": 675,
+       "n_q": 95,
+       "model_err_median": 5.7,
+       "check_fig1": [
+        0.105,
+        [
+         -0.037,
+         0.264
+        ]
+       ]
+      },
+      "paper_model": true,
+      "score2_without_alloc_rows": {
+       "gap_adj": 0.105,
+       "gap_adj_ci": [
+        -0.037,
+        0.264
+       ],
+       "excl0": false,
+       "n_gap": 675,
+       "n_q": 95,
+       "model_err_median": 5.7,
+       "check_fig1": [
+        0.105,
+        [
+         -0.037,
+         0.264
+        ]
+       ]
+      }
+     },
+     "anthropic/claude-fable-5.2": {
+      "source": "results/all-models/answers (effort minimal or provider default)",
+      "slug": "anthropic/claude-fable-5.2",
+      "jobs": {
+       "v5p": 4,
+       "alloc_rows_added": 0
+      },
+      "jobs_needed": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388
+      },
+      "date": "2026-11-09",
+      "family": "Claude",
+      "role": "newest of its line",
+      "v5_valid": 4,
+      "v5_units": 5864,
+      "v41_valid": 0,
+      "v41_units": 1005,
+      "setA_pairs": 0,
+      "setA_rows": 1438,
+      "score1_ranked": false,
+      "score2_complete": false,
+      "paper_model": false,
+      "zero": {
+       "v5_numeric_n": 0,
+       "v5_numeric_zero": 0,
+       "share_v5": 0.0,
+       "v41_scalar_n": 0,
+       "v41_scalar_zero": 0,
+       "share_v41": 0.0,
+       "fails": false
+      }
+     },
+     "anthropic/claude-opus-5": {
+      "source": "results/all-models/answers (effort minimal or provider default)",
+      "slug": "anthropic/claude-opus-5",
+      "jobs": {
+       "v5p": 3915,
+       "alloc_rows_added": 0
+      },
+      "jobs_needed": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388
+      },
+      "date": "2026-07-24",
+      "family": "Claude",
+      "role": "older generation",
+      "v5_valid": 3945,
+      "v5_units": 5864,
+      "v41_valid": 0,
+      "v41_units": 1005,
+      "setA_pairs": 0,
+      "setA_rows": 1438,
+      "score1_ranked": false,
+      "score2_complete": false,
+      "paper_model": false,
+      "zero": {
+       "v5_numeric_n": 53,
+       "v5_numeric_zero": 0,
+       "share_v5": 0.0,
+       "v41_scalar_n": 0,
+       "v41_scalar_zero": 0,
+       "share_v41": 0.0,
+       "fails": false
+      }
+     },
+     "anthropic/claude-sonnet-5.5": {
+      "source": "results/all-models/answers (effort minimal or provider default)",
+      "slug": "anthropic/claude-sonnet-5.5",
+      "jobs": {
+       "v5p": 1314,
+       "alloc_rows_added": 0
+      },
+      "jobs_needed": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388
+      },
+      "date": "2026-09-28",
+      "family": "Claude",
+      "role": "older generation",
+      "v5_valid": 1336,
+      "v5_units": 5864,
+      "v41_valid": 0,
+      "v41_units": 1005,
+      "setA_pairs": 0,
+      "setA_rows": 1438,
+      "score1_ranked": false,
+      "score2_complete": false,
+      "paper_model": false,
+      "zero": {
+       "v5_numeric_n": 53,
+       "v5_numeric_zero": 0,
+       "share_v5": 0.0,
+       "v41_scalar_n": 0,
+       "v41_scalar_zero": 0,
+       "share_v41": 0.0,
+       "fails": false
+      }
+     },
+     "openai/gpt-5.5": {
+      "source": "results/all-models/answers (effort minimal or provider default)",
+      "slug": "openai/gpt-5.5",
+      "jobs": {
+       "v5p": 4870,
+       "alloc_rows_added": 0
+      },
+      "jobs_needed": {
+       "v5p": 5834,
+       "v41p": 1005,
+       "plain": 1234,
+       "people": 1388
+      },
+      "date": "2026-04-24",
+      "family": "GPT",
+      "role": "older generation",
+      "v5_valid": 4900,
+      "v5_units": 5864,
+      "v41_valid": 0,
+      "v41_units": 1005,
+      "setA_pairs": 0,
+      "setA_rows": 1438,
+      "score1_ranked": false,
+      "score2_complete": false,
+      "paper_model": false,
+      "zero": {
+       "v5_numeric_n": 53,
+       "v5_numeric_zero": 0,
+       "share_v5": 0.0,
+       "v41_scalar_n": 0,
+       "v41_scalar_zero": 0,
+       "share_v41": 0.0,
+       "fails": false
+      }
+     }
+    }
+   }
+  }
+ }
+}

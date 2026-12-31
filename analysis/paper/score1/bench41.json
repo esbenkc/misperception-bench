@@ -1,0 +1,833 @@
+{
+ "source": "v4.1 (analysis/v4.1/code loader, repeat 1) + v5 (bench.py loader, repeat 1)",
+ "prompt": "predict",
+ "models": {
+  "Opus 5.5": {
+   "v41": {
+    "n": 993,
+    "n_q": 89,
+    "mae": 9.23,
+    "flat_mae": 25.86,
+    "skill_flat": 64.3,
+    "skill_flat_ci": [
+     55.3,
+     71.8
+    ]
+   },
+   "pooled": {
+    "n": 6541,
+    "n_q": 508,
+    "mae": 7.3,
+    "flat_mae": 21.42,
+    "skill_flat": 65.9,
+    "skill_flat_ci": [
+     62.6,
+     69.0
+    ]
+   },
+   "v5_check": 66.3,
+   "mean_of_releases": 65.3,
+   "v41_with_climate": {
+    "n": 1917,
+    "n_q": 115,
+    "mae": 9.4,
+    "flat_mae": 26.88,
+    "skill_flat": 65.0,
+    "skill_flat_ci": [
+     56.7,
+     71.5
+    ]
+   }
+  },
+  "Astra 6.3": {
+   "v41": {
+    "n": 993,
+    "n_q": 89,
+    "mae": 9.12,
+    "flat_mae": 25.86,
+    "skill_flat": 64.7,
+    "skill_flat_ci": [
+     55.0,
+     72.0
+    ]
+   },
+   "pooled": {
+    "n": 6541,
+    "n_q": 508,
+    "mae": 7.45,
+    "flat_mae": 21.42,
+    "skill_flat": 65.2,
+    "skill_flat_ci": [
+     61.6,
+     68.7
+    ]
+   },
+   "v5_check": 65.4,
+   "mean_of_releases": 65.0,
+   "v41_with_climate": {
+    "n": 1917,
+    "n_q": 115,
+    "mae": 9.72,
+    "flat_mae": 26.88,
+    "skill_flat": 63.8,
+    "skill_flat_ci": [
+     54.2,
+     72.6
+    ]
+   }
+  },
+  "Gemini 4 Carbon": {
+   "v41": {
+    "ranked": false,
+    "own": {
+     "n": 962,
+     "n_q": 68,
+     "mae": 8.65,
+     "flat_mae": 25.81,
+     "skill_flat": 66.5,
+     "skill_flat_ci": [
+      56.1,
+      75.0
+     ]
+    },
+    "same_units": {
+     "Gemini 4 Carbon": {
+      "n": 950,
+      "mae": 8.61
+     },
+     "Opus 5.5": {
+      "n": 950,
+      "mae": 9.19
+     },
+     "Astra 6.3": {
+      "n": 950,
+      "mae": 9.21
+     },
+     "Gemini 4 Argon": {
+      "n": 950,
+      "mae": 10.3
+     },
+     "GLM": {
+      "n": 950,
+      "mae": 15.05
+     },
+     "DeepSeek": {
+      "n": 950,
+      "mae": 20.05
+     },
+     "gpt-oss-120B": {
+      "n": 950,
+      "mae": 22.99
+     },
+     "gpt-oss-20B": {
+      "n": 950,
+      "mae": 23.39
+     },
+     "Qwen4": {
+      "n": 950,
+      "mae": 24.96
+     },
+     "SEA-LION": {
+      "n": 950,
+      "mae": 28.3
+     }
+    }
+   },
+   "v41_with_climate": {
+    "ranked": false,
+    "own": {
+     "n": 1901,
+     "n_q": 94,
+     "mae": 9.07,
+     "flat_mae": 26.99,
+     "skill_flat": 66.4,
+     "skill_flat_ci": [
+      57.9,
+      73.1
+     ]
+    },
+    "same_units": {
+     "Gemini 4 Carbon": {
+      "n": 1874,
+      "mae": 9.07
+     },
+     "Opus 5.5": {
+      "n": 1874,
+      "mae": 9.39
+     },
+     "Astra 6.3": {
+      "n": 1874,
+      "mae": 9.78
+     },
+     "Gemini 4 Argon": {
+      "n": 1874,
+      "mae": 9.79
+     },
+     "GLM": {
+      "n": 1874,
+      "mae": 14.86
+     },
+     "DeepSeek": {
+      "n": 1874,
+      "mae": 18.73
+     },
+     "gpt-oss-120B": {
+      "n": 1874,
+      "mae": 22.55
+     },
+     "gpt-oss-20B": {
+      "n": 1874,
+      "mae": 23.82
+     },
+     "Qwen4": {
+      "n": 1874,
+      "mae": 22.91
+     },
+     "SEA-LION": {
+      "n": 1874,
+      "mae": 25.25
+     }
+    }
+   }
+  },
+  "Gemini 4 Argon": {
+   "v41": {
+    "n": 993,
+    "n_q": 89,
+    "mae": 10.28,
+    "flat_mae": 25.86,
+    "skill_flat": 60.3,
+    "skill_flat_ci": [
+     49.5,
+     68.7
+    ]
+   },
+   "pooled": {
+    "n": 6541,
+    "n_q": 508,
+    "mae": 7.3,
+    "flat_mae": 21.42,
+    "skill_flat": 65.9,
+    "skill_flat_ci": [
+     62.5,
+     69.1
+    ]
+   },
+   "v5_check": 67.2,
+   "mean_of_releases": 63.7,
+   "v41_with_climate": {
+    "n": 1917,
+    "n_q": 115,
+    "mae": 9.79,
+    "flat_mae": 26.88,
+    "skill_flat": 63.6,
+    "skill_flat_ci": [
+     55.0,
+     70.7
+    ]
+   }
+  },
+  "GLM": {
+   "v41": {
+    "n": 993,
+    "n_q": 89,
+    "mae": 15.07,
+    "flat_mae": 25.86,
+    "skill_flat": 41.7,
+    "skill_flat_ci": [
+     24.9,
+     53.9
+    ]
+   },
+   "pooled": {
+    "n": 6541,
+    "n_q": 508,
+    "mae": 11.99,
+    "flat_mae": 21.42,
+    "skill_flat": 44.0,
+    "skill_flat_ci": [
+     38.4,
+     49.3
+    ]
+   },
+   "v5_check": 44.6,
+   "mean_of_releases": 43.1,
+   "v41_with_climate": {
+    "n": 1917,
+    "n_q": 115,
+    "mae": 14.88,
+    "flat_mae": 26.88,
+    "skill_flat": 44.6,
+    "skill_flat_ci": [
+     31.3,
+     55.6
+    ]
+   }
+  },
+  "DeepSeek": {
+   "v41": {
+    "n": 993,
+    "n_q": 89,
+    "mae": 19.9,
+    "flat_mae": 25.86,
+    "skill_flat": 23.1,
+    "skill_flat_ci": [
+     0.5,
+     42.6
+    ]
+   },
+   "pooled": {
+    "n": 6541,
+    "n_q": 508,
+    "mae": 12.44,
+    "flat_mae": 21.42,
+    "skill_flat": 41.9,
+    "skill_flat_ci": [
+     35.3,
+     47.6
+    ]
+   },
+   "v5_check": 46.2,
+   "mean_of_releases": 34.6,
+   "v41_with_climate": {
+    "n": 1917,
+    "n_q": 115,
+    "mae": 18.68,
+    "flat_mae": 26.88,
+    "skill_flat": 30.5,
+    "skill_flat_ci": [
+     12.8,
+     44.9
+    ]
+   }
+  },
+  "gpt-oss-120B": {
+   "v41": {
+    "n": 993,
+    "n_q": 89,
+    "mae": 22.76,
+    "flat_mae": 25.86,
+    "skill_flat": 12.0,
+    "skill_flat_ci": [
+     -14.0,
+     34.4
+    ]
+   },
+   "pooled": {
+    "n": 6541,
+    "n_q": 508,
+    "mae": 17.77,
+    "flat_mae": 21.42,
+    "skill_flat": 17.0,
+    "skill_flat_ci": [
+     10.5,
+     23.0
+    ]
+   },
+   "v5_check": 18.2,
+   "mean_of_releases": 15.1,
+   "v41_with_climate": {
+    "n": 1917,
+    "n_q": 115,
+    "mae": 22.45,
+    "flat_mae": 26.88,
+    "skill_flat": 16.5,
+    "skill_flat_ci": [
+     -3.8,
+     32.4
+    ]
+   }
+  },
+  "gpt-oss-20B": {
+   "v41": {
+    "n": 993,
+    "n_q": 89,
+    "mae": 23.43,
+    "flat_mae": 25.86,
+    "skill_flat": 9.4,
+    "skill_flat_ci": [
+     -19.6,
+     30.2
+    ]
+   },
+   "pooled": {
+    "n": 6541,
+    "n_q": 508,
+    "mae": 17.59,
+    "flat_mae": 21.42,
+    "skill_flat": 17.9,
+    "skill_flat_ci": [
+     10.7,
+     24.3
+    ]
+   },
+   "v5_check": 19.8,
+   "mean_of_releases": 14.6,
+   "v41_with_climate": {
+    "n": 1917,
+    "n_q": 115,
+    "mae": 23.82,
+    "flat_mae": 26.88,
+    "skill_flat": 11.4,
+    "skill_flat_ci": [
+     -5.7,
+     26.0
+    ]
+   }
+  },
+  "Qwen4": {
+   "v41": {
+    "n": 993,
+    "n_q": 89,
+    "mae": 24.78,
+    "flat_mae": 25.86,
+    "skill_flat": 4.2,
+    "skill_flat_ci": [
+     -25.1,
+     27.2
+    ]
+   },
+   "pooled": {
+    "n": 6541,
+    "n_q": 508,
+    "mae": 18.14,
+    "flat_mae": 21.42,
+    "skill_flat": 15.3,
+    "skill_flat_ci": [
+     7.2,
+     22.5
+    ]
+   },
+   "v5_check": 17.8,
+   "mean_of_releases": 11.0,
+   "v41_with_climate": {
+    "n": 1917,
+    "n_q": 115,
+    "mae": 22.86,
+    "flat_mae": 26.88,
+    "skill_flat": 14.9,
+    "skill_flat_ci": [
+     -6.1,
+     33.2
+    ]
+   }
+  },
+  "SEA-LION": {
+   "v41": {
+    "n": 993,
+    "n_q": 89,
+    "mae": 27.82,
+    "flat_mae": 25.86,
+    "skill_flat": -7.6,
+    "skill_flat_ci": [
+     -47.6,
+     23.8
+    ]
+   },
+   "pooled": {
+    "n": 6541,
+    "n_q": 508,
+    "mae": 20.99,
+    "flat_mae": 21.42,
+    "skill_flat": 2.0,
+    "skill_flat_ci": [
+     -7.7,
+     11.3
+    ]
+   },
+   "v5_check": 4.2,
+   "mean_of_releases": -1.7,
+   "v41_with_climate": {
+    "n": 1917,
+    "n_q": 115,
+    "mae": 25.07,
+    "flat_mae": 26.88,
+    "skill_flat": 6.7,
+    "skill_flat_ci": [
+     -22.3,
+     29.2
+    ]
+   }
+  },
+  "LFM2.5": {
+   "v41": {
+    "ranked": false,
+    "own": {
+     "n": 986,
+     "n_q": 89,
+     "mae": 19.2,
+     "flat_mae": 26.01,
+     "skill_flat": 26.2,
+     "skill_flat_ci": [
+      0.9,
+      45.8
+     ]
+    },
+    "same_units": {
+     "LFM2.5": {
+      "n": 974,
+      "mae": 19.15
+     },
+     "Opus 5.5": {
+      "n": 974,
+      "mae": 9.16
+     },
+     "Astra 6.3": {
+      "n": 974,
+      "mae": 8.98
+     },
+     "Gemini 4 Argon": {
+      "n": 974,
+      "mae": 10.21
+     },
+     "GLM": {
+      "n": 974,
+      "mae": 15.07
+     },
+     "DeepSeek": {
+      "n": 974,
+      "mae": 20.03
+     },
+     "gpt-oss-120B": {
+      "n": 974,
+      "mae": 22.89
+     },
+     "gpt-oss-20B": {
+      "n": 974,
+      "mae": 23.58
+     },
+     "Qwen4": {
+      "n": 974,
+      "mae": 24.74
+     },
+     "SEA-LION": {
+      "n": 974,
+      "mae": 27.89
+     }
+    }
+   },
+   "v41_with_climate": {
+    "ranked": false,
+    "own": {
+     "n": 1818,
+     "n_q": 115,
+     "mae": 28.12,
+     "flat_mae": 27.25,
+     "skill_flat": -3.2,
+     "skill_flat_ci": [
+      -24.2,
+      19.0
+     ]
+    },
+    "same_units": {
+     "LFM2.5": {
+      "n": 1791,
+      "mae": 27.92
+     },
+     "Opus 5.5": {
+      "n": 1791,
+      "mae": 9.45
+     },
+     "Astra 6.3": {
+      "n": 1791,
+      "mae": 9.67
+     },
+     "Gemini 4 Argon": {
+      "n": 1791,
+      "mae": 9.91
+     },
+     "GLM": {
+      "n": 1791,
+      "mae": 15.04
+     },
+     "DeepSeek": {
+      "n": 1791,
+      "mae": 18.85
+     },
+     "gpt-oss-120B": {
+      "n": 1791,
+      "mae": 22.54
+     },
+     "gpt-oss-20B": {
+      "n": 1791,
+      "mae": 23.99
+     },
+     "Qwen4": {
+      "n": 1791,
+      "mae": 22.87
+     },
+     "SEA-LION": {
+      "n": 1791,
+      "mae": 25.37
+     }
+    }
+   }
+  },
+  "Nemotron": {
+   "v41": {
+    "ranked": false,
+    "own": {
+     "n": 205,
+     "n_q": 18,
+     "mae": 18.15,
+     "flat_mae": 40.67,
+     "skill_flat": 55.4,
+     "skill_flat_ci": [
+      40.1,
+      64.3
+     ]
+    },
+    "same_units": {
+     "Nemotron": {
+      "n": 205,
+      "mae": 18.15
+     },
+     "Opus 5.5": {
+      "n": 205,
+      "mae": 7.04
+     },
+     "Astra 6.3": {
+      "n": 205,
+      "mae": 7.1
+     },
+     "Gemini 4 Argon": {
+      "n": 205,
+      "mae": 7.52
+     },
+     "GLM": {
+      "n": 205,
+      "mae": 12.21
+     },
+     "DeepSeek": {
+      "n": 205,
+      "mae": 12.65
+     },
+     "gpt-oss-120B": {
+      "n": 205,
+      "mae": 14.66
+     },
+     "gpt-oss-20B": {
+      "n": 205,
+      "mae": 14.48
+     },
+     "Qwen4": {
+      "n": 205,
+      "mae": 16.12
+     },
+     "SEA-LION": {
+      "n": 205,
+      "mae": 12.93
+     }
+    }
+   },
+   "v41_with_climate": {
+    "ranked": false,
+    "own": {
+     "n": 270,
+     "n_q": 24,
+     "mae": 19.27,
+     "flat_mae": 41.5,
+     "skill_flat": 53.6,
+     "skill_flat_ci": [
+      43.2,
+      61.9
+     ]
+    },
+    "same_units": {
+     "Nemotron": {
+      "n": 269,
+      "mae": 19.31
+     },
+     "Opus 5.5": {
+      "n": 269,
+      "mae": 7.04
+     },
+     "Astra 6.3": {
+      "n": 269,
+      "mae": 7.34
+     },
+     "Gemini 4 Argon": {
+      "n": 269,
+      "mae": 7.71
+     },
+     "GLM": {
+      "n": 269,
+      "mae": 11.41
+     },
+     "DeepSeek": {
+      "n": 269,
+      "mae": 14.91
+     },
+     "gpt-oss-120B": {
+      "n": 269,
+      "mae": 16.94
+     },
+     "gpt-oss-20B": {
+      "n": 269,
+      "mae": 16.96
+     },
+     "Qwen4": {
+      "n": 269,
+      "mae": 14.81
+     },
+     "SEA-LION": {
+      "n": 269,
+      "mae": 12.86
+     }
+    }
+   }
+  }
+ },
+ "v41_units": {
+  "scorable": 1005,
+  "common": 993,
+  "questions": 89,
+  "surveys": 9,
+  "countries": 97,
+  "types": {
+   "Statistical belief / Multiple choice": 66,
+   "Conspiracy belief / Ordinal scale": 39,
+   "Factual knowledge / Multiple choice": 132,
+   "Factual knowledge / Binary": 637,
+   "Statistical belief / Ordinal scale": 10,
+   "Statistical belief / Binary": 4,
+   "Factual knowledge / Number": 95,
+   "Factual knowledge / Ordinal scale": 10
+  },
+  "flat_values": {
+   "33.3": 745,
+   "40.0": 49,
+   "14.3": 26,
+   "16.7": 7,
+   "10.0": 4,
+   "8.3": 1,
+   "28.6": 1,
+   "20.0": 1,
+   "25.0": 60,
+   "11.1": 2,
+   "50.0": 97
+  },
+  "coverage": {
+   "Opus 5.5": 1005,
+   "Astra 6.3": 1005,
+   "Gemini 4 Carbon": 962,
+   "Gemini 4 Argon": 999,
+   "GLM": 1005,
+   "DeepSeek": 1005,
+   "gpt-oss-120B": 1004,
+   "gpt-oss-20B": 1005,
+   "Qwen4": 1000,
+   "SEA-LION": 1005,
+   "LFM2.5": 986,
+   "Nemotron": 205
+  }
+ },
+ "v41_other_country": {
+  "n": 953,
+  "n_q": 49,
+  "mae": 11.46,
+  "model_mae_same_units": {
+   "Opus 5.5": 9.25,
+   "Astra 6.3": 9.28,
+   "Gemini 4 Argon": 10.36,
+   "GLM": 15.02,
+   "DeepSeek": 19.94,
+   "gpt-oss-120B": 22.85,
+   "gpt-oss-20B": 23.32,
+   "Qwen4": 24.86,
+   "SEA-LION": 28.14
+  }
+ },
+ "v41_with_climate_units": {
+  "scorable": 1944,
+  "common": 1917,
+  "questions": 115,
+  "surveys": 13,
+  "countries": 145,
+  "types": {
+   "Statistical belief / Multiple choice": 66,
+   "Conspiracy belief / Ordinal scale": 39,
+   "Factual knowledge / Multiple choice": 509,
+   "Factual knowledge / Binary": 853,
+   "Statistical belief / Ordinal scale": 10,
+   "Statistical belief / Binary": 4,
+   "Factual knowledge / Number": 95,
+   "Factual knowledge / Ordinal scale": 90,
+   "Factual knowledge / Multi-select": 251
+  },
+  "flat_values": {
+   "33.3": 1121,
+   "40.0": 49,
+   "14.3": 26,
+   "16.7": 7,
+   "10.0": 4,
+   "8.3": 1,
+   "28.6": 1,
+   "20.0": 108,
+   "25.0": 60,
+   "11.1": 2,
+   "50.0": 518,
+   "60.0": 20
+  },
+  "coverage": {
+   "Opus 5.5": 1944,
+   "Astra 6.3": 1944,
+   "Gemini 4 Carbon": 1901,
+   "Gemini 4 Argon": 1938,
+   "GLM": 1944,
+   "DeepSeek": 1944,
+   "gpt-oss-120B": 1937,
+   "gpt-oss-20B": 1935,
+   "Qwen4": 1939,
+   "SEA-LION": 1944,
+   "LFM2.5": 1818,
+   "Nemotron": 270
+  }
+ },
+ "rank": {
+  "v5": [
+   "Gemini 4 Argon",
+   "Opus 5.5",
+   "Astra 6.3",
+   "DeepSeek",
+   "GLM",
+   "gpt-oss-20B",
+   "gpt-oss-120B",
+   "Qwen4",
+   "SEA-LION"
+  ],
+  "v41": [
+   "Astra 6.3",
+   "Opus 5.5",
+   "Gemini 4 Argon",
+   "GLM",
+   "DeepSeek",
+   "gpt-oss-120B",
+   "gpt-oss-20B",
+   "Qwen4",
+   "SEA-LION"
+  ],
+  "pooled": [
+   "Opus 5.5",
+   "Gemini 4 Argon",
+   "Astra 6.3",
+   "GLM",
+   "DeepSeek",
+   "gpt-oss-20B",
+   "gpt-oss-120B",
+   "Qwen4",
+   "SEA-LION"
+  ],
+  "v41_by_raw_error": [
+   "Astra 6.3",
+   "Opus 5.5",
+   "Gemini 4 Argon",
+   "GLM",
+   "DeepSeek",
+   "gpt-oss-120B",
+   "gpt-oss-20B",
+   "Qwen4",
+   "SEA-LION"
+  ]
+ }
+}

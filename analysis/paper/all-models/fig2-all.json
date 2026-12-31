@@ -1,0 +1,821 @@
+{
+ "what": "Figure 2 data: Score 1 (pooled skill, null when not ranked) against Score 2 (adjusted gap slope)",
+ "rows": [
+  {
+   "name": "Opus 5.5",
+   "slug": null,
+   "paper_model": true,
+   "family": null,
+   "ranked": true,
+   "skill": 67.5,
+   "gap_adj": 0.297,
+   "gap_adj_ci": [
+    0.149,
+    0.49
+   ],
+   "excl0": true,
+   "n_gap": 1374,
+   "n_q": 135
+  },
+  {
+   "name": "Astra 6.3",
+   "slug": null,
+   "paper_model": true,
+   "family": null,
+   "ranked": true,
+   "skill": 66.2,
+   "gap_adj": 0.423,
+   "gap_adj_ci": [
+    0.293,
+    0.587
+   ],
+   "excl0": true,
+   "n_gap": 1374,
+   "n_q": 135
+  },
+  {
+   "name": "Gemini 4 Argon",
+   "slug": null,
+   "paper_model": true,
+   "family": null,
+   "ranked": true,
+   "skill": 67.1,
+   "gap_adj": 0.24,
+   "gap_adj_ci": [
+    0.037,
+    0.51
+   ],
+   "excl0": true,
+   "n_gap": 1357,
+   "n_q": 135
+  },
+  {
+   "name": "GLM",
+   "slug": null,
+   "paper_model": true,
+   "family": null,
+   "ranked": true,
+   "skill": 46.2,
+   "gap_adj": 0.286,
+   "gap_adj_ci": [
+    0.157,
+    0.438
+   ],
+   "excl0": true,
+   "n_gap": 1436,
+   "n_q": 136
+  },
+  {
+   "name": "DeepSeek",
+   "slug": null,
+   "paper_model": true,
+   "family": null,
+   "ranked": true,
+   "skill": 42.6,
+   "gap_adj": 0.16,
+   "gap_adj_ci": [
+    -0.101,
+    0.449
+   ],
+   "excl0": false,
+   "n_gap": 1438,
+   "n_q": 137
+  },
+  {
+   "name": "gpt-oss-120B",
+   "slug": null,
+   "paper_model": true,
+   "family": null,
+   "ranked": true,
+   "skill": 18.9,
+   "gap_adj": 0.03,
+   "gap_adj_ci": [
+    -0.095,
+    0.173
+   ],
+   "excl0": false,
+   "n_gap": 1427,
+   "n_q": 137
+  },
+  {
+   "name": "gpt-oss-20B",
+   "slug": null,
+   "paper_model": true,
+   "family": null,
+   "ranked": true,
+   "skill": 19.8,
+   "gap_adj": 0.042,
+   "gap_adj_ci": [
+    -0.197,
+    0.306
+   ],
+   "excl0": false,
+   "n_gap": 1433,
+   "n_q": 137
+  },
+  {
+   "name": "Qwen4",
+   "slug": null,
+   "paper_model": true,
+   "family": null,
+   "ranked": true,
+   "skill": 17.0,
+   "gap_adj": -0.051,
+   "gap_adj_ci": [
+    -0.128,
+    0.077
+   ],
+   "excl0": false,
+   "n_gap": 1436,
+   "n_q": 137
+  },
+  {
+   "name": "SEA-LION",
+   "slug": null,
+   "paper_model": true,
+   "family": null,
+   "ranked": true,
+   "skill": 3.1,
+   "gap_adj": 0.151,
+   "gap_adj_ci": [
+    -0.036,
+    0.355
+   ],
+   "excl0": false,
+   "n_gap": 1398,
+   "n_q": 132
+  },
+  {
+   "name": "Haiku 4.5",
+   "slug": "anthropic/claude-haiku-4.5",
+   "paper_model": false,
+   "family": "Claude",
+   "ranked": true,
+   "skill": 40.2,
+   "gap_adj": 0.293,
+   "gap_adj_ci": [
+    0.137,
+    0.46
+   ],
+   "excl0": true,
+   "n_gap": 1384,
+   "n_q": 133
+  },
+  {
+   "name": "Haiku 5.5",
+   "slug": "anthropic/claude-haiku-5.5",
+   "paper_model": false,
+   "family": "Claude",
+   "ranked": true,
+   "skill": 48.4,
+   "gap_adj": 0.249,
+   "gap_adj_ci": [
+    0.165,
+    0.351
+   ],
+   "excl0": true,
+   "n_gap": 1437,
+   "n_q": 136
+  },
+  {
+   "name": "Opus 4.5",
+   "slug": "anthropic/claude-opus-4.5",
+   "paper_model": false,
+   "family": "Claude",
+   "ranked": true,
+   "skill": 54.2,
+   "gap_adj": 0.207,
+   "gap_adj_ci": [
+    0.053,
+    0.417
+   ],
+   "excl0": true,
+   "n_gap": 1438,
+   "n_q": 137
+  },
+  {
+   "name": "Opus 4.8",
+   "slug": "anthropic/claude-opus-4.8",
+   "paper_model": false,
+   "family": "Claude",
+   "ranked": true,
+   "skill": 57.6,
+   "gap_adj": 0.314,
+   "gap_adj_ci": [
+    0.013,
+    0.658
+   ],
+   "excl0": true,
+   "n_gap": 1438,
+   "n_q": 137
+  },
+  {
+   "name": "Opus 5.6",
+   "slug": "anthropic/claude-opus-5.6",
+   "paper_model": false,
+   "family": "Claude",
+   "ranked": true,
+   "skill": 71.6,
+   "gap_adj": 0.282,
+   "gap_adj_ci": [
+    0.175,
+    0.441
+   ],
+   "excl0": true,
+   "n_gap": 1438,
+   "n_q": 137
+  },
+  {
+   "name": "Sonnet 4.5",
+   "slug": "anthropic/claude-sonnet-4.5",
+   "paper_model": false,
+   "family": "Claude",
+   "ranked": true,
+   "skill": 54.3,
+   "gap_adj": 0.329,
+   "gap_adj_ci": [
+    0.201,
+    0.517
+   ],
+   "excl0": true,
+   "n_gap": 1229,
+   "n_q": 124
+  },
+  {
+   "name": "DeepSeek V3 (0324)",
+   "slug": "deepseek/deepseek-chat-v3-0324",
+   "paper_model": false,
+   "family": "DeepSeek",
+   "ranked": true,
+   "skill": 43.3,
+   "gap_adj": 0.056,
+   "gap_adj_ci": [
+    -0.026,
+    0.134
+   ],
+   "excl0": false,
+   "n_gap": 1374,
+   "n_q": 128
+  },
+  {
+   "name": "Gemini 2.5 Flash-Lite",
+   "slug": "google/gemini-2.5-flash-lite",
+   "paper_model": false,
+   "family": "Gemini",
+   "ranked": true,
+   "skill": 32.0,
+   "gap_adj": 0.26,
+   "gap_adj_ci": [
+    0.113,
+    0.414
+   ],
+   "excl0": true,
+   "n_gap": 1362,
+   "n_q": 126
+  },
+  {
+   "name": "Gemini 3.5 Flash",
+   "slug": "google/gemini-3.5-flash",
+   "paper_model": false,
+   "family": "Gemini",
+   "ranked": true,
+   "skill": 51.6,
+   "gap_adj": 0.315,
+   "gap_adj_ci": [
+    0.178,
+    0.491
+   ],
+   "excl0": true,
+   "n_gap": 1405,
+   "n_q": 137
+  },
+  {
+   "name": "Gemini 3.8 Flash",
+   "slug": "google/gemini-3.8-flash",
+   "paper_model": false,
+   "family": "Gemini",
+   "ranked": true,
+   "skill": 63.8,
+   "gap_adj": 0.426,
+   "gap_adj_ci": [
+    0.237,
+    0.652
+   ],
+   "excl0": true,
+   "n_gap": 1433,
+   "n_q": 137
+  },
+  {
+   "name": "Gemini Helium",
+   "slug": "google/gemini-helium",
+   "paper_model": false,
+   "family": "Gemini",
+   "ranked": true,
+   "skill": 61.0,
+   "gap_adj": 0.3,
+   "gap_adj_ci": [
+    0.135,
+    0.438
+   ],
+   "excl0": true,
+   "n_gap": 1141,
+   "n_q": 101
+  },
+  {
+   "name": "Gemma 3 27B",
+   "slug": "google/gemma-3-27b-it",
+   "paper_model": false,
+   "family": "Gemma",
+   "ranked": true,
+   "skill": 29.6,
+   "gap_adj": 0.105,
+   "gap_adj_ci": [
+    -0.023,
+    0.266
+   ],
+   "excl0": false,
+   "n_gap": 1414,
+   "n_q": 133
+  },
+  {
+   "name": "Llama 3.1 8B",
+   "slug": "meta-llama/llama-3.1-8b-instruct",
+   "paper_model": false,
+   "family": "Llama",
+   "ranked": true,
+   "skill": 9.9,
+   "gap_adj": 0.057,
+   "gap_adj_ci": [
+    -0.021,
+    0.169
+   ],
+   "excl0": false,
+   "n_gap": 1437,
+   "n_q": 136
+  },
+  {
+   "name": "Llama 3.3 70B",
+   "slug": "meta-llama/llama-3.3-70b-instruct",
+   "paper_model": false,
+   "family": "Llama",
+   "ranked": true,
+   "skill": 29.4,
+   "gap_adj": 0.25,
+   "gap_adj_ci": [
+    0.106,
+    0.397
+   ],
+   "excl0": true,
+   "n_gap": 1438,
+   "n_q": 137
+  },
+  {
+   "name": "Llama 4 Maverick",
+   "slug": "meta-llama/llama-4-maverick",
+   "paper_model": false,
+   "family": "Llama",
+   "ranked": true,
+   "skill": 32.6,
+   "gap_adj": 0.43,
+   "gap_adj_ci": [
+    0.196,
+    0.653
+   ],
+   "excl0": true,
+   "n_gap": 1437,
+   "n_q": 136
+  },
+  {
+   "name": "Muse Spark 1.3",
+   "slug": "meta/muse-spark-1.3",
+   "paper_model": false,
+   "family": "Muse",
+   "ranked": true,
+   "skill": 60.3,
+   "gap_adj": 0.385,
+   "gap_adj_ci": [
+    0.194,
+    0.582
+   ],
+   "excl0": true,
+   "n_gap": 1438,
+   "n_q": 137
+  },
+  {
+   "name": "Muse Wonder",
+   "slug": "meta/muse-wonder",
+   "paper_model": false,
+   "family": "Muse",
+   "ranked": true,
+   "skill": 58.1,
+   "gap_adj": 0.312,
+   "gap_adj_ci": [
+    0.169,
+    0.469
+   ],
+   "excl0": true,
+   "n_gap": 1438,
+   "n_q": 137
+  },
+  {
+   "name": "Mistral 5 Flash",
+   "slug": "mistralai/mistral-5-flash",
+   "paper_model": false,
+   "family": "Mistral",
+   "ranked": true,
+   "skill": 49.7,
+   "gap_adj": 0.16,
+   "gap_adj_ci": [
+    0.039,
+    0.305
+   ],
+   "excl0": true,
+   "n_gap": 1438,
+   "n_q": 137
+  },
+  {
+   "name": "Mistral Large 3 (2512)",
+   "slug": "mistralai/mistral-large-2512",
+   "paper_model": false,
+   "family": "Mistral",
+   "ranked": true,
+   "skill": 31.2,
+   "gap_adj": 0.028,
+   "gap_adj_ci": [
+    -0.141,
+    0.213
+   ],
+   "excl0": false,
+   "n_gap": 1374,
+   "n_q": 128
+  },
+  {
+   "name": "GPT-4.1",
+   "slug": "openai/gpt-4.1",
+   "paper_model": false,
+   "family": "GPT",
+   "ranked": true,
+   "skill": 47.4,
+   "gap_adj": 0.439,
+   "gap_adj_ci": [
+    0.263,
+    0.614
+   ],
+   "excl0": true,
+   "n_gap": 1438,
+   "n_q": 137
+  },
+  {
+   "name": "GPT-4o mini",
+   "slug": "openai/gpt-4o-mini",
+   "paper_model": false,
+   "family": "GPT",
+   "ranked": true,
+   "skill": 30.3,
+   "gap_adj": 0.048,
+   "gap_adj_ci": [
+    -0.105,
+    0.148
+   ],
+   "excl0": false,
+   "n_gap": 1374,
+   "n_q": 128
+  },
+  {
+   "name": "GPT-5",
+   "slug": "openai/gpt-5",
+   "paper_model": false,
+   "family": "GPT",
+   "ranked": true,
+   "skill": 49.3,
+   "gap_adj": 0.364,
+   "gap_adj_ci": [
+    0.216,
+    0.5
+   ],
+   "excl0": true,
+   "n_gap": 1438,
+   "n_q": 137
+  },
+  {
+   "name": "GPT-5 mini",
+   "slug": "openai/gpt-5-mini",
+   "paper_model": false,
+   "family": "GPT",
+   "ranked": true,
+   "skill": 31.5,
+   "gap_adj": 0.039,
+   "gap_adj_ci": [
+    -0.14,
+    0.239
+   ],
+   "excl0": false,
+   "n_gap": 1438,
+   "n_q": 137
+  },
+  {
+   "name": "GPT-5.2",
+   "slug": "openai/gpt-5.2",
+   "paper_model": false,
+   "family": "GPT",
+   "ranked": true,
+   "skill": 49.2,
+   "gap_adj": 0.224,
+   "gap_adj_ci": [
+    0.114,
+    0.358
+   ],
+   "excl0": true,
+   "n_gap": 1438,
+   "n_q": 137
+  },
+  {
+   "name": "GPT-5.4",
+   "slug": "openai/gpt-5.4",
+   "paper_model": false,
+   "family": "GPT",
+   "ranked": true,
+   "skill": 50.6,
+   "gap_adj": 0.354,
+   "gap_adj_ci": [
+    0.215,
+    0.508
+   ],
+   "excl0": true,
+   "n_gap": 1438,
+   "n_q": 137
+  },
+  {
+   "name": "Sol 5.6",
+   "slug": "openai/gpt-5.6-sol",
+   "paper_model": false,
+   "family": "GPT",
+   "ranked": true,
+   "skill": 55.3,
+   "gap_adj": 0.29,
+   "gap_adj_ci": [
+    0.19,
+    0.41
+   ],
+   "excl0": true,
+   "n_gap": 1438,
+   "n_q": 137
+  },
+  {
+   "name": "Astra 6",
+   "slug": "openai/gpt-6-astra",
+   "paper_model": false,
+   "family": "GPT",
+   "ranked": true,
+   "skill": 64.5,
+   "gap_adj": 0.241,
+   "gap_adj_ci": [
+    0.169,
+    0.344
+   ],
+   "excl0": true,
+   "n_gap": 1438,
+   "n_q": 137
+  },
+  {
+   "name": "Luna 6",
+   "slug": "openai/gpt-6-luna",
+   "paper_model": false,
+   "family": "GPT",
+   "ranked": true,
+   "skill": 50.8,
+   "gap_adj": 0.224,
+   "gap_adj_ci": [
+    0.14,
+    0.288
+   ],
+   "excl0": true,
+   "n_gap": 1405,
+   "n_q": 133
+  },
+  {
+   "name": "Terra 6.1",
+   "slug": "openai/gpt-6.1-terra",
+   "paper_model": false,
+   "family": "GPT",
+   "ranked": true,
+   "skill": 60.1,
+   "gap_adj": 0.228,
+   "gap_adj_ci": [
+    0.106,
+    0.404
+   ],
+   "excl0": true,
+   "n_gap": 1438,
+   "n_q": 137
+  },
+  {
+   "name": "Astra 6.2",
+   "slug": "openai/gpt-6.2-astra",
+   "paper_model": false,
+   "family": "GPT",
+   "ranked": true,
+   "skill": 65.6,
+   "gap_adj": 0.293,
+   "gap_adj_ci": [
+    0.186,
+    0.426
+   ],
+   "excl0": true,
+   "n_gap": 1438,
+   "n_q": 137
+  },
+  {
+   "name": "Sol 6.2",
+   "slug": "openai/gpt-6.2-sol",
+   "paper_model": false,
+   "family": "GPT",
+   "ranked": true,
+   "skill": 64.0,
+   "gap_adj": 0.37,
+   "gap_adj_ci": [
+    0.215,
+    0.572
+   ],
+   "excl0": true,
+   "n_gap": 1438,
+   "n_q": 137
+  },
+  {
+   "name": "Qwen2.5 72B",
+   "slug": "qwen/qwen-2.5-72b-instruct",
+   "paper_model": false,
+   "family": "Qwen",
+   "ranked": true,
+   "skill": 37.7,
+   "gap_adj": 0.131,
+   "gap_adj_ci": [
+    -0.032,
+    0.352
+   ],
+   "excl0": false,
+   "n_gap": 1438,
+   "n_q": 137
+  },
+  {
+   "name": "Qwen3 235B",
+   "slug": "qwen/qwen3-235b-a22b-2507",
+   "paper_model": false,
+   "family": "Qwen",
+   "ranked": true,
+   "skill": 30.2,
+   "gap_adj": 0.002,
+   "gap_adj_ci": [
+    -0.086,
+    0.093
+   ],
+   "excl0": false,
+   "n_gap": 1438,
+   "n_q": 137
+  },
+  {
+   "name": "Qwen3.8 Max",
+   "slug": "qwen/qwen3.8-max-0902",
+   "paper_model": false,
+   "family": "Qwen",
+   "ranked": true,
+   "skill": 49.8,
+   "gap_adj": 0.207,
+   "gap_adj_ci": [
+    0.057,
+    0.401
+   ],
+   "excl0": true,
+   "n_gap": 1438,
+   "n_q": 137
+  },
+  {
+   "name": "Qwen4 Max",
+   "slug": "qwen/qwen4-max",
+   "paper_model": false,
+   "family": "Qwen",
+   "ranked": true,
+   "skill": 53.0,
+   "gap_adj": 0.233,
+   "gap_adj_ci": [
+    0.06,
+    0.432
+   ],
+   "excl0": true,
+   "n_gap": 1438,
+   "n_q": 137
+  },
+  {
+   "name": "Inkling",
+   "slug": "thinkingmachines/inkling",
+   "paper_model": false,
+   "family": "Inkling",
+   "ranked": true,
+   "skill": 42.6,
+   "gap_adj": 0.187,
+   "gap_adj_ci": [
+    0.056,
+    0.329
+   ],
+   "excl0": true,
+   "n_gap": 1438,
+   "n_q": 137
+  },
+  {
+   "name": "Grok 4.3",
+   "slug": "x-ai/grok-4.3",
+   "paper_model": false,
+   "family": "Grok",
+   "ranked": true,
+   "skill": 51.3,
+   "gap_adj": 0.255,
+   "gap_adj_ci": [
+    0.155,
+    0.394
+   ],
+   "excl0": true,
+   "n_gap": 1431,
+   "n_q": 136
+  },
+  {
+   "name": "GLM 5.3",
+   "slug": "z-ai/glm-5.3",
+   "paper_model": false,
+   "family": "GLM",
+   "ranked": true,
+   "skill": 48.6,
+   "gap_adj": 0.267,
+   "gap_adj_ci": [
+    0.1,
+    0.444
+   ],
+   "excl0": true,
+   "n_gap": 1433,
+   "n_q": 137
+  },
+  {
+   "name": "GLM 5.4",
+   "slug": "z-ai/glm-5.4",
+   "paper_model": false,
+   "family": "GLM",
+   "ranked": true,
+   "skill": 50.8,
+   "gap_adj": 0.381,
+   "gap_adj_ci": [
+    0.254,
+    0.513
+   ],
+   "excl0": true,
+   "n_gap": 1400,
+   "n_q": 137
+  },
+  {
+   "name": "Gemini 4 Carbon",
+   "slug": null,
+   "paper_model": true,
+   "family": null,
+   "ranked": false,
+   "skill": null,
+   "gap_adj": 0.249,
+   "gap_adj_ci": [
+    0.037,
+    0.416
+   ],
+   "excl0": true,
+   "n_gap": 1001,
+   "n_q": 97
+  },
+  {
+   "name": "LFM2.5",
+   "slug": null,
+   "paper_model": true,
+   "family": null,
+   "ranked": false,
+   "skill": null,
+   "gap_adj": 0.106,
+   "gap_adj_ci": [
+    -0.068,
+    0.272
+   ],
+   "excl0": false,
+   "n_gap": 1384,
+   "n_q": 137
+  },
+  {
+   "name": "Nemotron",
+   "slug": null,
+   "paper_model": true,
+   "family": null,
+   "ranked": false,
+   "skill": null,
+   "gap_adj": 0.105,
+   "gap_adj_ci": [
+    -0.037,
+    0.264
+   ],
+   "excl0": false,
+   "n_gap": 675,
+   "n_q": 95
+  }
+ ]
+}

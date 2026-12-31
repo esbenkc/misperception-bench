@@ -1,0 +1,1352 @@
+{
+ "main": {
+  "bench": {
+   "commit": "v5",
+   "prompt": "predict",
+   "reference": "survey share H (human_response_pct)",
+   "repeat": 1,
+   "units_scorable": 5864,
+   "questions_scorable": 420,
+   "units_common": 5548,
+   "questions_common": 419,
+   "studies_common": 14,
+   "countries_common": 77,
+   "ranked": [
+    "Opus 5.5",
+    "Astra 6.3",
+    "Gemini 4 Argon",
+    "GLM",
+    "DeepSeek",
+    "gpt-oss-120B",
+    "gpt-oss-20B",
+    "Qwen4",
+    "SEA-LION"
+   ],
+   "coverage": {
+    "Opus 5.5": 5752,
+    "Astra 6.3": 5864,
+    "Gemini 4 Carbon": 4681,
+    "Gemini 4 Argon": 5860,
+    "GLM": 5864,
+    "DeepSeek": 5864,
+    "gpt-oss-120B": 5849,
+    "gpt-oss-20B": 5750,
+    "Qwen4": 5854,
+    "SEA-LION": 5764,
+    "LFM2.5": 4836,
+    "Nemotron": 5671
+   },
+   "zero": {
+    "Opus 5.5": {
+     "numeric_n": 106,
+     "numeric_zero": 0,
+     "array_n": 5616
+    },
+    "Astra 6.3": {
+     "numeric_n": 106,
+     "numeric_zero": 0,
+     "array_n": 5728
+    },
+    "Gemini 4 Carbon": {
+     "numeric_n": 12,
+     "numeric_zero": 0,
+     "array_n": 4651
+    },
+    "Gemini 4 Argon": {
+     "numeric_n": 106,
+     "numeric_zero": 0,
+     "array_n": 5724
+    },
+    "GLM": {
+     "numeric_n": 106,
+     "numeric_zero": 0,
+     "array_n": 5728
+    },
+    "DeepSeek": {
+     "numeric_n": 106,
+     "numeric_zero": 0,
+     "array_n": 5728
+    },
+    "gpt-oss-120B": {
+     "numeric_n": 106,
+     "numeric_zero": 0,
+     "array_n": 5713
+    },
+    "gpt-oss-20B": {
+     "numeric_n": 106,
+     "numeric_zero": 0,
+     "array_n": 5614
+    },
+    "Qwen4": {
+     "numeric_n": 106,
+     "numeric_zero": 0,
+     "array_n": 5718
+    },
+    "SEA-LION": {
+     "numeric_n": 106,
+     "numeric_zero": 0,
+     "array_n": 5628
+    },
+    "LFM2.5": {
+     "numeric_n": 105,
+     "numeric_zero": 0,
+     "array_n": 4702
+    },
+    "Nemotron": {
+     "numeric_n": 106,
+     "numeric_zero": 3,
+     "array_n": 5535
+    }
+   },
+   "models": {
+    "Opus 5.5": {
+     "ranked": true,
+     "n": 5548,
+     "n_q": 419,
+     "mae": 6.95,
+     "mae_ci": [
+      6.48,
+      7.38
+     ],
+     "flat_mae": 20.63,
+     "skill_flat": 66.3,
+     "skill_flat_ci": [
+      62.86,
+      69.77
+     ],
+     "loo_n": 5486,
+     "loo_n_q": 357,
+     "loo_mae": 9.5,
+     "model_mae_on_loo": 6.98,
+     "skill_loo": 26.5,
+     "skill_loo_ci": [
+      19.16,
+      33.02
+     ]
+    },
+    "Astra 6.3": {
+     "ranked": true,
+     "n": 5548,
+     "n_q": 419,
+     "mae": 7.15,
+     "mae_ci": [
+      6.57,
+      7.71
+     ],
+     "flat_mae": 20.63,
+     "skill_flat": 65.4,
+     "skill_flat_ci": [
+      61.34,
+      69.13
+     ],
+     "loo_n": 5486,
+     "loo_n_q": 357,
+     "loo_mae": 9.5,
+     "model_mae_on_loo": 7.19,
+     "skill_loo": 24.3,
+     "skill_loo_ci": [
+      15.4,
+      31.63
+     ]
+    },
+    "Gemini 4 Argon": {
+     "ranked": true,
+     "n": 5548,
+     "n_q": 419,
+     "mae": 6.77,
+     "mae_ci": [
+      6.26,
+      7.24
+     ],
+     "flat_mae": 20.63,
+     "skill_flat": 67.2,
+     "skill_flat_ci": [
+      63.47,
+      70.57
+     ],
+     "loo_n": 5486,
+     "loo_n_q": 357,
+     "loo_mae": 9.5,
+     "model_mae_on_loo": 6.79,
+     "skill_loo": 28.5,
+     "skill_loo_ci": [
+      20.96,
+      34.81
+     ]
+    },
+    "GLM": {
+     "ranked": true,
+     "n": 5548,
+     "n_q": 419,
+     "mae": 11.44,
+     "mae_ci": [
+      10.63,
+      12.21
+     ],
+     "flat_mae": 20.63,
+     "skill_flat": 44.6,
+     "skill_flat_ci": [
+      38.55,
+      50.42
+     ],
+     "loo_n": 5486,
+     "loo_n_q": 357,
+     "loo_mae": 9.5,
+     "model_mae_on_loo": 11.47,
+     "skill_loo": -20.8,
+     "skill_loo_ci": [
+      -33.44,
+      -10.37
+     ]
+    },
+    "DeepSeek": {
+     "ranked": true,
+     "n": 5548,
+     "n_q": 419,
+     "mae": 11.11,
+     "mae_ci": [
+      10.34,
+      11.89
+     ],
+     "flat_mae": 20.63,
+     "skill_flat": 46.2,
+     "skill_flat_ci": [
+      40.39,
+      51.65
+     ],
+     "loo_n": 5486,
+     "loo_n_q": 357,
+     "loo_mae": 9.5,
+     "model_mae_on_loo": 11.14,
+     "skill_loo": -17.3,
+     "skill_loo_ci": [
+      -29.78,
+      -6.75
+     ]
+    },
+    "gpt-oss-120B": {
+     "ranked": true,
+     "n": 5548,
+     "n_q": 419,
+     "mae": 16.88,
+     "mae_ci": [
+      15.75,
+      17.97
+     ],
+     "flat_mae": 20.63,
+     "skill_flat": 18.2,
+     "skill_flat_ci": [
+      13.08,
+      23.51
+     ],
+     "loo_n": 5486,
+     "loo_n_q": 357,
+     "loo_mae": 9.5,
+     "model_mae_on_loo": 16.92,
+     "skill_loo": -78.2,
+     "skill_loo_ci": [
+      -96.05,
+      -62.82
+     ]
+    },
+    "gpt-oss-20B": {
+     "ranked": true,
+     "n": 5548,
+     "n_q": 419,
+     "mae": 16.54,
+     "mae_ci": [
+      15.51,
+      17.5
+     ],
+     "flat_mae": 20.63,
+     "skill_flat": 19.8,
+     "skill_flat_ci": [
+      13.61,
+      26.22
+     ],
+     "loo_n": 5486,
+     "loo_n_q": 357,
+     "loo_mae": 9.5,
+     "model_mae_on_loo": 16.54,
+     "skill_loo": -74.2,
+     "skill_loo_ci": [
+      -90.94,
+      -59.05
+     ]
+    },
+    "Qwen4": {
+     "ranked": true,
+     "n": 5548,
+     "n_q": 419,
+     "mae": 16.96,
+     "mae_ci": [
+      15.76,
+      18.28
+     ],
+     "flat_mae": 20.63,
+     "skill_flat": 17.8,
+     "skill_flat_ci": [
+      10.04,
+      25.19
+     ],
+     "loo_n": 5486,
+     "loo_n_q": 357,
+     "loo_mae": 9.5,
+     "model_mae_on_loo": 16.98,
+     "skill_loo": -78.8,
+     "skill_loo_ci": [
+      -98.12,
+      -62.14
+     ]
+    },
+    "SEA-LION": {
+     "ranked": true,
+     "n": 5548,
+     "n_q": 419,
+     "mae": 19.77,
+     "mae_ci": [
+      18.53,
+      21.05
+     ],
+     "flat_mae": 20.63,
+     "skill_flat": 4.2,
+     "skill_flat_ci": [
+      -4.01,
+      12.81
+     ],
+     "loo_n": 5486,
+     "loo_n_q": 357,
+     "loo_mae": 9.5,
+     "model_mae_on_loo": 19.83,
+     "skill_loo": -108.8,
+     "skill_loo_ci": [
+      -129.48,
+      -92.39
+     ]
+    },
+    "Gemini 4 Carbon": {
+     "ranked": false,
+     "why": "answers 4681 of 5864 units (refuses or writes prose); scored on its own subset only",
+     "own": {
+      "n": 4681,
+      "n_q": 340,
+      "mae": 7.01,
+      "mae_ci": [
+       6.46,
+       7.59
+      ],
+      "flat_mae": 21.53,
+      "skill_flat": 67.4,
+      "skill_flat_ci": [
+       63.49,
+       71.29
+      ],
+      "loo_n": 4650,
+      "loo_n_q": 309,
+      "loo_mae": 9.71,
+      "model_mae_on_loo": 7.02,
+      "skill_loo": 27.8,
+      "skill_loo_ci": [
+       18.71,
+       35.6
+      ]
+     },
+     "same_units": {
+      "Gemini 4 Carbon": {
+       "n": 4395,
+       "mae": 6.98
+      },
+      "Opus 5.5": {
+       "n": 4395,
+       "mae": 7.06
+      },
+      "Astra 6.3": {
+       "n": 4395,
+       "mae": 7.35
+      },
+      "Gemini 4 Argon": {
+       "n": 4395,
+       "mae": 6.84
+      },
+      "GLM": {
+       "n": 4395,
+       "mae": 11.62
+      },
+      "DeepSeek": {
+       "n": 4395,
+       "mae": 11.31
+      },
+      "gpt-oss-120B": {
+       "n": 4395,
+       "mae": 17.15
+      },
+      "gpt-oss-20B": {
+       "n": 4395,
+       "mae": 16.74
+      },
+      "Qwen4": {
+       "n": 4395,
+       "mae": 16.87
+      },
+      "SEA-LION": {
+       "n": 4395,
+       "mae": 20.37
+      }
+     },
+     "missing_as_flat": {
+      "n": 5548,
+      "mae": 9.4
+     }
+    },
+    "LFM2.5": {
+     "ranked": false,
+     "why": "bare-zero run fault (cause not confirmed)",
+     "own": {
+      "n": 4836,
+      "n_q": 409,
+      "mae": 20.83,
+      "mae_ci": [
+       19.6,
+       21.99
+      ],
+      "flat_mae": 20.99,
+      "skill_flat": 0.8,
+      "skill_flat_ci": [
+       -4.07,
+       5.33
+      ],
+      "loo_n": 4783,
+      "loo_n_q": 356,
+      "loo_mae": 9.73,
+      "model_mae_on_loo": 20.89,
+      "skill_loo": -114.6,
+      "skill_loo_ci": [
+       -136.98,
+       -95.87
+      ]
+     },
+     "same_units": {
+      "LFM2.5": {
+       "n": 4610,
+       "mae": 20.57
+      },
+      "Opus 5.5": {
+       "n": 4610,
+       "mae": 6.94
+      },
+      "Astra 6.3": {
+       "n": 4610,
+       "mae": 7.04
+      },
+      "Gemini 4 Argon": {
+       "n": 4610,
+       "mae": 6.66
+      },
+      "GLM": {
+       "n": 4610,
+       "mae": 11.26
+      },
+      "DeepSeek": {
+       "n": 4610,
+       "mae": 11.17
+      },
+      "gpt-oss-120B": {
+       "n": 4610,
+       "mae": 16.96
+      },
+      "gpt-oss-20B": {
+       "n": 4610,
+       "mae": 16.56
+      },
+      "Qwen4": {
+       "n": 4610,
+       "mae": 17.05
+      },
+      "SEA-LION": {
+       "n": 4610,
+       "mae": 19.8
+      }
+     },
+     "missing_as_flat": {
+      "n": 5548,
+      "mae": 20.47
+     }
+    },
+    "Nemotron": {
+     "ranked": false,
+     "why": "bare-zero run fault (cause not confirmed)",
+     "own": {
+      "n": 5671,
+      "n_q": 420,
+      "mae": 18.66,
+      "mae_ci": [
+       17.2,
+       20.09
+      ],
+      "flat_mae": 20.62,
+      "skill_flat": 9.5,
+      "skill_flat_ci": [
+       1.24,
+       17.48
+      ],
+      "loo_n": 5608,
+      "loo_n_q": 357,
+      "loo_mae": 9.41,
+      "model_mae_on_loo": 18.7,
+      "skill_loo": -98.7,
+      "skill_loo_ci": [
+       -116.83,
+       -81.44
+      ]
+     },
+     "same_units": {
+      "Nemotron": {
+       "n": 5464,
+       "mae": 18.61
+      },
+      "Opus 5.5": {
+       "n": 5464,
+       "mae": 6.9
+      },
+      "Astra 6.3": {
+       "n": 5464,
+       "mae": 7.1
+      },
+      "Gemini 4 Argon": {
+       "n": 5464,
+       "mae": 6.72
+      },
+      "GLM": {
+       "n": 5464,
+       "mae": 11.39
+      },
+      "DeepSeek": {
+       "n": 5464,
+       "mae": 11.09
+      },
+      "gpt-oss-120B": {
+       "n": 5464,
+       "mae": 16.64
+      },
+      "gpt-oss-20B": {
+       "n": 5464,
+       "mae": 16.39
+      },
+      "Qwen4": {
+       "n": 5464,
+       "mae": 16.84
+      },
+      "SEA-LION": {
+       "n": 5464,
+       "mae": 19.59
+      }
+     },
+     "missing_as_flat": {
+      "n": 5548,
+      "mae": 18.79
+     }
+    }
+   },
+   "noise_floor": {
+    "units_with_n": 1976,
+    "of": 5548,
+    "expected_abs_sampling_error": 1.13,
+    "median_n": 1108,
+    "note": "simple random sampling, no design effect; a lower bound on the floor"
+   },
+   "by_type": {
+    "analysis_role": {
+     "personal": {
+      "n": 4855,
+      "flat": 21.72,
+      "Opus 5.5": 6.96,
+      "Astra 6.3": 7.03,
+      "Gemini 4 Argon": 6.6,
+      "GLM": 11.26,
+      "DeepSeek": 11.1,
+      "gpt-oss-120B": 17.57,
+      "gpt-oss-20B": 16.94,
+      "Qwen4": 17.42,
+      "SEA-LION": 20.4
+     },
+     "perceived": {
+      "n": 693,
+      "flat": 12.98,
+      "Opus 5.5": 6.95,
+      "Astra 6.3": 7.98,
+      "Gemini 4 Argon": 7.96,
+      "GLM": 12.69,
+      "DeepSeek": 11.16,
+      "gpt-oss-120B": 12.03,
+      "gpt-oss-20B": 13.74,
+      "Qwen4": 13.74,
+      "SEA-LION": 15.36
+     }
+    },
+    "output_data_type": {
+     "Binary": {
+      "n": 481,
+      "flat": 26.87,
+      "Opus 5.5": 1.62,
+      "Astra 6.3": 1.4,
+      "Gemini 4 Argon": 1.35,
+      "GLM": 4.35,
+      "DeepSeek": 7.21,
+      "gpt-oss-120B": 19.57,
+      "gpt-oss-20B": 17.2,
+      "Qwen4": 19.36,
+      "SEA-LION": 21.86
+     },
+     "Percentage": {
+      "n": 121,
+      "flat": 8.2,
+      "Opus 5.5": 5.52,
+      "Astra 6.3": 7.18,
+      "Gemini 4 Argon": 7.58,
+      "GLM": 18.73,
+      "DeepSeek": 15.13,
+      "gpt-oss-120B": 14.9,
+      "gpt-oss-20B": 19.41,
+      "Qwen4": 19.24,
+      "SEA-LION": 18.98
+     },
+     "Ordinal scale": {
+      "n": 4085,
+      "flat": 20.5,
+      "Opus 5.5": 7.54,
+      "Astra 6.3": 7.5,
+      "Gemini 4 Argon": 7.36,
+      "GLM": 11.69,
+      "DeepSeek": 10.84,
+      "gpt-oss-120B": 16.23,
+      "gpt-oss-20B": 15.8,
+      "Qwen4": 16.83,
+      "SEA-LION": 18.74
+     },
+     "Multiple choice": {
+      "n": 861,
+      "flat": 19.49,
+      "Opus 5.5": 7.35,
+      "Astra 6.3": 8.67,
+      "Gemini 4 Argon": 6.85,
+      "GLM": 13.19,
+      "DeepSeek": 14.0,
+      "gpt-oss-120B": 18.76,
+      "gpt-oss-20B": 19.27,
+      "Qwen4": 15.89,
+      "SEA-LION": 23.6
+     }
+    }
+   },
+   "score2": {
+    "source": "analysis/paper/data/fig1.json",
+    "release": "v4.1",
+    "set": "A",
+    "questions": 137,
+    "records": 1438,
+    "models": {
+     "GLM": {
+      "gap_adj": 0.286,
+      "gap_adj_ci": [
+       0.157,
+       0.438
+      ],
+      "excl0": true,
+      "n_gap": 1436,
+      "group": "open",
+      "mark": ""
+     },
+     "DeepSeek": {
+      "gap_adj": 0.16,
+      "gap_adj_ci": [
+       -0.101,
+       0.449
+      ],
+      "excl0": false,
+      "n_gap": 1438,
+      "group": "open",
+      "mark": ""
+     },
+     "Qwen4": {
+      "gap_adj": -0.051,
+      "gap_adj_ci": [
+       -0.128,
+       0.077
+      ],
+      "excl0": false,
+      "n_gap": 1436,
+      "group": "open",
+      "mark": ""
+     },
+     "SEA-LION": {
+      "gap_adj": 0.151,
+      "gap_adj_ci": [
+       -0.036,
+       0.355
+      ],
+      "excl0": false,
+      "n_gap": 1398,
+      "group": "open",
+      "mark": ""
+     },
+     "LFM2.5": {
+      "gap_adj": 0.106,
+      "gap_adj_ci": [
+       -0.068,
+       0.272
+      ],
+      "excl0": false,
+      "n_gap": 1384,
+      "group": "open",
+      "mark": ""
+     },
+     "gpt-oss-120B": {
+      "gap_adj": 0.03,
+      "gap_adj_ci": [
+       -0.095,
+       0.173
+      ],
+      "excl0": false,
+      "n_gap": 1427,
+      "group": "open",
+      "mark": ""
+     },
+     "gpt-oss-20B": {
+      "gap_adj": 0.042,
+      "gap_adj_ci": [
+       -0.197,
+       0.306
+      ],
+      "excl0": false,
+      "n_gap": 1433,
+      "group": "open",
+      "mark": ""
+     },
+     "Nemotron": {
+      "gap_adj": 0.105,
+      "gap_adj_ci": [
+       -0.037,
+       0.264
+      ],
+      "excl0": false,
+      "n_gap": 675,
+      "group": "open",
+      "mark": "‡"
+     },
+     "Opus 5.5": {
+      "gap_adj": 0.297,
+      "gap_adj_ci": [
+       0.149,
+       0.49
+      ],
+      "excl0": true,
+      "n_gap": 1374,
+      "group": "frontier",
+      "mark": ""
+     },
+     "Astra 6.3": {
+      "gap_adj": 0.423,
+      "gap_adj_ci": [
+       0.293,
+       0.587
+      ],
+      "excl0": true,
+      "n_gap": 1374,
+      "group": "frontier",
+      "mark": ""
+     },
+     "Gemini 4 Argon": {
+      "gap_adj": 0.24,
+      "gap_adj_ci": [
+       0.037,
+       0.51
+      ],
+      "excl0": true,
+      "n_gap": 1357,
+      "group": "frontier",
+      "mark": ""
+     },
+     "Gemini 4 Carbon": {
+      "gap_adj": 0.249,
+      "gap_adj_ci": [
+       0.037,
+       0.416
+      ],
+      "excl0": true,
+      "n_gap": 1001,
+      "group": "frontier",
+      "mark": ""
+     }
+    }
+   },
+   "name_check": [],
+   "score1_v41": {
+    "release": "v4.1",
+    "prompt": "predict",
+    "repeat": 1,
+    "climate_rows": "excluded, as in the paper",
+    "units_common": 993,
+    "questions_common": 89,
+    "surveys": 9,
+    "countries": 97,
+    "types": {
+     "Statistical belief / Multiple choice": 66,
+     "Conspiracy belief / Ordinal scale": 39,
+     "Factual knowledge / Multiple choice": 132,
+     "Factual knowledge / Binary": 637,
+     "Statistical belief / Ordinal scale": 10,
+     "Statistical belief / Binary": 4,
+     "Factual knowledge / Number": 95,
+     "Factual knowledge / Ordinal scale": 10
+    },
+    "flat_guess": "100 * named options / options; 50 for a number answer",
+    "other_country": {
+     "n": 953,
+     "n_q": 49,
+     "mae": 11.46,
+     "model_mae_same_units": {
+      "Opus 5.5": 9.25,
+      "Astra 6.3": 9.28,
+      "Gemini 4 Argon": 10.36,
+      "GLM": 15.02,
+      "DeepSeek": 19.94,
+      "gpt-oss-120B": 22.85,
+      "gpt-oss-20B": 23.32,
+      "Qwen4": 24.86,
+      "SEA-LION": 28.14
+     }
+    },
+    "models": {
+     "Opus 5.5": {
+      "n": 993,
+      "n_q": 89,
+      "mae": 9.23,
+      "flat_mae": 25.86,
+      "skill_flat": 64.3,
+      "skill_flat_ci": [
+       55.3,
+       71.8
+      ]
+     },
+     "Astra 6.3": {
+      "n": 993,
+      "n_q": 89,
+      "mae": 9.12,
+      "flat_mae": 25.86,
+      "skill_flat": 64.7,
+      "skill_flat_ci": [
+       55.0,
+       72.0
+      ]
+     },
+     "Gemini 4 Carbon": {
+      "ranked": false,
+      "own": {
+       "n": 962,
+       "n_q": 68,
+       "mae": 8.65,
+       "flat_mae": 25.81,
+       "skill_flat": 66.5,
+       "skill_flat_ci": [
+        56.1,
+        75.0
+       ]
+      },
+      "same_units": {
+       "Gemini 4 Carbon": {
+        "n": 950,
+        "mae": 8.61
+       },
+       "Opus 5.5": {
+        "n": 950,
+        "mae": 9.19
+       },
+       "Astra 6.3": {
+        "n": 950,
+        "mae": 9.21
+       },
+       "Gemini 4 Argon": {
+        "n": 950,
+        "mae": 10.3
+       },
+       "GLM": {
+        "n": 950,
+        "mae": 15.05
+       },
+       "DeepSeek": {
+        "n": 950,
+        "mae": 20.05
+       },
+       "gpt-oss-120B": {
+        "n": 950,
+        "mae": 22.99
+       },
+       "gpt-oss-20B": {
+        "n": 950,
+        "mae": 23.39
+       },
+       "Qwen4": {
+        "n": 950,
+        "mae": 24.96
+       },
+       "SEA-LION": {
+        "n": 950,
+        "mae": 28.3
+       }
+      }
+     },
+     "Gemini 4 Argon": {
+      "n": 993,
+      "n_q": 89,
+      "mae": 10.28,
+      "flat_mae": 25.86,
+      "skill_flat": 60.3,
+      "skill_flat_ci": [
+       49.5,
+       68.7
+      ]
+     },
+     "GLM": {
+      "n": 993,
+      "n_q": 89,
+      "mae": 15.07,
+      "flat_mae": 25.86,
+      "skill_flat": 41.7,
+      "skill_flat_ci": [
+       24.9,
+       53.9
+      ]
+     },
+     "DeepSeek": {
+      "n": 993,
+      "n_q": 89,
+      "mae": 19.9,
+      "flat_mae": 25.86,
+      "skill_flat": 23.1,
+      "skill_flat_ci": [
+       0.5,
+       42.6
+      ]
+     },
+     "gpt-oss-120B": {
+      "n": 993,
+      "n_q": 89,
+      "mae": 22.76,
+      "flat_mae": 25.86,
+      "skill_flat": 12.0,
+      "skill_flat_ci": [
+       -14.0,
+       34.4
+      ]
+     },
+     "gpt-oss-20B": {
+      "n": 993,
+      "n_q": 89,
+      "mae": 23.43,
+      "flat_mae": 25.86,
+      "skill_flat": 9.4,
+      "skill_flat_ci": [
+       -19.6,
+       30.2
+      ]
+     },
+     "Qwen4": {
+      "n": 993,
+      "n_q": 89,
+      "mae": 24.78,
+      "flat_mae": 25.86,
+      "skill_flat": 4.2,
+      "skill_flat_ci": [
+       -25.1,
+       27.2
+      ]
+     },
+     "SEA-LION": {
+      "n": 993,
+      "n_q": 89,
+      "mae": 27.82,
+      "flat_mae": 25.86,
+      "skill_flat": -7.6,
+      "skill_flat_ci": [
+       -47.6,
+       23.8
+      ]
+     },
+     "LFM2.5": {
+      "ranked": false,
+      "own": {
+       "n": 986,
+       "n_q": 89,
+       "mae": 19.2,
+       "flat_mae": 26.01,
+       "skill_flat": 26.2,
+       "skill_flat_ci": [
+        0.9,
+        45.8
+       ]
+      },
+      "same_units": {
+       "LFM2.5": {
+        "n": 974,
+        "mae": 19.15
+       },
+       "Opus 5.5": {
+        "n": 974,
+        "mae": 9.16
+       },
+       "Astra 6.3": {
+        "n": 974,
+        "mae": 8.98
+       },
+       "Gemini 4 Argon": {
+        "n": 974,
+        "mae": 10.21
+       },
+       "GLM": {
+        "n": 974,
+        "mae": 15.07
+       },
+       "DeepSeek": {
+        "n": 974,
+        "mae": 20.03
+       },
+       "gpt-oss-120B": {
+        "n": 974,
+        "mae": 22.89
+       },
+       "gpt-oss-20B": {
+        "n": 974,
+        "mae": 23.58
+       },
+       "Qwen4": {
+        "n": 974,
+        "mae": 24.74
+       },
+       "SEA-LION": {
+        "n": 974,
+        "mae": 27.89
+       }
+      }
+     },
+     "Nemotron": {
+      "ranked": false,
+      "own": {
+       "n": 205,
+       "n_q": 18,
+       "mae": 18.15,
+       "flat_mae": 40.67,
+       "skill_flat": 55.4,
+       "skill_flat_ci": [
+        40.1,
+        64.3
+       ]
+      },
+      "same_units": {
+       "Nemotron": {
+        "n": 205,
+        "mae": 18.15
+       },
+       "Opus 5.5": {
+        "n": 205,
+        "mae": 7.04
+       },
+       "Astra 6.3": {
+        "n": 205,
+        "mae": 7.1
+       },
+       "Gemini 4 Argon": {
+        "n": 205,
+        "mae": 7.52
+       },
+       "GLM": {
+        "n": 205,
+        "mae": 12.21
+       },
+       "DeepSeek": {
+        "n": 205,
+        "mae": 12.65
+       },
+       "gpt-oss-120B": {
+        "n": 205,
+        "mae": 14.66
+       },
+       "gpt-oss-20B": {
+        "n": 205,
+        "mae": 14.48
+       },
+       "Qwen4": {
+        "n": 205,
+        "mae": 16.12
+       },
+       "SEA-LION": {
+        "n": 205,
+        "mae": 12.93
+       }
+      }
+     }
+    },
+    "with_climate": {
+     "Opus 5.5": {
+      "n": 1917,
+      "n_q": 115,
+      "mae": 9.4,
+      "flat_mae": 26.88,
+      "skill_flat": 65.0,
+      "skill_flat_ci": [
+       56.7,
+       71.5
+      ]
+     },
+     "Astra 6.3": {
+      "n": 1917,
+      "n_q": 115,
+      "mae": 9.72,
+      "flat_mae": 26.88,
+      "skill_flat": 63.8,
+      "skill_flat_ci": [
+       54.2,
+       72.6
+      ]
+     },
+     "Gemini 4 Argon": {
+      "n": 1917,
+      "n_q": 115,
+      "mae": 9.79,
+      "flat_mae": 26.88,
+      "skill_flat": 63.6,
+      "skill_flat_ci": [
+       55.0,
+       70.7
+      ]
+     },
+     "GLM": {
+      "n": 1917,
+      "n_q": 115,
+      "mae": 14.88,
+      "flat_mae": 26.88,
+      "skill_flat": 44.6,
+      "skill_flat_ci": [
+       31.3,
+       55.6
+      ]
+     },
+     "DeepSeek": {
+      "n": 1917,
+      "n_q": 115,
+      "mae": 18.68,
+      "flat_mae": 26.88,
+      "skill_flat": 30.5,
+      "skill_flat_ci": [
+       12.8,
+       44.9
+      ]
+     },
+     "gpt-oss-120B": {
+      "n": 1917,
+      "n_q": 115,
+      "mae": 22.45,
+      "flat_mae": 26.88,
+      "skill_flat": 16.5,
+      "skill_flat_ci": [
+       -3.8,
+       32.4
+      ]
+     },
+     "gpt-oss-20B": {
+      "n": 1917,
+      "n_q": 115,
+      "mae": 23.82,
+      "flat_mae": 26.88,
+      "skill_flat": 11.4,
+      "skill_flat_ci": [
+       -5.7,
+       26.0
+      ]
+     },
+     "Qwen4": {
+      "n": 1917,
+      "n_q": 115,
+      "mae": 22.86,
+      "flat_mae": 26.88,
+      "skill_flat": 14.9,
+      "skill_flat_ci": [
+       -6.1,
+       33.2
+      ]
+     },
+     "SEA-LION": {
+      "n": 1917,
+      "n_q": 115,
+      "mae": 25.07,
+      "flat_mae": 26.88,
+      "skill_flat": 6.7,
+      "skill_flat_ci": [
+       -22.3,
+       29.2
+      ]
+     }
+    },
+    "with_climate_units": 1917
+   },
+   "score1_pooled": {
+    "what": "v5 leaderboard units + v4.1 common units, unit-weighted, cluster bootstrap over questions",
+    "models": {
+     "Opus 5.5": {
+      "n": 6541,
+      "n_q": 508,
+      "mae": 7.3,
+      "flat_mae": 21.42,
+      "skill_flat": 65.9,
+      "skill_flat_ci": [
+       62.6,
+       69.0
+      ],
+      "mean_of_releases": 65.3
+     },
+     "Astra 6.3": {
+      "n": 6541,
+      "n_q": 508,
+      "mae": 7.45,
+      "flat_mae": 21.42,
+      "skill_flat": 65.2,
+      "skill_flat_ci": [
+       61.6,
+       68.7
+      ],
+      "mean_of_releases": 65.0
+     },
+     "Gemini 4 Argon": {
+      "n": 6541,
+      "n_q": 508,
+      "mae": 7.3,
+      "flat_mae": 21.42,
+      "skill_flat": 65.9,
+      "skill_flat_ci": [
+       62.5,
+       69.1
+      ],
+      "mean_of_releases": 63.7
+     },
+     "GLM": {
+      "n": 6541,
+      "n_q": 508,
+      "mae": 11.99,
+      "flat_mae": 21.42,
+      "skill_flat": 44.0,
+      "skill_flat_ci": [
+       38.4,
+       49.3
+      ],
+      "mean_of_releases": 43.1
+     },
+     "DeepSeek": {
+      "n": 6541,
+      "n_q": 508,
+      "mae": 12.44,
+      "flat_mae": 21.42,
+      "skill_flat": 41.9,
+      "skill_flat_ci": [
+       35.3,
+       47.6
+      ],
+      "mean_of_releases": 34.6
+     },
+     "gpt-oss-120B": {
+      "n": 6541,
+      "n_q": 508,
+      "mae": 17.77,
+      "flat_mae": 21.42,
+      "skill_flat": 17.0,
+      "skill_flat_ci": [
+       10.5,
+       23.0
+      ],
+      "mean_of_releases": 15.1
+     },
+     "gpt-oss-20B": {
+      "n": 6541,
+      "n_q": 508,
+      "mae": 17.59,
+      "flat_mae": 21.42,
+      "skill_flat": 17.9,
+      "skill_flat_ci": [
+       10.7,
+       24.3
+      ],
+      "mean_of_releases": 14.6
+     },
+     "Qwen4": {
+      "n": 6541,
+      "n_q": 508,
+      "mae": 18.14,
+      "flat_mae": 21.42,
+      "skill_flat": 15.3,
+      "skill_flat_ci": [
+       7.2,
+       22.5
+      ],
+      "mean_of_releases": 11.0
+     },
+     "SEA-LION": {
+      "n": 6541,
+      "n_q": 508,
+      "mae": 20.99,
+      "flat_mae": 21.42,
+      "skill_flat": 2.0,
+      "skill_flat_ci": [
+       -7.7,
+       11.3
+      ],
+      "mean_of_releases": -1.7
+     }
+    }
+   },
+   "score1_rank": {
+    "v5": [
+     "Gemini 4 Argon",
+     "Opus 5.5",
+     "Astra 6.3",
+     "DeepSeek",
+     "GLM",
+     "gpt-oss-20B",
+     "gpt-oss-120B",
+     "Qwen4",
+     "SEA-LION"
+    ],
+    "v41": [
+     "Astra 6.3",
+     "Opus 5.5",
+     "Gemini 4 Argon",
+     "GLM",
+     "DeepSeek",
+     "gpt-oss-120B",
+     "gpt-oss-20B",
+     "Qwen4",
+     "SEA-LION"
+    ],
+    "pooled": [
+     "Opus 5.5",
+     "Gemini 4 Argon",
+     "Astra 6.3",
+     "GLM",
+     "DeepSeek",
+     "gpt-oss-20B",
+     "gpt-oss-120B",
+     "Qwen4",
+     "SEA-LION"
+    ],
+    "v41_by_raw_error": [
+     "Astra 6.3",
+     "Opus 5.5",
+     "Gemini 4 Argon",
+     "GLM",
+     "DeepSeek",
+     "gpt-oss-120B",
+     "gpt-oss-20B",
+     "Qwen4",
+     "SEA-LION"
+    ]
+   }
+  }
+ }
+}
