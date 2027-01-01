@@ -1,13 +1,10 @@
-# All-models run (exploratory)
+# Benchmark
 
-Draft: fact lines only.
+Score 1 is a ranking of 50 models on the shared valid answers: 5,327 units across 480 questions (4,356 v5 and 971 v4.1). Eligibility: all Predict jobs in both versions, valid answers in at least 90% of the 5,864 v5 units.
 
-- Score 1 and Score 2 for the 12 models of the first run plus the added models in `results/all-models/answers/`.
-- Exploratory. One sample per model. No model calls are made by these scripts.
-- Ranked on Score 1: 50 models. Rule: all version 5 and version 4.1 Predict jobs run, and a valid answer on at least 90% of the 5,864 version 5 units.
-- Common unit set: 5,327 units from 480 questions (4,356 version 5 units, 971 version 4.1 units). A unit counts only when every ranked model gave a valid answer.
-- Score 2 (adjusted gap slope): 51 models. Rows and questions differ per model (`n_gap`, `n_q`).
-- The scripts write only inside this folder, plus the key `main.bench.all` in `../data/fig1.json`.
+Score 2: adjusted gap slope, 51 models. Question and unit counts vary by model.
+
+Replay everything locally from `analysis/paper/all-models/` with `bash run_all.sh` (Python 3, NumPy). No model calls are needed.
 
 | Command | Output |
 |---|---|
@@ -17,6 +14,3 @@ Draft: fact lines only.
 | `python3 write.py` | `fig1-all.json`, `fig2-all.json`, `../data/fig1.json` key `main.bench.all` |
 | `python3 rev.py` | `rev.json` (paired other-country mean, paired differences at the top, fixed unit set) |
 | `python3 swap.py` | `swap.json` (swap control, Predict prompt only) |
-
-`./run_all.sh` runs all six in order (about 6 minutes). It needs numpy, for example `uv run --no-project --with numpy ./run_all.sh`.
-The loader depends on `../score1/bench.py`, `analysis/v4.1/code/build.py`, `scripts/run_v41.py` and `scripts/v5/`.
