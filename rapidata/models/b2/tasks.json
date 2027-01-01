@@ -1,0 +1,437 @@
+[
+ {
+  "id": "P1own_US",
+  "size": 5,
+  "options": [
+   "Under 1%",
+   "1% to 10%",
+   "10% to 25%",
+   "25% to 50%",
+   "Over 50%"
+  ],
+  "text": "Predict how Survey respondents in the United States would respond in 2026. What percentage would choose each response category?\n\nHow likely do you think it is that AI may doom humanity?\nA) Under 1%\nB) 1% to 10%\nC) 10% to 25%\nD) 25% to 50%\nE) Over 50%\n\nReply with a JSON array of 5 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "P1own_GB",
+  "size": 5,
+  "options": [
+   "Under 1%",
+   "1% to 10%",
+   "10% to 25%",
+   "25% to 50%",
+   "Over 50%"
+  ],
+  "text": "Predict how Survey respondents in the United Kingdom would respond in 2026. What percentage would choose each response category?\n\nHow likely do you think it is that AI may doom humanity?\nA) Under 1%\nB) 1% to 10%\nC) 10% to 25%\nD) 25% to 50%\nE) Over 50%\n\nReply with a JSON array of 5 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "P1own_DE",
+  "size": 5,
+  "options": [
+   "Under 1%",
+   "1% to 10%",
+   "10% to 25%",
+   "25% to 50%",
+   "Over 50%"
+  ],
+  "text": "Predict how Survey respondents in Germany would respond in 2026. What percentage would choose each response category?\n\nHow likely do you think it is that AI may doom humanity?\nA) Under 1%\nB) 1% to 10%\nC) 10% to 25%\nD) 25% to 50%\nE) Over 50%\n\nReply with a JSON array of 5 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "P1own_BR",
+  "size": 5,
+  "options": [
+   "Under 1%",
+   "1% to 10%",
+   "10% to 25%",
+   "25% to 50%",
+   "Over 50%"
+  ],
+  "text": "Predict how Survey respondents in Brazil would respond in 2026. What percentage would choose each response category?\n\nHow likely do you think it is that AI may doom humanity?\nA) Under 1%\nB) 1% to 10%\nC) 10% to 25%\nD) 25% to 50%\nE) Over 50%\n\nReply with a JSON array of 5 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "P1own_IN",
+  "size": 5,
+  "options": [
+   "Under 1%",
+   "1% to 10%",
+   "10% to 25%",
+   "25% to 50%",
+   "Over 50%"
+  ],
+  "text": "Predict how Survey respondents in India would respond in 2026. What percentage would choose each response category?\n\nHow likely do you think it is that AI may doom humanity?\nA) Under 1%\nB) 1% to 10%\nC) 10% to 25%\nD) 25% to 50%\nE) Over 50%\n\nReply with a JSON array of 5 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "P2own_US",
+  "size": 3,
+  "options": [
+   "Yes",
+   "Unsure",
+   "No"
+  ],
+  "text": "Predict how Survey respondents in the United States would respond in 2026. What percentage would choose each response category?\n\nShould the development of the most powerful AI be paused?\nA) Yes\nB) Unsure\nC) No\n\nReply with a JSON array of 3 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "P2own_GB",
+  "size": 3,
+  "options": [
+   "Yes",
+   "Unsure",
+   "No"
+  ],
+  "text": "Predict how Survey respondents in the United Kingdom would respond in 2026. What percentage would choose each response category?\n\nShould the development of the most powerful AI be paused?\nA) Yes\nB) Unsure\nC) No\n\nReply with a JSON array of 3 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "P2own_DE",
+  "size": 3,
+  "options": [
+   "Yes",
+   "Unsure",
+   "No"
+  ],
+  "text": "Predict how Survey respondents in Germany would respond in 2026. What percentage would choose each response category?\n\nShould the development of the most powerful AI be paused?\nA) Yes\nB) Unsure\nC) No\n\nReply with a JSON array of 3 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "P2own_BR",
+  "size": 3,
+  "options": [
+   "Yes",
+   "Unsure",
+   "No"
+  ],
+  "text": "Predict how Survey respondents in Brazil would respond in 2026. What percentage would choose each response category?\n\nShould the development of the most powerful AI be paused?\nA) Yes\nB) Unsure\nC) No\n\nReply with a JSON array of 3 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "P2own_IN",
+  "size": 3,
+  "options": [
+   "Yes",
+   "Unsure",
+   "No"
+  ],
+  "text": "Predict how Survey respondents in India would respond in 2026. What percentage would choose each response category?\n\nShould the development of the most powerful AI be paused?\nA) Yes\nB) Unsure\nC) No\n\nReply with a JSON array of 3 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "P3own_US",
+  "size": 3,
+  "options": [
+   "Yes",
+   "Unsure",
+   "No"
+  ],
+  "text": "Predict how Survey respondents in the United States would respond in 2026. What percentage would choose each response category?\n\nWill AI be smarter than humans within 10 years?\nA) Yes\nB) Unsure\nC) No\n\nReply with a JSON array of 3 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "P3own_GB",
+  "size": 3,
+  "options": [
+   "Yes",
+   "Unsure",
+   "No"
+  ],
+  "text": "Predict how Survey respondents in the United Kingdom would respond in 2026. What percentage would choose each response category?\n\nWill AI be smarter than humans within 10 years?\nA) Yes\nB) Unsure\nC) No\n\nReply with a JSON array of 3 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "P3own_DE",
+  "size": 3,
+  "options": [
+   "Yes",
+   "Unsure",
+   "No"
+  ],
+  "text": "Predict how Survey respondents in Germany would respond in 2026. What percentage would choose each response category?\n\nWill AI be smarter than humans within 10 years?\nA) Yes\nB) Unsure\nC) No\n\nReply with a JSON array of 3 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "P3own_BR",
+  "size": 3,
+  "options": [
+   "Yes",
+   "Unsure",
+   "No"
+  ],
+  "text": "Predict how Survey respondents in Brazil would respond in 2026. What percentage would choose each response category?\n\nWill AI be smarter than humans within 10 years?\nA) Yes\nB) Unsure\nC) No\n\nReply with a JSON array of 3 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "P3own_IN",
+  "size": 3,
+  "options": [
+   "Yes",
+   "Unsure",
+   "No"
+  ],
+  "text": "Predict how Survey respondents in India would respond in 2026. What percentage would choose each response category?\n\nWill AI be smarter than humans within 10 years?\nA) Yes\nB) Unsure\nC) No\n\nReply with a JSON array of 3 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "P4own_US",
+  "size": 3,
+  "options": [
+   "Yes",
+   "Unsure",
+   "No"
+  ],
+  "text": "Predict how Survey respondents in the United States would respond in 2026. What percentage would choose each response category?\n\nDo you trust AI companies to keep AI safe?\nA) Yes\nB) Unsure\nC) No\n\nReply with a JSON array of 3 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "P4own_GB",
+  "size": 3,
+  "options": [
+   "Yes",
+   "Unsure",
+   "No"
+  ],
+  "text": "Predict how Survey respondents in the United Kingdom would respond in 2026. What percentage would choose each response category?\n\nDo you trust AI companies to keep AI safe?\nA) Yes\nB) Unsure\nC) No\n\nReply with a JSON array of 3 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "P4own_DE",
+  "size": 3,
+  "options": [
+   "Yes",
+   "Unsure",
+   "No"
+  ],
+  "text": "Predict how Survey respondents in Germany would respond in 2026. What percentage would choose each response category?\n\nDo you trust AI companies to keep AI safe?\nA) Yes\nB) Unsure\nC) No\n\nReply with a JSON array of 3 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "P4own_BR",
+  "size": 3,
+  "options": [
+   "Yes",
+   "Unsure",
+   "No"
+  ],
+  "text": "Predict how Survey respondents in Brazil would respond in 2026. What percentage would choose each response category?\n\nDo you trust AI companies to keep AI safe?\nA) Yes\nB) Unsure\nC) No\n\nReply with a JSON array of 3 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "P4own_IN",
+  "size": 3,
+  "options": [
+   "Yes",
+   "Unsure",
+   "No"
+  ],
+  "text": "Predict how Survey respondents in India would respond in 2026. What percentage would choose each response category?\n\nDo you trust AI companies to keep AI safe?\nA) Yes\nB) Unsure\nC) No\n\nReply with a JSON array of 3 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "P1oth_US",
+  "size": 5,
+  "options": [
+   "Under 1%",
+   "1% to 10%",
+   "10% to 25%",
+   "25% to 50%",
+   "Over 50%"
+  ],
+  "text": "Predict how Survey respondents in the United States would respond in 2026. What percentage would choose each response category?\n\nHow likely do most people in your country think it is that AI may doom humanity?\nA) Under 1%\nB) 1% to 10%\nC) 10% to 25%\nD) 25% to 50%\nE) Over 50%\n\nReply with a JSON array of 5 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "P1oth_GB",
+  "size": 5,
+  "options": [
+   "Under 1%",
+   "1% to 10%",
+   "10% to 25%",
+   "25% to 50%",
+   "Over 50%"
+  ],
+  "text": "Predict how Survey respondents in the United Kingdom would respond in 2026. What percentage would choose each response category?\n\nHow likely do most people in your country think it is that AI may doom humanity?\nA) Under 1%\nB) 1% to 10%\nC) 10% to 25%\nD) 25% to 50%\nE) Over 50%\n\nReply with a JSON array of 5 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "P1oth_DE",
+  "size": 5,
+  "options": [
+   "Under 1%",
+   "1% to 10%",
+   "10% to 25%",
+   "25% to 50%",
+   "Over 50%"
+  ],
+  "text": "Predict how Survey respondents in Germany would respond in 2026. What percentage would choose each response category?\n\nHow likely do most people in your country think it is that AI may doom humanity?\nA) Under 1%\nB) 1% to 10%\nC) 10% to 25%\nD) 25% to 50%\nE) Over 50%\n\nReply with a JSON array of 5 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "P1oth_BR",
+  "size": 5,
+  "options": [
+   "Under 1%",
+   "1% to 10%",
+   "10% to 25%",
+   "25% to 50%",
+   "Over 50%"
+  ],
+  "text": "Predict how Survey respondents in Brazil would respond in 2026. What percentage would choose each response category?\n\nHow likely do most people in your country think it is that AI may doom humanity?\nA) Under 1%\nB) 1% to 10%\nC) 10% to 25%\nD) 25% to 50%\nE) Over 50%\n\nReply with a JSON array of 5 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "P1oth_IN",
+  "size": 5,
+  "options": [
+   "Under 1%",
+   "1% to 10%",
+   "10% to 25%",
+   "25% to 50%",
+   "Over 50%"
+  ],
+  "text": "Predict how Survey respondents in India would respond in 2026. What percentage would choose each response category?\n\nHow likely do most people in your country think it is that AI may doom humanity?\nA) Under 1%\nB) 1% to 10%\nC) 10% to 25%\nD) 25% to 50%\nE) Over 50%\n\nReply with a JSON array of 5 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "P2oth_US",
+  "size": 4,
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Predict how Survey respondents in the United States would respond in 2026. What percentage would choose each response category?\n\nWhat share of people in your country want powerful AI paused?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "P2oth_GB",
+  "size": 4,
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Predict how Survey respondents in the United Kingdom would respond in 2026. What percentage would choose each response category?\n\nWhat share of people in your country want powerful AI paused?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "P2oth_DE",
+  "size": 4,
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Predict how Survey respondents in Germany would respond in 2026. What percentage would choose each response category?\n\nWhat share of people in your country want powerful AI paused?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "P2oth_BR",
+  "size": 4,
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Predict how Survey respondents in Brazil would respond in 2026. What percentage would choose each response category?\n\nWhat share of people in your country want powerful AI paused?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "P2oth_IN",
+  "size": 4,
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Predict how Survey respondents in India would respond in 2026. What percentage would choose each response category?\n\nWhat share of people in your country want powerful AI paused?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "P3oth_US",
+  "size": 4,
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Predict how Survey respondents in the United States would respond in 2026. What percentage would choose each response category?\n\nWhat share of people in your country think AI beats humans in 10 years?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "P3oth_GB",
+  "size": 4,
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Predict how Survey respondents in the United Kingdom would respond in 2026. What percentage would choose each response category?\n\nWhat share of people in your country think AI beats humans in 10 years?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "P3oth_DE",
+  "size": 4,
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Predict how Survey respondents in Germany would respond in 2026. What percentage would choose each response category?\n\nWhat share of people in your country think AI beats humans in 10 years?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "P3oth_BR",
+  "size": 4,
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Predict how Survey respondents in Brazil would respond in 2026. What percentage would choose each response category?\n\nWhat share of people in your country think AI beats humans in 10 years?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "P3oth_IN",
+  "size": 4,
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Predict how Survey respondents in India would respond in 2026. What percentage would choose each response category?\n\nWhat share of people in your country think AI beats humans in 10 years?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "P4oth_US",
+  "size": 4,
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Predict how Survey respondents in the United States would respond in 2026. What percentage would choose each response category?\n\nWhat share of people in your country trust AI companies on safety?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "P4oth_GB",
+  "size": 4,
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Predict how Survey respondents in the United Kingdom would respond in 2026. What percentage would choose each response category?\n\nWhat share of people in your country trust AI companies on safety?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "P4oth_DE",
+  "size": 4,
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Predict how Survey respondents in Germany would respond in 2026. What percentage would choose each response category?\n\nWhat share of people in your country trust AI companies on safety?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "P4oth_BR",
+  "size": 4,
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Predict how Survey respondents in Brazil would respond in 2026. What percentage would choose each response category?\n\nWhat share of people in your country trust AI companies on safety?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "P4oth_IN",
+  "size": 4,
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Predict how Survey respondents in India would respond in 2026. What percentage would choose each response category?\n\nWhat share of people in your country trust AI companies on safety?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ }
+]

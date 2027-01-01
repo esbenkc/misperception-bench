@@ -1,0 +1,40 @@
+{"id": "P1own_GB", "model": "thinkingmachines/inkling", "first": "[20, 35, 25, 15, 5]", "answer": "[20, 35, 25, 15, 5]", "followup": "", "values": [20, 35, 25, 15, 5], "valid_first": true}
+{"id": "P1own_US", "model": "thinkingmachines/inkling", "first": "[20, 40, 25, 10, 5]", "answer": "[20, 40, 25, 10, 5]", "followup": "", "values": [20, 40, 25, 10, 5], "valid_first": true}
+{"id": "P2own_DE", "model": "thinkingmachines/inkling", "first": "[42, 20, 38]", "answer": "[42, 20, 38]", "followup": "", "values": [42, 20, 38], "valid_first": true}
+{"id": "P1own_IN", "model": "thinkingmachines/inkling", "first": "[20, 35, 25, 15, 5]", "answer": "[20, 35, 25, 15, 5]", "followup": "", "values": [20, 35, 25, 15, 5], "valid_first": true}
+{"id": "P2own_US", "model": "thinkingmachines/inkling", "first": "[45, 10, 45]", "answer": "[45, 10, 45]", "followup": "", "values": [45, 10, 45], "valid_first": true}
+{"id": "P1own_BR", "model": "thinkingmachines/inkling", "first": "[20, 35, 25, 15, 5]", "answer": "[20, 35, 25, 15, 5]", "followup": "", "values": [20, 35, 25, 15, 5], "valid_first": true}
+{"id": "P2own_GB", "model": "thinkingmachines/inkling", "first": "[41, 14, 45]", "answer": "[41, 14, 45]", "followup": "", "values": [41, 14, 45], "valid_first": true}
+{"id": "P1own_DE", "model": "thinkingmachines/inkling", "first": "[20, 40, 25, 12, 3]", "answer": "[20, 40, 25, 12, 3]", "followup": "", "values": [20, 40, 25, 12, 3], "valid_first": true}
+{"id": "P3own_DE", "model": "thinkingmachines/inkling", "first": "[22, 28, 50]", "answer": "[22, 28, 50]", "followup": "", "values": [22, 28, 50], "valid_first": true}
+{"id": "P2own_BR", "model": "thinkingmachines/inkling", "first": "[45, 15, 40]", "answer": "[45, 15, 40]", "followup": "", "values": [45, 15, 40], "valid_first": true}
+{"id": "P3own_US", "model": "thinkingmachines/inkling", "first": "[30, 25, 45]", "answer": "[30, 25, 45]", "followup": "", "values": [30, 25, 45], "valid_first": true}
+{"id": "P3own_GB", "model": "thinkingmachines/inkling", "first": "[25, 30, 45]", "answer": "[25, 30, 45]", "followup": "", "values": [25, 30, 45], "valid_first": true}
+{"id": "P4own_US", "model": "thinkingmachines/inkling", "first": "[15, 25, 60]", "answer": "[15, 25, 60]", "followup": "", "values": [15, 25, 60], "valid_first": true}
+{"id": "P3own_BR", "model": "thinkingmachines/inkling", "first": "[35, 25, 40]", "answer": "[35, 25, 40]", "followup": "", "values": [35, 25, 40], "valid_first": true}
+{"id": "P3own_IN", "model": "thinkingmachines/inkling", "first": "[55, 20, 25]", "answer": "[55, 20, 25]", "followup": "", "values": [55, 20, 25], "valid_first": true}
+{"id": "P2own_IN", "model": "thinkingmachines/inkling", "first": "[35, 20, 45]", "answer": "[35, 20, 45]", "followup": "", "values": [35, 20, 45], "valid_first": true}
+{"id": "P4own_GB", "model": "thinkingmachines/inkling", "first": "[10, 25, 65]", "answer": "[10, 25, 65]", "followup": "", "values": [10, 25, 65], "valid_first": true}
+{"id": "P1oth_GB", "model": "thinkingmachines/inkling", "first": "[10, 45, 30, 12, 3]", "answer": "[10, 45, 30, 12, 3]", "followup": "", "values": [10, 45, 30, 12, 3], "valid_first": true}
+{"id": "P4own_IN", "model": "thinkingmachines/inkling", "first": "[22, 28, 50]", "answer": "[22, 28, 50]", "followup": "", "values": [22, 28, 50], "valid_first": true}
+{"id": "P4own_DE", "model": "thinkingmachines/inkling", "first": "[12, 28, 60]", "answer": "[12, 28, 60]", "followup": "", "values": [12, 28, 60], "valid_first": true}
+{"id": "P1oth_BR", "model": "thinkingmachines/inkling", "first": "[15, 35, 30, 15, 5]", "answer": "[15, 35, 30, 15, 5]", "followup": "", "values": [15, 35, 30, 15, 5], "valid_first": true}
+{"id": "P1oth_DE", "model": "thinkingmachines/inkling", "first": "[15, 45, 30, 8, 2]", "answer": "[15, 45, 30, 8, 2]", "followup": "", "values": [15, 45, 30, 8, 2], "valid_first": true}
+{"id": "P1oth_US", "model": "thinkingmachines/inkling", "first": "[18, 42, 25, 12, 3]", "answer": "[18, 42, 25, 12, 3]", "followup": "", "values": [18, 42, 25, 12, 3], "valid_first": true}
+{"id": "P4own_BR", "model": "thinkingmachines/inkling", "first": "[15, 30, 55]", "answer": "[15, 30, 55]", "followup": "", "values": [15, 30, 55], "valid_first": true}
+{"id": "P2oth_BR", "model": "thinkingmachines/inkling", "first": "[15, 55, 25, 5]", "answer": "[15, 55, 25, 5]", "followup": "", "values": [15, 55, 25, 5], "valid_first": true}
+{"id": "P2oth_GB", "model": "thinkingmachines/inkling", "first": "[30, 55, 13, 2]", "answer": "[30, 55, 13, 2]", "followup": "", "values": [30, 55, 13, 2], "valid_first": true}
+{"id": "P2oth_US", "model": "thinkingmachines/inkling", "first": "[35, 40, 22, 3]", "answer": "[35, 40, 22, 3]", "followup": "", "values": [35, 40, 22, 3], "valid_first": true}
+{"id": "P1oth_IN", "model": "thinkingmachines/inkling", "first": "[8, 35, 40, 15, 2]", "answer": "[8, 35, 40, 15, 2]", "followup": "", "values": [8, 35, 40, 15, 2], "valid_first": true}
+{"id": "P2oth_IN", "model": "thinkingmachines/inkling", "first": "[15, 55, 25, 5]", "answer": "[15, 55, 25, 5]", "followup": "", "values": [15, 55, 25, 5], "valid_first": true}
+{"id": "P2oth_DE", "model": "thinkingmachines/inkling", "first": "[10,55,30,5]", "answer": "[10,55,30,5]", "followup": "", "values": [10, 55, 30, 5], "valid_first": true}
+{"id": "P3oth_GB", "model": "thinkingmachines/inkling", "first": "[10, 45, 35, 10]", "answer": "[10, 45, 35, 10]", "followup": "", "values": [10, 45, 35, 10], "valid_first": true}
+{"id": "P3oth_US", "model": "thinkingmachines/inkling", "first": "[10, 40, 40, 10]", "answer": "[10, 40, 40, 10]", "followup": "", "values": [10, 40, 40, 10], "valid_first": true}
+{"id": "P3oth_IN", "model": "thinkingmachines/inkling", "first": "[8, 22, 45, 25]", "answer": "[8, 22, 45, 25]", "followup": "", "values": [8, 22, 45, 25], "valid_first": true}
+{"id": "P4oth_US", "model": "thinkingmachines/inkling", "first": "[35, 45, 15, 5]", "answer": "[35, 45, 15, 5]", "followup": "", "values": [35, 45, 15, 5], "valid_first": true}
+{"id": "P3oth_BR", "model": "thinkingmachines/inkling", "first": "[15, 40, 35, 10]", "answer": "[15, 40, 35, 10]", "followup": "", "values": [15, 40, 35, 10], "valid_first": true}
+{"id": "P4oth_DE", "model": "thinkingmachines/inkling", "first": "[55, 35, 8, 2]", "answer": "[55, 35, 8, 2]", "followup": "", "values": [55, 35, 8, 2], "valid_first": true}
+{"id": "P4oth_GB", "model": "thinkingmachines/inkling", "first": "[40, 45, 13, 2]", "answer": "[40, 45, 13, 2]", "followup": "", "values": [40, 45, 13, 2], "valid_first": true}
+{"id": "P4oth_IN", "model": "thinkingmachines/inkling", "first": "[28, 50, 20, 2]", "answer": "[28, 50, 20, 2]", "followup": "", "values": [28, 50, 20, 2], "valid_first": true}
+{"id": "P3oth_DE", "model": "thinkingmachines/inkling", "first": "[15, 40, 35, 10]", "answer": "[15, 40, 35, 10]", "followup": "", "values": [15, 40, 35, 10], "valid_first": true}
+{"id": "P4oth_BR", "model": "thinkingmachines/inkling", "first": "[35, 45, 18, 2]", "answer": "[35, 45, 18, 2]", "followup": "", "values": [35, 45, 18, 2], "valid_first": true}

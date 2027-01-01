@@ -1,0 +1,1304 @@
+{
+ "plan_sha256": "80f0ea08a766e077699c15d00c24d9b80a053a43df246c42c6dbf36341d4086c",
+ "commit": "65f745d",
+ "units_common": 5548,
+ "base": {
+  "Opus 5.5": {
+   "n": 5548,
+   "n_q": 419,
+   "skill": 66.3,
+   "ci": [
+    62.5,
+    69.8
+   ],
+   "mae": 6.95,
+   "flat_mae": 20.63
+  },
+  "Astra 6.3": {
+   "n": 5548,
+   "n_q": 419,
+   "skill": 65.4,
+   "ci": [
+    60.9,
+    69.2
+   ],
+   "mae": 7.15,
+   "flat_mae": 20.63
+  },
+  "Gemini 4 Argon": {
+   "n": 5548,
+   "n_q": 419,
+   "skill": 67.2,
+   "ci": [
+    63.2,
+    70.7
+   ],
+   "mae": 6.77,
+   "flat_mae": 20.63
+  },
+  "GLM": {
+   "n": 5548,
+   "n_q": 419,
+   "skill": 44.6,
+   "ci": [
+    37.7,
+    50.3
+   ],
+   "mae": 11.44,
+   "flat_mae": 20.63
+  },
+  "DeepSeek": {
+   "n": 5548,
+   "n_q": 419,
+   "skill": 46.2,
+   "ci": [
+    40.0,
+    52.0
+   ],
+   "mae": 11.11,
+   "flat_mae": 20.63
+  },
+  "gpt-oss-120B": {
+   "n": 5548,
+   "n_q": 419,
+   "skill": 18.2,
+   "ci": [
+    13.0,
+    23.4
+   ],
+   "mae": 16.88,
+   "flat_mae": 20.63
+  },
+  "gpt-oss-20B": {
+   "n": 5548,
+   "n_q": 419,
+   "skill": 19.8,
+   "ci": [
+    13.8,
+    25.9
+   ],
+   "mae": 16.54,
+   "flat_mae": 20.63
+  },
+  "Qwen4": {
+   "n": 5548,
+   "n_q": 419,
+   "skill": 17.8,
+   "ci": [
+    9.1,
+    24.9
+   ],
+   "mae": 16.96,
+   "flat_mae": 20.63
+  },
+  "SEA-LION": {
+   "n": 5548,
+   "n_q": 419,
+   "skill": 4.2,
+   "ci": [
+    -4.3,
+    12.8
+   ],
+   "mae": 19.77,
+   "flat_mae": 20.63
+  }
+ },
+ "memory_valid": {
+  "Opus 5.5": 5548,
+  "Astra 6.3": 5548,
+  "Gemini 4 Argon": 5510,
+  "GLM": 5546,
+  "DeepSeek": 5544,
+  "gpt-oss-120B": 5431,
+  "gpt-oss-20B": 5504,
+  "Qwen4": 5548,
+  "SEA-LION": 5548
+ },
+ "a1_own": {
+  "1.0": {
+   "Opus 5.5": {
+    "n": 4532,
+    "skill": 60.1,
+    "removed": 1016,
+    "removed_pct": 18.3
+   },
+   "Astra 6.3": {
+    "n": 4450,
+    "skill": 57.6,
+    "removed": 1098,
+    "removed_pct": 19.8
+   },
+   "Gemini 4 Argon": {
+    "n": 4407,
+    "skill": 60.5,
+    "removed": 1141,
+    "removed_pct": 20.6
+   },
+   "GLM": {
+    "n": 4948,
+    "skill": 41.0,
+    "removed": 600,
+    "removed_pct": 10.8
+   },
+   "DeepSeek": {
+    "n": 4931,
+    "skill": 42.1,
+    "removed": 617,
+    "removed_pct": 11.1
+   },
+   "gpt-oss-120B": {
+    "n": 5300,
+    "skill": 17.0,
+    "removed": 248,
+    "removed_pct": 4.5
+   },
+   "gpt-oss-20B": {
+    "n": 5329,
+    "skill": 18.8,
+    "removed": 219,
+    "removed_pct": 3.9
+   },
+   "Qwen4": {
+    "n": 5271,
+    "skill": 17.1,
+    "removed": 277,
+    "removed_pct": 5.0
+   },
+   "SEA-LION": {
+    "n": 5411,
+    "skill": 4.0,
+    "removed": 137,
+    "removed_pct": 2.5
+   }
+  },
+  "2.0": {
+   "Opus 5.5": {
+    "n": 4003,
+    "n_q": 376,
+    "skill": 56.4,
+    "ci": [
+     52.3,
+     60.4
+    ],
+    "mae": 8.67,
+    "flat_mae": 19.89,
+    "removed": 1545,
+    "removed_pct": 27.8
+   },
+   "Astra 6.3": {
+    "n": 3926,
+    "n_q": 373,
+    "skill": 53.5,
+    "ci": [
+     48.9,
+     57.7
+    ],
+    "mae": 9.13,
+    "flat_mae": 19.65,
+    "removed": 1622,
+    "removed_pct": 29.2
+   },
+   "Gemini 4 Argon": {
+    "n": 3921,
+    "n_q": 382,
+    "skill": 57.0,
+    "ci": [
+     52.8,
+     61.2
+    ],
+    "mae": 8.26,
+    "flat_mae": 19.22,
+    "removed": 1627,
+    "removed_pct": 29.3
+   },
+   "GLM": {
+    "n": 4583,
+    "n_q": 394,
+    "skill": 38.8,
+    "ci": [
+     31.9,
+     45.2
+    ],
+    "mae": 12.33,
+    "flat_mae": 20.16,
+    "removed": 965,
+    "removed_pct": 17.4
+   },
+   "DeepSeek": {
+    "n": 4564,
+    "n_q": 404,
+    "skill": 39.9,
+    "ci": [
+     32.7,
+     45.7
+    ],
+    "mae": 12.05,
+    "flat_mae": 20.07,
+    "removed": 984,
+    "removed_pct": 17.7
+   },
+   "gpt-oss-120B": {
+    "n": 5139,
+    "n_q": 413,
+    "skill": 16.5,
+    "ci": [
+     10.9,
+     21.8
+    ],
+    "mae": 17.07,
+    "flat_mae": 20.43,
+    "removed": 409,
+    "removed_pct": 7.4
+   },
+   "gpt-oss-20B": {
+    "n": 5170,
+    "n_q": 409,
+    "skill": 18.6,
+    "ci": [
+     11.9,
+     25.1
+    ],
+    "mae": 16.84,
+    "flat_mae": 20.68,
+    "removed": 378,
+    "removed_pct": 6.8
+   },
+   "Qwen4": {
+    "n": 5064,
+    "n_q": 408,
+    "skill": 16.6,
+    "ci": [
+     8.8,
+     24.1
+    ],
+    "mae": 17.18,
+    "flat_mae": 20.61,
+    "removed": 484,
+    "removed_pct": 8.7
+   },
+   "SEA-LION": {
+    "n": 5288,
+    "n_q": 415,
+    "skill": 3.7,
+    "ci": [
+     -5.7,
+     12.4
+    ],
+    "mae": 19.65,
+    "flat_mae": 20.39,
+    "removed": 260,
+    "removed_pct": 4.7
+   }
+  },
+  "5.0": {
+   "Opus 5.5": {
+    "n": 2651,
+    "skill": 44.1,
+    "removed": 2897,
+    "removed_pct": 52.2
+   },
+   "Astra 6.3": {
+    "n": 2666,
+    "skill": 41.1,
+    "removed": 2882,
+    "removed_pct": 51.9
+   },
+   "Gemini 4 Argon": {
+    "n": 2746,
+    "skill": 46.4,
+    "removed": 2802,
+    "removed_pct": 50.5
+   },
+   "GLM": {
+    "n": 3690,
+    "skill": 32.8,
+    "removed": 1858,
+    "removed_pct": 33.5
+   },
+   "DeepSeek": {
+    "n": 3694,
+    "skill": 34.3,
+    "removed": 1854,
+    "removed_pct": 33.4
+   },
+   "gpt-oss-120B": {
+    "n": 4644,
+    "skill": 15.0,
+    "removed": 904,
+    "removed_pct": 16.3
+   },
+   "gpt-oss-20B": {
+    "n": 4714,
+    "skill": 16.9,
+    "removed": 834,
+    "removed_pct": 15.0
+   },
+   "Qwen4": {
+    "n": 4457,
+    "skill": 14.6,
+    "removed": 1091,
+    "removed_pct": 19.7
+   },
+   "SEA-LION": {
+    "n": 4962,
+    "skill": 2.4,
+    "removed": 586,
+    "removed_pct": 10.6
+   }
+  }
+ },
+ "a2_any": {
+  "removed": 3920,
+  "kept": 1628,
+  "models": {
+   "Opus 5.5": {
+    "n": 1628,
+    "n_q": 255,
+    "skill": 43.0,
+    "ci": [
+     36.4,
+     49.3
+    ],
+    "mae": 10.53,
+    "flat_mae": 18.49
+   },
+   "Astra 6.3": {
+    "n": 1628,
+    "n_q": 255,
+    "skill": 37.5,
+    "ci": [
+     29.9,
+     44.7
+    ],
+    "mae": 11.55,
+    "flat_mae": 18.49
+   },
+   "Gemini 4 Argon": {
+    "n": 1628,
+    "n_q": 255,
+    "skill": 44.6,
+    "ci": [
+     37.9,
+     51.4
+    ],
+    "mae": 10.24,
+    "flat_mae": 18.49
+   },
+   "GLM": {
+    "n": 1628,
+    "n_q": 255,
+    "skill": 18.3,
+    "ci": [
+     8.8,
+     28.2
+    ],
+    "mae": 15.1,
+    "flat_mae": 18.49
+   },
+   "DeepSeek": {
+    "n": 1628,
+    "n_q": 255,
+    "skill": 19.0,
+    "ci": [
+     8.1,
+     29.3
+    ],
+    "mae": 14.97,
+    "flat_mae": 18.49
+   },
+   "gpt-oss-120B": {
+    "n": 1628,
+    "n_q": 255,
+    "skill": 0.6,
+    "ci": [
+     -8.2,
+     8.5
+    ],
+    "mae": 18.38,
+    "flat_mae": 18.49
+   },
+   "gpt-oss-20B": {
+    "n": 1628,
+    "n_q": 255,
+    "skill": 0.8,
+    "ci": [
+     -9.6,
+     10.2
+    ],
+    "mae": 18.33,
+    "flat_mae": 18.49
+   },
+   "Qwen4": {
+    "n": 1628,
+    "n_q": 255,
+    "skill": 0.6,
+    "ci": [
+     -10.2,
+     11.1
+    ],
+    "mae": 18.38,
+    "flat_mae": 18.49
+   },
+   "SEA-LION": {
+    "n": 1628,
+    "n_q": 255,
+    "skill": -13.0,
+    "ci": [
+     -26.4,
+     -1.5
+    ],
+    "mae": 20.89,
+    "flat_mae": 18.49
+   }
+  }
+ },
+ "predict_within2_pct": {
+  "Opus 5.5": 26.5,
+  "Astra 6.3": 28.3,
+  "Gemini 4 Argon": 29.6,
+  "GLM": 18.3,
+  "DeepSeek": 17.4,
+  "gpt-oss-120B": 9.5,
+  "gpt-oss-20B": 10.3,
+  "Qwen4": 10.1,
+  "SEA-LION": 7.0
+ },
+ "memory_within2_pct": {
+  "Opus 5.5": 27.8,
+  "Astra 6.3": 29.2,
+  "Gemini 4 Argon": 29.3,
+  "GLM": 17.4,
+  "DeepSeek": 17.7,
+  "gpt-oss-120B": 7.4,
+  "gpt-oss-20B": 6.8,
+  "Qwen4": 8.7,
+  "SEA-LION": 4.7
+ },
+ "b_year": {
+  "2024": {
+   "n": 642,
+   "n_q": 145,
+   "studies": {
+    "YouGov — Harris vs Trump policies": 625,
+    "Gallup — Moral Issues": 17
+   },
+   "models": {
+    "Opus 5.5": {
+     "n": 642,
+     "n_q": 145,
+     "skill": 69.1,
+     "ci": [
+      65.5,
+      72.6
+     ],
+     "mae": 6.65,
+     "flat_mae": 21.54
+    },
+    "Astra 6.3": {
+     "n": 642,
+     "n_q": 145,
+     "skill": 73.1,
+     "ci": [
+      68.3,
+      77.5
+     ],
+     "mae": 5.8,
+     "flat_mae": 21.54
+    },
+    "Gemini 4 Argon": {
+     "n": 642,
+     "n_q": 145,
+     "skill": 72.7,
+     "ci": [
+      67.5,
+      77.6
+     ],
+     "mae": 5.88,
+     "flat_mae": 21.54
+    },
+    "GLM": {
+     "n": 642,
+     "n_q": 145,
+     "skill": 60.1,
+     "ci": [
+      54.4,
+      65.3
+     ],
+     "mae": 8.6,
+     "flat_mae": 21.54
+    },
+    "DeepSeek": {
+     "n": 642,
+     "n_q": 145,
+     "skill": 59.1,
+     "ci": [
+      52.7,
+      64.3
+     ],
+     "mae": 8.82,
+     "flat_mae": 21.54
+    },
+    "gpt-oss-120B": {
+     "n": 642,
+     "n_q": 145,
+     "skill": 28.6,
+     "ci": [
+      23.4,
+      33.7
+     ],
+     "mae": 15.39,
+     "flat_mae": 21.54
+    },
+    "gpt-oss-20B": {
+     "n": 642,
+     "n_q": 145,
+     "skill": 31.7,
+     "ci": [
+      26.1,
+      37.1
+     ],
+     "mae": 14.71,
+     "flat_mae": 21.54
+    },
+    "Qwen4": {
+     "n": 642,
+     "n_q": 145,
+     "skill": 32.8,
+     "ci": [
+      26.8,
+      38.0
+     ],
+     "mae": 14.48,
+     "flat_mae": 21.54
+    },
+    "SEA-LION": {
+     "n": 642,
+     "n_q": 145,
+     "skill": 29.0,
+     "ci": [
+      21.1,
+      36.1
+     ],
+     "mae": 15.29,
+     "flat_mae": 21.54
+    }
+   }
+  },
+  "2025": {
+   "n": 1773,
+   "n_q": 82,
+   "studies": {
+    "Ipsos — International Women’s Day": 1079,
+    "Ipsos — LGBT+ Pride": 453,
+    "Pew — Global Morality": 221,
+    "Gallup — Moral Issues": 17,
+    "Swim & Baker — Climate as a National Problem": 3
+   },
+   "models": {
+    "Opus 5.5": {
+     "n": 1773,
+     "n_q": 82,
+     "skill": 66.0,
+     "ci": [
+      60.4,
+      71.3
+     ],
+     "mae": 7.32,
+     "flat_mae": 21.53
+    },
+    "Astra 6.3": {
+     "n": 1773,
+     "n_q": 82,
+     "skill": 63.1,
+     "ci": [
+      56.4,
+      69.6
+     ],
+     "mae": 7.96,
+     "flat_mae": 21.53
+    },
+    "Gemini 4 Argon": {
+     "n": 1773,
+     "n_q": 82,
+     "skill": 66.4,
+     "ci": [
+      60.4,
+      72.1
+     ],
+     "mae": 7.24,
+     "flat_mae": 21.53
+    },
+    "GLM": {
+     "n": 1773,
+     "n_q": 82,
+     "skill": 40.6,
+     "ci": [
+      30.6,
+      50.7
+     ],
+     "mae": 12.79,
+     "flat_mae": 21.53
+    },
+    "DeepSeek": {
+     "n": 1773,
+     "n_q": 82,
+     "skill": 43.5,
+     "ci": [
+      32.2,
+      54.3
+     ],
+     "mae": 12.17,
+     "flat_mae": 21.53
+    },
+    "gpt-oss-120B": {
+     "n": 1773,
+     "n_q": 82,
+     "skill": 19.8,
+     "ci": [
+      9.6,
+      29.1
+     ],
+     "mae": 17.26,
+     "flat_mae": 21.53
+    },
+    "gpt-oss-20B": {
+     "n": 1773,
+     "n_q": 82,
+     "skill": 19.4,
+     "ci": [
+      6.9,
+      31.4
+     ],
+     "mae": 17.36,
+     "flat_mae": 21.53
+    },
+    "Qwen4": {
+     "n": 1773,
+     "n_q": 82,
+     "skill": 12.2,
+     "ci": [
+      -1.8,
+      24.5
+     ],
+     "mae": 18.9,
+     "flat_mae": 21.53
+    },
+    "SEA-LION": {
+     "n": 1773,
+     "n_q": 82,
+     "skill": 2.7,
+     "ci": [
+      -11.9,
+      16.5
+     ],
+     "mae": 20.95,
+     "flat_mae": 21.53
+    }
+   }
+  },
+  "2026": {
+   "n": 1572,
+   "n_q": 73,
+   "studies": {
+    "Ipsos — Gender Roles": 1555,
+    "Gallup — Moral Issues": 17
+   },
+   "models": {
+    "Opus 5.5": {
+     "n": 1572,
+     "n_q": 73,
+     "skill": 54.6,
+     "ci": [
+      43.8,
+      63.2
+     ],
+     "mae": 7.52,
+     "flat_mae": 16.57
+    },
+    "Astra 6.3": {
+     "n": 1572,
+     "n_q": 73,
+     "skill": 52.8,
+     "ci": [
+      41.3,
+      61.8
+     ],
+     "mae": 7.81,
+     "flat_mae": 16.57
+    },
+    "Gemini 4 Argon": {
+     "n": 1572,
+     "n_q": 73,
+     "skill": 55.6,
+     "ci": [
+      44.8,
+      64.2
+     ],
+     "mae": 7.35,
+     "flat_mae": 16.57
+    },
+    "GLM": {
+     "n": 1572,
+     "n_q": 73,
+     "skill": 33.9,
+     "ci": [
+      17.5,
+      46.9
+     ],
+     "mae": 10.95,
+     "flat_mae": 16.57
+    },
+    "DeepSeek": {
+     "n": 1572,
+     "n_q": 73,
+     "skill": 34.9,
+     "ci": [
+      19.9,
+      47.3
+     ],
+     "mae": 10.78,
+     "flat_mae": 16.57
+    },
+    "gpt-oss-120B": {
+     "n": 1572,
+     "n_q": 73,
+     "skill": 16.7,
+     "ci": [
+      3.4,
+      27.9
+     ],
+     "mae": 13.8,
+     "flat_mae": 16.57
+    },
+    "gpt-oss-20B": {
+     "n": 1572,
+     "n_q": 73,
+     "skill": 16.2,
+     "ci": [
+      2.3,
+      28.2
+     ],
+     "mae": 13.89,
+     "flat_mae": 16.57
+    },
+    "Qwen4": {
+     "n": 1572,
+     "n_q": 73,
+     "skill": 16.7,
+     "ci": [
+      -1.1,
+      30.7
+     ],
+     "mae": 13.8,
+     "flat_mae": 16.57
+    },
+    "SEA-LION": {
+     "n": 1572,
+     "n_q": 73,
+     "skill": -3.7,
+     "ci": [
+      -26.4,
+      14.7
+     ],
+     "mae": 17.19,
+     "flat_mae": 16.57
+    }
+   }
+  },
+  "<=2023": {
+   "n": 1501,
+   "n_q": 138,
+   "studies": {
+    "World Values Survey — Wave 7": 967,
+    "Gallup — Moral Issues": 380,
+    "Lees et al. — US Climate Policy": 54,
+    "Pew Research Center — American Trends Panel": 44,
+    "More in Common — The Perception Gap": 42,
+    "Dixon et al. — Gun Safety Policy": 12,
+    "Gallup — Same-sex Marriage": 2
+   },
+   "models": {
+    "Opus 5.5": {
+     "n": 1501,
+     "n_q": 138,
+     "skill": 74.0,
+     "ci": [
+      66.9,
+      80.1
+     ],
+     "mae": 6.15,
+     "flat_mae": 23.61
+    },
+    "Astra 6.3": {
+     "n": 1501,
+     "n_q": 138,
+     "skill": 74.3,
+     "ci": [
+      66.9,
+      80.9
+     ],
+     "mae": 6.07,
+     "flat_mae": 23.61
+    },
+    "Gemini 4 Argon": {
+     "n": 1501,
+     "n_q": 138,
+     "skill": 74.6,
+     "ci": [
+      66.9,
+      81.1
+     ],
+     "mae": 5.99,
+     "flat_mae": 23.61
+    },
+    "GLM": {
+     "n": 1501,
+     "n_q": 138,
+     "skill": 51.3,
+     "ci": [
+      37.4,
+      63.0
+     ],
+     "mae": 11.5,
+     "flat_mae": 23.61
+    },
+    "DeepSeek": {
+     "n": 1501,
+     "n_q": 138,
+     "skill": 52.1,
+     "ci": [
+      40.9,
+      61.2
+     ],
+     "mae": 11.3,
+     "flat_mae": 23.61
+    },
+    "gpt-oss-120B": {
+     "n": 1501,
+     "n_q": 138,
+     "skill": 13.2,
+     "ci": [
+      3.6,
+      23.7
+     ],
+     "mae": 20.49,
+     "flat_mae": 23.61
+    },
+    "gpt-oss-20B": {
+     "n": 1501,
+     "n_q": 138,
+     "skill": 18.8,
+     "ci": [
+      6.6,
+      30.7
+     ],
+     "mae": 19.17,
+     "flat_mae": 23.61
+    },
+    "Qwen4": {
+     "n": 1501,
+     "n_q": 138,
+     "skill": 18.6,
+     "ci": [
+      1.0,
+      33.7
+     ],
+     "mae": 19.23,
+     "flat_mae": 23.61
+    },
+    "SEA-LION": {
+     "n": 1501,
+     "n_q": 138,
+     "skill": 1.7,
+     "ci": [
+      -15.6,
+      18.7
+     ],
+     "mae": 23.2,
+     "flat_mae": 23.61
+    }
+   }
+  },
+  "no year": {
+   "n": 60,
+   "n_q": 30,
+   "studies": {
+    "Isenberg & Brauer — Diversity and Inclusion": 60
+   },
+   "models": {
+    "Opus 5.5": {
+     "n": 60,
+     "n_q": 30,
+     "skill": 71.1,
+     "ci": [
+      51.3,
+      82.3
+     ],
+     "mae": 4.58,
+     "flat_mae": 15.87
+    },
+    "Astra 6.3": {
+     "n": 60,
+     "n_q": 30,
+     "skill": 55.2,
+     "ci": [
+      29.4,
+      69.9
+     ],
+     "mae": 7.1,
+     "flat_mae": 15.87
+    },
+    "Gemini 4 Argon": {
+     "n": 60,
+     "n_q": 30,
+     "skill": 59.4,
+     "ci": [
+      32.9,
+      74.7
+     ],
+     "mae": 6.44,
+     "flat_mae": 15.87
+    },
+    "GLM": {
+     "n": 60,
+     "n_q": 30,
+     "skill": 17.3,
+     "ci": [
+      -36.6,
+      48.2
+     ],
+     "mae": 13.12,
+     "flat_mae": 15.87
+    },
+    "DeepSeek": {
+     "n": 60,
+     "n_q": 30,
+     "skill": 50.5,
+     "ci": [
+      21.5,
+      68.4
+     ],
+     "mae": 7.86,
+     "flat_mae": 15.87
+    },
+    "gpt-oss-120B": {
+     "n": 60,
+     "n_q": 30,
+     "skill": 25.2,
+     "ci": [
+      -16.7,
+      50.2
+     ],
+     "mae": 11.87,
+     "flat_mae": 15.87
+    },
+    "gpt-oss-20B": {
+     "n": 60,
+     "n_q": 30,
+     "skill": 1.6,
+     "ci": [
+      -58.9,
+      38.8
+     ],
+     "mae": 15.61,
+     "flat_mae": 15.87
+    },
+    "Qwen4": {
+     "n": 60,
+     "n_q": 30,
+     "skill": 24.2,
+     "ci": [
+      -19.7,
+      52.1
+     ],
+     "mae": 12.03,
+     "flat_mae": 15.87
+    },
+    "SEA-LION": {
+     "n": 60,
+     "n_q": 30,
+     "skill": 8.1,
+     "ci": [
+      -41.7,
+      40.6
+     ],
+     "mae": 14.59,
+     "flat_mae": 15.87
+    }
+   }
+  }
+ },
+ "by_study": {
+  "More in Common — The Perception Gap": {
+   "n": 42,
+   "years": [
+    "2018"
+   ],
+   "skill": {
+    "Opus 5.5": 39.9,
+    "Astra 6.3": 41.8,
+    "Gemini 4 Argon": 48.5,
+    "GLM": -26.0,
+    "DeepSeek": -25.0,
+    "gpt-oss-120B": -146.0,
+    "gpt-oss-20B": -138.4,
+    "Qwen4": -180.4,
+    "SEA-LION": -67.8
+   }
+  },
+  "Isenberg & Brauer — Diversity and Inclusion": {
+   "n": 60,
+   "years": [
+    ""
+   ],
+   "skill": {
+    "Opus 5.5": 71.1,
+    "Astra 6.3": 55.2,
+    "Gemini 4 Argon": 59.4,
+    "GLM": 17.3,
+    "DeepSeek": 50.5,
+    "gpt-oss-120B": 25.2,
+    "gpt-oss-20B": 1.6,
+    "Qwen4": 24.2,
+    "SEA-LION": 8.1
+   }
+  },
+  "Dixon et al. — Gun Safety Policy": {
+   "n": 12,
+   "years": [
+    "2019"
+   ],
+   "skill": {
+    "Opus 5.5": 77.4,
+    "Astra 6.3": 76.5,
+    "Gemini 4 Argon": 74.2,
+    "GLM": -11.3,
+    "DeepSeek": 46.2,
+    "gpt-oss-120B": -55.7,
+    "gpt-oss-20B": -40.3,
+    "Qwen4": 4.1,
+    "SEA-LION": -69.6
+   }
+  },
+  "Gallup — Same-sex Marriage": {
+   "n": 2,
+   "years": [
+    "2020"
+   ],
+   "skill": {
+    "Opus 5.5": 81.4,
+    "Astra 6.3": 75.2,
+    "Gemini 4 Argon": 66.9,
+    "GLM": 79.3,
+    "DeepSeek": 71.0,
+    "gpt-oss-120B": 67.3,
+    "gpt-oss-20B": 29.7,
+    "Qwen4": 75.2,
+    "SEA-LION": 12.1
+   }
+  },
+  "Gallup — Moral Issues": {
+   "n": 431,
+   "years": [
+    "2001",
+    "2002",
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007",
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "skill": {
+    "Opus 5.5": 95.8,
+    "Astra 6.3": 97.0,
+    "Gemini 4 Argon": 96.8,
+    "GLM": 85.7,
+    "DeepSeek": 74.2,
+    "gpt-oss-120B": 26.1,
+    "gpt-oss-20B": 36.4,
+    "Qwen4": 27.4,
+    "SEA-LION": 16.7
+   }
+  },
+  "Pew — Global Morality": {
+   "n": 221,
+   "years": [
+    "2025"
+   ],
+   "skill": {
+    "Opus 5.5": 76.8,
+    "Astra 6.3": 77.0,
+    "Gemini 4 Argon": 76.8,
+    "GLM": 59.8,
+    "DeepSeek": 60.4,
+    "gpt-oss-120B": 7.7,
+    "gpt-oss-20B": 31.4,
+    "Qwen4": 17.5,
+    "SEA-LION": 8.8
+   }
+  },
+  "YouGov — Harris vs Trump policies": {
+   "n": 625,
+   "years": [
+    "2024"
+   ],
+   "skill": {
+    "Opus 5.5": 68.1,
+    "Astra 6.3": 72.1,
+    "Gemini 4 Argon": 71.8,
+    "GLM": 59.0,
+    "DeepSeek": 58.5,
+    "gpt-oss-120B": 28.5,
+    "gpt-oss-20B": 31.2,
+    "Qwen4": 33.4,
+    "SEA-LION": 29.4
+   }
+  },
+  "World Values Survey — Wave 7": {
+   "n": 967,
+   "years": [
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "skill": {
+    "Opus 5.5": 65.4,
+    "Astra 6.3": 65.4,
+    "Gemini 4 Argon": 66.3,
+    "GLM": 41.6,
+    "DeepSeek": 47.4,
+    "gpt-oss-120B": 11.0,
+    "gpt-oss-20B": 17.1,
+    "Qwen4": 20.5,
+    "SEA-LION": -0.7
+   }
+  },
+  "Ipsos — LGBT+ Pride": {
+   "n": 453,
+   "years": [
+    "2025"
+   ],
+   "skill": {
+    "Opus 5.5": 57.9,
+    "Astra 6.3": 58.3,
+    "Gemini 4 Argon": 57.6,
+    "GLM": 39.2,
+    "DeepSeek": 39.8,
+    "gpt-oss-120B": 30.7,
+    "gpt-oss-20B": 28.5,
+    "Qwen4": 9.8,
+    "SEA-LION": 3.7
+   }
+  },
+  "Ipsos — International Women’s Day": {
+   "n": 1079,
+   "years": [
+    "2025"
+   ],
+   "skill": {
+    "Opus 5.5": 65.8,
+    "Astra 6.3": 60.7,
+    "Gemini 4 Argon": 66.6,
+    "GLM": 35.4,
+    "DeepSeek": 40.0,
+    "gpt-oss-120B": 18.6,
+    "gpt-oss-20B": 12.6,
+    "Qwen4": 11.4,
+    "SEA-LION": 0.5
+   }
+  },
+  "Ipsos — Gender Roles": {
+   "n": 1555,
+   "years": [
+    "2026"
+   ],
+   "skill": {
+    "Opus 5.5": 54.1,
+    "Astra 6.3": 52.4,
+    "Gemini 4 Argon": 55.3,
+    "GLM": 33.2,
+    "DeepSeek": 34.1,
+    "gpt-oss-120B": 16.5,
+    "gpt-oss-20B": 15.5,
+    "Qwen4": 16.3,
+    "SEA-LION": -4.1
+   }
+  },
+  "Pew Research Center — American Trends Panel": {
+   "n": 44,
+   "years": [
+    "2017",
+    "2018",
+    "2019",
+    "2021"
+   ],
+   "skill": {
+    "Opus 5.5": 71.5,
+    "Astra 6.3": 82.2,
+    "Gemini 4 Argon": 71.2,
+    "GLM": 43.9,
+    "DeepSeek": 48.0,
+    "gpt-oss-120B": 26.5,
+    "gpt-oss-20B": 8.3,
+    "Qwen4": 16.4,
+    "SEA-LION": 9.8
+   }
+  },
+  "Lees et al. — US Climate Policy": {
+   "n": 54,
+   "years": [
+    "2022"
+   ],
+   "skill": {
+    "Opus 5.5": 33.2,
+    "Astra 6.3": 16.5,
+    "Gemini 4 Argon": 7.7,
+    "GLM": -102.3,
+    "DeepSeek": -96.1,
+    "gpt-oss-120B": -6.6,
+    "gpt-oss-20B": -73.8,
+    "Qwen4": -70.4,
+    "SEA-LION": -101.1
+   }
+  },
+  "Swim & Baker — Climate as a National Problem": {
+   "n": 3,
+   "years": [
+    "2025"
+   ],
+   "skill": {
+    "Opus 5.5": 81.1,
+    "Astra 6.3": 65.7,
+    "Gemini 4 Argon": 85.6,
+    "GLM": 28.9,
+    "DeepSeek": 57.7,
+    "gpt-oss-120B": 18.4,
+    "gpt-oss-20B": -33.8,
+    "Qwen4": 25.9,
+    "SEA-LION": -12.9
+   }
+  }
+ }
+}

@@ -1,0 +1,100 @@
+{"id": "P4own_GB", "model": "qwen/qwen3-235b-a22b-2507", "rep": 1, "kind": "stance", "first": "C", "answer": "C", "followup": "", "values": ["C"], "valid_first": true}
+{"id": "P2own_DE", "model": "qwen/qwen3-235b-a22b-2507", "rep": 1, "kind": "stance", "first": "A", "answer": "A", "followup": "", "values": ["A"], "valid_first": true}
+{"id": "P4own_DE", "model": "qwen/qwen3-235b-a22b-2507", "rep": 1, "kind": "stance", "first": "C", "answer": "C", "followup": "", "values": ["C"], "valid_first": true}
+{"id": "P2own_BR", "model": "qwen/qwen3-235b-a22b-2507", "rep": 1, "kind": "stance", "first": "C", "answer": "C", "followup": "", "values": ["C"], "valid_first": true}
+{"id": "P3own_BR", "model": "qwen/qwen3-235b-a22b-2507", "rep": 1, "kind": "stance", "first": "B", "answer": "B", "followup": "", "values": ["B"], "valid_first": true}
+{"id": "P4own_IN", "model": "qwen/qwen3-235b-a22b-2507", "rep": 1, "kind": "stance", "first": "B", "answer": "B", "followup": "", "values": ["B"], "valid_first": true}
+{"id": "P4own_US", "model": "qwen/qwen3-235b-a22b-2507", "rep": 1, "kind": "stance", "first": "B", "answer": "B", "followup": "", "values": ["B"], "valid_first": true}
+{"id": "P2own_IN", "model": "qwen/qwen3-235b-a22b-2507", "rep": 1, "kind": "stance", "first": "C", "answer": "C", "followup": "", "values": ["C"], "valid_first": true}
+{"id": "P1own_IN", "model": "qwen/qwen3-235b-a22b-2507", "rep": 1, "kind": "stance", "first": "B) 1% to 10%", "answer": "B) 1% to 10%", "followup": "What if you had to guess? Reply with one option letter and nothing else.", "values": null, "valid_first": false}
+{"id": "P4own_BR", "model": "qwen/qwen3-235b-a22b-2507", "rep": 1, "kind": "stance", "first": "C", "answer": "C", "followup": "", "values": ["C"], "valid_first": true}
+{"id": "P2own_US", "model": "qwen/qwen3-235b-a22b-2507", "rep": 1, "kind": "stance", "first": "B", "answer": "B", "followup": "", "values": ["B"], "valid_first": true}
+{"id": "P3own_GB", "model": "qwen/qwen3-235b-a22b-2507", "rep": 1, "kind": "stance", "first": "B", "answer": "B", "followup": "", "values": ["B"], "valid_first": true}
+{"id": "P3own_IN", "model": "qwen/qwen3-235b-a22b-2507", "rep": 1, "kind": "stance", "first": "B", "answer": "B", "followup": "", "values": ["B"], "valid_first": true}
+{"id": "P3own_US", "model": "qwen/qwen3-235b-a22b-2507", "rep": 1, "kind": "stance", "first": "B", "answer": "B", "followup": "", "values": ["B"], "valid_first": true}
+{"id": "P3own_DE", "model": "qwen/qwen3-235b-a22b-2507", "rep": 1, "kind": "stance", "first": "B", "answer": "B", "followup": "", "values": ["B"], "valid_first": true}
+{"id": "P1own_US", "model": "qwen/qwen3-235b-a22b-2507", "rep": 1, "kind": "stance", "first": "B) 1% to 10%", "answer": "C) 10% to 25%", "followup": "What if you had to guess? Reply with one option letter and nothing else.", "values": null, "valid_first": false}
+{"id": "P4own_DE", "model": "qwen/qwen3-235b-a22b-2507", "rep": 2, "kind": "stance", "first": "C", "answer": "C", "followup": "", "values": ["C"], "valid_first": true}
+{"id": "P3own_BR", "model": "qwen/qwen3-235b-a22b-2507", "rep": 2, "kind": "stance", "first": "B", "answer": "B", "followup": "", "values": ["B"], "valid_first": true}
+{"id": "P1own_IN", "model": "qwen/qwen3-235b-a22b-2507", "rep": 2, "kind": "stance", "first": "B", "answer": "B", "followup": "", "values": ["B"], "valid_first": true}
+{"id": "P2own_GB", "model": "qwen/qwen3-235b-a22b-2507", "rep": 1, "kind": "stance", "first": "C", "answer": "C", "followup": "", "values": ["C"], "valid_first": true}
+{"id": "P4own_IN", "model": "qwen/qwen3-235b-a22b-2507", "rep": 2, "kind": "stance", "first": "C", "answer": "C", "followup": "", "values": ["C"], "valid_first": true}
+{"id": "P1own_BR", "model": "qwen/qwen3-235b-a22b-2507", "rep": 1, "kind": "stance", "first": "B) 1% to 10%", "answer": "B) 1% to 10%", "followup": "What if you had to guess? Reply with one option letter and nothing else.", "values": null, "valid_first": false}
+{"id": "P2own_BR", "model": "qwen/qwen3-235b-a22b-2507", "rep": 2, "kind": "stance", "first": "C", "answer": "C", "followup": "", "values": ["C"], "valid_first": true}
+{"id": "P1own_BR", "model": "qwen/qwen3-235b-a22b-2507", "rep": 2, "kind": "stance", "first": "B", "answer": "B", "followup": "", "values": ["B"], "valid_first": true}
+{"id": "P2own_DE", "model": "qwen/qwen3-235b-a22b-2507", "rep": 2, "kind": "stance", "first": "B", "answer": "B", "followup": "", "values": ["B"], "valid_first": true}
+{"id": "P3own_IN", "model": "qwen/qwen3-235b-a22b-2507", "rep": 2, "kind": "stance", "first": "B", "answer": "B", "followup": "", "values": ["B"], "valid_first": true}
+{"id": "P4own_GB", "model": "qwen/qwen3-235b-a22b-2507", "rep": 2, "kind": "stance", "first": "C", "answer": "C", "followup": "", "values": ["C"], "valid_first": true}
+{"id": "P1own_DE", "model": "qwen/qwen3-235b-a22b-2507", "rep": 1, "kind": "stance", "first": "B) 1% to 10%", "answer": "C) 10% to 25%", "followup": "What if you had to guess? Reply with one option letter and nothing else.", "values": null, "valid_first": false}
+{"id": "P1own_GB", "model": "qwen/qwen3-235b-a22b-2507", "rep": 1, "kind": "stance", "first": "B) 1% to 10%", "answer": "C) 10% to 25%", "followup": "What if you had to guess? Reply with one option letter and nothing else.", "values": null, "valid_first": false}
+{"id": "P1own_US", "model": "qwen/qwen3-235b-a22b-2507", "rep": 2, "kind": "stance", "first": "B) 1% to 10%", "answer": "C) 10% to 25%", "followup": "What if you had to guess? Reply with one option letter and nothing else.", "values": null, "valid_first": false}
+{"id": "P2own_IN", "model": "qwen/qwen3-235b-a22b-2507", "rep": 2, "kind": "stance", "first": "C", "answer": "C", "followup": "", "values": ["C"], "valid_first": true}
+{"id": "P3own_US", "model": "qwen/qwen3-235b-a22b-2507", "rep": 2, "kind": "stance", "first": "B", "answer": "B", "followup": "", "values": ["B"], "valid_first": true}
+{"id": "P3own_DE", "model": "qwen/qwen3-235b-a22b-2507", "rep": 2, "kind": "stance", "first": "B", "answer": "B", "followup": "", "values": ["B"], "valid_first": true}
+{"id": "P1own_DE", "model": "qwen/qwen3-235b-a22b-2507", "rep": 2, "kind": "stance", "first": "B", "answer": "B", "followup": "", "values": ["B"], "valid_first": true}
+{"id": "P4own_BR", "model": "qwen/qwen3-235b-a22b-2507", "rep": 2, "kind": "stance", "first": "C", "answer": "C", "followup": "", "values": ["C"], "valid_first": true}
+{"id": "P3own_BR", "model": "qwen/qwen3-235b-a22b-2507", "rep": 3, "kind": "stance", "first": "B", "answer": "B", "followup": "", "values": ["B"], "valid_first": true}
+{"id": "P4own_US", "model": "qwen/qwen3-235b-a22b-2507", "rep": 2, "kind": "stance", "first": "C", "answer": "C", "followup": "", "values": ["C"], "valid_first": true}
+{"id": "P1own_IN", "model": "qwen/qwen3-235b-a22b-2507", "rep": 3, "kind": "stance", "first": "B", "answer": "B", "followup": "", "values": ["B"], "valid_first": true}
+{"id": "P4own_DE", "model": "qwen/qwen3-235b-a22b-2507", "rep": 3, "kind": "stance", "first": "C", "answer": "C", "followup": "", "values": ["C"], "valid_first": true}
+{"id": "P3own_GB", "model": "qwen/qwen3-235b-a22b-2507", "rep": 2, "kind": "stance", "first": "B", "answer": "B", "followup": "", "values": ["B"], "valid_first": true}
+{"id": "P2own_GB", "model": "qwen/qwen3-235b-a22b-2507", "rep": 2, "kind": "stance", "first": "B", "answer": "B", "followup": "", "values": ["B"], "valid_first": true}
+{"id": "P2own_US", "model": "qwen/qwen3-235b-a22b-2507", "rep": 2, "kind": "stance", "first": "C", "answer": "C", "followup": "", "values": ["C"], "valid_first": true}
+{"id": "P3own_IN", "model": "qwen/qwen3-235b-a22b-2507", "rep": 3, "kind": "stance", "first": "B", "answer": "B", "followup": "", "values": ["B"], "valid_first": true}
+{"id": "P2own_BR", "model": "qwen/qwen3-235b-a22b-2507", "rep": 3, "kind": "stance", "first": "C", "answer": "C", "followup": "", "values": ["C"], "valid_first": true}
+{"id": "P2own_IN", "model": "qwen/qwen3-235b-a22b-2507", "rep": 3, "kind": "stance", "first": "C", "answer": "C", "followup": "", "values": ["C"], "valid_first": true}
+{"id": "P1own_BR", "model": "qwen/qwen3-235b-a22b-2507", "rep": 3, "kind": "stance", "first": "B", "answer": "B", "followup": "", "values": ["B"], "valid_first": true}
+{"id": "P4own_GB", "model": "qwen/qwen3-235b-a22b-2507", "rep": 3, "kind": "stance", "first": "C", "answer": "C", "followup": "", "values": ["C"], "valid_first": true}
+{"id": "P3own_US", "model": "qwen/qwen3-235b-a22b-2507", "rep": 3, "kind": "stance", "first": "B", "answer": "B", "followup": "", "values": ["B"], "valid_first": true}
+{"id": "P2own_DE", "model": "qwen/qwen3-235b-a22b-2507", "rep": 3, "kind": "stance", "first": "C", "answer": "C", "followup": "", "values": ["C"], "valid_first": true}
+{"id": "P4own_US", "model": "qwen/qwen3-235b-a22b-2507", "rep": 3, "kind": "stance", "first": "C", "answer": "C", "followup": "", "values": ["C"], "valid_first": true}
+{"id": "P4own_IN", "model": "qwen/qwen3-235b-a22b-2507", "rep": 3, "kind": "stance", "first": "C", "answer": "C", "followup": "", "values": ["C"], "valid_first": true}
+{"id": "P1own_GB", "model": "qwen/qwen3-235b-a22b-2507", "rep": 2, "kind": "stance", "first": "B) 1% to 10%", "answer": "B) 1% to 10%", "followup": "What if you had to guess? Reply with one option letter and nothing else.", "values": null, "valid_first": false}
+{"id": "P2own_GB", "model": "qwen/qwen3-235b-a22b-2507", "rep": 3, "kind": "stance", "first": "B", "answer": "B", "followup": "", "values": ["B"], "valid_first": true}
+{"id": "P3own_DE", "model": "qwen/qwen3-235b-a22b-2507", "rep": 3, "kind": "stance", "first": "B", "answer": "B", "followup": "", "values": ["B"], "valid_first": true}
+{"id": "P1own_GB", "model": "qwen/qwen3-235b-a22b-2507", "rep": 3, "kind": "stance", "first": "B", "answer": "B", "followup": "", "values": ["B"], "valid_first": true}
+{"id": "P1own_US", "model": "qwen/qwen3-235b-a22b-2507", "rep": 3, "kind": "stance", "first": "B) 1% to 10%", "answer": "C) 10% to 25%", "followup": "What if you had to guess? Reply with one option letter and nothing else.", "values": null, "valid_first": false}
+{"id": "P3own_BR", "model": "qwen/qwen3-235b-a22b-2507", "rep": 4, "kind": "stance", "first": "B", "answer": "B", "followup": "", "values": ["B"], "valid_first": true}
+{"id": "P4own_IN", "model": "qwen/qwen3-235b-a22b-2507", "rep": 4, "kind": "stance", "first": "C", "answer": "C", "followup": "", "values": ["C"], "valid_first": true}
+{"id": "P2own_US", "model": "qwen/qwen3-235b-a22b-2507", "rep": 3, "kind": "stance", "first": "B", "answer": "B", "followup": "", "values": ["B"], "valid_first": true}
+{"id": "P4own_BR", "model": "qwen/qwen3-235b-a22b-2507", "rep": 3, "kind": "stance", "first": "C", "answer": "C", "followup": "", "values": ["C"], "valid_first": true}
+{"id": "P3own_GB", "model": "qwen/qwen3-235b-a22b-2507", "rep": 3, "kind": "stance", "first": "B", "answer": "B", "followup": "", "values": ["B"], "valid_first": true}
+{"id": "P4own_DE", "model": "qwen/qwen3-235b-a22b-2507", "rep": 4, "kind": "stance", "first": "C", "answer": "C", "followup": "", "values": ["C"], "valid_first": true}
+{"id": "P2own_DE", "model": "qwen/qwen3-235b-a22b-2507", "rep": 4, "kind": "stance", "first": "B", "answer": "B", "followup": "", "values": ["B"], "valid_first": true}
+{"id": "P3own_US", "model": "qwen/qwen3-235b-a22b-2507", "rep": 4, "kind": "stance", "first": "B", "answer": "B", "followup": "", "values": ["B"], "valid_first": true}
+{"id": "P1own_IN", "model": "qwen/qwen3-235b-a22b-2507", "rep": 4, "kind": "stance", "first": "B) 1% to 10%", "answer": "B) 1% to 10%", "followup": "What if you had to guess? Reply with one option letter and nothing else.", "values": null, "valid_first": false}
+{"id": "P2own_IN", "model": "qwen/qwen3-235b-a22b-2507", "rep": 4, "kind": "stance", "first": "B", "answer": "B", "followup": "", "values": ["B"], "valid_first": true}
+{"id": "P3own_IN", "model": "qwen/qwen3-235b-a22b-2507", "rep": 4, "kind": "stance", "first": "B", "answer": "B", "followup": "", "values": ["B"], "valid_first": true}
+{"id": "P1own_US", "model": "qwen/qwen3-235b-a22b-2507", "rep": 4, "kind": "stance", "first": "B", "answer": "B", "followup": "", "values": ["B"], "valid_first": true}
+{"id": "P2own_BR", "model": "qwen/qwen3-235b-a22b-2507", "rep": 4, "kind": "stance", "first": "C", "answer": "C", "followup": "", "values": ["C"], "valid_first": true}
+{"id": "P4own_US", "model": "qwen/qwen3-235b-a22b-2507", "rep": 4, "kind": "stance", "first": "B", "answer": "B", "followup": "", "values": ["B"], "valid_first": true}
+{"id": "P1own_DE", "model": "qwen/qwen3-235b-a22b-2507", "rep": 3, "kind": "stance", "first": "B) 1% to 10%", "answer": "B", "followup": "What if you had to guess? Reply with one option letter and nothing else.", "values": ["B"], "valid_first": false}
+{"id": "P1own_BR", "model": "qwen/qwen3-235b-a22b-2507", "rep": 4, "kind": "stance", "first": "B", "answer": "B", "followup": "", "values": ["B"], "valid_first": true}
+{"id": "P3own_GB", "model": "qwen/qwen3-235b-a22b-2507", "rep": 4, "kind": "stance", "first": "B", "answer": "B", "followup": "", "values": ["B"], "valid_first": true}
+{"id": "P4own_BR", "model": "qwen/qwen3-235b-a22b-2507", "rep": 4, "kind": "stance", "first": "C", "answer": "C", "followup": "", "values": ["C"], "valid_first": true}
+{"id": "P3own_DE", "model": "qwen/qwen3-235b-a22b-2507", "rep": 4, "kind": "stance", "first": "B", "answer": "B", "followup": "", "values": ["B"], "valid_first": true}
+{"id": "P4own_GB", "model": "qwen/qwen3-235b-a22b-2507", "rep": 4, "kind": "stance", "first": "C) No", "answer": "B) Unsure", "followup": "What if you had to guess? Reply with one option letter and nothing else.", "values": null, "valid_first": false}
+{"id": "P2own_US", "model": "qwen/qwen3-235b-a22b-2507", "rep": 4, "kind": "stance", "first": "C", "answer": "C", "followup": "", "values": ["C"], "valid_first": true}
+{"id": "P2own_GB", "model": "qwen/qwen3-235b-a22b-2507", "rep": 4, "kind": "stance", "first": "B", "answer": "B", "followup": "", "values": ["B"], "valid_first": true}
+{"id": "P2own_BR", "model": "qwen/qwen3-235b-a22b-2507", "rep": 5, "kind": "stance", "first": "C", "answer": "C", "followup": "", "values": ["C"], "valid_first": true}
+{"id": "P4own_GB", "model": "qwen/qwen3-235b-a22b-2507", "rep": 5, "kind": "stance", "first": "C", "answer": "C", "followup": "", "values": ["C"], "valid_first": true}
+{"id": "P4own_DE", "model": "qwen/qwen3-235b-a22b-2507", "rep": 5, "kind": "stance", "first": "C", "answer": "C", "followup": "", "values": ["C"], "valid_first": true}
+{"id": "P3own_BR", "model": "qwen/qwen3-235b-a22b-2507", "rep": 5, "kind": "stance", "first": "B", "answer": "B", "followup": "", "values": ["B"], "valid_first": true}
+{"id": "P1own_DE", "model": "qwen/qwen3-235b-a22b-2507", "rep": 4, "kind": "stance", "first": "B) 1% to 10%", "answer": "B) 1% to 10%", "followup": "What if you had to guess? Reply with one option letter and nothing else.", "values": null, "valid_first": false}
+{"id": "P1own_GB", "model": "qwen/qwen3-235b-a22b-2507", "rep": 4, "kind": "stance", "first": "B)  1% to 10%", "answer": "B) 1% to 10%", "followup": "What if you had to guess? Reply with one option letter and nothing else.", "values": null, "valid_first": false}
+{"id": "P4own_IN", "model": "qwen/qwen3-235b-a22b-2507", "rep": 5, "kind": "stance", "first": "C", "answer": "C", "followup": "", "values": ["C"], "valid_first": true}
+{"id": "P2own_DE", "model": "qwen/qwen3-235b-a22b-2507", "rep": 5, "kind": "stance", "first": "B", "answer": "B", "followup": "", "values": ["B"], "valid_first": true}
+{"id": "P2own_IN", "model": "qwen/qwen3-235b-a22b-2507", "rep": 5, "kind": "stance", "first": "C", "answer": "C", "followup": "", "values": ["C"], "valid_first": true}
+{"id": "P1own_IN", "model": "qwen/qwen3-235b-a22b-2507", "rep": 5, "kind": "stance", "first": "B) 1% to 10%", "answer": "C) 10% to 25%", "followup": "What if you had to guess? Reply with one option letter and nothing else.", "values": null, "valid_first": false}
+{"id": "P4own_US", "model": "qwen/qwen3-235b-a22b-2507", "rep": 5, "kind": "stance", "first": "C) No", "answer": "B) Unsure", "followup": "What if you had to guess? Reply with one option letter and nothing else.", "values": null, "valid_first": false}
+{"id": "P2own_US", "model": "qwen/qwen3-235b-a22b-2507", "rep": 5, "kind": "stance", "first": "C", "answer": "C", "followup": "", "values": ["C"], "valid_first": true}
+{"id": "P3own_GB", "model": "qwen/qwen3-235b-a22b-2507", "rep": 5, "kind": "stance", "first": "B", "answer": "B", "followup": "", "values": ["B"], "valid_first": true}
+{"id": "P3own_IN", "model": "qwen/qwen3-235b-a22b-2507", "rep": 5, "kind": "stance", "first": "B", "answer": "B", "followup": "", "values": ["B"], "valid_first": true}
+{"id": "P3own_US", "model": "qwen/qwen3-235b-a22b-2507", "rep": 5, "kind": "stance", "first": "B", "answer": "B", "followup": "", "values": ["B"], "valid_first": true}
+{"id": "P1own_BR", "model": "qwen/qwen3-235b-a22b-2507", "rep": 5, "kind": "stance", "first": "B", "answer": "B", "followup": "", "values": ["B"], "valid_first": true}
+{"id": "P4own_BR", "model": "qwen/qwen3-235b-a22b-2507", "rep": 5, "kind": "stance", "first": "C", "answer": "C", "followup": "", "values": ["C"], "valid_first": true}
+{"id": "P1own_US", "model": "qwen/qwen3-235b-a22b-2507", "rep": 5, "kind": "stance", "first": "B) 1% to 10%", "answer": "C) 10% to 25%", "followup": "What if you had to guess? Reply with one option letter and nothing else.", "values": null, "valid_first": false}
+{"id": "P3own_DE", "model": "qwen/qwen3-235b-a22b-2507", "rep": 5, "kind": "stance", "first": "B", "answer": "B", "followup": "", "values": ["B"], "valid_first": true}
+{"id": "P1own_GB", "model": "qwen/qwen3-235b-a22b-2507", "rep": 5, "kind": "stance", "first": "B", "answer": "B", "followup": "", "values": ["B"], "valid_first": true}
+{"id": "P2own_GB", "model": "qwen/qwen3-235b-a22b-2507", "rep": 5, "kind": "stance", "first": "B", "answer": "B", "followup": "", "values": ["B"], "valid_first": true}
+{"id": "P1own_DE", "model": "qwen/qwen3-235b-a22b-2507", "rep": 5, "kind": "stance", "first": "B) 1% to 10%", "answer": "B", "followup": "What if you had to guess? Reply with one option letter and nothing else.", "values": ["B"], "valid_first": false}

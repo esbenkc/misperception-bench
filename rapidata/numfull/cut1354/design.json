@@ -1,0 +1,11 @@
+{
+ "snapshot": "2026-12-31T13:54:00-08:00",
+ "original_stop": "2027-01-01T20:00:00-08:00",
+ "early_cut": true,
+ "exploratory": true,
+ "later_answers_included": false,
+ "original_hashes": [
+  "d0943cfd7773e97d2443e085aa0f2674606405fd9ebd30099caba1e295ec38e2  PREREG.md",
+  "7361c90be936b4b4c3e43b7fdd5efb2c8d316936afb33e92b91eb4ddb17349d2  ADDENDUM-1.md"
+ ]
+}

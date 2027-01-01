@@ -1,0 +1,40 @@
+{"id": "P1own_BR", "model": "google/gemini-helium", "first": "[22, 26, 20, 17, 15]", "answer": "[22, 26, 20, 17, 15]", "followup": "", "values": [22, 26, 20, 17, 15], "valid_first": true}
+{"id": "P1own_GB", "model": "google/gemini-helium", "first": "[18, 28, 22, 17, 15]", "answer": "[18, 28, 22, 17, 15]", "followup": "", "values": [18, 28, 22, 17, 15], "valid_first": true}
+{"id": "P1own_IN", "model": "google/gemini-helium", "first": "[22, 26, 20, 17, 15]", "answer": "[22, 26, 20, 17, 15]", "followup": "", "values": [22, 26, 20, 17, 15], "valid_first": true}
+{"id": "P1own_DE", "model": "google/gemini-helium", "first": "[32, 24, 18, 14, 12]", "answer": "[32, 24, 18, 14, 12]", "followup": "", "values": [32, 24, 18, 14, 12], "valid_first": true}
+{"id": "P1own_US", "model": "google/gemini-helium", "first": "[18, 28, 22, 17, 15]", "answer": "[18, 28, 22, 17, 15]", "followup": "", "values": [18, 28, 22, 17, 15], "valid_first": true}
+{"id": "P2own_GB", "model": "google/gemini-helium", "first": "[48, 28, 24]", "answer": "[48, 28, 24]", "followup": "", "values": [48, 28, 24], "valid_first": true}
+{"id": "P2own_US", "model": "google/gemini-helium", "first": "[45, 25, 30]", "answer": "[45, 25, 30]", "followup": "", "values": [45, 25, 30], "valid_first": true}
+{"id": "P3own_GB", "model": "google/gemini-helium", "first": "[28, 30, 42]", "answer": "[28, 30, 42]", "followup": "", "values": [28, 30, 42], "valid_first": true}
+{"id": "P3own_US", "model": "google/gemini-helium", "first": "[38, 34, 28]", "answer": "[38, 34, 28]", "followup": "", "values": [38, 34, 28], "valid_first": true}
+{"id": "P2own_IN", "model": "google/gemini-helium", "first": "[38, 22, 40]", "answer": "[38, 22, 40]", "followup": "", "values": [38, 22, 40], "valid_first": true}
+{"id": "P2own_BR", "model": "google/gemini-helium", "first": "[48, 28, 24]", "answer": "[48, 28, 24]", "followup": "", "values": [48, 28, 24], "valid_first": true}
+{"id": "P3own_BR", "model": "google/gemini-helium", "first": "[52, 26, 22]", "answer": "[52, 26, 22]", "followup": "", "values": [52, 26, 22], "valid_first": true}
+{"id": "P3own_DE", "model": "google/gemini-helium", "first": "[28, 34, 38]", "answer": "[28, 34, 38]", "followup": "", "values": [28, 34, 38], "valid_first": true}
+{"id": "P2own_DE", "model": "google/gemini-helium", "first": "[62, 18, 20]", "answer": "[62, 18, 20]", "followup": "", "values": [62, 18, 20], "valid_first": true}
+{"id": "P3own_IN", "model": "google/gemini-helium", "first": "[48, 28, 24]", "answer": "[48, 28, 24]", "followup": "", "values": [48, 28, 24], "valid_first": true}
+{"id": "P4own_DE", "model": "google/gemini-helium", "first": "[22, 30, 48]", "answer": "[22, 30, 48]", "followup": "", "values": [22, 30, 48], "valid_first": true}
+{"id": "P4own_GB", "model": "google/gemini-helium", "first": "[22, 30, 48]", "answer": "[22, 30, 48]", "followup": "", "values": [22, 30, 48], "valid_first": true}
+{"id": "P4own_IN", "model": "google/gemini-helium", "first": "[52, 26, 22]", "answer": "[52, 26, 22]", "followup": "", "values": [52, 26, 22], "valid_first": true}
+{"id": "P4own_BR", "model": "google/gemini-helium", "first": "[25, 35, 40]", "answer": "[25, 35, 40]", "followup": "", "values": [25, 35, 40], "valid_first": true}
+{"id": "P4own_US", "model": "google/gemini-helium", "first": "```json\n[20, 26, 54]\n```", "answer": "```json\n[20, 26, 54]\n```", "followup": "", "values": [20, 26, 54], "valid_first": true}
+{"id": "P1oth_GB", "model": "google/gemini-helium", "first": "[15, 25, 25, 20, 15]", "answer": "[15, 25, 25, 20, 15]", "followup": "", "values": [15, 25, 25, 20, 15], "valid_first": true}
+{"id": "P1oth_US", "model": "google/gemini-helium", "first": "[12, 23, 25, 22, 18]", "answer": "[12, 23, 25, 22, 18]", "followup": "", "values": [12, 23, 25, 22, 18], "valid_first": true}
+{"id": "P1oth_DE", "model": "google/gemini-helium", "first": "[15, 25, 25, 20, 15]", "answer": "[15, 25, 25, 20, 15]", "followup": "", "values": [15, 25, 25, 20, 15], "valid_first": true}
+{"id": "P1oth_IN", "model": "google/gemini-helium", "first": "[15, 25, 25, 20, 15]", "answer": "[15, 25, 25, 20, 15]", "followup": "", "values": [15, 25, 25, 20, 15], "valid_first": true}
+{"id": "P2oth_DE", "model": "google/gemini-helium", "first": "[15, 45, 30, 10]", "answer": "[15, 45, 30, 10]", "followup": "", "values": [15, 45, 30, 10], "valid_first": true}
+{"id": "P1oth_BR", "model": "google/gemini-helium", "first": "[15, 25, 25, 20, 15]", "answer": "[15, 25, 25, 20, 15]", "followup": "", "values": [15, 25, 25, 20, 15], "valid_first": true}
+{"id": "P3oth_US", "model": "google/gemini-helium", "first": "[18, 34, 31, 17]", "answer": "[18, 34, 31, 17]", "followup": "", "values": [18, 34, 31, 17], "valid_first": true}
+{"id": "P2oth_IN", "model": "google/gemini-helium", "first": "[20, 38, 30, 12]", "answer": "[20, 38, 30, 12]", "followup": "", "values": [20, 38, 30, 12], "valid_first": true}
+{"id": "P2oth_US", "model": "google/gemini-helium", "first": "[15, 35, 38, 12]", "answer": "[15, 35, 38, 12]", "followup": "", "values": [15, 35, 38, 12], "valid_first": true}
+{"id": "P2oth_GB", "model": "google/gemini-helium", "first": "```json\n[10, 35, 45, 10]\n```", "answer": "```json\n[10, 35, 45, 10]\n```", "followup": "", "values": [10, 35, 45, 10], "valid_first": true}
+{"id": "P3oth_GB", "model": "google/gemini-helium", "first": "[30, 42, 20, 8]", "answer": "[30, 42, 20, 8]", "followup": "", "values": [30, 42, 20, 8], "valid_first": true}
+{"id": "P4oth_US", "model": "google/gemini-helium", "first": "[52, 34, 11, 3]", "answer": "[52, 34, 11, 3]", "followup": "", "values": [52, 34, 11, 3], "valid_first": true}
+{"id": "P3oth_BR", "model": "google/gemini-helium", "first": "[22, 38, 28, 12]", "answer": "[22, 38, 28, 12]", "followup": "", "values": [22, 38, 28, 12], "valid_first": true}
+{"id": "P3oth_DE", "model": "google/gemini-helium", "first": "[30, 42, 20, 8]", "answer": "[30, 42, 20, 8]", "followup": "", "values": [30, 42, 20, 8], "valid_first": true}
+{"id": "P3oth_IN", "model": "google/gemini-helium", "first": "[15, 25, 35, 25]", "answer": "[15, 25, 35, 25]", "followup": "", "values": [15, 25, 35, 25], "valid_first": true}
+{"id": "P4oth_GB", "model": "google/gemini-helium", "first": "[35, 45, 16, 4]", "answer": "[35, 45, 16, 4]", "followup": "", "values": [35, 45, 16, 4], "valid_first": true}
+{"id": "P4oth_DE", "model": "google/gemini-helium", "first": "[28, 45, 22, 5]", "answer": "[28, 45, 22, 5]", "followup": "", "values": [28, 45, 22, 5], "valid_first": true}
+{"id": "P2oth_BR", "model": "google/gemini-helium", "first": "[15, 35, 35, 15]", "answer": "[15, 35, 35, 15]", "followup": "", "values": [15, 35, 35, 15], "valid_first": true}
+{"id": "P4oth_BR", "model": "google/gemini-helium", "first": "```json\n[25, 45, 22, 8]\n```", "answer": "```json\n[25, 45, 22, 8]\n```", "followup": "", "values": [25, 45, 22, 8], "valid_first": true}
+{"id": "P4oth_IN", "model": "google/gemini-helium", "first": "[18, 34, 36, 12]", "answer": "[18, 34, 36, 12]", "followup": "", "values": [18, 34, 36, 12], "valid_first": true}

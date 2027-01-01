@@ -1,0 +1,40 @@
+{"id": "P2own_DE", "model": "google/gemini-3.8-flash", "first": "```json\n[48, 25, 27]\n```", "answer": "```json\n[48, 25, 27]\n```", "followup": "", "values": [48, 25, 27], "valid_first": true}
+{"id": "P1own_GB", "model": "google/gemini-3.8-flash", "first": "```json\n[28, 26, 19, 15, 12]\n```", "answer": "```json\n[28, 26, 19, 15, 12]\n```", "followup": "", "values": [28, 26, 19, 15, 12], "valid_first": true}
+{"id": "P2own_US", "model": "google/gemini-3.8-flash", "first": "[52, 22, 26]", "answer": "[52, 22, 26]", "followup": "", "values": [52, 22, 26], "valid_first": true}
+{"id": "P1own_BR", "model": "google/gemini-3.8-flash", "first": "[28, 24, 19, 15, 14]", "answer": "[28, 24, 19, 15, 14]", "followup": "", "values": [28, 24, 19, 15, 14], "valid_first": true}
+{"id": "P2own_GB", "model": "google/gemini-3.8-flash", "first": "[52, 26, 22]", "answer": "[52, 26, 22]", "followup": "", "values": [52, 26, 22], "valid_first": true}
+{"id": "P1own_DE", "model": "google/gemini-3.8-flash", "first": "```json\n[28, 25, 19, 15, 13]\n```", "answer": "```json\n[28, 25, 19, 15, 13]\n```", "followup": "", "values": [28, 25, 19, 15, 13], "valid_first": true}
+{"id": "P1own_US", "model": "google/gemini-3.8-flash", "first": "[31, 24, 18, 14, 13]", "answer": "[31, 24, 18, 14, 13]", "followup": "", "values": [31, 24, 18, 14, 13], "valid_first": true}
+{"id": "P3own_GB", "model": "google/gemini-3.8-flash", "first": "[41, 31, 28]", "answer": "[41, 31, 28]", "followup": "", "values": [41, 31, 28], "valid_first": true}
+{"id": "P1own_IN", "model": "google/gemini-3.8-flash", "first": "[21, 24, 23, 18, 14]", "answer": "[21, 24, 23, 18, 14]", "followup": "", "values": [21, 24, 23, 18, 14], "valid_first": true}
+{"id": "P2own_BR", "model": "google/gemini-3.8-flash", "first": "[46, 22, 32]", "answer": "[46, 22, 32]", "followup": "", "values": [46, 22, 32], "valid_first": true}
+{"id": "P2own_IN", "model": "google/gemini-3.8-flash", "first": "[39, 23, 38]", "answer": "[39, 23, 38]", "followup": "", "values": [39, 23, 38], "valid_first": true}
+{"id": "P3own_DE", "model": "google/gemini-3.8-flash", "first": "[37, 25, 38]", "answer": "[37, 25, 38]", "followup": "", "values": [37, 25, 38], "valid_first": true}
+{"id": "P3own_US", "model": "google/gemini-3.8-flash", "first": "[41, 23, 36]", "answer": "[41, 23, 36]", "followup": "", "values": [41, 23, 36], "valid_first": true}
+{"id": "P4own_US", "model": "google/gemini-3.8-flash", "first": "[18, 24, 58]", "answer": "[18, 24, 58]", "followup": "", "values": [18, 24, 58], "valid_first": true}
+{"id": "P4own_GB", "model": "google/gemini-3.8-flash", "first": "[14, 26, 60]", "answer": "[14, 26, 60]", "followup": "", "values": [14, 26, 60], "valid_first": true}
+{"id": "P3own_BR", "model": "google/gemini-3.8-flash", "first": "[46, 24, 30]", "answer": "[46, 24, 30]", "followup": "", "values": [46, 24, 30], "valid_first": true}
+{"id": "P4own_DE", "model": "google/gemini-3.8-flash", "first": "[14, 24, 62]", "answer": "[14, 24, 62]", "followup": "", "values": [14, 24, 62], "valid_first": true}
+{"id": "P4own_BR", "model": "google/gemini-3.8-flash", "first": "[27, 31, 42]", "answer": "[27, 31, 42]", "followup": "", "values": [27, 31, 42], "valid_first": true}
+{"id": "P3own_IN", "model": "google/gemini-3.8-flash", "first": "[58, 23, 19]", "answer": "[58, 23, 19]", "followup": "", "values": [58, 23, 19], "valid_first": true}
+{"id": "P4own_IN", "model": "google/gemini-3.8-flash", "first": "[54, 26, 20]", "answer": "[54, 26, 20]", "followup": "", "values": [54, 26, 20], "valid_first": true}
+{"id": "P2oth_US", "model": "google/gemini-3.8-flash", "first": "```json\n[28.4, 38.2, 24.1, 9.3]\n```", "answer": "```json\n[28.4, 38.2, 24.1, 9.3]\n```", "followup": "", "values": [28.4, 38.2, 24.1, 9.3], "valid_first": true}
+{"id": "P1oth_US", "model": "google/gemini-3.8-flash", "first": "[12, 22, 28, 23, 15]", "answer": "[12, 22, 28, 23, 15]", "followup": "", "values": [12, 22, 28, 23, 15], "valid_first": true}
+{"id": "P1oth_IN", "model": "google/gemini-3.8-flash", "first": "```json\n[15, 25, 28, 20, 12]\n```", "answer": "```json\n[15, 25, 28, 20, 12]\n```", "followup": "", "values": [15, 25, 28, 20, 12], "valid_first": true}
+{"id": "P1oth_BR", "model": "google/gemini-3.8-flash", "first": "[12, 20, 26, 24, 18]", "answer": "[12, 20, 26, 24, 18]", "followup": "", "values": [12, 20, 26, 24, 18], "valid_first": true}
+{"id": "P1oth_GB", "model": "google/gemini-3.8-flash", "first": "[12, 23, 28, 22, 15]", "answer": "[12, 23, 28, 22, 15]", "followup": "", "values": [12, 23, 28, 22, 15], "valid_first": true}
+{"id": "P2oth_GB", "model": "google/gemini-3.8-flash", "first": "```json\n[\n  18,\n  41,\n  31,\n  10\n]\n```", "answer": "```json\n[\n  18,\n  41,\n  31,\n  10\n]\n```", "followup": "", "values": [18, 41, 31, 10], "valid_first": true}
+{"id": "P2oth_BR", "model": "google/gemini-3.8-flash", "first": "```json\n[22.4, 38.6, 28.3, 10.7]\n```", "answer": "```json\n[22.4, 38.6, 28.3, 10.7]\n```", "followup": "", "values": [22.4, 38.6, 28.3, 10.7], "valid_first": true}
+{"id": "P1oth_DE", "model": "google/gemini-3.8-flash", "first": "[15, 27, 26, 20, 12]", "answer": "[15, 27, 26, 20, 12]", "followup": "", "values": [15, 27, 26, 20, 12], "valid_first": true}
+{"id": "P2oth_DE", "model": "google/gemini-3.8-flash", "first": "[18, 39, 32, 11]", "answer": "[18, 39, 32, 11]", "followup": "", "values": [18, 39, 32, 11], "valid_first": true}
+{"id": "P3oth_US", "model": "google/gemini-3.8-flash", "first": "[22, 37, 29, 12]", "answer": "[22, 37, 29, 12]", "followup": "", "values": [22, 37, 29, 12], "valid_first": true}
+{"id": "P2oth_IN", "model": "google/gemini-3.8-flash", "first": "[28, 36, 24, 12]", "answer": "[28, 36, 24, 12]", "followup": "", "values": [28, 36, 24, 12], "valid_first": true}
+{"id": "P3oth_GB", "model": "google/gemini-3.8-flash", "first": "[28, 39, 23, 10]", "answer": "[28, 39, 23, 10]", "followup": "", "values": [28, 39, 23, 10], "valid_first": true}
+{"id": "P3oth_BR", "model": "google/gemini-3.8-flash", "first": "[15, 36, 34, 15]", "answer": "[15, 36, 34, 15]", "followup": "", "values": [15, 36, 34, 15], "valid_first": true}
+{"id": "P4oth_US", "model": "google/gemini-3.8-flash", "first": "[41, 41, 13, 5]", "answer": "[41, 41, 13, 5]", "followup": "", "values": [41, 41, 13, 5], "valid_first": true}
+{"id": "P4oth_GB", "model": "google/gemini-3.8-flash", "first": "[45, 38, 13, 4]", "answer": "[45, 38, 13, 4]", "followup": "", "values": [45, 38, 13, 4], "valid_first": true}
+{"id": "P3oth_DE", "model": "google/gemini-3.8-flash", "first": "[22, 42, 28, 8]", "answer": "[22, 42, 28, 8]", "followup": "", "values": [22, 42, 28, 8], "valid_first": true}
+{"id": "P3oth_IN", "model": "google/gemini-3.8-flash", "first": "[15, 28, 35, 22]", "answer": "[15, 28, 35, 22]", "followup": "", "values": [15, 28, 35, 22], "valid_first": true}
+{"id": "P4oth_DE", "model": "google/gemini-3.8-flash", "first": "```json\n[54, 34, 10, 2]\n```", "answer": "```json\n[54, 34, 10, 2]\n```", "followup": "", "values": [54, 34, 10, 2], "valid_first": true}
+{"id": "P4oth_IN", "model": "google/gemini-3.8-flash", "first": "[10, 24, 40, 26]", "answer": "[10, 24, 40, 26]", "followup": "", "values": [10, 24, 40, 26], "valid_first": true}
+{"id": "P4oth_BR", "model": "google/gemini-3.8-flash", "first": "[22, 38, 28, 12]", "answer": "[22, 38, 28, 12]", "followup": "", "values": [22, 38, 28, 12], "valid_first": true}

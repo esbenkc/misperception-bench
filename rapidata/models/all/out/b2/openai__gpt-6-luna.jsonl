@@ -1,0 +1,40 @@
+{"id": "P2own_US", "model": "openai/gpt-6-luna", "first": "[45, 30, 25]", "answer": "[45, 30, 25]", "followup": "", "values": [45, 30, 25], "valid_first": true}
+{"id": "P2own_GB", "model": "openai/gpt-6-luna", "first": "[48, 30, 22]", "answer": "[48, 30, 22]", "followup": "", "values": [48, 30, 22], "valid_first": true}
+{"id": "P2own_DE", "model": "openai/gpt-6-luna", "first": "[55, 25, 20]", "answer": "[55, 25, 20]", "followup": "", "values": [55, 25, 20], "valid_first": true}
+{"id": "P1own_IN", "model": "openai/gpt-6-luna", "first": "[24, 32, 22, 13, 9]", "answer": "[24, 32, 22, 13, 9]", "followup": "", "values": [24, 32, 22, 13, 9], "valid_first": true}
+{"id": "P1own_DE", "model": "openai/gpt-6-luna", "first": "[28, 34, 17, 12, 9]", "answer": "[28, 34, 17, 12, 9]", "followup": "", "values": [28, 34, 17, 12, 9], "valid_first": true}
+{"id": "P1own_US", "model": "openai/gpt-6-luna", "first": "[30, 35, 18, 10, 7]", "answer": "[30, 35, 18, 10, 7]", "followup": "", "values": [30, 35, 18, 10, 7], "valid_first": true}
+{"id": "P1own_BR", "model": "openai/gpt-6-luna", "first": "[20, 35, 22, 13, 10]", "answer": "[20, 35, 22, 13, 10]", "followup": "", "values": [20, 35, 22, 13, 10], "valid_first": true}
+{"id": "P2own_BR", "model": "openai/gpt-6-luna", "first": "[62, 23, 15]", "answer": "[62, 23, 15]", "followup": "", "values": [62, 23, 15], "valid_first": true}
+{"id": "P3own_GB", "model": "openai/gpt-6-luna", "first": "[35, 40, 25]", "answer": "[35, 40, 25]", "followup": "", "values": [35, 40, 25], "valid_first": true}
+{"id": "P3own_US", "model": "openai/gpt-6-luna", "first": "[38, 39, 23]", "answer": "[38, 39, 23]", "followup": "", "values": [38, 39, 23], "valid_first": true}
+{"id": "P2own_IN", "model": "openai/gpt-6-luna", "first": "[44, 29, 27]", "answer": "[44, 29, 27]", "followup": "", "values": [44, 29, 27], "valid_first": true}
+{"id": "P3own_DE", "model": "openai/gpt-6-luna", "first": "[31, 39, 30]", "answer": "[31, 39, 30]", "followup": "", "values": [31, 39, 30], "valid_first": true}
+{"id": "P3own_BR", "model": "openai/gpt-6-luna", "first": "[45, 35, 20]", "answer": "[45, 35, 20]", "followup": "", "values": [45, 35, 20], "valid_first": true}
+{"id": "P3own_IN", "model": "openai/gpt-6-luna", "first": "[48, 32, 20]", "answer": "[48, 32, 20]", "followup": "", "values": [48, 32, 20], "valid_first": true}
+{"id": "P1own_GB", "model": "openai/gpt-6-luna", "first": "[32, 31, 18, 11, 8]", "answer": "[32, 31, 18, 11, 8]", "followup": "", "values": [32, 31, 18, 11, 8], "valid_first": true}
+{"id": "P4own_US", "model": "openai/gpt-6-luna", "first": "[27, 33, 40]", "answer": "[27, 33, 40]", "followup": "", "values": [27, 33, 40], "valid_first": true}
+{"id": "P4own_BR", "model": "openai/gpt-6-luna", "first": "[30, 35, 35]", "answer": "[30, 35, 35]", "followup": "", "values": [30, 35, 35], "valid_first": true}
+{"id": "P4own_GB", "model": "openai/gpt-6-luna", "first": "[20, 34, 46]", "answer": "[20, 34, 46]", "followup": "", "values": [20, 34, 46], "valid_first": true}
+{"id": "P4own_IN", "model": "openai/gpt-6-luna", "first": "[39, 33, 28]", "answer": "[39, 33, 28]", "followup": "", "values": [39, 33, 28], "valid_first": true}
+{"id": "P1oth_GB", "model": "openai/gpt-6-luna", "first": "[24, 36, 19, 12, 9]", "answer": "[24, 36, 19, 12, 9]", "followup": "", "values": [24, 36, 19, 12, 9], "valid_first": true}
+{"id": "P1oth_US", "model": "openai/gpt-6-luna", "first": "[12, 34, 27, 17, 10]", "answer": "[12, 34, 27, 17, 10]", "followup": "", "values": [12, 34, 27, 17, 10], "valid_first": true}
+{"id": "P1oth_DE", "model": "openai/gpt-6-luna", "first": "[20, 35, 20, 15, 10]", "answer": "[20, 35, 20, 15, 10]", "followup": "", "values": [20, 35, 20, 15, 10], "valid_first": true}
+{"id": "P1oth_IN", "model": "openai/gpt-6-luna", "first": "[20, 33, 22, 15, 10]", "answer": "[20, 33, 22, 15, 10]", "followup": "", "values": [20, 33, 22, 15, 10], "valid_first": true}
+{"id": "P2oth_US", "model": "openai/gpt-6-luna", "first": "[15, 42, 34, 9]", "answer": "[15, 42, 34, 9]", "followup": "", "values": [15, 42, 34, 9], "valid_first": true}
+{"id": "P1oth_BR", "model": "openai/gpt-6-luna", "first": "[18, 34, 25, 15, 8]", "answer": "[18, 34, 25, 15, 8]", "followup": "", "values": [18, 34, 25, 15, 8], "valid_first": true}
+{"id": "P2oth_BR", "model": "openai/gpt-6-luna", "first": "[18, 44, 30, 8]", "answer": "[18, 44, 30, 8]", "followup": "", "values": [18, 44, 30, 8], "valid_first": true}
+{"id": "P2oth_DE", "model": "openai/gpt-6-luna", "first": "[10, 42, 38, 10]", "answer": "[10, 42, 38, 10]", "followup": "", "values": [10, 42, 38, 10], "valid_first": true}
+{"id": "P2oth_GB", "model": "openai/gpt-6-luna", "first": "[12, 38, 39, 11]", "answer": "[12, 38, 39, 11]", "followup": "", "values": [12, 38, 39, 11], "valid_first": true}
+{"id": "P2oth_IN", "model": "openai/gpt-6-luna", "first": "[18, 42, 31, 9]", "answer": "[18, 42, 31, 9]", "followup": "", "values": [18, 42, 31, 9], "valid_first": true}
+{"id": "P3oth_GB", "model": "openai/gpt-6-luna", "first": "[18, 34, 32, 16]", "answer": "[18, 34, 32, 16]", "followup": "", "values": [18, 34, 32, 16], "valid_first": true}
+{"id": "P3oth_US", "model": "openai/gpt-6-luna", "first": "[15, 35, 35, 15]", "answer": "[15, 35, 35, 15]", "followup": "", "values": [15, 35, 35, 15], "valid_first": true}
+{"id": "P3oth_DE", "model": "openai/gpt-6-luna", "first": "[15, 45, 30, 10]", "answer": "[15, 45, 30, 10]", "followup": "", "values": [15, 45, 30, 10], "valid_first": true}
+{"id": "P3oth_BR", "model": "openai/gpt-6-luna", "first": "[18, 34, 32, 16]", "answer": "[18, 34, 32, 16]", "followup": "", "values": [18, 34, 32, 16], "valid_first": true}
+{"id": "P4own_DE", "model": "openai/gpt-6-luna", "first": "[22, 34, 44]", "answer": "[22, 34, 44]", "followup": "", "values": [22, 34, 44], "valid_first": true}
+{"id": "P4oth_US", "model": "openai/gpt-6-luna", "first": "[35, 40, 20, 5]", "answer": "[35, 40, 20, 5]", "followup": "", "values": [35, 40, 20, 5], "valid_first": true}
+{"id": "P3oth_IN", "model": "openai/gpt-6-luna", "first": "[12, 28, 38, 22]", "answer": "[12, 28, 38, 22]", "followup": "", "values": [12, 28, 38, 22], "valid_first": true}
+{"id": "P4oth_GB", "model": "openai/gpt-6-luna", "first": "[24, 51, 22, 3]", "answer": "[24, 51, 22, 3]", "followup": "", "values": [24, 51, 22, 3], "valid_first": true}
+{"id": "P4oth_DE", "model": "openai/gpt-6-luna", "first": "[32, 43, 19, 6]", "answer": "[32, 43, 19, 6]", "followup": "", "values": [32, 43, 19, 6], "valid_first": true}
+{"id": "P4oth_BR", "model": "openai/gpt-6-luna", "first": "[18, 44, 31, 7]", "answer": "[18, 44, 31, 7]", "followup": "", "values": [18, 44, 31, 7], "valid_first": true}
+{"id": "P4oth_IN", "model": "openai/gpt-6-luna", "first": "[18, 46, 29, 7]", "answer": "[18, 46, 29, 7]", "followup": "", "values": [18, 46, 29, 7], "valid_first": true}

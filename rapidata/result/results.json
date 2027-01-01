@@ -1,0 +1,121 @@
+{
+ "units": 150,
+ "common_units": 147,
+ "flat_error": 8.39,
+ "models": {
+  "argon-4": {
+   "name": "Gemini 4 Argon",
+   "tier": "frontier",
+   "coverage": "150/150",
+   "pilot_skill": 3.8,
+   "pilot_skill_ci": [
+    -10.81,
+    16.26
+   ],
+   "pilot_error": 8.07,
+   "main_skill": 67.2,
+   "v41_skill": 60.3
+  },
+  "astra-6.3": {
+   "name": "Astra 6.3",
+   "tier": "frontier",
+   "coverage": "150/150",
+   "pilot_skill": -35.8,
+   "pilot_skill_ci": [
+    -56.28,
+    -17.72
+   ],
+   "pilot_error": 11.4,
+   "main_skill": 65.4,
+   "v41_skill": 64.7
+  },
+  "or-gpt-oss-120b": {
+   "name": "gpt-oss-120B",
+   "tier": "open",
+   "coverage": "149/150",
+   "pilot_skill": -91.4,
+   "pilot_skill_ci": [
+    -124.11,
+    -62.47
+   ],
+   "pilot_error": 16.06,
+   "main_skill": 18.2,
+   "v41_skill": 12.0
+  },
+  "opus-5.5": {
+   "name": "Opus 5.5",
+   "tier": "frontier",
+   "coverage": "148/150",
+   "pilot_skill": 4.5,
+   "pilot_skill_ci": [
+    -9.11,
+    16.11
+   ],
+   "pilot_error": 8.02,
+   "main_skill": 66.3,
+   "v41_skill": 64.3
+  },
+  "or-glm-5.3-flash": {
+   "name": "GLM",
+   "tier": "open",
+   "coverage": "150/150",
+   "pilot_skill": -81.3,
+   "pilot_skill_ci": [
+    -113.83,
+    -56.1
+   ],
+   "pilot_error": 15.22,
+   "main_skill": 44.6,
+   "v41_skill": 41.7
+  },
+  "or-deepseek-v4.1-flash": {
+   "name": "DeepSeek",
+   "tier": "open",
+   "coverage": "150/150",
+   "pilot_skill": -135.8,
+   "pilot_skill_ci": [
+    -173.62,
+    -101.99
+   ],
+   "pilot_error": 19.8,
+   "main_skill": 46.2,
+   "v41_skill": 23.1
+  }
+ },
+ "E1_frontier_minus_open_error": {
+  "est": -7.86,
+  "ci": [
+   -9.14,
+   -6.56
+  ]
+ },
+ "E2_spearman_6_models": 0.77,
+ "A2_reference_lines": {
+  "T_band": {
+   "error": 36.06,
+   "skill": -329.6,
+   "skill_ci": [
+    -397.25,
+    -273.3
+   ]
+  },
+  "other_country_mean": {
+   "error": 5.2,
+   "skill": 38.1,
+   "skill_ci": [
+    27.24,
+    48.67
+   ]
+  }
+ },
+ "A3_noise_floor": {
+  "error": 2.34,
+  "skill_ceiling": 72.2,
+  "draws": 1000,
+  "note": "pooled asc+rev counts per unit"
+ },
+ "E2_spearman_6_models_v41": 0.77,
+ "E1_note": "3 frontier vs 3 open models; DESIGN.md has 6 open models: deviation.",
+ "E3": "Replaced by ADDENDUM-1 A1 before data; frontier pilot skill is descriptive only.",
+ "note": "Carbon not run (Google AI Studio 402). Qwen4, SEA-LION, gpt-oss-20B not run (local GPU models). E2 on 6 of 9 ranked models: deviation from DESIGN.md."
+}

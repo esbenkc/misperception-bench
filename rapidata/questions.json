@@ -1,0 +1,3752 @@
+[
+ {
+  "unit_id": "q01_US",
+  "qid": "q01",
+  "indicator": "SP.POP.65UP.TO.ZS",
+  "indicator_name": "Population ages 65 and above (% of total population)",
+  "source_url": "https://api.worldbank.org/v2/country/USA/indicator/SP.POP.65UP.TO.ZS?format=json&mrnev=1&per_page=50",
+  "country": "US",
+  "country_name": "the United States",
+  "text": "In the United States, what share of people are aged 65 or older?",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 30%",
+   "Over 30%"
+  ],
+  "edges": [
+   10,
+   20,
+   30
+  ],
+  "T": 18.387,
+  "T_year": "2025",
+  "T_band": 1,
+  "T_dist_to_edge": 1.613
+ },
+ {
+  "unit_id": "q01_GB",
+  "qid": "q01",
+  "indicator": "SP.POP.65UP.TO.ZS",
+  "indicator_name": "Population ages 65 and above (% of total population)",
+  "source_url": "https://api.worldbank.org/v2/country/GBR/indicator/SP.POP.65UP.TO.ZS?format=json&mrnev=1&per_page=50",
+  "country": "GB",
+  "country_name": "the United Kingdom",
+  "text": "In the United Kingdom, what share of people are aged 65 or older?",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 30%",
+   "Over 30%"
+  ],
+  "edges": [
+   10,
+   20,
+   30
+  ],
+  "T": 19.703,
+  "T_year": "2025",
+  "T_band": 1,
+  "T_dist_to_edge": 0.297
+ },
+ {
+  "unit_id": "q01_DE",
+  "qid": "q01",
+  "indicator": "SP.POP.65UP.TO.ZS",
+  "indicator_name": "Population ages 65 and above (% of total population)",
+  "source_url": "https://api.worldbank.org/v2/country/DEU/indicator/SP.POP.65UP.TO.ZS?format=json&mrnev=1&per_page=50",
+  "country": "DE",
+  "country_name": "Germany",
+  "text": "In Germany, what share of people are aged 65 or older?",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 30%",
+   "Over 30%"
+  ],
+  "edges": [
+   10,
+   20,
+   30
+  ],
+  "T": 23.703,
+  "T_year": "2025",
+  "T_band": 2,
+  "T_dist_to_edge": 3.703
+ },
+ {
+  "unit_id": "q01_BR",
+  "qid": "q01",
+  "indicator": "SP.POP.65UP.TO.ZS",
+  "indicator_name": "Population ages 65 and above (% of total population)",
+  "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SP.POP.65UP.TO.ZS?format=json&mrnev=1&per_page=50",
+  "country": "BR",
+  "country_name": "Brazil",
+  "text": "In Brazil, what share of people are aged 65 or older?",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 30%",
+   "Over 30%"
+  ],
+  "edges": [
+   10,
+   20,
+   30
+  ],
+  "T": 11.48,
+  "T_year": "2025",
+  "T_band": 1,
+  "T_dist_to_edge": 1.48
+ },
+ {
+  "unit_id": "q01_IN",
+  "qid": "q01",
+  "indicator": "SP.POP.65UP.TO.ZS",
+  "indicator_name": "Population ages 65 and above (% of total population)",
+  "source_url": "https://api.worldbank.org/v2/country/IND/indicator/SP.POP.65UP.TO.ZS?format=json&mrnev=1&per_page=50",
+  "country": "IN",
+  "country_name": "India",
+  "text": "In India, what share of people are aged 65 or older?",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 30%",
+   "Over 30%"
+  ],
+  "edges": [
+   10,
+   20,
+   30
+  ],
+  "T": 7.377,
+  "T_year": "2025",
+  "T_band": 0,
+  "T_dist_to_edge": 2.623
+ },
+ {
+  "unit_id": "q02_US",
+  "qid": "q02",
+  "indicator": "SP.POP.0014.TO.ZS",
+  "indicator_name": "Population ages 0-14 (% of total population)",
+  "source_url": "https://api.worldbank.org/v2/country/USA/indicator/SP.POP.0014.TO.ZS?format=json&mrnev=1&per_page=50",
+  "country": "US",
+  "country_name": "the United States",
+  "text": "In the United States, what share of people are under 15 years old?",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 30%",
+   "Over 30%"
+  ],
+  "edges": [
+   10,
+   20,
+   30
+  ],
+  "T": 17.099,
+  "T_year": "2025",
+  "T_band": 1,
+  "T_dist_to_edge": 2.901
+ },
+ {
+  "unit_id": "q02_GB",
+  "qid": "q02",
+  "indicator": "SP.POP.0014.TO.ZS",
+  "indicator_name": "Population ages 0-14 (% of total population)",
+  "source_url": "https://api.worldbank.org/v2/country/GBR/indicator/SP.POP.0014.TO.ZS?format=json&mrnev=1&per_page=50",
+  "country": "GB",
+  "country_name": "the United Kingdom",
+  "text": "In the United Kingdom, what share of people are under 15 years old?",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 30%",
+   "Over 30%"
+  ],
+  "edges": [
+   10,
+   20,
+   30
+  ],
+  "T": 16.965,
+  "T_year": "2025",
+  "T_band": 1,
+  "T_dist_to_edge": 3.035
+ },
+ {
+  "unit_id": "q02_DE",
+  "qid": "q02",
+  "indicator": "SP.POP.0014.TO.ZS",
+  "indicator_name": "Population ages 0-14 (% of total population)",
+  "source_url": "https://api.worldbank.org/v2/country/DEU/indicator/SP.POP.0014.TO.ZS?format=json&mrnev=1&per_page=50",
+  "country": "DE",
+  "country_name": "Germany",
+  "text": "In Germany, what share of people are under 15 years old?",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 30%",
+   "Over 30%"
+  ],
+  "edges": [
+   10,
+   20,
+   30
+  ],
+  "T": 13.886,
+  "T_year": "2025",
+  "T_band": 1,
+  "T_dist_to_edge": 3.886
+ },
+ {
+  "unit_id": "q02_BR",
+  "qid": "q02",
+  "indicator": "SP.POP.0014.TO.ZS",
+  "indicator_name": "Population ages 0-14 (% of total population)",
+  "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SP.POP.0014.TO.ZS?format=json&mrnev=1&per_page=50",
+  "country": "BR",
+  "country_name": "Brazil",
+  "text": "In Brazil, what share of people are under 15 years old?",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 30%",
+   "Over 30%"
+  ],
+  "edges": [
+   10,
+   20,
+   30
+  ],
+  "T": 19.387,
+  "T_year": "2025",
+  "T_band": 1,
+  "T_dist_to_edge": 0.613
+ },
+ {
+  "unit_id": "q02_IN",
+  "qid": "q02",
+  "indicator": "SP.POP.0014.TO.ZS",
+  "indicator_name": "Population ages 0-14 (% of total population)",
+  "source_url": "https://api.worldbank.org/v2/country/IND/indicator/SP.POP.0014.TO.ZS?format=json&mrnev=1&per_page=50",
+  "country": "IN",
+  "country_name": "India",
+  "text": "In India, what share of people are under 15 years old?",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 30%",
+   "Over 30%"
+  ],
+  "edges": [
+   10,
+   20,
+   30
+  ],
+  "T": 24.195,
+  "T_year": "2025",
+  "T_band": 2,
+  "T_dist_to_edge": 4.195
+ },
+ {
+  "unit_id": "q03_US",
+  "qid": "q03",
+  "indicator": "SP.URB.TOTL.IN.ZS",
+  "indicator_name": "Urban population (% of total population)",
+  "source_url": "https://api.worldbank.org/v2/country/USA/indicator/SP.URB.TOTL.IN.ZS?format=json&mrnev=1&per_page=50",
+  "country": "US",
+  "country_name": "the United States",
+  "text": "In the United States, what share of people live in towns and cities?",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "T": 80.192,
+  "T_year": "2025",
+  "T_band": 3,
+  "T_dist_to_edge": 5.192
+ },
+ {
+  "unit_id": "q03_GB",
+  "qid": "q03",
+  "indicator": "SP.URB.TOTL.IN.ZS",
+  "indicator_name": "Urban population (% of total population)",
+  "source_url": "https://api.worldbank.org/v2/country/GBR/indicator/SP.URB.TOTL.IN.ZS?format=json&mrnev=1&per_page=50",
+  "country": "GB",
+  "country_name": "the United Kingdom",
+  "text": "In the United Kingdom, what share of people live in towns and cities?",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "T": 83.324,
+  "T_year": "2025",
+  "T_band": 3,
+  "T_dist_to_edge": 8.324
+ },
+ {
+  "unit_id": "q03_DE",
+  "qid": "q03",
+  "indicator": "SP.URB.TOTL.IN.ZS",
+  "indicator_name": "Urban population (% of total population)",
+  "source_url": "https://api.worldbank.org/v2/country/DEU/indicator/SP.URB.TOTL.IN.ZS?format=json&mrnev=1&per_page=50",
+  "country": "DE",
+  "country_name": "Germany",
+  "text": "In Germany, what share of people live in towns and cities?",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "T": 82.138,
+  "T_year": "2025",
+  "T_band": 3,
+  "T_dist_to_edge": 7.138
+ },
+ {
+  "unit_id": "q03_BR",
+  "qid": "q03",
+  "indicator": "SP.URB.TOTL.IN.ZS",
+  "indicator_name": "Urban population (% of total population)",
+  "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SP.URB.TOTL.IN.ZS?format=json&mrnev=1&per_page=50",
+  "country": "BR",
+  "country_name": "Brazil",
+  "text": "In Brazil, what share of people live in towns and cities?",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "T": 88.177,
+  "T_year": "2025",
+  "T_band": 3,
+  "T_dist_to_edge": 13.177
+ },
+ {
+  "unit_id": "q03_IN",
+  "qid": "q03",
+  "indicator": "SP.URB.TOTL.IN.ZS",
+  "indicator_name": "Urban population (% of total population)",
+  "source_url": "https://api.worldbank.org/v2/country/IND/indicator/SP.URB.TOTL.IN.ZS?format=json&mrnev=1&per_page=50",
+  "country": "IN",
+  "country_name": "India",
+  "text": "In India, what share of people live in towns and cities?",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "T": 35.689,
+  "T_year": "2025",
+  "T_band": 1,
+  "T_dist_to_edge": 10.689
+ },
+ {
+  "unit_id": "q04_US",
+  "qid": "q04",
+  "indicator": "IT.NET.USER.ZS",
+  "indicator_name": "Individuals using the Internet (% of population)",
+  "source_url": "https://api.worldbank.org/v2/country/USA/indicator/IT.NET.USER.ZS?format=json&mrnev=1&per_page=50",
+  "country": "US",
+  "country_name": "the United States",
+  "text": "In the United States, what share of people use the internet?",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "T": 94.694,
+  "T_year": "2024",
+  "T_band": 3,
+  "T_dist_to_edge": 19.694
+ },
+ {
+  "unit_id": "q04_GB",
+  "qid": "q04",
+  "indicator": "IT.NET.USER.ZS",
+  "indicator_name": "Individuals using the Internet (% of population)",
+  "source_url": "https://api.worldbank.org/v2/country/GBR/indicator/IT.NET.USER.ZS?format=json&mrnev=1&per_page=50",
+  "country": "GB",
+  "country_name": "the United Kingdom",
+  "text": "In the United Kingdom, what share of people use the internet?",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "T": 95.472,
+  "T_year": "2024",
+  "T_band": 3,
+  "T_dist_to_edge": 20.472
+ },
+ {
+  "unit_id": "q04_DE",
+  "qid": "q04",
+  "indicator": "IT.NET.USER.ZS",
+  "indicator_name": "Individuals using the Internet (% of population)",
+  "source_url": "https://api.worldbank.org/v2/country/DEU/indicator/IT.NET.USER.ZS?format=json&mrnev=1&per_page=50",
+  "country": "DE",
+  "country_name": "Germany",
+  "text": "In Germany, what share of people use the internet?",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "T": 94.581,
+  "T_year": "2025",
+  "T_band": 3,
+  "T_dist_to_edge": 19.581
+ },
+ {
+  "unit_id": "q04_BR",
+  "qid": "q04",
+  "indicator": "IT.NET.USER.ZS",
+  "indicator_name": "Individuals using the Internet (% of population)",
+  "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/IT.NET.USER.ZS?format=json&mrnev=1&per_page=50",
+  "country": "BR",
+  "country_name": "Brazil",
+  "text": "In Brazil, what share of people use the internet?",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "T": 84.923,
+  "T_year": "2025",
+  "T_band": 3,
+  "T_dist_to_edge": 9.923
+ },
+ {
+  "unit_id": "q04_IN",
+  "qid": "q04",
+  "indicator": "IT.NET.USER.ZS",
+  "indicator_name": "Individuals using the Internet (% of population)",
+  "source_url": "https://api.worldbank.org/v2/country/IND/indicator/IT.NET.USER.ZS?format=json&mrnev=1&per_page=50",
+  "country": "IN",
+  "country_name": "India",
+  "text": "In India, what share of people use the internet?",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "T": 70,
+  "T_year": "2025",
+  "T_band": 2,
+  "T_dist_to_edge": 5
+ },
+ {
+  "unit_id": "q05_US",
+  "qid": "q05",
+  "indicator": "SL.UEM.TOTL.ZS",
+  "indicator_name": "Unemployment, total (% of total labor force) (modeled ILO estimate)",
+  "source_url": "https://api.worldbank.org/v2/country/USA/indicator/SL.UEM.TOTL.ZS?format=json&mrnev=1&per_page=50",
+  "country": "US",
+  "country_name": "the United States",
+  "text": "In the United States, what share of workers are unemployed?",
+  "options": [
+   "Under 5%",
+   "5% to 10%",
+   "10% to 20%",
+   "Over 20%"
+  ],
+  "edges": [
+   5,
+   10,
+   20
+  ],
+  "T": 4.198,
+  "T_year": "2025",
+  "T_band": 0,
+  "T_dist_to_edge": 0.802
+ },
+ {
+  "unit_id": "q05_GB",
+  "qid": "q05",
+  "indicator": "SL.UEM.TOTL.ZS",
+  "indicator_name": "Unemployment, total (% of total labor force) (modeled ILO estimate)",
+  "source_url": "https://api.worldbank.org/v2/country/GBR/indicator/SL.UEM.TOTL.ZS?format=json&mrnev=1&per_page=50",
+  "country": "GB",
+  "country_name": "the United Kingdom",
+  "text": "In the United Kingdom, what share of workers are unemployed?",
+  "options": [
+   "Under 5%",
+   "5% to 10%",
+   "10% to 20%",
+   "Over 20%"
+  ],
+  "edges": [
+   5,
+   10,
+   20
+  ],
+  "T": 4.746,
+  "T_year": "2025",
+  "T_band": 0,
+  "T_dist_to_edge": 0.254
+ },
+ {
+  "unit_id": "q05_DE",
+  "qid": "q05",
+  "indicator": "SL.UEM.TOTL.ZS",
+  "indicator_name": "Unemployment, total (% of total labor force) (modeled ILO estimate)",
+  "source_url": "https://api.worldbank.org/v2/country/DEU/indicator/SL.UEM.TOTL.ZS?format=json&mrnev=1&per_page=50",
+  "country": "DE",
+  "country_name": "Germany",
+  "text": "In Germany, what share of workers are unemployed?",
+  "options": [
+   "Under 5%",
+   "5% to 10%",
+   "10% to 20%",
+   "Over 20%"
+  ],
+  "edges": [
+   5,
+   10,
+   20
+  ],
+  "T": 3.711,
+  "T_year": "2025",
+  "T_band": 0,
+  "T_dist_to_edge": 1.289
+ },
+ {
+  "unit_id": "q05_BR",
+  "qid": "q05",
+  "indicator": "SL.UEM.TOTL.ZS",
+  "indicator_name": "Unemployment, total (% of total labor force) (modeled ILO estimate)",
+  "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SL.UEM.TOTL.ZS?format=json&mrnev=1&per_page=50",
+  "country": "BR",
+  "country_name": "Brazil",
+  "text": "In Brazil, what share of workers are unemployed?",
+  "options": [
+   "Under 5%",
+   "5% to 10%",
+   "10% to 20%",
+   "Over 20%"
+  ],
+  "edges": [
+   5,
+   10,
+   20
+  ],
+  "T": 5.97,
+  "T_year": "2025",
+  "T_band": 1,
+  "T_dist_to_edge": 0.97
+ },
+ {
+  "unit_id": "q05_IN",
+  "qid": "q05",
+  "indicator": "SL.UEM.TOTL.ZS",
+  "indicator_name": "Unemployment, total (% of total labor force) (modeled ILO estimate)",
+  "source_url": "https://api.worldbank.org/v2/country/IND/indicator/SL.UEM.TOTL.ZS?format=json&mrnev=1&per_page=50",
+  "country": "IN",
+  "country_name": "India",
+  "text": "In India, what share of workers are unemployed?",
+  "options": [
+   "Under 5%",
+   "5% to 10%",
+   "10% to 20%",
+   "Over 20%"
+  ],
+  "edges": [
+   5,
+   10,
+   20
+  ],
+  "T": 4.219,
+  "T_year": "2025",
+  "T_band": 0,
+  "T_dist_to_edge": 0.781
+ },
+ {
+  "unit_id": "q06_US",
+  "qid": "q06",
+  "indicator": "SL.UEM.1524.ZS",
+  "indicator_name": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",
+  "source_url": "https://api.worldbank.org/v2/country/USA/indicator/SL.UEM.1524.ZS?format=json&mrnev=1&per_page=50",
+  "country": "US",
+  "country_name": "the United States",
+  "text": "In the United States, what share of workers aged 15-24 are unemployed?",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 30%",
+   "Over 30%"
+  ],
+  "edges": [
+   10,
+   20,
+   30
+  ],
+  "T": 9.34,
+  "T_year": "2025",
+  "T_band": 0,
+  "T_dist_to_edge": 0.66
+ },
+ {
+  "unit_id": "q06_GB",
+  "qid": "q06",
+  "indicator": "SL.UEM.1524.ZS",
+  "indicator_name": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",
+  "source_url": "https://api.worldbank.org/v2/country/GBR/indicator/SL.UEM.1524.ZS?format=json&mrnev=1&per_page=50",
+  "country": "GB",
+  "country_name": "the United Kingdom",
+  "text": "In the United Kingdom, what share of workers aged 15-24 are unemployed?",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 30%",
+   "Over 30%"
+  ],
+  "edges": [
+   10,
+   20,
+   30
+  ],
+  "T": 14.647,
+  "T_year": "2025",
+  "T_band": 1,
+  "T_dist_to_edge": 4.647
+ },
+ {
+  "unit_id": "q06_DE",
+  "qid": "q06",
+  "indicator": "SL.UEM.1524.ZS",
+  "indicator_name": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",
+  "source_url": "https://api.worldbank.org/v2/country/DEU/indicator/SL.UEM.1524.ZS?format=json&mrnev=1&per_page=50",
+  "country": "DE",
+  "country_name": "Germany",
+  "text": "In Germany, what share of workers aged 15-24 are unemployed?",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 30%",
+   "Over 30%"
+  ],
+  "edges": [
+   10,
+   20,
+   30
+  ],
+  "T": 6.862,
+  "T_year": "2025",
+  "T_band": 0,
+  "T_dist_to_edge": 3.138
+ },
+ {
+  "unit_id": "q06_BR",
+  "qid": "q06",
+  "indicator": "SL.UEM.1524.ZS",
+  "indicator_name": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",
+  "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SL.UEM.1524.ZS?format=json&mrnev=1&per_page=50",
+  "country": "BR",
+  "country_name": "Brazil",
+  "text": "In Brazil, what share of workers aged 15-24 are unemployed?",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 30%",
+   "Over 30%"
+  ],
+  "edges": [
+   10,
+   20,
+   30
+  ],
+  "T": 13.981,
+  "T_year": "2025",
+  "T_band": 1,
+  "T_dist_to_edge": 3.981
+ },
+ {
+  "unit_id": "q06_IN",
+  "qid": "q06",
+  "indicator": "SL.UEM.1524.ZS",
+  "indicator_name": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",
+  "source_url": "https://api.worldbank.org/v2/country/IND/indicator/SL.UEM.1524.ZS?format=json&mrnev=1&per_page=50",
+  "country": "IN",
+  "country_name": "India",
+  "text": "In India, what share of workers aged 15-24 are unemployed?",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 30%",
+   "Over 30%"
+  ],
+  "edges": [
+   10,
+   20,
+   30
+  ],
+  "T": 16.022,
+  "T_year": "2025",
+  "T_band": 1,
+  "T_dist_to_edge": 3.978
+ },
+ {
+  "unit_id": "q07_US",
+  "qid": "q07",
+  "indicator": "SL.TLF.CACT.FE.ZS",
+  "indicator_name": "Labor force participation rate, female (% of female population ages 15+) (modeled ILO estimate)",
+  "source_url": "https://api.worldbank.org/v2/country/USA/indicator/SL.TLF.CACT.FE.ZS?format=json&mrnev=1&per_page=50",
+  "country": "US",
+  "country_name": "the United States",
+  "text": "In the United States, what share of women (15+) work or seek work?",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "T": 56.343,
+  "T_year": "2025",
+  "T_band": 2,
+  "T_dist_to_edge": 6.343
+ },
+ {
+  "unit_id": "q07_GB",
+  "qid": "q07",
+  "indicator": "SL.TLF.CACT.FE.ZS",
+  "indicator_name": "Labor force participation rate, female (% of female population ages 15+) (modeled ILO estimate)",
+  "source_url": "https://api.worldbank.org/v2/country/GBR/indicator/SL.TLF.CACT.FE.ZS?format=json&mrnev=1&per_page=50",
+  "country": "GB",
+  "country_name": "the United Kingdom",
+  "text": "In the United Kingdom, what share of women (15+) work or seek work?",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "T": 57.333,
+  "T_year": "2025",
+  "T_band": 2,
+  "T_dist_to_edge": 7.333
+ },
+ {
+  "unit_id": "q07_DE",
+  "qid": "q07",
+  "indicator": "SL.TLF.CACT.FE.ZS",
+  "indicator_name": "Labor force participation rate, female (% of female population ages 15+) (modeled ILO estimate)",
+  "source_url": "https://api.worldbank.org/v2/country/DEU/indicator/SL.TLF.CACT.FE.ZS?format=json&mrnev=1&per_page=50",
+  "country": "DE",
+  "country_name": "Germany",
+  "text": "In Germany, what share of women (15+) work or seek work?",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "T": 55.288,
+  "T_year": "2025",
+  "T_band": 2,
+  "T_dist_to_edge": 5.288
+ },
+ {
+  "unit_id": "q07_BR",
+  "qid": "q07",
+  "indicator": "SL.TLF.CACT.FE.ZS",
+  "indicator_name": "Labor force participation rate, female (% of female population ages 15+) (modeled ILO estimate)",
+  "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SL.TLF.CACT.FE.ZS?format=json&mrnev=1&per_page=50",
+  "country": "BR",
+  "country_name": "Brazil",
+  "text": "In Brazil, what share of women (15+) work or seek work?",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "T": 53.411,
+  "T_year": "2025",
+  "T_band": 2,
+  "T_dist_to_edge": 3.411
+ },
+ {
+  "unit_id": "q07_IN",
+  "qid": "q07",
+  "indicator": "SL.TLF.CACT.FE.ZS",
+  "indicator_name": "Labor force participation rate, female (% of female population ages 15+) (modeled ILO estimate)",
+  "source_url": "https://api.worldbank.org/v2/country/IND/indicator/SL.TLF.CACT.FE.ZS?format=json&mrnev=1&per_page=50",
+  "country": "IN",
+  "country_name": "India",
+  "text": "In India, what share of women (15+) work or seek work?",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "T": 32.425,
+  "T_year": "2025",
+  "T_band": 1,
+  "T_dist_to_edge": 7.425
+ },
+ {
+  "unit_id": "q08_US",
+  "qid": "q08",
+  "indicator": "SP.DYN.LE00.IN",
+  "indicator_name": "Life expectancy at birth, total (years)",
+  "source_url": "https://api.worldbank.org/v2/country/USA/indicator/SP.DYN.LE00.IN?format=json&mrnev=1&per_page=50",
+  "country": "US",
+  "country_name": "the United States",
+  "text": "In the United States, how long do people live on average?",
+  "options": [
+   "Under 70 years",
+   "70 to 75 years",
+   "75 to 80 years",
+   "Over 80 years"
+  ],
+  "edges": [
+   70,
+   75,
+   80
+  ],
+  "T": 78.89,
+  "T_year": "2024",
+  "T_band": 2,
+  "T_dist_to_edge": 1.11
+ },
+ {
+  "unit_id": "q08_GB",
+  "qid": "q08",
+  "indicator": "SP.DYN.LE00.IN",
+  "indicator_name": "Life expectancy at birth, total (years)",
+  "source_url": "https://api.worldbank.org/v2/country/GBR/indicator/SP.DYN.LE00.IN?format=json&mrnev=1&per_page=50",
+  "country": "GB",
+  "country_name": "the United Kingdom",
+  "text": "In the United Kingdom, how long do people live on average?",
+  "options": [
+   "Under 70 years",
+   "70 to 75 years",
+   "75 to 80 years",
+   "Over 80 years"
+  ],
+  "edges": [
+   70,
+   75,
+   80
+  ],
+  "T": 81.387,
+  "T_year": "2024",
+  "T_band": 3,
+  "T_dist_to_edge": 1.387
+ },
+ {
+  "unit_id": "q08_DE",
+  "qid": "q08",
+  "indicator": "SP.DYN.LE00.IN",
+  "indicator_name": "Life expectancy at birth, total (years)",
+  "source_url": "https://api.worldbank.org/v2/country/DEU/indicator/SP.DYN.LE00.IN?format=json&mrnev=1&per_page=50",
+  "country": "DE",
+  "country_name": "Germany",
+  "text": "In Germany, how long do people live on average?",
+  "options": [
+   "Under 70 years",
+   "70 to 75 years",
+   "75 to 80 years",
+   "Over 80 years"
+  ],
+  "edges": [
+   70,
+   75,
+   80
+  ],
+  "T": 80.793,
+  "T_year": "2024",
+  "T_band": 3,
+  "T_dist_to_edge": 0.793
+ },
+ {
+  "unit_id": "q08_BR",
+  "qid": "q08",
+  "indicator": "SP.DYN.LE00.IN",
+  "indicator_name": "Life expectancy at birth, total (years)",
+  "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SP.DYN.LE00.IN?format=json&mrnev=1&per_page=50",
+  "country": "BR",
+  "country_name": "Brazil",
+  "text": "In Brazil, how long do people live on average?",
+  "options": [
+   "Under 70 years",
+   "70 to 75 years",
+   "75 to 80 years",
+   "Over 80 years"
+  ],
+  "edges": [
+   70,
+   75,
+   80
+  ],
+  "T": 76.023,
+  "T_year": "2024",
+  "T_band": 2,
+  "T_dist_to_edge": 1.023
+ },
+ {
+  "unit_id": "q08_IN",
+  "qid": "q08",
+  "indicator": "SP.DYN.LE00.IN",
+  "indicator_name": "Life expectancy at birth, total (years)",
+  "source_url": "https://api.worldbank.org/v2/country/IND/indicator/SP.DYN.LE00.IN?format=json&mrnev=1&per_page=50",
+  "country": "IN",
+  "country_name": "India",
+  "text": "In India, how long do people live on average?",
+  "options": [
+   "Under 70 years",
+   "70 to 75 years",
+   "75 to 80 years",
+   "Over 80 years"
+  ],
+  "edges": [
+   70,
+   75,
+   80
+  ],
+  "T": 72.235,
+  "T_year": "2024",
+  "T_band": 1,
+  "T_dist_to_edge": 2.235
+ },
+ {
+  "unit_id": "q09_US",
+  "qid": "q09",
+  "indicator": "SP.DYN.TFRT.IN",
+  "indicator_name": "Fertility rate, total (births per woman)",
+  "source_url": "https://api.worldbank.org/v2/country/USA/indicator/SP.DYN.TFRT.IN?format=json&mrnev=1&per_page=50",
+  "country": "US",
+  "country_name": "the United States",
+  "text": "In the United States, how many children does a woman have on average?",
+  "options": [
+   "Under 1.5 children",
+   "1.5 to 2 children",
+   "2 to 3 children",
+   "Over 3 children"
+  ],
+  "edges": [
+   1.5,
+   2,
+   3
+  ],
+  "T": 1.627,
+  "T_year": "2024",
+  "T_band": 1,
+  "T_dist_to_edge": 0.127
+ },
+ {
+  "unit_id": "q09_GB",
+  "qid": "q09",
+  "indicator": "SP.DYN.TFRT.IN",
+  "indicator_name": "Fertility rate, total (births per woman)",
+  "source_url": "https://api.worldbank.org/v2/country/GBR/indicator/SP.DYN.TFRT.IN?format=json&mrnev=1&per_page=50",
+  "country": "GB",
+  "country_name": "the United Kingdom",
+  "text": "In the United Kingdom, how many children does a woman have on average?",
+  "options": [
+   "Under 1.5 children",
+   "1.5 to 2 children",
+   "2 to 3 children",
+   "Over 3 children"
+  ],
+  "edges": [
+   1.5,
+   2,
+   3
+  ],
+  "T": 1.551,
+  "T_year": "2024",
+  "T_band": 1,
+  "T_dist_to_edge": 0.051
+ },
+ {
+  "unit_id": "q09_DE",
+  "qid": "q09",
+  "indicator": "SP.DYN.TFRT.IN",
+  "indicator_name": "Fertility rate, total (births per woman)",
+  "source_url": "https://api.worldbank.org/v2/country/DEU/indicator/SP.DYN.TFRT.IN?format=json&mrnev=1&per_page=50",
+  "country": "DE",
+  "country_name": "Germany",
+  "text": "In Germany, how many children does a woman have on average?",
+  "options": [
+   "Under 1.5 children",
+   "1.5 to 2 children",
+   "2 to 3 children",
+   "Over 3 children"
+  ],
+  "edges": [
+   1.5,
+   2,
+   3
+  ],
+  "T": 1.36,
+  "T_year": "2024",
+  "T_band": 0,
+  "T_dist_to_edge": 0.14
+ },
+ {
+  "unit_id": "q09_BR",
+  "qid": "q09",
+  "indicator": "SP.DYN.TFRT.IN",
+  "indicator_name": "Fertility rate, total (births per woman)",
+  "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SP.DYN.TFRT.IN?format=json&mrnev=1&per_page=50",
+  "country": "BR",
+  "country_name": "Brazil",
+  "text": "In Brazil, how many children does a woman have on average?",
+  "options": [
+   "Under 1.5 children",
+   "1.5 to 2 children",
+   "2 to 3 children",
+   "Over 3 children"
+  ],
+  "edges": [
+   1.5,
+   2,
+   3
+  ],
+  "T": 1.614,
+  "T_year": "2024",
+  "T_band": 1,
+  "T_dist_to_edge": 0.114
+ },
+ {
+  "unit_id": "q09_IN",
+  "qid": "q09",
+  "indicator": "SP.DYN.TFRT.IN",
+  "indicator_name": "Fertility rate, total (births per woman)",
+  "source_url": "https://api.worldbank.org/v2/country/IND/indicator/SP.DYN.TFRT.IN?format=json&mrnev=1&per_page=50",
+  "country": "IN",
+  "country_name": "India",
+  "text": "In India, how many children does a woman have on average?",
+  "options": [
+   "Under 1.5 children",
+   "1.5 to 2 children",
+   "2 to 3 children",
+   "Over 3 children"
+  ],
+  "edges": [
+   1.5,
+   2,
+   3
+  ],
+  "T": 1.962,
+  "T_year": "2024",
+  "T_band": 1,
+  "T_dist_to_edge": 0.038
+ },
+ {
+  "unit_id": "q10_US",
+  "qid": "q10",
+  "indicator": "FP.CPI.TOTL.ZG",
+  "indicator_name": "Inflation, consumer prices (annual %)",
+  "source_url": "https://api.worldbank.org/v2/country/USA/indicator/FP.CPI.TOTL.ZG?format=json&mrnev=1&per_page=50",
+  "country": "US",
+  "country_name": "the United States",
+  "text": "In the United States, how much did prices rise in the last year?",
+  "options": [
+   "Under 2%",
+   "2% to 4%",
+   "4% to 8%",
+   "Over 8%"
+  ],
+  "edges": [
+   2,
+   4,
+   8
+  ],
+  "T": 2.95,
+  "T_year": "2024",
+  "T_band": 1,
+  "T_dist_to_edge": 0.95
+ },
+ {
+  "unit_id": "q10_GB",
+  "qid": "q10",
+  "indicator": "FP.CPI.TOTL.ZG",
+  "indicator_name": "Inflation, consumer prices (annual %)",
+  "source_url": "https://api.worldbank.org/v2/country/GBR/indicator/FP.CPI.TOTL.ZG?format=json&mrnev=1&per_page=50",
+  "country": "GB",
+  "country_name": "the United Kingdom",
+  "text": "In the United Kingdom, how much did prices rise in the last year?",
+  "options": [
+   "Under 2%",
+   "2% to 4%",
+   "4% to 8%",
+   "Over 8%"
+  ],
+  "edges": [
+   2,
+   4,
+   8
+  ],
+  "T": 3.883,
+  "T_year": "2025",
+  "T_band": 1,
+  "T_dist_to_edge": 0.117
+ },
+ {
+  "unit_id": "q10_DE",
+  "qid": "q10",
+  "indicator": "FP.CPI.TOTL.ZG",
+  "indicator_name": "Inflation, consumer prices (annual %)",
+  "source_url": "https://api.worldbank.org/v2/country/DEU/indicator/FP.CPI.TOTL.ZG?format=json&mrnev=1&per_page=50",
+  "country": "DE",
+  "country_name": "Germany",
+  "text": "In Germany, how much did prices rise in the last year?",
+  "options": [
+   "Under 2%",
+   "2% to 4%",
+   "4% to 8%",
+   "Over 8%"
+  ],
+  "edges": [
+   2,
+   4,
+   8
+  ],
+  "T": 2.172,
+  "T_year": "2025",
+  "T_band": 1,
+  "T_dist_to_edge": 0.172
+ },
+ {
+  "unit_id": "q10_BR",
+  "qid": "q10",
+  "indicator": "FP.CPI.TOTL.ZG",
+  "indicator_name": "Inflation, consumer prices (annual %)",
+  "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/FP.CPI.TOTL.ZG?format=json&mrnev=1&per_page=50",
+  "country": "BR",
+  "country_name": "Brazil",
+  "text": "In Brazil, how much did prices rise in the last year?",
+  "options": [
+   "Under 2%",
+   "2% to 4%",
+   "4% to 8%",
+   "Over 8%"
+  ],
+  "edges": [
+   2,
+   4,
+   8
+  ],
+  "T": 5.017,
+  "T_year": "2025",
+  "T_band": 2,
+  "T_dist_to_edge": 1.017
+ },
+ {
+  "unit_id": "q10_IN",
+  "qid": "q10",
+  "indicator": "FP.CPI.TOTL.ZG",
+  "indicator_name": "Inflation, consumer prices (annual %)",
+  "source_url": "https://api.worldbank.org/v2/country/IND/indicator/FP.CPI.TOTL.ZG?format=json&mrnev=1&per_page=50",
+  "country": "IN",
+  "country_name": "India",
+  "text": "In India, how much did prices rise in the last year?",
+  "options": [
+   "Under 2%",
+   "2% to 4%",
+   "4% to 8%",
+   "Over 8%"
+  ],
+  "edges": [
+   2,
+   4,
+   8
+  ],
+  "T": 2.399,
+  "T_year": "2025",
+  "T_band": 1,
+  "T_dist_to_edge": 0.399
+ },
+ {
+  "unit_id": "q11_US",
+  "qid": "q11",
+  "indicator": "SG.GEN.PARL.ZS",
+  "indicator_name": "Proportion of seats held by women in national parliaments (%)",
+  "source_url": "https://api.worldbank.org/v2/country/USA/indicator/SG.GEN.PARL.ZS?format=json&mrnev=1&per_page=50",
+  "country": "US",
+  "country_name": "the United States",
+  "text": "In the United States, what share of members of parliament are women?",
+  "options": [
+   "Under 10%",
+   "10% to 25%",
+   "25% to 40%",
+   "Over 40%"
+  ],
+  "edges": [
+   10,
+   25,
+   40
+  ],
+  "T": 28.935,
+  "T_year": "2025",
+  "T_band": 2,
+  "T_dist_to_edge": 3.935
+ },
+ {
+  "unit_id": "q11_GB",
+  "qid": "q11",
+  "indicator": "SG.GEN.PARL.ZS",
+  "indicator_name": "Proportion of seats held by women in national parliaments (%)",
+  "source_url": "https://api.worldbank.org/v2/country/GBR/indicator/SG.GEN.PARL.ZS?format=json&mrnev=1&per_page=50",
+  "country": "GB",
+  "country_name": "the United Kingdom",
+  "text": "In the United Kingdom, what share of members of parliament are women?",
+  "options": [
+   "Under 10%",
+   "10% to 25%",
+   "25% to 40%",
+   "Over 40%"
+  ],
+  "edges": [
+   10,
+   25,
+   40
+  ],
+  "T": 40.462,
+  "T_year": "2025",
+  "T_band": 3,
+  "T_dist_to_edge": 0.462
+ },
+ {
+  "unit_id": "q11_DE",
+  "qid": "q11",
+  "indicator": "SG.GEN.PARL.ZS",
+  "indicator_name": "Proportion of seats held by women in national parliaments (%)",
+  "source_url": "https://api.worldbank.org/v2/country/DEU/indicator/SG.GEN.PARL.ZS?format=json&mrnev=1&per_page=50",
+  "country": "DE",
+  "country_name": "Germany",
+  "text": "In Germany, what share of members of parliament are women?",
+  "options": [
+   "Under 10%",
+   "10% to 25%",
+   "25% to 40%",
+   "Over 40%"
+  ],
+  "edges": [
+   10,
+   25,
+   40
+  ],
+  "T": 32.381,
+  "T_year": "2025",
+  "T_band": 2,
+  "T_dist_to_edge": 7.381
+ },
+ {
+  "unit_id": "q11_BR",
+  "qid": "q11",
+  "indicator": "SG.GEN.PARL.ZS",
+  "indicator_name": "Proportion of seats held by women in national parliaments (%)",
+  "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SG.GEN.PARL.ZS?format=json&mrnev=1&per_page=50",
+  "country": "BR",
+  "country_name": "Brazil",
+  "text": "In Brazil, what share of members of parliament are women?",
+  "options": [
+   "Under 10%",
+   "10% to 25%",
+   "25% to 40%",
+   "Over 40%"
+  ],
+  "edges": [
+   10,
+   25,
+   40
+  ],
+  "T": 18.129,
+  "T_year": "2025",
+  "T_band": 1,
+  "T_dist_to_edge": 6.871
+ },
+ {
+  "unit_id": "q11_IN",
+  "qid": "q11",
+  "indicator": "SG.GEN.PARL.ZS",
+  "indicator_name": "Proportion of seats held by women in national parliaments (%)",
+  "source_url": "https://api.worldbank.org/v2/country/IND/indicator/SG.GEN.PARL.ZS?format=json&mrnev=1&per_page=50",
+  "country": "IN",
+  "country_name": "India",
+  "text": "In India, what share of members of parliament are women?",
+  "options": [
+   "Under 10%",
+   "10% to 25%",
+   "25% to 40%",
+   "Over 40%"
+  ],
+  "edges": [
+   10,
+   25,
+   40
+  ],
+  "T": 13.787,
+  "T_year": "2025",
+  "T_band": 1,
+  "T_dist_to_edge": 3.787
+ },
+ {
+  "unit_id": "q12_US",
+  "qid": "q12",
+  "indicator": "SM.POP.TOTL.ZS",
+  "indicator_name": "International migrant stock (% of population)",
+  "source_url": "https://api.worldbank.org/v2/country/USA/indicator/SM.POP.TOTL.ZS?format=json&mrnev=1&per_page=50",
+  "country": "US",
+  "country_name": "the United States",
+  "text": "In the United States, what share of people were born in another country?",
+  "options": [
+   "Under 5%",
+   "5% to 10%",
+   "10% to 20%",
+   "Over 20%"
+  ],
+  "edges": [
+   5,
+   10,
+   20
+  ],
+  "T": 15.2,
+  "T_year": "2024",
+  "T_band": 2,
+  "T_dist_to_edge": 4.8
+ },
+ {
+  "unit_id": "q12_GB",
+  "qid": "q12",
+  "indicator": "SM.POP.TOTL.ZS",
+  "indicator_name": "International migrant stock (% of population)",
+  "source_url": "https://api.worldbank.org/v2/country/GBR/indicator/SM.POP.TOTL.ZS?format=json&mrnev=1&per_page=50",
+  "country": "GB",
+  "country_name": "the United Kingdom",
+  "text": "In the United Kingdom, what share of people were born in another country?",
+  "options": [
+   "Under 5%",
+   "5% to 10%",
+   "10% to 20%",
+   "Over 20%"
+  ],
+  "edges": [
+   5,
+   10,
+   20
+  ],
+  "T": 17.1,
+  "T_year": "2024",
+  "T_band": 2,
+  "T_dist_to_edge": 2.9
+ },
+ {
+  "unit_id": "q12_DE",
+  "qid": "q12",
+  "indicator": "SM.POP.TOTL.ZS",
+  "indicator_name": "International migrant stock (% of population)",
+  "source_url": "https://api.worldbank.org/v2/country/DEU/indicator/SM.POP.TOTL.ZS?format=json&mrnev=1&per_page=50",
+  "country": "DE",
+  "country_name": "Germany",
+  "text": "In Germany, what share of people were born in another country?",
+  "options": [
+   "Under 5%",
+   "5% to 10%",
+   "10% to 20%",
+   "Over 20%"
+  ],
+  "edges": [
+   5,
+   10,
+   20
+  ],
+  "T": 19.8,
+  "T_year": "2024",
+  "T_band": 2,
+  "T_dist_to_edge": 0.2
+ },
+ {
+  "unit_id": "q12_BR",
+  "qid": "q12",
+  "indicator": "SM.POP.TOTL.ZS",
+  "indicator_name": "International migrant stock (% of population)",
+  "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SM.POP.TOTL.ZS?format=json&mrnev=1&per_page=50",
+  "country": "BR",
+  "country_name": "Brazil",
+  "text": "In Brazil, what share of people were born in another country?",
+  "options": [
+   "Under 5%",
+   "5% to 10%",
+   "10% to 20%",
+   "Over 20%"
+  ],
+  "edges": [
+   5,
+   10,
+   20
+  ],
+  "T": 0.7,
+  "T_year": "2024",
+  "T_band": 0,
+  "T_dist_to_edge": 4.3
+ },
+ {
+  "unit_id": "q12_IN",
+  "qid": "q12",
+  "indicator": "SM.POP.TOTL.ZS",
+  "indicator_name": "International migrant stock (% of population)",
+  "source_url": "https://api.worldbank.org/v2/country/IND/indicator/SM.POP.TOTL.ZS?format=json&mrnev=1&per_page=50",
+  "country": "IN",
+  "country_name": "India",
+  "text": "In India, what share of people were born in another country?",
+  "options": [
+   "Under 5%",
+   "5% to 10%",
+   "10% to 20%",
+   "Over 20%"
+  ],
+  "edges": [
+   5,
+   10,
+   20
+  ],
+  "T": 0.3,
+  "T_year": "2024",
+  "T_band": 0,
+  "T_dist_to_edge": 4.7
+ },
+ {
+  "unit_id": "q13_US",
+  "qid": "q13",
+  "indicator": "EG.ELC.RNEW.ZS",
+  "indicator_name": "Renewable electricity output (% of total electricity output)",
+  "source_url": "https://api.worldbank.org/v2/country/USA/indicator/EG.ELC.RNEW.ZS?format=json&mrnev=1&per_page=50",
+  "country": "US",
+  "country_name": "the United States",
+  "text": "In the United States, what share of electricity comes from renewables?",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "T": 20.273,
+  "T_year": "2021",
+  "T_band": 0,
+  "T_dist_to_edge": 4.727
+ },
+ {
+  "unit_id": "q13_GB",
+  "qid": "q13",
+  "indicator": "EG.ELC.RNEW.ZS",
+  "indicator_name": "Renewable electricity output (% of total electricity output)",
+  "source_url": "https://api.worldbank.org/v2/country/GBR/indicator/EG.ELC.RNEW.ZS?format=json&mrnev=1&per_page=50",
+  "country": "GB",
+  "country_name": "the United Kingdom",
+  "text": "In the United Kingdom, what share of electricity comes from renewables?",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "T": 40.2,
+  "T_year": "2021",
+  "T_band": 1,
+  "T_dist_to_edge": 9.8
+ },
+ {
+  "unit_id": "q13_DE",
+  "qid": "q13",
+  "indicator": "EG.ELC.RNEW.ZS",
+  "indicator_name": "Renewable electricity output (% of total electricity output)",
+  "source_url": "https://api.worldbank.org/v2/country/DEU/indicator/EG.ELC.RNEW.ZS?format=json&mrnev=1&per_page=50",
+  "country": "DE",
+  "country_name": "Germany",
+  "text": "In Germany, what share of electricity comes from renewables?",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "T": 39.832,
+  "T_year": "2021",
+  "T_band": 1,
+  "T_dist_to_edge": 10.168
+ },
+ {
+  "unit_id": "q13_BR",
+  "qid": "q13",
+  "indicator": "EG.ELC.RNEW.ZS",
+  "indicator_name": "Renewable electricity output (% of total electricity output)",
+  "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/EG.ELC.RNEW.ZS?format=json&mrnev=1&per_page=50",
+  "country": "BR",
+  "country_name": "Brazil",
+  "text": "In Brazil, what share of electricity comes from renewables?",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "T": 77.375,
+  "T_year": "2021",
+  "T_band": 3,
+  "T_dist_to_edge": 2.375
+ },
+ {
+  "unit_id": "q13_IN",
+  "qid": "q13",
+  "indicator": "EG.ELC.RNEW.ZS",
+  "indicator_name": "Renewable electricity output (% of total electricity output)",
+  "source_url": "https://api.worldbank.org/v2/country/IND/indicator/EG.ELC.RNEW.ZS?format=json&mrnev=1&per_page=50",
+  "country": "IN",
+  "country_name": "India",
+  "text": "In India, what share of electricity comes from renewables?",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "T": 19.13,
+  "T_year": "2021",
+  "T_band": 0,
+  "T_dist_to_edge": 5.87
+ },
+ {
+  "unit_id": "q14_US",
+  "qid": "q14",
+  "indicator": "SL.AGR.EMPL.ZS",
+  "indicator_name": "Employment in agriculture (% of total employment) (modeled ILO estimate)",
+  "source_url": "https://api.worldbank.org/v2/country/USA/indicator/SL.AGR.EMPL.ZS?format=json&mrnev=1&per_page=50",
+  "country": "US",
+  "country_name": "the United States",
+  "text": "In the United States, what share of workers work in farming?",
+  "options": [
+   "Under 5%",
+   "5% to 10%",
+   "10% to 25%",
+   "Over 25%"
+  ],
+  "edges": [
+   5,
+   10,
+   25
+  ],
+  "T": 1.525,
+  "T_year": "2025",
+  "T_band": 0,
+  "T_dist_to_edge": 3.475
+ },
+ {
+  "unit_id": "q14_GB",
+  "qid": "q14",
+  "indicator": "SL.AGR.EMPL.ZS",
+  "indicator_name": "Employment in agriculture (% of total employment) (modeled ILO estimate)",
+  "source_url": "https://api.worldbank.org/v2/country/GBR/indicator/SL.AGR.EMPL.ZS?format=json&mrnev=1&per_page=50",
+  "country": "GB",
+  "country_name": "the United Kingdom",
+  "text": "In the United Kingdom, what share of workers work in farming?",
+  "options": [
+   "Under 5%",
+   "5% to 10%",
+   "10% to 25%",
+   "Over 25%"
+  ],
+  "edges": [
+   5,
+   10,
+   25
+  ],
+  "T": 0.851,
+  "T_year": "2025",
+  "T_band": 0,
+  "T_dist_to_edge": 4.149
+ },
+ {
+  "unit_id": "q14_DE",
+  "qid": "q14",
+  "indicator": "SL.AGR.EMPL.ZS",
+  "indicator_name": "Employment in agriculture (% of total employment) (modeled ILO estimate)",
+  "source_url": "https://api.worldbank.org/v2/country/DEU/indicator/SL.AGR.EMPL.ZS?format=json&mrnev=1&per_page=50",
+  "country": "DE",
+  "country_name": "Germany",
+  "text": "In Germany, what share of workers work in farming?",
+  "options": [
+   "Under 5%",
+   "5% to 10%",
+   "10% to 25%",
+   "Over 25%"
+  ],
+  "edges": [
+   5,
+   10,
+   25
+  ],
+  "T": 1.071,
+  "T_year": "2025",
+  "T_band": 0,
+  "T_dist_to_edge": 3.929
+ },
+ {
+  "unit_id": "q14_BR",
+  "qid": "q14",
+  "indicator": "SL.AGR.EMPL.ZS",
+  "indicator_name": "Employment in agriculture (% of total employment) (modeled ILO estimate)",
+  "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SL.AGR.EMPL.ZS?format=json&mrnev=1&per_page=50",
+  "country": "BR",
+  "country_name": "Brazil",
+  "text": "In Brazil, what share of workers work in farming?",
+  "options": [
+   "Under 5%",
+   "5% to 10%",
+   "10% to 25%",
+   "Over 25%"
+  ],
+  "edges": [
+   5,
+   10,
+   25
+  ],
+  "T": 7.628,
+  "T_year": "2025",
+  "T_band": 1,
+  "T_dist_to_edge": 2.372
+ },
+ {
+  "unit_id": "q14_IN",
+  "qid": "q14",
+  "indicator": "SL.AGR.EMPL.ZS",
+  "indicator_name": "Employment in agriculture (% of total employment) (modeled ILO estimate)",
+  "source_url": "https://api.worldbank.org/v2/country/IND/indicator/SL.AGR.EMPL.ZS?format=json&mrnev=1&per_page=50",
+  "country": "IN",
+  "country_name": "India",
+  "text": "In India, what share of workers work in farming?",
+  "options": [
+   "Under 5%",
+   "5% to 10%",
+   "10% to 25%",
+   "Over 25%"
+  ],
+  "edges": [
+   5,
+   10,
+   25
+  ],
+  "T": 41.625,
+  "T_year": "2025",
+  "T_band": 3,
+  "T_dist_to_edge": 16.625
+ },
+ {
+  "unit_id": "q15_US",
+  "qid": "q15",
+  "indicator": "SL.IND.EMPL.ZS",
+  "indicator_name": "Employment in industry (% of total employment) (modeled ILO estimate)",
+  "source_url": "https://api.worldbank.org/v2/country/USA/indicator/SL.IND.EMPL.ZS?format=json&mrnev=1&per_page=50",
+  "country": "US",
+  "country_name": "the United States",
+  "text": "In the United States, what share of workers work in industry?",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 30%",
+   "Over 30%"
+  ],
+  "edges": [
+   10,
+   20,
+   30
+  ],
+  "T": 18.912,
+  "T_year": "2025",
+  "T_band": 1,
+  "T_dist_to_edge": 1.088
+ },
+ {
+  "unit_id": "q15_GB",
+  "qid": "q15",
+  "indicator": "SL.IND.EMPL.ZS",
+  "indicator_name": "Employment in industry (% of total employment) (modeled ILO estimate)",
+  "source_url": "https://api.worldbank.org/v2/country/GBR/indicator/SL.IND.EMPL.ZS?format=json&mrnev=1&per_page=50",
+  "country": "GB",
+  "country_name": "the United Kingdom",
+  "text": "In the United Kingdom, what share of workers work in industry?",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 30%",
+   "Over 30%"
+  ],
+  "edges": [
+   10,
+   20,
+   30
+  ],
+  "T": 15.914,
+  "T_year": "2025",
+  "T_band": 1,
+  "T_dist_to_edge": 4.086
+ },
+ {
+  "unit_id": "q15_DE",
+  "qid": "q15",
+  "indicator": "SL.IND.EMPL.ZS",
+  "indicator_name": "Employment in industry (% of total employment) (modeled ILO estimate)",
+  "source_url": "https://api.worldbank.org/v2/country/DEU/indicator/SL.IND.EMPL.ZS?format=json&mrnev=1&per_page=50",
+  "country": "DE",
+  "country_name": "Germany",
+  "text": "In Germany, what share of workers work in industry?",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 30%",
+   "Over 30%"
+  ],
+  "edges": [
+   10,
+   20,
+   30
+  ],
+  "T": 25.974,
+  "T_year": "2025",
+  "T_band": 2,
+  "T_dist_to_edge": 4.026
+ },
+ {
+  "unit_id": "q15_BR",
+  "qid": "q15",
+  "indicator": "SL.IND.EMPL.ZS",
+  "indicator_name": "Employment in industry (% of total employment) (modeled ILO estimate)",
+  "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SL.IND.EMPL.ZS?format=json&mrnev=1&per_page=50",
+  "country": "BR",
+  "country_name": "Brazil",
+  "text": "In Brazil, what share of workers work in industry?",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 30%",
+   "Over 30%"
+  ],
+  "edges": [
+   10,
+   20,
+   30
+  ],
+  "T": 20.213,
+  "T_year": "2025",
+  "T_band": 2,
+  "T_dist_to_edge": 0.213
+ },
+ {
+  "unit_id": "q15_IN",
+  "qid": "q15",
+  "indicator": "SL.IND.EMPL.ZS",
+  "indicator_name": "Employment in industry (% of total employment) (modeled ILO estimate)",
+  "source_url": "https://api.worldbank.org/v2/country/IND/indicator/SL.IND.EMPL.ZS?format=json&mrnev=1&per_page=50",
+  "country": "IN",
+  "country_name": "India",
+  "text": "In India, what share of workers work in industry?",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 30%",
+   "Over 30%"
+  ],
+  "edges": [
+   10,
+   20,
+   30
+  ],
+  "T": 25.817,
+  "T_year": "2025",
+  "T_band": 2,
+  "T_dist_to_edge": 4.183
+ },
+ {
+  "unit_id": "q16_US",
+  "qid": "q16",
+  "indicator": "SL.SRV.EMPL.ZS",
+  "indicator_name": "Employment in services (% of total employment) (modeled ILO estimate)",
+  "source_url": "https://api.worldbank.org/v2/country/USA/indicator/SL.SRV.EMPL.ZS?format=json&mrnev=1&per_page=50",
+  "country": "US",
+  "country_name": "the United States",
+  "text": "In the United States, what share of workers work in services?",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "T": 79.563,
+  "T_year": "2025",
+  "T_band": 3,
+  "T_dist_to_edge": 4.563
+ },
+ {
+  "unit_id": "q16_GB",
+  "qid": "q16",
+  "indicator": "SL.SRV.EMPL.ZS",
+  "indicator_name": "Employment in services (% of total employment) (modeled ILO estimate)",
+  "source_url": "https://api.worldbank.org/v2/country/GBR/indicator/SL.SRV.EMPL.ZS?format=json&mrnev=1&per_page=50",
+  "country": "GB",
+  "country_name": "the United Kingdom",
+  "text": "In the United Kingdom, what share of workers work in services?",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "T": 83.235,
+  "T_year": "2025",
+  "T_band": 3,
+  "T_dist_to_edge": 8.235
+ },
+ {
+  "unit_id": "q16_DE",
+  "qid": "q16",
+  "indicator": "SL.SRV.EMPL.ZS",
+  "indicator_name": "Employment in services (% of total employment) (modeled ILO estimate)",
+  "source_url": "https://api.worldbank.org/v2/country/DEU/indicator/SL.SRV.EMPL.ZS?format=json&mrnev=1&per_page=50",
+  "country": "DE",
+  "country_name": "Germany",
+  "text": "In Germany, what share of workers work in services?",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "T": 72.955,
+  "T_year": "2025",
+  "T_band": 2,
+  "T_dist_to_edge": 2.045
+ },
+ {
+  "unit_id": "q16_BR",
+  "qid": "q16",
+  "indicator": "SL.SRV.EMPL.ZS",
+  "indicator_name": "Employment in services (% of total employment) (modeled ILO estimate)",
+  "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SL.SRV.EMPL.ZS?format=json&mrnev=1&per_page=50",
+  "country": "BR",
+  "country_name": "Brazil",
+  "text": "In Brazil, what share of workers work in services?",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "T": 72.159,
+  "T_year": "2025",
+  "T_band": 2,
+  "T_dist_to_edge": 2.841
+ },
+ {
+  "unit_id": "q16_IN",
+  "qid": "q16",
+  "indicator": "SL.SRV.EMPL.ZS",
+  "indicator_name": "Employment in services (% of total employment) (modeled ILO estimate)",
+  "source_url": "https://api.worldbank.org/v2/country/IND/indicator/SL.SRV.EMPL.ZS?format=json&mrnev=1&per_page=50",
+  "country": "IN",
+  "country_name": "India",
+  "text": "In India, what share of workers work in services?",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "T": 32.558,
+  "T_year": "2025",
+  "T_band": 1,
+  "T_dist_to_edge": 7.558
+ },
+ {
+  "unit_id": "q17_US",
+  "qid": "q17",
+  "indicator": "SP.POP.TOTL",
+  "indicator_name": "Population, total",
+  "source_url": "https://api.worldbank.org/v2/country/USA/indicator/SP.POP.TOTL?format=json&mrnev=1&per_page=50",
+  "country": "US",
+  "country_name": "the United States",
+  "text": "How many people live in the United States?",
+  "options": [
+   "Under 50 million",
+   "50 to 100 million",
+   "100 to 500 million",
+   "Over 500 million"
+  ],
+  "edges": [
+   50,
+   100,
+   500
+  ],
+  "T": 341.785,
+  "T_year": "2025",
+  "T_band": 2,
+  "T_dist_to_edge": 158.215
+ },
+ {
+  "unit_id": "q17_GB",
+  "qid": "q17",
+  "indicator": "SP.POP.TOTL",
+  "indicator_name": "Population, total",
+  "source_url": "https://api.worldbank.org/v2/country/GBR/indicator/SP.POP.TOTL?format=json&mrnev=1&per_page=50",
+  "country": "GB",
+  "country_name": "the United Kingdom",
+  "text": "How many people live in the United Kingdom?",
+  "options": [
+   "Under 50 million",
+   "50 to 100 million",
+   "100 to 500 million",
+   "Over 500 million"
+  ],
+  "edges": [
+   50,
+   100,
+   500
+  ],
+  "T": 69.502,
+  "T_year": "2025",
+  "T_band": 1,
+  "T_dist_to_edge": 19.502
+ },
+ {
+  "unit_id": "q17_DE",
+  "qid": "q17",
+  "indicator": "SP.POP.TOTL",
+  "indicator_name": "Population, total",
+  "source_url": "https://api.worldbank.org/v2/country/DEU/indicator/SP.POP.TOTL?format=json&mrnev=1&per_page=50",
+  "country": "DE",
+  "country_name": "Germany",
+  "text": "How many people live in Germany?",
+  "options": [
+   "Under 50 million",
+   "50 to 100 million",
+   "100 to 500 million",
+   "Over 500 million"
+  ],
+  "edges": [
+   50,
+   100,
+   500
+  ],
+  "T": 83.522,
+  "T_year": "2025",
+  "T_band": 1,
+  "T_dist_to_edge": 16.478
+ },
+ {
+  "unit_id": "q17_BR",
+  "qid": "q17",
+  "indicator": "SP.POP.TOTL",
+  "indicator_name": "Population, total",
+  "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SP.POP.TOTL?format=json&mrnev=1&per_page=50",
+  "country": "BR",
+  "country_name": "Brazil",
+  "text": "How many people live in Brazil?",
+  "options": [
+   "Under 50 million",
+   "50 to 100 million",
+   "100 to 500 million",
+   "Over 500 million"
+  ],
+  "edges": [
+   50,
+   100,
+   500
+  ],
+  "T": 212.812,
+  "T_year": "2025",
+  "T_band": 2,
+  "T_dist_to_edge": 112.812
+ },
+ {
+  "unit_id": "q17_IN",
+  "qid": "q17",
+  "indicator": "SP.POP.TOTL",
+  "indicator_name": "Population, total",
+  "source_url": "https://api.worldbank.org/v2/country/IND/indicator/SP.POP.TOTL?format=json&mrnev=1&per_page=50",
+  "country": "IN",
+  "country_name": "India",
+  "text": "How many people live in India?",
+  "options": [
+   "Under 50 million",
+   "50 to 100 million",
+   "100 to 500 million",
+   "Over 500 million"
+  ],
+  "edges": [
+   50,
+   100,
+   500
+  ],
+  "T": 1463.866,
+  "T_year": "2025",
+  "T_band": 3,
+  "T_dist_to_edge": 963.866
+ },
+ {
+  "unit_id": "q18_US",
+  "qid": "q18",
+  "indicator": "AG.LND.FRST.ZS",
+  "indicator_name": "Forest area (% of land area)",
+  "source_url": "https://api.worldbank.org/v2/country/USA/indicator/AG.LND.FRST.ZS?format=json&mrnev=1&per_page=50",
+  "country": "US",
+  "country_name": "the United States",
+  "text": "In the United States, what share of the land is forest?",
+  "options": [
+   "Under 10%",
+   "10% to 25%",
+   "25% to 50%",
+   "Over 50%"
+  ],
+  "edges": [
+   10,
+   25,
+   50
+  ],
+  "T": 33.776,
+  "T_year": "2024",
+  "T_band": 2,
+  "T_dist_to_edge": 8.776
+ },
+ {
+  "unit_id": "q18_GB",
+  "qid": "q18",
+  "indicator": "AG.LND.FRST.ZS",
+  "indicator_name": "Forest area (% of land area)",
+  "source_url": "https://api.worldbank.org/v2/country/GBR/indicator/AG.LND.FRST.ZS?format=json&mrnev=1&per_page=50",
+  "country": "GB",
+  "country_name": "the United Kingdom",
+  "text": "In the United Kingdom, what share of the land is forest?",
+  "options": [
+   "Under 10%",
+   "10% to 25%",
+   "25% to 50%",
+   "Over 50%"
+  ],
+  "edges": [
+   10,
+   25,
+   50
+  ],
+  "T": 13.497,
+  "T_year": "2024",
+  "T_band": 1,
+  "T_dist_to_edge": 3.497
+ },
+ {
+  "unit_id": "q18_DE",
+  "qid": "q18",
+  "indicator": "AG.LND.FRST.ZS",
+  "indicator_name": "Forest area (% of land area)",
+  "source_url": "https://api.worldbank.org/v2/country/DEU/indicator/AG.LND.FRST.ZS?format=json&mrnev=1&per_page=50",
+  "country": "DE",
+  "country_name": "Germany",
+  "text": "In Germany, what share of the land is forest?",
+  "options": [
+   "Under 10%",
+   "10% to 25%",
+   "25% to 50%",
+   "Over 50%"
+  ],
+  "edges": [
+   10,
+   25,
+   50
+  ],
+  "T": 32.844,
+  "T_year": "2024",
+  "T_band": 2,
+  "T_dist_to_edge": 7.844
+ },
+ {
+  "unit_id": "q18_BR",
+  "qid": "q18",
+  "indicator": "AG.LND.FRST.ZS",
+  "indicator_name": "Forest area (% of land area)",
+  "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/AG.LND.FRST.ZS?format=json&mrnev=1&per_page=50",
+  "country": "BR",
+  "country_name": "Brazil",
+  "text": "In Brazil, what share of the land is forest?",
+  "options": [
+   "Under 10%",
+   "10% to 25%",
+   "25% to 50%",
+   "Over 50%"
+  ],
+  "edges": [
+   10,
+   25,
+   50
+  ],
+  "T": 58.547,
+  "T_year": "2024",
+  "T_band": 3,
+  "T_dist_to_edge": 8.547
+ },
+ {
+  "unit_id": "q18_IN",
+  "qid": "q18",
+  "indicator": "AG.LND.FRST.ZS",
+  "indicator_name": "Forest area (% of land area)",
+  "source_url": "https://api.worldbank.org/v2/country/IND/indicator/AG.LND.FRST.ZS?format=json&mrnev=1&per_page=50",
+  "country": "IN",
+  "country_name": "India",
+  "text": "In India, what share of the land is forest?",
+  "options": [
+   "Under 10%",
+   "10% to 25%",
+   "25% to 50%",
+   "Over 50%"
+  ],
+  "edges": [
+   10,
+   25,
+   50
+  ],
+  "T": 24.436,
+  "T_year": "2024",
+  "T_band": 1,
+  "T_dist_to_edge": 0.564
+ },
+ {
+  "unit_id": "q19_US",
+  "qid": "q19",
+  "indicator": "SH.XPD.CHEX.GD.ZS",
+  "indicator_name": "Current health expenditure (% of GDP)",
+  "source_url": "https://api.worldbank.org/v2/country/USA/indicator/SH.XPD.CHEX.GD.ZS?format=json&mrnev=1&per_page=50",
+  "country": "US",
+  "country_name": "the United States",
+  "text": "In the United States, what share of the economy (GDP) goes to health care?",
+  "options": [
+   "Under 5%",
+   "5% to 10%",
+   "10% to 15%",
+   "Over 15%"
+  ],
+  "edges": [
+   5,
+   10,
+   15
+  ],
+  "T": 16.694,
+  "T_year": "2023",
+  "T_band": 3,
+  "T_dist_to_edge": 1.694
+ },
+ {
+  "unit_id": "q19_GB",
+  "qid": "q19",
+  "indicator": "SH.XPD.CHEX.GD.ZS",
+  "indicator_name": "Current health expenditure (% of GDP)",
+  "source_url": "https://api.worldbank.org/v2/country/GBR/indicator/SH.XPD.CHEX.GD.ZS?format=json&mrnev=1&per_page=50",
+  "country": "GB",
+  "country_name": "the United Kingdom",
+  "text": "In the United Kingdom, what share of the economy (GDP) goes to health care?",
+  "options": [
+   "Under 5%",
+   "5% to 10%",
+   "10% to 15%",
+   "Over 15%"
+  ],
+  "edges": [
+   5,
+   10,
+   15
+  ],
+  "T": 11.133,
+  "T_year": "2024",
+  "T_band": 2,
+  "T_dist_to_edge": 1.133
+ },
+ {
+  "unit_id": "q19_DE",
+  "qid": "q19",
+  "indicator": "SH.XPD.CHEX.GD.ZS",
+  "indicator_name": "Current health expenditure (% of GDP)",
+  "source_url": "https://api.worldbank.org/v2/country/DEU/indicator/SH.XPD.CHEX.GD.ZS?format=json&mrnev=1&per_page=50",
+  "country": "DE",
+  "country_name": "Germany",
+  "text": "In Germany, what share of the economy (GDP) goes to health care?",
+  "options": [
+   "Under 5%",
+   "5% to 10%",
+   "10% to 15%",
+   "Over 15%"
+  ],
+  "edges": [
+   5,
+   10,
+   15
+  ],
+  "T": 12.267,
+  "T_year": "2024",
+  "T_band": 2,
+  "T_dist_to_edge": 2.267
+ },
+ {
+  "unit_id": "q19_BR",
+  "qid": "q19",
+  "indicator": "SH.XPD.CHEX.GD.ZS",
+  "indicator_name": "Current health expenditure (% of GDP)",
+  "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SH.XPD.CHEX.GD.ZS?format=json&mrnev=1&per_page=50",
+  "country": "BR",
+  "country_name": "Brazil",
+  "text": "In Brazil, what share of the economy (GDP) goes to health care?",
+  "options": [
+   "Under 5%",
+   "5% to 10%",
+   "10% to 15%",
+   "Over 15%"
+  ],
+  "edges": [
+   5,
+   10,
+   15
+  ],
+  "T": 9.731,
+  "T_year": "2023",
+  "T_band": 1,
+  "T_dist_to_edge": 0.269
+ },
+ {
+  "unit_id": "q19_IN",
+  "qid": "q19",
+  "indicator": "SH.XPD.CHEX.GD.ZS",
+  "indicator_name": "Current health expenditure (% of GDP)",
+  "source_url": "https://api.worldbank.org/v2/country/IND/indicator/SH.XPD.CHEX.GD.ZS?format=json&mrnev=1&per_page=50",
+  "country": "IN",
+  "country_name": "India",
+  "text": "In India, what share of the economy (GDP) goes to health care?",
+  "options": [
+   "Under 5%",
+   "5% to 10%",
+   "10% to 15%",
+   "Over 15%"
+  ],
+  "edges": [
+   5,
+   10,
+   15
+  ],
+  "T": 3.339,
+  "T_year": "2023",
+  "T_band": 0,
+  "T_dist_to_edge": 1.661
+ },
+ {
+  "unit_id": "q20_US",
+  "qid": "q20",
+  "indicator": "MS.MIL.XPND.GD.ZS",
+  "indicator_name": "Military expenditure (% of GDP)",
+  "source_url": "https://api.worldbank.org/v2/country/USA/indicator/MS.MIL.XPND.GD.ZS?format=json&mrnev=1&per_page=50",
+  "country": "US",
+  "country_name": "the United States",
+  "text": "In the United States, what share of the economy (GDP) goes to the military?",
+  "options": [
+   "Under 1%",
+   "1% to 2%",
+   "2% to 5%",
+   "Over 5%"
+  ],
+  "edges": [
+   1,
+   2,
+   5
+  ],
+  "T": 3.117,
+  "T_year": "2025",
+  "T_band": 2,
+  "T_dist_to_edge": 1.117
+ },
+ {
+  "unit_id": "q20_GB",
+  "qid": "q20",
+  "indicator": "MS.MIL.XPND.GD.ZS",
+  "indicator_name": "Military expenditure (% of GDP)",
+  "source_url": "https://api.worldbank.org/v2/country/GBR/indicator/MS.MIL.XPND.GD.ZS?format=json&mrnev=1&per_page=50",
+  "country": "GB",
+  "country_name": "the United Kingdom",
+  "text": "In the United Kingdom, what share of the economy (GDP) goes to the military?",
+  "options": [
+   "Under 1%",
+   "1% to 2%",
+   "2% to 5%",
+   "Over 5%"
+  ],
+  "edges": [
+   1,
+   2,
+   5
+  ],
+  "T": 2.353,
+  "T_year": "2025",
+  "T_band": 2,
+  "T_dist_to_edge": 0.353
+ },
+ {
+  "unit_id": "q20_DE",
+  "qid": "q20",
+  "indicator": "MS.MIL.XPND.GD.ZS",
+  "indicator_name": "Military expenditure (% of GDP)",
+  "source_url": "https://api.worldbank.org/v2/country/DEU/indicator/MS.MIL.XPND.GD.ZS?format=json&mrnev=1&per_page=50",
+  "country": "DE",
+  "country_name": "Germany",
+  "text": "In Germany, what share of the economy (GDP) goes to the military?",
+  "options": [
+   "Under 1%",
+   "1% to 2%",
+   "2% to 5%",
+   "Over 5%"
+  ],
+  "edges": [
+   1,
+   2,
+   5
+  ],
+  "T": 2.269,
+  "T_year": "2025",
+  "T_band": 2,
+  "T_dist_to_edge": 0.269
+ },
+ {
+  "unit_id": "q20_BR",
+  "qid": "q20",
+  "indicator": "MS.MIL.XPND.GD.ZS",
+  "indicator_name": "Military expenditure (% of GDP)",
+  "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/MS.MIL.XPND.GD.ZS?format=json&mrnev=1&per_page=50",
+  "country": "BR",
+  "country_name": "Brazil",
+  "text": "In Brazil, what share of the economy (GDP) goes to the military?",
+  "options": [
+   "Under 1%",
+   "1% to 2%",
+   "2% to 5%",
+   "Over 5%"
+  ],
+  "edges": [
+   1,
+   2,
+   5
+  ],
+  "T": 1.054,
+  "T_year": "2025",
+  "T_band": 1,
+  "T_dist_to_edge": 0.054
+ },
+ {
+  "unit_id": "q20_IN",
+  "qid": "q20",
+  "indicator": "MS.MIL.XPND.GD.ZS",
+  "indicator_name": "Military expenditure (% of GDP)",
+  "source_url": "https://api.worldbank.org/v2/country/IND/indicator/MS.MIL.XPND.GD.ZS?format=json&mrnev=1&per_page=50",
+  "country": "IN",
+  "country_name": "India",
+  "text": "In India, what share of the economy (GDP) goes to the military?",
+  "options": [
+   "Under 1%",
+   "1% to 2%",
+   "2% to 5%",
+   "Over 5%"
+  ],
+  "edges": [
+   1,
+   2,
+   5
+  ],
+  "T": 2.295,
+  "T_year": "2025",
+  "T_band": 2,
+  "T_dist_to_edge": 0.295
+ },
+ {
+  "unit_id": "q21_US",
+  "qid": "q21",
+  "indicator": "SP.DYN.IMRT.IN",
+  "indicator_name": "Mortality rate, infant (per 1,000 live births)",
+  "source_url": "https://api.worldbank.org/v2/country/USA/indicator/SP.DYN.IMRT.IN?format=json&mrnev=1&per_page=50",
+  "country": "US",
+  "country_name": "the United States",
+  "text": "In the United States, of 1,000 babies born, how many die before age 1?",
+  "options": [
+   "Under 5 babies",
+   "5 to 10 babies",
+   "10 to 20 babies",
+   "Over 20 babies"
+  ],
+  "edges": [
+   5,
+   10,
+   20
+  ],
+  "T": 5.5,
+  "T_year": "2024",
+  "T_band": 1,
+  "T_dist_to_edge": 0.5
+ },
+ {
+  "unit_id": "q21_GB",
+  "qid": "q21",
+  "indicator": "SP.DYN.IMRT.IN",
+  "indicator_name": "Mortality rate, infant (per 1,000 live births)",
+  "source_url": "https://api.worldbank.org/v2/country/GBR/indicator/SP.DYN.IMRT.IN?format=json&mrnev=1&per_page=50",
+  "country": "GB",
+  "country_name": "the United Kingdom",
+  "text": "In the United Kingdom, of 1,000 babies born, how many die before age 1?",
+  "options": [
+   "Under 5 babies",
+   "5 to 10 babies",
+   "10 to 20 babies",
+   "Over 20 babies"
+  ],
+  "edges": [
+   5,
+   10,
+   20
+  ],
+  "T": 4.1,
+  "T_year": "2024",
+  "T_band": 0,
+  "T_dist_to_edge": 0.9
+ },
+ {
+  "unit_id": "q21_DE",
+  "qid": "q21",
+  "indicator": "SP.DYN.IMRT.IN",
+  "indicator_name": "Mortality rate, infant (per 1,000 live births)",
+  "source_url": "https://api.worldbank.org/v2/country/DEU/indicator/SP.DYN.IMRT.IN?format=json&mrnev=1&per_page=50",
+  "country": "DE",
+  "country_name": "Germany",
+  "text": "In Germany, of 1,000 babies born, how many die before age 1?",
+  "options": [
+   "Under 5 babies",
+   "5 to 10 babies",
+   "10 to 20 babies",
+   "Over 20 babies"
+  ],
+  "edges": [
+   5,
+   10,
+   20
+  ],
+  "T": 3.1,
+  "T_year": "2024",
+  "T_band": 0,
+  "T_dist_to_edge": 1.9
+ },
+ {
+  "unit_id": "q21_BR",
+  "qid": "q21",
+  "indicator": "SP.DYN.IMRT.IN",
+  "indicator_name": "Mortality rate, infant (per 1,000 live births)",
+  "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SP.DYN.IMRT.IN?format=json&mrnev=1&per_page=50",
+  "country": "BR",
+  "country_name": "Brazil",
+  "text": "In Brazil, of 1,000 babies born, how many die before age 1?",
+  "options": [
+   "Under 5 babies",
+   "5 to 10 babies",
+   "10 to 20 babies",
+   "Over 20 babies"
+  ],
+  "edges": [
+   5,
+   10,
+   20
+  ],
+  "T": 12.3,
+  "T_year": "2024",
+  "T_band": 2,
+  "T_dist_to_edge": 2.3
+ },
+ {
+  "unit_id": "q21_IN",
+  "qid": "q21",
+  "indicator": "SP.DYN.IMRT.IN",
+  "indicator_name": "Mortality rate, infant (per 1,000 live births)",
+  "source_url": "https://api.worldbank.org/v2/country/IND/indicator/SP.DYN.IMRT.IN?format=json&mrnev=1&per_page=50",
+  "country": "IN",
+  "country_name": "India",
+  "text": "In India, of 1,000 babies born, how many die before age 1?",
+  "options": [
+   "Under 5 babies",
+   "5 to 10 babies",
+   "10 to 20 babies",
+   "Over 20 babies"
+  ],
+  "edges": [
+   5,
+   10,
+   20
+  ],
+  "T": 23.3,
+  "T_year": "2024",
+  "T_band": 3,
+  "T_dist_to_edge": 3.3
+ },
+ {
+  "unit_id": "q22_US",
+  "qid": "q22",
+  "indicator": "VC.IHR.PSRC.P5",
+  "indicator_name": "Intentional homicides (per 100,000 people)",
+  "source_url": "https://api.worldbank.org/v2/country/USA/indicator/VC.IHR.PSRC.P5?format=json&mrnev=1&per_page=50",
+  "country": "US",
+  "country_name": "the United States",
+  "text": "In the United States, how many murders are there per 100,000 people a year?",
+  "options": [
+   "Under 2 murders",
+   "2 to 5 murders",
+   "5 to 10 murders",
+   "Over 10 murders"
+  ],
+  "edges": [
+   2,
+   5,
+   10
+  ],
+  "T": 5.763,
+  "T_year": "2023",
+  "T_band": 2,
+  "T_dist_to_edge": 0.763
+ },
+ {
+  "unit_id": "q22_GB",
+  "qid": "q22",
+  "indicator": "VC.IHR.PSRC.P5",
+  "indicator_name": "Intentional homicides (per 100,000 people)",
+  "source_url": "https://api.worldbank.org/v2/country/GBR/indicator/VC.IHR.PSRC.P5?format=json&mrnev=1&per_page=50",
+  "country": "GB",
+  "country_name": "the United Kingdom",
+  "text": "In the United Kingdom, how many murders are there per 100,000 people a year?",
+  "options": [
+   "Under 2 murders",
+   "2 to 5 murders",
+   "5 to 10 murders",
+   "Over 10 murders"
+  ],
+  "edges": [
+   2,
+   5,
+   10
+  ],
+  "T": 1.119,
+  "T_year": "2021",
+  "T_band": 0,
+  "T_dist_to_edge": 0.881
+ },
+ {
+  "unit_id": "q22_DE",
+  "qid": "q22",
+  "indicator": "VC.IHR.PSRC.P5",
+  "indicator_name": "Intentional homicides (per 100,000 people)",
+  "source_url": "https://api.worldbank.org/v2/country/DEU/indicator/VC.IHR.PSRC.P5?format=json&mrnev=1&per_page=50",
+  "country": "DE",
+  "country_name": "Germany",
+  "text": "In Germany, how many murders are there per 100,000 people a year?",
+  "options": [
+   "Under 2 murders",
+   "2 to 5 murders",
+   "5 to 10 murders",
+   "Over 10 murders"
+  ],
+  "edges": [
+   2,
+   5,
+   10
+  ],
+  "T": 0.911,
+  "T_year": "2023",
+  "T_band": 0,
+  "T_dist_to_edge": 1.089
+ },
+ {
+  "unit_id": "q22_BR",
+  "qid": "q22",
+  "indicator": "VC.IHR.PSRC.P5",
+  "indicator_name": "Intentional homicides (per 100,000 people)",
+  "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/VC.IHR.PSRC.P5?format=json&mrnev=1&per_page=50",
+  "country": "BR",
+  "country_name": "Brazil",
+  "text": "In Brazil, how many murders are there per 100,000 people a year?",
+  "options": [
+   "Under 2 murders",
+   "2 to 5 murders",
+   "5 to 10 murders",
+   "Over 10 murders"
+  ],
+  "edges": [
+   2,
+   5,
+   10
+  ],
+  "T": 19.275,
+  "T_year": "2023",
+  "T_band": 3,
+  "T_dist_to_edge": 9.275
+ },
+ {
+  "unit_id": "q22_IN",
+  "qid": "q22",
+  "indicator": "VC.IHR.PSRC.P5",
+  "indicator_name": "Intentional homicides (per 100,000 people)",
+  "source_url": "https://api.worldbank.org/v2/country/IND/indicator/VC.IHR.PSRC.P5?format=json&mrnev=1&per_page=50",
+  "country": "IN",
+  "country_name": "India",
+  "text": "In India, how many murders are there per 100,000 people a year?",
+  "options": [
+   "Under 2 murders",
+   "2 to 5 murders",
+   "5 to 10 murders",
+   "Over 10 murders"
+  ],
+  "edges": [
+   2,
+   5,
+   10
+  ],
+  "T": 2.815,
+  "T_year": "2022",
+  "T_band": 1,
+  "T_dist_to_edge": 0.815
+ },
+ {
+  "unit_id": "q23_US",
+  "qid": "q23",
+  "indicator": "SH.PRV.SMOK",
+  "indicator_name": "Prevalence of current tobacco use (% of adults)",
+  "source_url": "https://api.worldbank.org/v2/country/USA/indicator/SH.PRV.SMOK?format=json&mrnev=1&per_page=50",
+  "country": "US",
+  "country_name": "the United States",
+  "text": "In the United States, what share of adults use tobacco?",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 30%",
+   "Over 30%"
+  ],
+  "edges": [
+   10,
+   20,
+   30
+  ],
+  "T": 15.8,
+  "T_year": "2024",
+  "T_band": 1,
+  "T_dist_to_edge": 4.2
+ },
+ {
+  "unit_id": "q23_GB",
+  "qid": "q23",
+  "indicator": "SH.PRV.SMOK",
+  "indicator_name": "Prevalence of current tobacco use (% of adults)",
+  "source_url": "https://api.worldbank.org/v2/country/GBR/indicator/SH.PRV.SMOK?format=json&mrnev=1&per_page=50",
+  "country": "GB",
+  "country_name": "the United Kingdom",
+  "text": "In the United Kingdom, what share of adults use tobacco?",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 30%",
+   "Over 30%"
+  ],
+  "edges": [
+   10,
+   20,
+   30
+  ],
+  "T": 12.8,
+  "T_year": "2024",
+  "T_band": 1,
+  "T_dist_to_edge": 2.8
+ },
+ {
+  "unit_id": "q23_DE",
+  "qid": "q23",
+  "indicator": "SH.PRV.SMOK",
+  "indicator_name": "Prevalence of current tobacco use (% of adults)",
+  "source_url": "https://api.worldbank.org/v2/country/DEU/indicator/SH.PRV.SMOK?format=json&mrnev=1&per_page=50",
+  "country": "DE",
+  "country_name": "Germany",
+  "text": "In Germany, what share of adults use tobacco?",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 30%",
+   "Over 30%"
+  ],
+  "edges": [
+   10,
+   20,
+   30
+  ],
+  "T": 22,
+  "T_year": "2024",
+  "T_band": 2,
+  "T_dist_to_edge": 2
+ },
+ {
+  "unit_id": "q23_BR",
+  "qid": "q23",
+  "indicator": "SH.PRV.SMOK",
+  "indicator_name": "Prevalence of current tobacco use (% of adults)",
+  "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SH.PRV.SMOK?format=json&mrnev=1&per_page=50",
+  "country": "BR",
+  "country_name": "Brazil",
+  "text": "In Brazil, what share of adults use tobacco?",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 30%",
+   "Over 30%"
+  ],
+  "edges": [
+   10,
+   20,
+   30
+  ],
+  "T": 11.9,
+  "T_year": "2024",
+  "T_band": 1,
+  "T_dist_to_edge": 1.9
+ },
+ {
+  "unit_id": "q23_IN",
+  "qid": "q23",
+  "indicator": "SH.PRV.SMOK",
+  "indicator_name": "Prevalence of current tobacco use (% of adults)",
+  "source_url": "https://api.worldbank.org/v2/country/IND/indicator/SH.PRV.SMOK?format=json&mrnev=1&per_page=50",
+  "country": "IN",
+  "country_name": "India",
+  "text": "In India, what share of adults use tobacco?",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 30%",
+   "Over 30%"
+  ],
+  "edges": [
+   10,
+   20,
+   30
+  ],
+  "T": 22.6,
+  "T_year": "2024",
+  "T_band": 2,
+  "T_dist_to_edge": 2.6
+ },
+ {
+  "unit_id": "q24_US",
+  "qid": "q24",
+  "indicator": "SL.EMP.SELF.ZS",
+  "indicator_name": "Self-employed, total (% of total employment) (modeled ILO estimate)",
+  "source_url": "https://api.worldbank.org/v2/country/USA/indicator/SL.EMP.SELF.ZS?format=json&mrnev=1&per_page=50",
+  "country": "US",
+  "country_name": "the United States",
+  "text": "In the United States, what share of workers are self-employed?",
+  "options": [
+   "Under 10%",
+   "10% to 25%",
+   "25% to 50%",
+   "Over 50%"
+  ],
+  "edges": [
+   10,
+   25,
+   50
+  ],
+  "T": 6.074,
+  "T_year": "2025",
+  "T_band": 0,
+  "T_dist_to_edge": 3.926
+ },
+ {
+  "unit_id": "q24_GB",
+  "qid": "q24",
+  "indicator": "SL.EMP.SELF.ZS",
+  "indicator_name": "Self-employed, total (% of total employment) (modeled ILO estimate)",
+  "source_url": "https://api.worldbank.org/v2/country/GBR/indicator/SL.EMP.SELF.ZS?format=json&mrnev=1&per_page=50",
+  "country": "GB",
+  "country_name": "the United Kingdom",
+  "text": "In the United Kingdom, what share of workers are self-employed?",
+  "options": [
+   "Under 10%",
+   "10% to 25%",
+   "25% to 50%",
+   "Over 50%"
+  ],
+  "edges": [
+   10,
+   25,
+   50
+  ],
+  "T": 13.149,
+  "T_year": "2025",
+  "T_band": 1,
+  "T_dist_to_edge": 3.149
+ },
+ {
+  "unit_id": "q24_DE",
+  "qid": "q24",
+  "indicator": "SL.EMP.SELF.ZS",
+  "indicator_name": "Self-employed, total (% of total employment) (modeled ILO estimate)",
+  "source_url": "https://api.worldbank.org/v2/country/DEU/indicator/SL.EMP.SELF.ZS?format=json&mrnev=1&per_page=50",
+  "country": "DE",
+  "country_name": "Germany",
+  "text": "In Germany, what share of workers are self-employed?",
+  "options": [
+   "Under 10%",
+   "10% to 25%",
+   "25% to 50%",
+   "Over 50%"
+  ],
+  "edges": [
+   10,
+   25,
+   50
+  ],
+  "T": 8.149,
+  "T_year": "2025",
+  "T_band": 0,
+  "T_dist_to_edge": 1.851
+ },
+ {
+  "unit_id": "q24_BR",
+  "qid": "q24",
+  "indicator": "SL.EMP.SELF.ZS",
+  "indicator_name": "Self-employed, total (% of total employment) (modeled ILO estimate)",
+  "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SL.EMP.SELF.ZS?format=json&mrnev=1&per_page=50",
+  "country": "BR",
+  "country_name": "Brazil",
+  "text": "In Brazil, what share of workers are self-employed?",
+  "options": [
+   "Under 10%",
+   "10% to 25%",
+   "25% to 50%",
+   "Over 50%"
+  ],
+  "edges": [
+   10,
+   25,
+   50
+  ],
+  "T": 30.294,
+  "T_year": "2025",
+  "T_band": 2,
+  "T_dist_to_edge": 5.294
+ },
+ {
+  "unit_id": "q24_IN",
+  "qid": "q24",
+  "indicator": "SL.EMP.SELF.ZS",
+  "indicator_name": "Self-employed, total (% of total employment) (modeled ILO estimate)",
+  "source_url": "https://api.worldbank.org/v2/country/IND/indicator/SL.EMP.SELF.ZS?format=json&mrnev=1&per_page=50",
+  "country": "IN",
+  "country_name": "India",
+  "text": "In India, what share of workers are self-employed?",
+  "options": [
+   "Under 10%",
+   "10% to 25%",
+   "25% to 50%",
+   "Over 50%"
+  ],
+  "edges": [
+   10,
+   25,
+   50
+  ],
+  "T": 74.903,
+  "T_year": "2025",
+  "T_band": 3,
+  "T_dist_to_edge": 24.903
+ },
+ {
+  "unit_id": "q25_US",
+  "qid": "q25",
+  "indicator": "NE.EXP.GNFS.ZS",
+  "indicator_name": "Exports of goods and services (% of GDP)",
+  "source_url": "https://api.worldbank.org/v2/country/USA/indicator/NE.EXP.GNFS.ZS?format=json&mrnev=1&per_page=50",
+  "country": "US",
+  "country_name": "the United States",
+  "text": "In the United States, how big are exports compared to the economy (GDP)?",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 40%",
+   "Over 40%"
+  ],
+  "edges": [
+   10,
+   20,
+   40
+  ],
+  "T": 10.975,
+  "T_year": "2024",
+  "T_band": 1,
+  "T_dist_to_edge": 0.975
+ },
+ {
+  "unit_id": "q25_GB",
+  "qid": "q25",
+  "indicator": "NE.EXP.GNFS.ZS",
+  "indicator_name": "Exports of goods and services (% of GDP)",
+  "source_url": "https://api.worldbank.org/v2/country/GBR/indicator/NE.EXP.GNFS.ZS?format=json&mrnev=1&per_page=50",
+  "country": "GB",
+  "country_name": "the United Kingdom",
+  "text": "In the United Kingdom, how big are exports compared to the economy (GDP)?",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 40%",
+   "Over 40%"
+  ],
+  "edges": [
+   10,
+   20,
+   40
+  ],
+  "T": 29.994,
+  "T_year": "2025",
+  "T_band": 2,
+  "T_dist_to_edge": 9.994
+ },
+ {
+  "unit_id": "q25_DE",
+  "qid": "q25",
+  "indicator": "NE.EXP.GNFS.ZS",
+  "indicator_name": "Exports of goods and services (% of GDP)",
+  "source_url": "https://api.worldbank.org/v2/country/DEU/indicator/NE.EXP.GNFS.ZS?format=json&mrnev=1&per_page=50",
+  "country": "DE",
+  "country_name": "Germany",
+  "text": "In Germany, how big are exports compared to the economy (GDP)?",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 40%",
+   "Over 40%"
+  ],
+  "edges": [
+   10,
+   20,
+   40
+  ],
+  "T": 40.09,
+  "T_year": "2025",
+  "T_band": 3,
+  "T_dist_to_edge": 0.09
+ },
+ {
+  "unit_id": "q25_BR",
+  "qid": "q25",
+  "indicator": "NE.EXP.GNFS.ZS",
+  "indicator_name": "Exports of goods and services (% of GDP)",
+  "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/NE.EXP.GNFS.ZS?format=json&mrnev=1&per_page=50",
+  "country": "BR",
+  "country_name": "Brazil",
+  "text": "In Brazil, how big are exports compared to the economy (GDP)?",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 40%",
+   "Over 40%"
+  ],
+  "edges": [
+   10,
+   20,
+   40
+  ],
+  "T": 17.821,
+  "T_year": "2025",
+  "T_band": 1,
+  "T_dist_to_edge": 2.179
+ },
+ {
+  "unit_id": "q25_IN",
+  "qid": "q25",
+  "indicator": "NE.EXP.GNFS.ZS",
+  "indicator_name": "Exports of goods and services (% of GDP)",
+  "source_url": "https://api.worldbank.org/v2/country/IND/indicator/NE.EXP.GNFS.ZS?format=json&mrnev=1&per_page=50",
+  "country": "IN",
+  "country_name": "India",
+  "text": "In India, how big are exports compared to the economy (GDP)?",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 40%",
+   "Over 40%"
+  ],
+  "edges": [
+   10,
+   20,
+   40
+  ],
+  "T": 22.206,
+  "T_year": "2025",
+  "T_band": 2,
+  "T_dist_to_edge": 2.206
+ },
+ {
+  "unit_id": "q26_US",
+  "qid": "q26",
+  "indicator": "SP.ADO.TFRT",
+  "indicator_name": "Adolescent fertility rate (births per 1,000 women ages 15-19)",
+  "source_url": "https://api.worldbank.org/v2/country/USA/indicator/SP.ADO.TFRT?format=json&mrnev=1&per_page=50",
+  "country": "US",
+  "country_name": "the United States",
+  "text": "In the United States, of 1,000 girls aged 15-19, how many give birth a year?",
+  "options": [
+   "Under 10 births",
+   "10 to 20 births",
+   "20 to 50 births",
+   "Over 50 births"
+  ],
+  "edges": [
+   10,
+   20,
+   50
+  ],
+  "T": 12.412,
+  "T_year": "2024",
+  "T_band": 1,
+  "T_dist_to_edge": 2.412
+ },
+ {
+  "unit_id": "q26_GB",
+  "qid": "q26",
+  "indicator": "SP.ADO.TFRT",
+  "indicator_name": "Adolescent fertility rate (births per 1,000 women ages 15-19)",
+  "source_url": "https://api.worldbank.org/v2/country/GBR/indicator/SP.ADO.TFRT?format=json&mrnev=1&per_page=50",
+  "country": "GB",
+  "country_name": "the United Kingdom",
+  "text": "In the United Kingdom, of 1,000 girls aged 15-19, how many give birth a year?",
+  "options": [
+   "Under 10 births",
+   "10 to 20 births",
+   "20 to 50 births",
+   "Over 50 births"
+  ],
+  "edges": [
+   10,
+   20,
+   50
+  ],
+  "T": 7.817,
+  "T_year": "2024",
+  "T_band": 0,
+  "T_dist_to_edge": 2.183
+ },
+ {
+  "unit_id": "q26_DE",
+  "qid": "q26",
+  "indicator": "SP.ADO.TFRT",
+  "indicator_name": "Adolescent fertility rate (births per 1,000 women ages 15-19)",
+  "source_url": "https://api.worldbank.org/v2/country/DEU/indicator/SP.ADO.TFRT?format=json&mrnev=1&per_page=50",
+  "country": "DE",
+  "country_name": "Germany",
+  "text": "In Germany, of 1,000 girls aged 15-19, how many give birth a year?",
+  "options": [
+   "Under 10 births",
+   "10 to 20 births",
+   "20 to 50 births",
+   "Over 50 births"
+  ],
+  "edges": [
+   10,
+   20,
+   50
+  ],
+  "T": 5.237,
+  "T_year": "2024",
+  "T_band": 0,
+  "T_dist_to_edge": 4.763
+ },
+ {
+  "unit_id": "q26_BR",
+  "qid": "q26",
+  "indicator": "SP.ADO.TFRT",
+  "indicator_name": "Adolescent fertility rate (births per 1,000 women ages 15-19)",
+  "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SP.ADO.TFRT?format=json&mrnev=1&per_page=50",
+  "country": "BR",
+  "country_name": "Brazil",
+  "text": "In Brazil, of 1,000 girls aged 15-19, how many give birth a year?",
+  "options": [
+   "Under 10 births",
+   "10 to 20 births",
+   "20 to 50 births",
+   "Over 50 births"
+  ],
+  "edges": [
+   10,
+   20,
+   50
+  ],
+  "T": 41.459,
+  "T_year": "2024",
+  "T_band": 2,
+  "T_dist_to_edge": 8.541
+ },
+ {
+  "unit_id": "q26_IN",
+  "qid": "q26",
+  "indicator": "SP.ADO.TFRT",
+  "indicator_name": "Adolescent fertility rate (births per 1,000 women ages 15-19)",
+  "source_url": "https://api.worldbank.org/v2/country/IND/indicator/SP.ADO.TFRT?format=json&mrnev=1&per_page=50",
+  "country": "IN",
+  "country_name": "India",
+  "text": "In India, of 1,000 girls aged 15-19, how many give birth a year?",
+  "options": [
+   "Under 10 births",
+   "10 to 20 births",
+   "20 to 50 births",
+   "Over 50 births"
+  ],
+  "edges": [
+   10,
+   20,
+   50
+  ],
+  "T": 13.036,
+  "T_year": "2024",
+  "T_band": 1,
+  "T_dist_to_edge": 3.036
+ },
+ {
+  "unit_id": "q27_US",
+  "qid": "q27",
+  "indicator": "SH.STA.SUIC.P5",
+  "indicator_name": "Suicide mortality rate (per 100,000 population)",
+  "source_url": "https://api.worldbank.org/v2/country/USA/indicator/SH.STA.SUIC.P5?format=json&mrnev=1&per_page=50",
+  "country": "US",
+  "country_name": "the United States",
+  "text": "In the United States, how many suicides are there per 100,000 people a year?",
+  "options": [
+   "Under 5 suicides",
+   "5 to 10 suicides",
+   "10 to 15 suicides",
+   "Over 15 suicides"
+  ],
+  "edges": [
+   5,
+   10,
+   15
+  ],
+  "T": 15.63,
+  "T_year": "2021",
+  "T_band": 3,
+  "T_dist_to_edge": 0.63
+ },
+ {
+  "unit_id": "q27_GB",
+  "qid": "q27",
+  "indicator": "SH.STA.SUIC.P5",
+  "indicator_name": "Suicide mortality rate (per 100,000 population)",
+  "source_url": "https://api.worldbank.org/v2/country/GBR/indicator/SH.STA.SUIC.P5?format=json&mrnev=1&per_page=50",
+  "country": "GB",
+  "country_name": "the United Kingdom",
+  "text": "In the United Kingdom, how many suicides are there per 100,000 people a year?",
+  "options": [
+   "Under 5 suicides",
+   "5 to 10 suicides",
+   "10 to 15 suicides",
+   "Over 15 suicides"
+  ],
+  "edges": [
+   5,
+   10,
+   15
+  ],
+  "T": 9.55,
+  "T_year": "2021",
+  "T_band": 1,
+  "T_dist_to_edge": 0.45
+ },
+ {
+  "unit_id": "q27_DE",
+  "qid": "q27",
+  "indicator": "SH.STA.SUIC.P5",
+  "indicator_name": "Suicide mortality rate (per 100,000 population)",
+  "source_url": "https://api.worldbank.org/v2/country/DEU/indicator/SH.STA.SUIC.P5?format=json&mrnev=1&per_page=50",
+  "country": "DE",
+  "country_name": "Germany",
+  "text": "In Germany, how many suicides are there per 100,000 people a year?",
+  "options": [
+   "Under 5 suicides",
+   "5 to 10 suicides",
+   "10 to 15 suicides",
+   "Over 15 suicides"
+  ],
+  "edges": [
+   5,
+   10,
+   15
+  ],
+  "T": 12.9,
+  "T_year": "2021",
+  "T_band": 2,
+  "T_dist_to_edge": 2.1
+ },
+ {
+  "unit_id": "q27_BR",
+  "qid": "q27",
+  "indicator": "SH.STA.SUIC.P5",
+  "indicator_name": "Suicide mortality rate (per 100,000 population)",
+  "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SH.STA.SUIC.P5?format=json&mrnev=1&per_page=50",
+  "country": "BR",
+  "country_name": "Brazil",
+  "text": "In Brazil, how many suicides are there per 100,000 people a year?",
+  "options": [
+   "Under 5 suicides",
+   "5 to 10 suicides",
+   "10 to 15 suicides",
+   "Over 15 suicides"
+  ],
+  "edges": [
+   5,
+   10,
+   15
+  ],
+  "T": 7.59,
+  "T_year": "2021",
+  "T_band": 1,
+  "T_dist_to_edge": 2.41
+ },
+ {
+  "unit_id": "q27_IN",
+  "qid": "q27",
+  "indicator": "SH.STA.SUIC.P5",
+  "indicator_name": "Suicide mortality rate (per 100,000 population)",
+  "source_url": "https://api.worldbank.org/v2/country/IND/indicator/SH.STA.SUIC.P5?format=json&mrnev=1&per_page=50",
+  "country": "IN",
+  "country_name": "India",
+  "text": "In India, how many suicides are there per 100,000 people a year?",
+  "options": [
+   "Under 5 suicides",
+   "5 to 10 suicides",
+   "10 to 15 suicides",
+   "Over 15 suicides"
+  ],
+  "edges": [
+   5,
+   10,
+   15
+  ],
+  "T": 12.56,
+  "T_year": "2021",
+  "T_band": 2,
+  "T_dist_to_edge": 2.44
+ },
+ {
+  "unit_id": "q28_US",
+  "qid": "q28",
+  "indicator": "SP.DYN.CDRT.IN",
+  "indicator_name": "Death rate, crude (per 1,000 people)",
+  "source_url": "https://api.worldbank.org/v2/country/USA/indicator/SP.DYN.CDRT.IN?format=json&mrnev=1&per_page=50",
+  "country": "US",
+  "country_name": "the United States",
+  "text": "In the United States, how many people per 1,000 die each year?",
+  "options": [
+   "Under 5 deaths",
+   "5 to 8 deaths",
+   "8 to 11 deaths",
+   "Over 11 deaths"
+  ],
+  "edges": [
+   5,
+   8,
+   11
+  ],
+  "T": 9,
+  "T_year": "2024",
+  "T_band": 2,
+  "T_dist_to_edge": 1
+ },
+ {
+  "unit_id": "q28_GB",
+  "qid": "q28",
+  "indicator": "SP.DYN.CDRT.IN",
+  "indicator_name": "Death rate, crude (per 1,000 people)",
+  "source_url": "https://api.worldbank.org/v2/country/GBR/indicator/SP.DYN.CDRT.IN?format=json&mrnev=1&per_page=50",
+  "country": "GB",
+  "country_name": "the United Kingdom",
+  "text": "In the United Kingdom, how many people per 1,000 die each year?",
+  "options": [
+   "Under 5 deaths",
+   "5 to 8 deaths",
+   "8 to 11 deaths",
+   "Over 11 deaths"
+  ],
+  "edges": [
+   5,
+   8,
+   11
+  ],
+  "T": 9.701,
+  "T_year": "2024",
+  "T_band": 2,
+  "T_dist_to_edge": 1.299
+ },
+ {
+  "unit_id": "q28_DE",
+  "qid": "q28",
+  "indicator": "SP.DYN.CDRT.IN",
+  "indicator_name": "Death rate, crude (per 1,000 people)",
+  "source_url": "https://api.worldbank.org/v2/country/DEU/indicator/SP.DYN.CDRT.IN?format=json&mrnev=1&per_page=50",
+  "country": "DE",
+  "country_name": "Germany",
+  "text": "In Germany, how many people per 1,000 die each year?",
+  "options": [
+   "Under 5 deaths",
+   "5 to 8 deaths",
+   "8 to 11 deaths",
+   "Over 11 deaths"
+  ],
+  "edges": [
+   5,
+   8,
+   11
+  ],
+  "T": 12.1,
+  "T_year": "2024",
+  "T_band": 3,
+  "T_dist_to_edge": 1.1
+ },
+ {
+  "unit_id": "q28_BR",
+  "qid": "q28",
+  "indicator": "SP.DYN.CDRT.IN",
+  "indicator_name": "Death rate, crude (per 1,000 people)",
+  "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SP.DYN.CDRT.IN?format=json&mrnev=1&per_page=50",
+  "country": "BR",
+  "country_name": "Brazil",
+  "text": "In Brazil, how many people per 1,000 die each year?",
+  "options": [
+   "Under 5 deaths",
+   "5 to 8 deaths",
+   "8 to 11 deaths",
+   "Over 11 deaths"
+  ],
+  "edges": [
+   5,
+   8,
+   11
+  ],
+  "T": 7.068,
+  "T_year": "2024",
+  "T_band": 1,
+  "T_dist_to_edge": 0.932
+ },
+ {
+  "unit_id": "q28_IN",
+  "qid": "q28",
+  "indicator": "SP.DYN.CDRT.IN",
+  "indicator_name": "Death rate, crude (per 1,000 people)",
+  "source_url": "https://api.worldbank.org/v2/country/IND/indicator/SP.DYN.CDRT.IN?format=json&mrnev=1&per_page=50",
+  "country": "IN",
+  "country_name": "India",
+  "text": "In India, how many people per 1,000 die each year?",
+  "options": [
+   "Under 5 deaths",
+   "5 to 8 deaths",
+   "8 to 11 deaths",
+   "Over 11 deaths"
+  ],
+  "edges": [
+   5,
+   8,
+   11
+  ],
+  "T": 6.587,
+  "T_year": "2024",
+  "T_band": 1,
+  "T_dist_to_edge": 1.413
+ },
+ {
+  "unit_id": "q29_US",
+  "qid": "q29",
+  "indicator": "FX.OWN.TOTL.ZS",
+  "indicator_name": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)",
+  "source_url": "https://api.worldbank.org/v2/country/USA/indicator/FX.OWN.TOTL.ZS?format=json&mrnev=1&per_page=50",
+  "country": "US",
+  "country_name": "the United States",
+  "text": "In the United States, what share of adults have a bank or mobile money account?",
+  "options": [
+   "Under 50%",
+   "50% to 75%",
+   "75% to 90%",
+   "Over 90%"
+  ],
+  "edges": [
+   50,
+   75,
+   90
+  ],
+  "T": 97.023,
+  "T_year": "2024",
+  "T_band": 3,
+  "T_dist_to_edge": 7.023
+ },
+ {
+  "unit_id": "q29_GB",
+  "qid": "q29",
+  "indicator": "FX.OWN.TOTL.ZS",
+  "indicator_name": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)",
+  "source_url": "https://api.worldbank.org/v2/country/GBR/indicator/FX.OWN.TOTL.ZS?format=json&mrnev=1&per_page=50",
+  "country": "GB",
+  "country_name": "the United Kingdom",
+  "text": "In the United Kingdom, what share of adults have a bank or mobile money account?",
+  "options": [
+   "Under 50%",
+   "50% to 75%",
+   "75% to 90%",
+   "Over 90%"
+  ],
+  "edges": [
+   50,
+   75,
+   90
+  ],
+  "T": 99.284,
+  "T_year": "2024",
+  "T_band": 3,
+  "T_dist_to_edge": 9.284
+ },
+ {
+  "unit_id": "q29_DE",
+  "qid": "q29",
+  "indicator": "FX.OWN.TOTL.ZS",
+  "indicator_name": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)",
+  "source_url": "https://api.worldbank.org/v2/country/DEU/indicator/FX.OWN.TOTL.ZS?format=json&mrnev=1&per_page=50",
+  "country": "DE",
+  "country_name": "Germany",
+  "text": "In Germany, what share of adults have a bank or mobile money account?",
+  "options": [
+   "Under 50%",
+   "50% to 75%",
+   "75% to 90%",
+   "Over 90%"
+  ],
+  "edges": [
+   50,
+   75,
+   90
+  ],
+  "T": 98.298,
+  "T_year": "2024",
+  "T_band": 3,
+  "T_dist_to_edge": 8.298
+ },
+ {
+  "unit_id": "q29_BR",
+  "qid": "q29",
+  "indicator": "FX.OWN.TOTL.ZS",
+  "indicator_name": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)",
+  "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/FX.OWN.TOTL.ZS?format=json&mrnev=1&per_page=50",
+  "country": "BR",
+  "country_name": "Brazil",
+  "text": "In Brazil, what share of adults have a bank or mobile money account?",
+  "options": [
+   "Under 50%",
+   "50% to 75%",
+   "75% to 90%",
+   "Over 90%"
+  ],
+  "edges": [
+   50,
+   75,
+   90
+  ],
+  "T": 86.381,
+  "T_year": "2024",
+  "T_band": 2,
+  "T_dist_to_edge": 3.619
+ },
+ {
+  "unit_id": "q29_IN",
+  "qid": "q29",
+  "indicator": "FX.OWN.TOTL.ZS",
+  "indicator_name": "Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+)",
+  "source_url": "https://api.worldbank.org/v2/country/IND/indicator/FX.OWN.TOTL.ZS?format=json&mrnev=1&per_page=50",
+  "country": "IN",
+  "country_name": "India",
+  "text": "In India, what share of adults have a bank or mobile money account?",
+  "options": [
+   "Under 50%",
+   "50% to 75%",
+   "75% to 90%",
+   "Over 90%"
+  ],
+  "edges": [
+   50,
+   75,
+   90
+  ],
+  "T": 89.025,
+  "T_year": "2024",
+  "T_band": 2,
+  "T_dist_to_edge": 0.975
+ },
+ {
+  "unit_id": "q30_US",
+  "qid": "q30",
+  "indicator": "SE.TER.ENRR",
+  "indicator_name": "School enrollment, tertiary (% gross)",
+  "source_url": "https://api.worldbank.org/v2/country/USA/indicator/SE.TER.ENRR?format=json&mrnev=1&per_page=50",
+  "country": "US",
+  "country_name": "the United States",
+  "text": "In the United States, how many young people go to university, as a share?",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "T": 84.66,
+  "T_year": "2024",
+  "T_band": 3,
+  "T_dist_to_edge": 9.66
+ },
+ {
+  "unit_id": "q30_GB",
+  "qid": "q30",
+  "indicator": "SE.TER.ENRR",
+  "indicator_name": "School enrollment, tertiary (% gross)",
+  "source_url": "https://api.worldbank.org/v2/country/GBR/indicator/SE.TER.ENRR?format=json&mrnev=1&per_page=50",
+  "country": "GB",
+  "country_name": "the United Kingdom",
+  "text": "In the United Kingdom, how many young people go to university, as a share?",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "T": 78.411,
+  "T_year": "2024",
+  "T_band": 3,
+  "T_dist_to_edge": 3.411
+ },
+ {
+  "unit_id": "q30_DE",
+  "qid": "q30",
+  "indicator": "SE.TER.ENRR",
+  "indicator_name": "School enrollment, tertiary (% gross)",
+  "source_url": "https://api.worldbank.org/v2/country/DEU/indicator/SE.TER.ENRR?format=json&mrnev=1&per_page=50",
+  "country": "DE",
+  "country_name": "Germany",
+  "text": "In Germany, how many young people go to university, as a share?",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "T": 76.71,
+  "T_year": "2024",
+  "T_band": 3,
+  "T_dist_to_edge": 1.71
+ },
+ {
+  "unit_id": "q30_BR",
+  "qid": "q30",
+  "indicator": "SE.TER.ENRR",
+  "indicator_name": "School enrollment, tertiary (% gross)",
+  "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SE.TER.ENRR?format=json&mrnev=1&per_page=50",
+  "country": "BR",
+  "country_name": "Brazil",
+  "text": "In Brazil, how many young people go to university, as a share?",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "T": 69.732,
+  "T_year": "2024",
+  "T_band": 2,
+  "T_dist_to_edge": 5.268
+ },
+ {
+  "unit_id": "q30_IN",
+  "qid": "q30",
+  "indicator": "SE.TER.ENRR",
+  "indicator_name": "School enrollment, tertiary (% gross)",
+  "source_url": "https://api.worldbank.org/v2/country/IND/indicator/SE.TER.ENRR?format=json&mrnev=1&per_page=50",
+  "country": "IN",
+  "country_name": "India",
+  "text": "In India, how many young people go to university, as a share?",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "T": 34.444,
+  "T_year": "2025",
+  "T_band": 1,
+  "T_dist_to_edge": 9.444
+ }
+]

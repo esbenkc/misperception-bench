@@ -1,0 +1,80 @@
+{
+ "models": {
+  "Opus 5.5": {
+   "skill_flat": 66.3
+  },
+  "Astra 6.3": {
+   "skill_flat": 65.4
+  },
+  "Gemini 4 Argon": {
+   "skill_flat": 67.2
+  },
+  "GLM": {
+   "skill_flat": 44.6
+  },
+  "DeepSeek": {
+   "skill_flat": 46.2
+  },
+  "gpt-oss-120B": {
+   "skill_flat": 18.2
+  },
+  "gpt-oss-20B": {
+   "skill_flat": 19.8
+  },
+  "Qwen4": {
+   "skill_flat": 17.8
+  },
+  "SEA-LION": {
+   "skill_flat": 4.2
+  },
+  "Gemini 4 Carbon": {
+   "skill_flat": null
+  },
+  "LFM2.5": {
+   "skill_flat": null
+  },
+  "Nemotron": {
+   "skill_flat": null
+  }
+ },
+ "score1_v41": {
+  "models": {
+   "Opus 5.5": {
+    "skill_flat": 64.3
+   },
+   "Astra 6.3": {
+    "skill_flat": 64.7
+   },
+   "Gemini 4 Carbon": {
+    "skill_flat": null
+   },
+   "Gemini 4 Argon": {
+    "skill_flat": 60.3
+   },
+   "GLM": {
+    "skill_flat": 41.7
+   },
+   "DeepSeek": {
+    "skill_flat": 23.1
+   },
+   "gpt-oss-120B": {
+    "skill_flat": 12.0
+   },
+   "gpt-oss-20B": {
+    "skill_flat": 9.4
+   },
+   "Qwen4": {
+    "skill_flat": 4.2
+   },
+   "SEA-LION": {
+    "skill_flat": -7.6
+   },
+   "LFM2.5": {
+    "skill_flat": null
+   },
+   "Nemotron": {
+    "skill_flat": null
+   }
+  }
+ }
+}

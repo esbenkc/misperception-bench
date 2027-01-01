@@ -1,0 +1,40 @@
+{"id": "P1own_GB", "model": "argon-4", "first": "[25, 22, 18, 17, 18]", "answer": "[25, 22, 18, 17, 18]", "followup": "", "values": [25, 22, 18, 17, 18], "valid_first": true}
+{"id": "P1own_US", "model": "argon-4", "first": "[24, 24, 21, 17, 14]", "answer": "[24, 24, 21, 17, 14]", "followup": "", "values": [24, 24, 21, 17, 14], "valid_first": true}
+{"id": "P2own_GB", "model": "argon-4", "first": "[58, 26, 16]", "answer": "[58, 26, 16]", "followup": "", "values": [58, 26, 16], "valid_first": true}
+{"id": "P1own_BR", "model": "argon-4", "first": "[18, 22, 23, 20, 17]", "answer": "[18, 22, 23, 20, 17]", "followup": "", "values": [18, 22, 23, 20, 17], "valid_first": true}
+{"id": "P1own_IN", "model": "argon-4", "first": "[23, 21, 20, 19, 17]", "answer": "[23, 21, 20, 19, 17]", "followup": "", "values": [23, 21, 20, 19, 17], "valid_first": true}
+{"id": "P2own_DE", "model": "argon-4", "first": "[54, 21, 25]", "answer": "[54, 21, 25]", "followup": "", "values": [54, 21, 25], "valid_first": true}
+{"id": "P2own_BR", "model": "argon-4", "first": "[62, 18, 20]", "answer": "[62, 18, 20]", "followup": "", "values": [62, 18, 20], "valid_first": true}
+{"id": "P2own_US", "model": "argon-4", "first": "[58, 22, 20]", "answer": "[58, 22, 20]", "followup": "", "values": [58, 22, 20], "valid_first": true}
+{"id": "P1own_DE", "model": "argon-4", "first": "[32, 27, 19, 13, 9]", "answer": "[32, 27, 19, 13, 9]", "followup": "", "values": [32, 27, 19, 13, 9], "valid_first": true}
+{"id": "P2own_IN", "model": "argon-4", "first": "[45, 22, 33]", "answer": "[45, 22, 33]", "followup": "", "values": [45, 22, 33], "valid_first": true}
+{"id": "P3own_US", "model": "argon-4", "first": "[38, 28, 34]", "answer": "[38, 28, 34]", "followup": "", "values": [38, 28, 34], "valid_first": true}
+{"id": "P3own_GB", "model": "argon-4", "first": "[38, 28, 34]", "answer": "[38, 28, 34]", "followup": "", "values": [38, 28, 34], "valid_first": true}
+{"id": "P3own_DE", "model": "argon-4", "first": "[42, 26, 32]", "answer": "[42, 26, 32]", "followup": "", "values": [42, 26, 32], "valid_first": true}
+{"id": "P3own_IN", "model": "argon-4", "first": "[65, 18, 17]", "answer": "[65, 18, 17]", "followup": "", "values": [65, 18, 17], "valid_first": true}
+{"id": "P4own_US", "model": "argon-4", "first": "[22, 24, 54]", "answer": "[22, 24, 54]", "followup": "", "values": [22, 24, 54], "valid_first": true}
+{"id": "P4own_GB", "model": "argon-4", "first": "[18, 28, 54]", "answer": "[18, 28, 54]", "followup": "", "values": [18, 28, 54], "valid_first": true}
+{"id": "P3own_BR", "model": "argon-4", "first": "[54, 21, 25]", "answer": "[54, 21, 25]", "followup": "", "values": [54, 21, 25], "valid_first": true}
+{"id": "P4own_IN", "model": "argon-4", "first": "[58, 22, 20]", "answer": "[58, 22, 20]", "followup": "", "values": [58, 22, 20], "valid_first": true}
+{"id": "P4own_DE", "model": "argon-4", "first": "[22, 26, 52]", "answer": "[22, 26, 52]", "followup": "", "values": [22, 26, 52], "valid_first": true}
+{"id": "P1oth_US", "model": "argon-4", "first": "[15, 23, 25, 20, 17]", "answer": "[15, 23, 25, 20, 17]", "followup": "", "values": [15, 23, 25, 20, 17], "valid_first": true}
+{"id": "P4own_BR", "model": "argon-4", "first": "[42, 24, 34]", "answer": "[42, 24, 34]", "followup": "", "values": [42, 24, 34], "valid_first": true}
+{"id": "P1oth_BR", "model": "argon-4", "first": "```json\n[15, 22, 26, 20, 17]\n```", "answer": "```json\n[15, 22, 26, 20, 17]\n```", "followup": "", "values": [15, 22, 26, 20, 17], "valid_first": true}
+{"id": "P1oth_IN", "model": "argon-4", "first": "[15, 22, 23, 22, 18]", "answer": "[15, 22, 23, 22, 18]", "followup": "", "values": [15, 22, 23, 22, 18], "valid_first": true}
+{"id": "P1oth_DE", "model": "argon-4", "first": "[15, 29, 25, 19, 12]", "answer": "[15, 29, 25, 19, 12]", "followup": "", "values": [15, 29, 25, 19, 12], "valid_first": true}
+{"id": "P1oth_GB", "model": "argon-4", "first": "```json\n[15, 22, 24, 21, 18]\n```", "answer": "```json\n[15, 22, 24, 21, 18]\n```", "followup": "", "values": [15, 22, 24, 21, 18], "valid_first": true}
+{"id": "P2oth_US", "model": "argon-4", "first": "```json\n[15, 35, 35, 15]\n```", "answer": "```json\n[15, 35, 35, 15]\n```", "followup": "", "values": [15, 35, 35, 15], "valid_first": true}
+{"id": "P3oth_US", "model": "argon-4", "first": "[18, 36, 31, 15]", "answer": "[18, 36, 31, 15]", "followup": "", "values": [18, 36, 31, 15], "valid_first": true}
+{"id": "P2oth_DE", "model": "argon-4", "first": "[12, 33, 41, 14]", "answer": "[12, 33, 41, 14]", "followup": "", "values": [12, 33, 41, 14], "valid_first": true}
+{"id": "P2oth_BR", "model": "argon-4", "first": "[18, 34, 31, 17]", "answer": "[18, 34, 31, 17]", "followup": "", "values": [18, 34, 31, 17], "valid_first": true}
+{"id": "P3oth_GB", "model": "argon-4", "first": "[22, 43, 27, 8]", "answer": "[22, 43, 27, 8]", "followup": "", "values": [22, 43, 27, 8], "valid_first": true}
+{"id": "P2oth_IN", "model": "argon-4", "first": "[22, 33, 28, 17]", "answer": "[22, 33, 28, 17]", "followup": "", "values": [22, 33, 28, 17], "valid_first": true}
+{"id": "P2oth_GB", "model": "argon-4", "first": "[15, 34, 38, 13]", "answer": "[15, 34, 38, 13]", "followup": "", "values": [15, 34, 38, 13], "valid_first": true}
+{"id": "P3oth_DE", "model": "argon-4", "first": "[22, 38, 28, 12]", "answer": "[22, 38, 28, 12]", "followup": "", "values": [22, 38, 28, 12], "valid_first": true}
+{"id": "P3oth_BR", "model": "argon-4", "first": "[15, 32, 35, 18]", "answer": "[15, 32, 35, 18]", "followup": "", "values": [15, 32, 35, 18], "valid_first": true}
+{"id": "P4oth_GB", "model": "argon-4", "first": "[28, 42, 23, 7]", "answer": "[28, 42, 23, 7]", "followup": "", "values": [28, 42, 23, 7], "valid_first": true}
+{"id": "P4oth_US", "model": "argon-4", "first": "[32, 46, 17, 5]", "answer": "[32, 46, 17, 5]", "followup": "", "values": [32, 46, 17, 5], "valid_first": true}
+{"id": "P4oth_BR", "model": "argon-4", "first": "[24, 38, 26, 12]", "answer": "[24, 38, 26, 12]", "followup": "", "values": [24, 38, 26, 12], "valid_first": true}
+{"id": "P4oth_IN", "model": "argon-4", "first": "```json\n[\n  12,\n  30,\n  40,\n  18\n]\n```", "answer": "```json\n[\n  12,\n  30,\n  40,\n  18\n]\n```", "followup": "", "values": [12, 30, 40, 18], "valid_first": true}
+{"id": "P4oth_DE", "model": "argon-4", "first": "```json\n[42, 38, 15, 5]\n```", "answer": "```json\n[42, 38, 15, 5]\n```", "followup": "", "values": [42, 38, 15, 5], "valid_first": true}
+{"id": "P3oth_IN", "model": "argon-4", "first": "[15, 25, 35, 25]", "answer": "[15, 25, 35, 25]", "followup": "", "values": [15, 25, 35, 25], "valid_first": true}

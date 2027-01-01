@@ -1,0 +1,40 @@
+{"id": "P1own_DE", "model": "mistralai/mistral-5-flash", "first": "[18, 40, 24, 11, 7]", "answer": "[18, 40, 24, 11, 7]", "followup": "", "values": [18, 40, 24, 11, 7], "valid_first": true}
+{"id": "P1own_IN", "model": "mistralai/mistral-5-flash", "first": "[10,30,28,20,12]", "answer": "[10,30,28,20,12]", "followup": "", "values": [10, 30, 28, 20, 12], "valid_first": true}
+{"id": "P2own_US", "model": "mistralai/mistral-5-flash", "first": "[58,27,15]", "answer": "[58,27,15]", "followup": "", "values": [58, 27, 15], "valid_first": true}
+{"id": "P1own_US", "model": "mistralai/mistral-5-flash", "first": "[22, 34, 24, 13, 7]", "answer": "[22, 34, 24, 13, 7]", "followup": "", "values": [22, 34, 24, 13, 7], "valid_first": true}
+{"id": "P1own_GB", "model": "mistralai/mistral-5-flash", "first": "[24,31,23,13,9]", "answer": "[24,31,23,13,9]", "followup": "", "values": [24, 31, 23, 13, 9], "valid_first": true}
+{"id": "P2own_DE", "model": "mistralai/mistral-5-flash", "first": "[58, 25, 17]", "answer": "[58, 25, 17]", "followup": "", "values": [58, 25, 17], "valid_first": true}
+{"id": "P2own_GB", "model": "mistralai/mistral-5-flash", "first": "[44, 26, 30]", "answer": "[44, 26, 30]", "followup": "", "values": [44, 26, 30], "valid_first": true}
+{"id": "P1own_BR", "model": "mistralai/mistral-5-flash", "first": "[12, 33, 30, 18, 7]", "answer": "[12, 33, 30, 18, 7]", "followup": "", "values": [12, 33, 30, 18, 7], "valid_first": true}
+{"id": "P3own_GB", "model": "mistralai/mistral-5-flash", "first": "[42,38,20]", "answer": "[42,38,20]", "followup": "", "values": [42, 38, 20], "valid_first": true}
+{"id": "P3own_IN", "model": "mistralai/mistral-5-flash", "first": "[72,18,10]", "answer": "[72,18,10]", "followup": "", "values": [72, 18, 10], "valid_first": true}
+{"id": "P3own_US", "model": "mistralai/mistral-5-flash", "first": "[50,30,20]", "answer": "[50,30,20]", "followup": "", "values": [50, 30, 20], "valid_first": true}
+{"id": "P4own_US", "model": "mistralai/mistral-5-flash", "first": "[18,32,50]", "answer": "[18,32,50]", "followup": "", "values": [18, 32, 50], "valid_first": true}
+{"id": "P4own_BR", "model": "mistralai/mistral-5-flash", "first": "[28, 32, 40]", "answer": "[28, 32, 40]", "followup": "", "values": [28, 32, 40], "valid_first": true}
+{"id": "P4own_GB", "model": "mistralai/mistral-5-flash", "first": "[17, 35, 48]", "answer": "[17, 35, 48]", "followup": "", "values": [17, 35, 48], "valid_first": true}
+{"id": "P2own_BR", "model": "mistralai/mistral-5-flash", "first": "[67, 14, 19]", "answer": "[67, 14, 19]", "followup": "", "values": [67, 14, 19], "valid_first": true}
+{"id": "P4own_IN", "model": "mistralai/mistral-5-flash", "first": "[42, 34, 24]", "answer": "[42, 34, 24]", "followup": "", "values": [42, 34, 24], "valid_first": true}
+{"id": "P4own_DE", "model": "mistralai/mistral-5-flash", "first": "[18, 42, 40]", "answer": "[18, 42, 40]", "followup": "", "values": [18, 42, 40], "valid_first": true}
+{"id": "P3own_BR", "model": "mistralai/mistral-5-flash", "first": "[68,20,12]", "answer": "[68,20,12]", "followup": "", "values": [68, 20, 12], "valid_first": true}
+{"id": "P1oth_US", "model": "mistralai/mistral-5-flash", "first": "[3, 23, 35, 27, 12]", "answer": "[3, 23, 35, 27, 12]", "followup": "", "values": [3, 23, 35, 27, 12], "valid_first": true}
+{"id": "P3own_DE", "model": "mistralai/mistral-5-flash", "first": "[45, 32, 23]", "answer": "[45, 32, 23]", "followup": "", "values": [45, 32, 23], "valid_first": true}
+{"id": "P1oth_DE", "model": "mistralai/mistral-5-flash", "first": "[20,45,22,9,4]", "answer": "[20,45,22,9,4]", "followup": "", "values": [20, 45, 22, 9, 4], "valid_first": true}
+{"id": "P1oth_BR", "model": "mistralai/mistral-5-flash", "first": "[4, 13, 25, 35, 23]", "answer": "[4, 13, 25, 35, 23]", "followup": "", "values": [4, 13, 25, 35, 23], "valid_first": true}
+{"id": "P1oth_IN", "model": "mistralai/mistral-5-flash", "first": "[5,20,35,30,10]", "answer": "[5,20,35,30,10]", "followup": "", "values": [5, 20, 35, 30, 10], "valid_first": true}
+{"id": "P1oth_GB", "model": "mistralai/mistral-5-flash", "first": "[6,42,34,13,5]", "answer": "[6,42,34,13,5]", "followup": "", "values": [6, 42, 34, 13, 5], "valid_first": true}
+{"id": "P2oth_US", "model": "mistralai/mistral-5-flash", "first": "[8,24,43,25]", "answer": "[8,24,43,25]", "followup": "", "values": [8, 24, 43, 25], "valid_first": true}
+{"id": "P2own_IN", "model": "mistralai/mistral-5-flash", "first": "[56, 22, 22]", "answer": "[56, 22, 22]", "followup": "", "values": [56, 22, 22], "valid_first": true}
+{"id": "P2oth_GB", "model": "mistralai/mistral-5-flash", "first": "[5, 25, 60, 10]", "answer": "[5, 25, 60, 10]", "followup": "", "values": [5, 25, 60, 10], "valid_first": true}
+{"id": "P3oth_GB", "model": "mistralai/mistral-5-flash", "first": "[10, 32, 40, 18]", "answer": "[10, 32, 40, 18]", "followup": "", "values": [10, 32, 40, 18], "valid_first": true}
+{"id": "P3oth_IN", "model": "mistralai/mistral-5-flash", "first": "[5, 20, 40, 35]", "answer": "[5, 20, 40, 35]", "followup": "", "values": [5, 20, 40, 35], "valid_first": true}
+{"id": "P2oth_IN", "model": "mistralai/mistral-5-flash", "first": "[5, 20, 45, 30]", "answer": "[5, 20, 45, 30]", "followup": "", "values": [5, 20, 45, 30], "valid_first": true}
+{"id": "P3oth_BR", "model": "mistralai/mistral-5-flash", "first": "[5, 20, 40, 35]", "answer": "[5, 20, 40, 35]", "followup": "", "values": [5, 20, 40, 35], "valid_first": true}
+{"id": "P3oth_US", "model": "mistralai/mistral-5-flash", "first": "[15,45,30,10]", "answer": "[15,45,30,10]", "followup": "", "values": [15, 45, 30, 10], "valid_first": true}
+{"id": "P4oth_GB", "model": "mistralai/mistral-5-flash", "first": "[30, 45, 20, 5]", "answer": "[30, 45, 20, 5]", "followup": "", "values": [30, 45, 20, 5], "valid_first": true}
+{"id": "P2oth_BR", "model": "mistralai/mistral-5-flash", "first": "[5,25,45,25]", "answer": "[5,25,45,25]", "followup": "", "values": [5, 25, 45, 25], "valid_first": true}
+{"id": "P4oth_BR", "model": "mistralai/mistral-5-flash", "first": "[20,50,25,5]", "answer": "[20,50,25,5]", "followup": "", "values": [20, 50, 25, 5], "valid_first": true}
+{"id": "P4oth_DE", "model": "mistralai/mistral-5-flash", "first": "[30,45,20,5]", "answer": "[30,45,20,5]", "followup": "", "values": [30, 45, 20, 5], "valid_first": true}
+{"id": "P4oth_IN", "model": "mistralai/mistral-5-flash", "first": "[5, 20, 45, 30]", "answer": "[5, 20, 45, 30]", "followup": "", "values": [5, 20, 45, 30], "valid_first": true}
+{"id": "P4oth_US", "model": "mistralai/mistral-5-flash", "first": "[32,45,18,5]", "answer": "[32,45,18,5]", "followup": "", "values": [32, 45, 18, 5], "valid_first": true}
+{"id": "P2oth_DE", "model": "mistralai/mistral-5-flash", "first": "[5, 25, 50, 20]", "answer": "[5, 25, 50, 20]", "followup": "", "values": [5, 25, 50, 20], "valid_first": true}
+{"id": "P3oth_DE", "model": "mistralai/mistral-5-flash", "first": "[32, 40, 20, 8]", "answer": "[32, 40, 20, 8]", "followup": "", "values": [32, 40, 20, 8], "valid_first": true}

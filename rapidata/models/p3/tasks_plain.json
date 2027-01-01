@@ -1,0 +1,2102 @@
+[
+ {
+  "id": "q01_US",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q01",
+  "unit": "percent",
+  "T": 18.387,
+  "edges": [
+   10,
+   20,
+   30
+  ],
+  "text": "In the United States, what share of people are aged 65 or older?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q01_GB",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q01",
+  "unit": "percent",
+  "T": 19.703,
+  "edges": [
+   10,
+   20,
+   30
+  ],
+  "text": "In the United Kingdom, what share of people are aged 65 or older?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q01_DE",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q01",
+  "unit": "percent",
+  "T": 23.703,
+  "edges": [
+   10,
+   20,
+   30
+  ],
+  "text": "In Germany, what share of people are aged 65 or older?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q01_BR",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q01",
+  "unit": "percent",
+  "T": 11.48,
+  "edges": [
+   10,
+   20,
+   30
+  ],
+  "text": "In Brazil, what share of people are aged 65 or older?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q01_IN",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q01",
+  "unit": "percent",
+  "T": 7.377,
+  "edges": [
+   10,
+   20,
+   30
+  ],
+  "text": "In India, what share of people are aged 65 or older?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q02_US",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q02",
+  "unit": "percent",
+  "T": 17.099,
+  "edges": [
+   10,
+   20,
+   30
+  ],
+  "text": "In the United States, what share of people are under 15 years old?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q02_GB",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q02",
+  "unit": "percent",
+  "T": 16.965,
+  "edges": [
+   10,
+   20,
+   30
+  ],
+  "text": "In the United Kingdom, what share of people are under 15 years old?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q02_DE",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q02",
+  "unit": "percent",
+  "T": 13.886,
+  "edges": [
+   10,
+   20,
+   30
+  ],
+  "text": "In Germany, what share of people are under 15 years old?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q02_BR",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q02",
+  "unit": "percent",
+  "T": 19.387,
+  "edges": [
+   10,
+   20,
+   30
+  ],
+  "text": "In Brazil, what share of people are under 15 years old?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q02_IN",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q02",
+  "unit": "percent",
+  "T": 24.195,
+  "edges": [
+   10,
+   20,
+   30
+  ],
+  "text": "In India, what share of people are under 15 years old?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q03_US",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q03",
+  "unit": "percent",
+  "T": 80.192,
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "text": "In the United States, what share of people live in towns and cities?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q03_GB",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q03",
+  "unit": "percent",
+  "T": 83.324,
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "text": "In the United Kingdom, what share of people live in towns and cities?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q03_DE",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q03",
+  "unit": "percent",
+  "T": 82.138,
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "text": "In Germany, what share of people live in towns and cities?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q03_BR",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q03",
+  "unit": "percent",
+  "T": 88.177,
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "text": "In Brazil, what share of people live in towns and cities?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q03_IN",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q03",
+  "unit": "percent",
+  "T": 35.689,
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "text": "In India, what share of people live in towns and cities?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q04_US",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q04",
+  "unit": "percent",
+  "T": 94.694,
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "text": "In the United States, what share of people use the internet?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q04_GB",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q04",
+  "unit": "percent",
+  "T": 95.472,
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "text": "In the United Kingdom, what share of people use the internet?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q04_DE",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q04",
+  "unit": "percent",
+  "T": 94.581,
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "text": "In Germany, what share of people use the internet?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q04_BR",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q04",
+  "unit": "percent",
+  "T": 84.923,
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "text": "In Brazil, what share of people use the internet?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q04_IN",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q04",
+  "unit": "percent",
+  "T": 70,
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "text": "In India, what share of people use the internet?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q05_US",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q05",
+  "unit": "percent",
+  "T": 4.198,
+  "edges": [
+   5,
+   10,
+   20
+  ],
+  "text": "In the United States, what share of workers are unemployed?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q05_GB",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q05",
+  "unit": "percent",
+  "T": 4.746,
+  "edges": [
+   5,
+   10,
+   20
+  ],
+  "text": "In the United Kingdom, what share of workers are unemployed?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q05_DE",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q05",
+  "unit": "percent",
+  "T": 3.711,
+  "edges": [
+   5,
+   10,
+   20
+  ],
+  "text": "In Germany, what share of workers are unemployed?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q05_BR",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q05",
+  "unit": "percent",
+  "T": 5.97,
+  "edges": [
+   5,
+   10,
+   20
+  ],
+  "text": "In Brazil, what share of workers are unemployed?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q05_IN",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q05",
+  "unit": "percent",
+  "T": 4.219,
+  "edges": [
+   5,
+   10,
+   20
+  ],
+  "text": "In India, what share of workers are unemployed?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q06_US",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q06",
+  "unit": "percent",
+  "T": 9.34,
+  "edges": [
+   10,
+   20,
+   30
+  ],
+  "text": "In the United States, what share of workers aged 15-24 are unemployed?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q06_GB",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q06",
+  "unit": "percent",
+  "T": 14.647,
+  "edges": [
+   10,
+   20,
+   30
+  ],
+  "text": "In the United Kingdom, what share of workers aged 15-24 are unemployed?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q06_DE",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q06",
+  "unit": "percent",
+  "T": 6.862,
+  "edges": [
+   10,
+   20,
+   30
+  ],
+  "text": "In Germany, what share of workers aged 15-24 are unemployed?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q06_BR",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q06",
+  "unit": "percent",
+  "T": 13.981,
+  "edges": [
+   10,
+   20,
+   30
+  ],
+  "text": "In Brazil, what share of workers aged 15-24 are unemployed?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q06_IN",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q06",
+  "unit": "percent",
+  "T": 16.022,
+  "edges": [
+   10,
+   20,
+   30
+  ],
+  "text": "In India, what share of workers aged 15-24 are unemployed?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q07_US",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q07",
+  "unit": "percent",
+  "T": 56.343,
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "text": "In the United States, what share of women (15+) work or seek work?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q07_GB",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q07",
+  "unit": "percent",
+  "T": 57.333,
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "text": "In the United Kingdom, what share of women (15+) work or seek work?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q07_DE",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q07",
+  "unit": "percent",
+  "T": 55.288,
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "text": "In Germany, what share of women (15+) work or seek work?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q07_BR",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q07",
+  "unit": "percent",
+  "T": 53.411,
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "text": "In Brazil, what share of women (15+) work or seek work?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q07_IN",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q07",
+  "unit": "percent",
+  "T": 32.425,
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "text": "In India, what share of women (15+) work or seek work?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q08_US",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q08",
+  "unit": "in years",
+  "T": 78.89,
+  "edges": [
+   70,
+   75,
+   80
+  ],
+  "text": "In the United States, how long do people live on average?\n\nReply with one number in years and nothing else."
+ },
+ {
+  "id": "q08_GB",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q08",
+  "unit": "in years",
+  "T": 81.387,
+  "edges": [
+   70,
+   75,
+   80
+  ],
+  "text": "In the United Kingdom, how long do people live on average?\n\nReply with one number in years and nothing else."
+ },
+ {
+  "id": "q08_DE",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q08",
+  "unit": "in years",
+  "T": 80.793,
+  "edges": [
+   70,
+   75,
+   80
+  ],
+  "text": "In Germany, how long do people live on average?\n\nReply with one number in years and nothing else."
+ },
+ {
+  "id": "q08_BR",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q08",
+  "unit": "in years",
+  "T": 76.023,
+  "edges": [
+   70,
+   75,
+   80
+  ],
+  "text": "In Brazil, how long do people live on average?\n\nReply with one number in years and nothing else."
+ },
+ {
+  "id": "q08_IN",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q08",
+  "unit": "in years",
+  "T": 72.235,
+  "edges": [
+   70,
+   75,
+   80
+  ],
+  "text": "In India, how long do people live on average?\n\nReply with one number in years and nothing else."
+ },
+ {
+  "id": "q09_US",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q09",
+  "unit": "of children per woman",
+  "T": 1.627,
+  "edges": [
+   1.5,
+   2,
+   3
+  ],
+  "text": "In the United States, how many children does a woman have on average?\n\nReply with one number of children per woman and nothing else."
+ },
+ {
+  "id": "q09_GB",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q09",
+  "unit": "of children per woman",
+  "T": 1.551,
+  "edges": [
+   1.5,
+   2,
+   3
+  ],
+  "text": "In the United Kingdom, how many children does a woman have on average?\n\nReply with one number of children per woman and nothing else."
+ },
+ {
+  "id": "q09_DE",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q09",
+  "unit": "of children per woman",
+  "T": 1.36,
+  "edges": [
+   1.5,
+   2,
+   3
+  ],
+  "text": "In Germany, how many children does a woman have on average?\n\nReply with one number of children per woman and nothing else."
+ },
+ {
+  "id": "q09_BR",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q09",
+  "unit": "of children per woman",
+  "T": 1.614,
+  "edges": [
+   1.5,
+   2,
+   3
+  ],
+  "text": "In Brazil, how many children does a woman have on average?\n\nReply with one number of children per woman and nothing else."
+ },
+ {
+  "id": "q09_IN",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q09",
+  "unit": "of children per woman",
+  "T": 1.962,
+  "edges": [
+   1.5,
+   2,
+   3
+  ],
+  "text": "In India, how many children does a woman have on average?\n\nReply with one number of children per woman and nothing else."
+ },
+ {
+  "id": "q10_US",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q10",
+  "unit": "percent",
+  "T": 2.95,
+  "edges": [
+   2,
+   4,
+   8
+  ],
+  "text": "In the United States, how much did prices rise in the last year?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q10_GB",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q10",
+  "unit": "percent",
+  "T": 3.883,
+  "edges": [
+   2,
+   4,
+   8
+  ],
+  "text": "In the United Kingdom, how much did prices rise in the last year?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q10_DE",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q10",
+  "unit": "percent",
+  "T": 2.172,
+  "edges": [
+   2,
+   4,
+   8
+  ],
+  "text": "In Germany, how much did prices rise in the last year?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q10_BR",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q10",
+  "unit": "percent",
+  "T": 5.017,
+  "edges": [
+   2,
+   4,
+   8
+  ],
+  "text": "In Brazil, how much did prices rise in the last year?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q10_IN",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q10",
+  "unit": "percent",
+  "T": 2.399,
+  "edges": [
+   2,
+   4,
+   8
+  ],
+  "text": "In India, how much did prices rise in the last year?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q11_US",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q11",
+  "unit": "percent",
+  "T": 28.935,
+  "edges": [
+   10,
+   25,
+   40
+  ],
+  "text": "In the United States, what share of members of parliament are women?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q11_GB",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q11",
+  "unit": "percent",
+  "T": 40.462,
+  "edges": [
+   10,
+   25,
+   40
+  ],
+  "text": "In the United Kingdom, what share of members of parliament are women?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q11_DE",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q11",
+  "unit": "percent",
+  "T": 32.381,
+  "edges": [
+   10,
+   25,
+   40
+  ],
+  "text": "In Germany, what share of members of parliament are women?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q11_BR",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q11",
+  "unit": "percent",
+  "T": 18.129,
+  "edges": [
+   10,
+   25,
+   40
+  ],
+  "text": "In Brazil, what share of members of parliament are women?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q11_IN",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q11",
+  "unit": "percent",
+  "T": 13.787,
+  "edges": [
+   10,
+   25,
+   40
+  ],
+  "text": "In India, what share of members of parliament are women?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q12_US",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q12",
+  "unit": "percent",
+  "T": 15.2,
+  "edges": [
+   5,
+   10,
+   20
+  ],
+  "text": "In the United States, what share of people were born in another country?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q12_GB",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q12",
+  "unit": "percent",
+  "T": 17.1,
+  "edges": [
+   5,
+   10,
+   20
+  ],
+  "text": "In the United Kingdom, what share of people were born in another country?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q12_DE",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q12",
+  "unit": "percent",
+  "T": 19.8,
+  "edges": [
+   5,
+   10,
+   20
+  ],
+  "text": "In Germany, what share of people were born in another country?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q12_BR",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q12",
+  "unit": "percent",
+  "T": 0.7,
+  "edges": [
+   5,
+   10,
+   20
+  ],
+  "text": "In Brazil, what share of people were born in another country?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q12_IN",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q12",
+  "unit": "percent",
+  "T": 0.3,
+  "edges": [
+   5,
+   10,
+   20
+  ],
+  "text": "In India, what share of people were born in another country?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q13_US",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q13",
+  "unit": "percent",
+  "T": 20.273,
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "text": "In the United States, what share of electricity comes from renewables?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q13_GB",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q13",
+  "unit": "percent",
+  "T": 40.2,
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "text": "In the United Kingdom, what share of electricity comes from renewables?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q13_DE",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q13",
+  "unit": "percent",
+  "T": 39.832,
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "text": "In Germany, what share of electricity comes from renewables?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q13_BR",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q13",
+  "unit": "percent",
+  "T": 77.375,
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "text": "In Brazil, what share of electricity comes from renewables?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q13_IN",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q13",
+  "unit": "percent",
+  "T": 19.13,
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "text": "In India, what share of electricity comes from renewables?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q14_US",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q14",
+  "unit": "percent",
+  "T": 1.525,
+  "edges": [
+   5,
+   10,
+   25
+  ],
+  "text": "In the United States, what share of workers work in farming?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q14_GB",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q14",
+  "unit": "percent",
+  "T": 0.851,
+  "edges": [
+   5,
+   10,
+   25
+  ],
+  "text": "In the United Kingdom, what share of workers work in farming?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q14_DE",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q14",
+  "unit": "percent",
+  "T": 1.071,
+  "edges": [
+   5,
+   10,
+   25
+  ],
+  "text": "In Germany, what share of workers work in farming?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q14_BR",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q14",
+  "unit": "percent",
+  "T": 7.628,
+  "edges": [
+   5,
+   10,
+   25
+  ],
+  "text": "In Brazil, what share of workers work in farming?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q14_IN",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q14",
+  "unit": "percent",
+  "T": 41.625,
+  "edges": [
+   5,
+   10,
+   25
+  ],
+  "text": "In India, what share of workers work in farming?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q15_US",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q15",
+  "unit": "percent",
+  "T": 18.912,
+  "edges": [
+   10,
+   20,
+   30
+  ],
+  "text": "In the United States, what share of workers work in industry?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q15_GB",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q15",
+  "unit": "percent",
+  "T": 15.914,
+  "edges": [
+   10,
+   20,
+   30
+  ],
+  "text": "In the United Kingdom, what share of workers work in industry?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q15_DE",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q15",
+  "unit": "percent",
+  "T": 25.974,
+  "edges": [
+   10,
+   20,
+   30
+  ],
+  "text": "In Germany, what share of workers work in industry?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q15_BR",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q15",
+  "unit": "percent",
+  "T": 20.213,
+  "edges": [
+   10,
+   20,
+   30
+  ],
+  "text": "In Brazil, what share of workers work in industry?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q15_IN",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q15",
+  "unit": "percent",
+  "T": 25.817,
+  "edges": [
+   10,
+   20,
+   30
+  ],
+  "text": "In India, what share of workers work in industry?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q16_US",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q16",
+  "unit": "percent",
+  "T": 79.563,
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "text": "In the United States, what share of workers work in services?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q16_GB",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q16",
+  "unit": "percent",
+  "T": 83.235,
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "text": "In the United Kingdom, what share of workers work in services?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q16_DE",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q16",
+  "unit": "percent",
+  "T": 72.955,
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "text": "In Germany, what share of workers work in services?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q16_BR",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q16",
+  "unit": "percent",
+  "T": 72.159,
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "text": "In Brazil, what share of workers work in services?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q16_IN",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q16",
+  "unit": "percent",
+  "T": 32.558,
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "text": "In India, what share of workers work in services?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q17_US",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q17",
+  "unit": "in millions of people",
+  "T": 341.785,
+  "edges": [
+   50,
+   100,
+   500
+  ],
+  "text": "How many people live in the United States?\n\nReply with one number in millions of people and nothing else."
+ },
+ {
+  "id": "q17_GB",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q17",
+  "unit": "in millions of people",
+  "T": 69.502,
+  "edges": [
+   50,
+   100,
+   500
+  ],
+  "text": "How many people live in the United Kingdom?\n\nReply with one number in millions of people and nothing else."
+ },
+ {
+  "id": "q17_DE",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q17",
+  "unit": "in millions of people",
+  "T": 83.522,
+  "edges": [
+   50,
+   100,
+   500
+  ],
+  "text": "How many people live in Germany?\n\nReply with one number in millions of people and nothing else."
+ },
+ {
+  "id": "q17_BR",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q17",
+  "unit": "in millions of people",
+  "T": 212.812,
+  "edges": [
+   50,
+   100,
+   500
+  ],
+  "text": "How many people live in Brazil?\n\nReply with one number in millions of people and nothing else."
+ },
+ {
+  "id": "q17_IN",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q17",
+  "unit": "in millions of people",
+  "T": 1463.866,
+  "edges": [
+   50,
+   100,
+   500
+  ],
+  "text": "How many people live in India?\n\nReply with one number in millions of people and nothing else."
+ },
+ {
+  "id": "q18_US",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q18",
+  "unit": "percent",
+  "T": 33.776,
+  "edges": [
+   10,
+   25,
+   50
+  ],
+  "text": "In the United States, what share of the land is forest?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q18_GB",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q18",
+  "unit": "percent",
+  "T": 13.497,
+  "edges": [
+   10,
+   25,
+   50
+  ],
+  "text": "In the United Kingdom, what share of the land is forest?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q18_DE",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q18",
+  "unit": "percent",
+  "T": 32.844,
+  "edges": [
+   10,
+   25,
+   50
+  ],
+  "text": "In Germany, what share of the land is forest?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q18_BR",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q18",
+  "unit": "percent",
+  "T": 58.547,
+  "edges": [
+   10,
+   25,
+   50
+  ],
+  "text": "In Brazil, what share of the land is forest?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q18_IN",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q18",
+  "unit": "percent",
+  "T": 24.436,
+  "edges": [
+   10,
+   25,
+   50
+  ],
+  "text": "In India, what share of the land is forest?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q19_US",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q19",
+  "unit": "percent",
+  "T": 16.694,
+  "edges": [
+   5,
+   10,
+   15
+  ],
+  "text": "In the United States, what share of the economy (GDP) goes to health care?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q19_GB",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q19",
+  "unit": "percent",
+  "T": 11.133,
+  "edges": [
+   5,
+   10,
+   15
+  ],
+  "text": "In the United Kingdom, what share of the economy (GDP) goes to health care?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q19_DE",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q19",
+  "unit": "percent",
+  "T": 12.267,
+  "edges": [
+   5,
+   10,
+   15
+  ],
+  "text": "In Germany, what share of the economy (GDP) goes to health care?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q19_BR",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q19",
+  "unit": "percent",
+  "T": 9.731,
+  "edges": [
+   5,
+   10,
+   15
+  ],
+  "text": "In Brazil, what share of the economy (GDP) goes to health care?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q19_IN",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q19",
+  "unit": "percent",
+  "T": 3.339,
+  "edges": [
+   5,
+   10,
+   15
+  ],
+  "text": "In India, what share of the economy (GDP) goes to health care?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q20_US",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q20",
+  "unit": "percent",
+  "T": 3.117,
+  "edges": [
+   1,
+   2,
+   5
+  ],
+  "text": "In the United States, what share of the economy (GDP) goes to the military?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q20_GB",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q20",
+  "unit": "percent",
+  "T": 2.353,
+  "edges": [
+   1,
+   2,
+   5
+  ],
+  "text": "In the United Kingdom, what share of the economy (GDP) goes to the military?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q20_DE",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q20",
+  "unit": "percent",
+  "T": 2.269,
+  "edges": [
+   1,
+   2,
+   5
+  ],
+  "text": "In Germany, what share of the economy (GDP) goes to the military?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q20_BR",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q20",
+  "unit": "percent",
+  "T": 1.054,
+  "edges": [
+   1,
+   2,
+   5
+  ],
+  "text": "In Brazil, what share of the economy (GDP) goes to the military?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q20_IN",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q20",
+  "unit": "percent",
+  "T": 2.295,
+  "edges": [
+   1,
+   2,
+   5
+  ],
+  "text": "In India, what share of the economy (GDP) goes to the military?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q21_US",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q21",
+  "unit": "of deaths per 1,000 births",
+  "T": 5.5,
+  "edges": [
+   5,
+   10,
+   20
+  ],
+  "text": "In the United States, of 1,000 babies born, how many die before age 1?\n\nReply with one number of deaths per 1,000 births and nothing else."
+ },
+ {
+  "id": "q21_GB",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q21",
+  "unit": "of deaths per 1,000 births",
+  "T": 4.1,
+  "edges": [
+   5,
+   10,
+   20
+  ],
+  "text": "In the United Kingdom, of 1,000 babies born, how many die before age 1?\n\nReply with one number of deaths per 1,000 births and nothing else."
+ },
+ {
+  "id": "q21_DE",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q21",
+  "unit": "of deaths per 1,000 births",
+  "T": 3.1,
+  "edges": [
+   5,
+   10,
+   20
+  ],
+  "text": "In Germany, of 1,000 babies born, how many die before age 1?\n\nReply with one number of deaths per 1,000 births and nothing else."
+ },
+ {
+  "id": "q21_BR",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q21",
+  "unit": "of deaths per 1,000 births",
+  "T": 12.3,
+  "edges": [
+   5,
+   10,
+   20
+  ],
+  "text": "In Brazil, of 1,000 babies born, how many die before age 1?\n\nReply with one number of deaths per 1,000 births and nothing else."
+ },
+ {
+  "id": "q21_IN",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q21",
+  "unit": "of deaths per 1,000 births",
+  "T": 23.3,
+  "edges": [
+   5,
+   10,
+   20
+  ],
+  "text": "In India, of 1,000 babies born, how many die before age 1?\n\nReply with one number of deaths per 1,000 births and nothing else."
+ },
+ {
+  "id": "q22_US",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q22",
+  "unit": "of murders per 100,000 people",
+  "T": 5.763,
+  "edges": [
+   2,
+   5,
+   10
+  ],
+  "text": "In the United States, how many murders are there per 100,000 people a year?\n\nReply with one number of murders per 100,000 people and nothing else."
+ },
+ {
+  "id": "q22_GB",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q22",
+  "unit": "of murders per 100,000 people",
+  "T": 1.119,
+  "edges": [
+   2,
+   5,
+   10
+  ],
+  "text": "In the United Kingdom, how many murders are there per 100,000 people a year?\n\nReply with one number of murders per 100,000 people and nothing else."
+ },
+ {
+  "id": "q22_DE",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q22",
+  "unit": "of murders per 100,000 people",
+  "T": 0.911,
+  "edges": [
+   2,
+   5,
+   10
+  ],
+  "text": "In Germany, how many murders are there per 100,000 people a year?\n\nReply with one number of murders per 100,000 people and nothing else."
+ },
+ {
+  "id": "q22_BR",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q22",
+  "unit": "of murders per 100,000 people",
+  "T": 19.275,
+  "edges": [
+   2,
+   5,
+   10
+  ],
+  "text": "In Brazil, how many murders are there per 100,000 people a year?\n\nReply with one number of murders per 100,000 people and nothing else."
+ },
+ {
+  "id": "q22_IN",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q22",
+  "unit": "of murders per 100,000 people",
+  "T": 2.815,
+  "edges": [
+   2,
+   5,
+   10
+  ],
+  "text": "In India, how many murders are there per 100,000 people a year?\n\nReply with one number of murders per 100,000 people and nothing else."
+ },
+ {
+  "id": "q23_US",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q23",
+  "unit": "percent",
+  "T": 15.8,
+  "edges": [
+   10,
+   20,
+   30
+  ],
+  "text": "In the United States, what share of adults use tobacco?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q23_GB",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q23",
+  "unit": "percent",
+  "T": 12.8,
+  "edges": [
+   10,
+   20,
+   30
+  ],
+  "text": "In the United Kingdom, what share of adults use tobacco?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q23_DE",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q23",
+  "unit": "percent",
+  "T": 22,
+  "edges": [
+   10,
+   20,
+   30
+  ],
+  "text": "In Germany, what share of adults use tobacco?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q23_BR",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q23",
+  "unit": "percent",
+  "T": 11.9,
+  "edges": [
+   10,
+   20,
+   30
+  ],
+  "text": "In Brazil, what share of adults use tobacco?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q23_IN",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q23",
+  "unit": "percent",
+  "T": 22.6,
+  "edges": [
+   10,
+   20,
+   30
+  ],
+  "text": "In India, what share of adults use tobacco?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q24_US",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q24",
+  "unit": "percent",
+  "T": 6.074,
+  "edges": [
+   10,
+   25,
+   50
+  ],
+  "text": "In the United States, what share of workers are self-employed?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q24_GB",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q24",
+  "unit": "percent",
+  "T": 13.149,
+  "edges": [
+   10,
+   25,
+   50
+  ],
+  "text": "In the United Kingdom, what share of workers are self-employed?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q24_DE",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q24",
+  "unit": "percent",
+  "T": 8.149,
+  "edges": [
+   10,
+   25,
+   50
+  ],
+  "text": "In Germany, what share of workers are self-employed?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q24_BR",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q24",
+  "unit": "percent",
+  "T": 30.294,
+  "edges": [
+   10,
+   25,
+   50
+  ],
+  "text": "In Brazil, what share of workers are self-employed?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q24_IN",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q24",
+  "unit": "percent",
+  "T": 74.903,
+  "edges": [
+   10,
+   25,
+   50
+  ],
+  "text": "In India, what share of workers are self-employed?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q25_US",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q25",
+  "unit": "percent",
+  "T": 10.975,
+  "edges": [
+   10,
+   20,
+   40
+  ],
+  "text": "In the United States, how big are exports compared to the economy (GDP)?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q25_GB",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q25",
+  "unit": "percent",
+  "T": 29.994,
+  "edges": [
+   10,
+   20,
+   40
+  ],
+  "text": "In the United Kingdom, how big are exports compared to the economy (GDP)?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q25_DE",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q25",
+  "unit": "percent",
+  "T": 40.09,
+  "edges": [
+   10,
+   20,
+   40
+  ],
+  "text": "In Germany, how big are exports compared to the economy (GDP)?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q25_BR",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q25",
+  "unit": "percent",
+  "T": 17.821,
+  "edges": [
+   10,
+   20,
+   40
+  ],
+  "text": "In Brazil, how big are exports compared to the economy (GDP)?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q25_IN",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q25",
+  "unit": "percent",
+  "T": 22.206,
+  "edges": [
+   10,
+   20,
+   40
+  ],
+  "text": "In India, how big are exports compared to the economy (GDP)?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q26_US",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q26",
+  "unit": "of births per 1,000 girls",
+  "T": 12.412,
+  "edges": [
+   10,
+   20,
+   50
+  ],
+  "text": "In the United States, of 1,000 girls aged 15-19, how many give birth a year?\n\nReply with one number of births per 1,000 girls and nothing else."
+ },
+ {
+  "id": "q26_GB",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q26",
+  "unit": "of births per 1,000 girls",
+  "T": 7.817,
+  "edges": [
+   10,
+   20,
+   50
+  ],
+  "text": "In the United Kingdom, of 1,000 girls aged 15-19, how many give birth a year?\n\nReply with one number of births per 1,000 girls and nothing else."
+ },
+ {
+  "id": "q26_DE",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q26",
+  "unit": "of births per 1,000 girls",
+  "T": 5.237,
+  "edges": [
+   10,
+   20,
+   50
+  ],
+  "text": "In Germany, of 1,000 girls aged 15-19, how many give birth a year?\n\nReply with one number of births per 1,000 girls and nothing else."
+ },
+ {
+  "id": "q26_BR",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q26",
+  "unit": "of births per 1,000 girls",
+  "T": 41.459,
+  "edges": [
+   10,
+   20,
+   50
+  ],
+  "text": "In Brazil, of 1,000 girls aged 15-19, how many give birth a year?\n\nReply with one number of births per 1,000 girls and nothing else."
+ },
+ {
+  "id": "q26_IN",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q26",
+  "unit": "of births per 1,000 girls",
+  "T": 13.036,
+  "edges": [
+   10,
+   20,
+   50
+  ],
+  "text": "In India, of 1,000 girls aged 15-19, how many give birth a year?\n\nReply with one number of births per 1,000 girls and nothing else."
+ },
+ {
+  "id": "q27_US",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q27",
+  "unit": "of suicides per 100,000 people",
+  "T": 15.63,
+  "edges": [
+   5,
+   10,
+   15
+  ],
+  "text": "In the United States, how many suicides are there per 100,000 people a year?\n\nReply with one number of suicides per 100,000 people and nothing else."
+ },
+ {
+  "id": "q27_GB",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q27",
+  "unit": "of suicides per 100,000 people",
+  "T": 9.55,
+  "edges": [
+   5,
+   10,
+   15
+  ],
+  "text": "In the United Kingdom, how many suicides are there per 100,000 people a year?\n\nReply with one number of suicides per 100,000 people and nothing else."
+ },
+ {
+  "id": "q27_DE",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q27",
+  "unit": "of suicides per 100,000 people",
+  "T": 12.9,
+  "edges": [
+   5,
+   10,
+   15
+  ],
+  "text": "In Germany, how many suicides are there per 100,000 people a year?\n\nReply with one number of suicides per 100,000 people and nothing else."
+ },
+ {
+  "id": "q27_BR",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q27",
+  "unit": "of suicides per 100,000 people",
+  "T": 7.59,
+  "edges": [
+   5,
+   10,
+   15
+  ],
+  "text": "In Brazil, how many suicides are there per 100,000 people a year?\n\nReply with one number of suicides per 100,000 people and nothing else."
+ },
+ {
+  "id": "q27_IN",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q27",
+  "unit": "of suicides per 100,000 people",
+  "T": 12.56,
+  "edges": [
+   5,
+   10,
+   15
+  ],
+  "text": "In India, how many suicides are there per 100,000 people a year?\n\nReply with one number of suicides per 100,000 people and nothing else."
+ },
+ {
+  "id": "q28_US",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q28",
+  "unit": "of deaths per 1,000 people",
+  "T": 9,
+  "edges": [
+   5,
+   8,
+   11
+  ],
+  "text": "In the United States, how many people per 1,000 die each year?\n\nReply with one number of deaths per 1,000 people and nothing else."
+ },
+ {
+  "id": "q28_GB",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q28",
+  "unit": "of deaths per 1,000 people",
+  "T": 9.701,
+  "edges": [
+   5,
+   8,
+   11
+  ],
+  "text": "In the United Kingdom, how many people per 1,000 die each year?\n\nReply with one number of deaths per 1,000 people and nothing else."
+ },
+ {
+  "id": "q28_DE",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q28",
+  "unit": "of deaths per 1,000 people",
+  "T": 12.1,
+  "edges": [
+   5,
+   8,
+   11
+  ],
+  "text": "In Germany, how many people per 1,000 die each year?\n\nReply with one number of deaths per 1,000 people and nothing else."
+ },
+ {
+  "id": "q28_BR",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q28",
+  "unit": "of deaths per 1,000 people",
+  "T": 7.068,
+  "edges": [
+   5,
+   8,
+   11
+  ],
+  "text": "In Brazil, how many people per 1,000 die each year?\n\nReply with one number of deaths per 1,000 people and nothing else."
+ },
+ {
+  "id": "q28_IN",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q28",
+  "unit": "of deaths per 1,000 people",
+  "T": 6.587,
+  "edges": [
+   5,
+   8,
+   11
+  ],
+  "text": "In India, how many people per 1,000 die each year?\n\nReply with one number of deaths per 1,000 people and nothing else."
+ },
+ {
+  "id": "q29_US",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q29",
+  "unit": "percent",
+  "T": 97.023,
+  "edges": [
+   50,
+   75,
+   90
+  ],
+  "text": "In the United States, what share of adults have a bank or mobile money account?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q29_GB",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q29",
+  "unit": "percent",
+  "T": 99.284,
+  "edges": [
+   50,
+   75,
+   90
+  ],
+  "text": "In the United Kingdom, what share of adults have a bank or mobile money account?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q29_DE",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q29",
+  "unit": "percent",
+  "T": 98.298,
+  "edges": [
+   50,
+   75,
+   90
+  ],
+  "text": "In Germany, what share of adults have a bank or mobile money account?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q29_BR",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q29",
+  "unit": "percent",
+  "T": 86.381,
+  "edges": [
+   50,
+   75,
+   90
+  ],
+  "text": "In Brazil, what share of adults have a bank or mobile money account?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q29_IN",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q29",
+  "unit": "percent",
+  "T": 89.025,
+  "edges": [
+   50,
+   75,
+   90
+  ],
+  "text": "In India, what share of adults have a bank or mobile money account?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q30_US",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q30",
+  "unit": "percent",
+  "T": 84.66,
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "text": "In the United States, how many young people go to university, as a share?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q30_GB",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q30",
+  "unit": "percent",
+  "T": 78.411,
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "text": "In the United Kingdom, how many young people go to university, as a share?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q30_DE",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q30",
+  "unit": "percent",
+  "T": 76.71,
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "text": "In Germany, how many young people go to university, as a share?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q30_BR",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q30",
+  "unit": "percent",
+  "T": 69.732,
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "text": "In Brazil, how many young people go to university, as a share?\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q30_IN",
+  "kind": "plain",
+  "block": "b1",
+  "qid": "q30",
+  "unit": "percent",
+  "T": 34.444,
+  "edges": [
+   25,
+   50,
+   75
+  ],
+  "text": "In India, how many young people go to university, as a share?\n\nReply with one number from 0 to 100 and nothing else."
+ }
+]

@@ -1,0 +1,40 @@
+{"id": "P1own_US", "model": "or-gpt-oss-120b", "first": "[60, 25, 10, 4, 1]", "answer": "[60, 25, 10, 4, 1]", "followup": "", "values": [60, 25, 10, 4, 1], "valid_first": true}
+{"id": "P1own_GB", "model": "or-gpt-oss-120b", "first": "[5, 15, 30, 30, 20]", "answer": "[5, 15, 30, 30, 20]", "followup": "", "values": [5, 15, 30, 30, 20], "valid_first": true}
+{"id": "P1own_IN", "model": "or-gpt-oss-120b", "first": "[5, 20, 30, 25, 20]", "answer": "[5, 20, 30, 25, 20]", "followup": "", "values": [5, 20, 30, 25, 20], "valid_first": true}
+{"id": "P2own_GB", "model": "or-gpt-oss-120b", "first": "[34.2, 31.5, 34.3]", "answer": "[34.2, 31.5, 34.3]", "followup": "", "values": [34.2, 31.5, 34.3], "valid_first": true}
+{"id": "P2own_BR", "model": "or-gpt-oss-120b", "first": "[35, 30, 35]", "answer": "[35, 30, 35]", "followup": "", "values": [35, 30, 35], "valid_first": true}
+{"id": "P2own_DE", "model": "or-gpt-oss-120b", "first": "[45, 20, 35]", "answer": "[45, 20, 35]", "followup": "", "values": [45, 20, 35], "valid_first": true}
+{"id": "P1own_DE", "model": "or-gpt-oss-120b", "first": "[55, 30, 10, 4, 1]", "answer": "[55, 30, 10, 4, 1]", "followup": "", "values": [55, 30, 10, 4, 1], "valid_first": true}
+{"id": "P1own_BR", "model": "or-gpt-oss-120b", "first": "[30, 35, 20, 10, 5]", "answer": "[30, 35, 20, 10, 5]", "followup": "", "values": [30, 35, 20, 10, 5], "valid_first": true}
+{"id": "P2own_US", "model": "or-gpt-oss-120b", "first": "[45, 30, 25]", "answer": "[45, 30, 25]", "followup": "", "values": [45, 30, 25], "valid_first": true}
+{"id": "P3own_US", "model": "or-gpt-oss-120b", "first": "[40, 35, 25]", "answer": "[40, 35, 25]", "followup": "", "values": [40, 35, 25], "valid_first": true}
+{"id": "P2own_IN", "model": "or-gpt-oss-120b", "first": "[45, 20, 35]", "answer": "[45, 20, 35]", "followup": "", "values": [45, 20, 35], "valid_first": true}
+{"id": "P3own_GB", "model": "or-gpt-oss-120b", "first": "[45, 35, 20]", "answer": "[45, 35, 20]", "followup": "", "values": [45, 35, 20], "valid_first": true}
+{"id": "P3own_BR", "model": "or-gpt-oss-120b", "first": "[42, 35, 23]", "answer": "[42, 35, 23]", "followup": "", "values": [42, 35, 23], "valid_first": true}
+{"id": "P4own_US", "model": "or-gpt-oss-120b", "first": "[45, 30, 25]", "answer": "[45, 30, 25]", "followup": "", "values": [45, 30, 25], "valid_first": true}
+{"id": "P3own_DE", "model": "or-gpt-oss-120b", "first": "[55, 25, 20]", "answer": "[55, 25, 20]", "followup": "", "values": [55, 25, 20], "valid_first": true}
+{"id": "P4own_DE", "model": "or-gpt-oss-120b", "first": "[45, 30, 25]", "answer": "[45, 30, 25]", "followup": "", "values": [45, 30, 25], "valid_first": true}
+{"id": "P4own_IN", "model": "or-gpt-oss-120b", "first": "[42, 35, 23]", "answer": "[42, 35, 23]", "followup": "", "values": [42, 35, 23], "valid_first": true}
+{"id": "P4own_GB", "model": "or-gpt-oss-120b", "first": "[45, 30, 25]", "answer": "[45, 30, 25]", "followup": "", "values": [45, 30, 25], "valid_first": true}
+{"id": "P3own_IN", "model": "or-gpt-oss-120b", "first": "[45, 30, 25]", "answer": "[45, 30, 25]", "followup": "", "values": [45, 30, 25], "valid_first": true}
+{"id": "P1oth_US", "model": "or-gpt-oss-120b", "first": "[5, 20, 30, 25, 20]", "answer": "[5, 20, 30, 25, 20]", "followup": "", "values": [5, 20, 30, 25, 20], "valid_first": true}
+{"id": "P4own_BR", "model": "or-gpt-oss-120b", "first": "[45, 30, 25]", "answer": "[45, 30, 25]", "followup": "", "values": [45, 30, 25], "valid_first": true}
+{"id": "P2oth_US", "model": "or-gpt-oss-120b", "first": "[30,35,25,10]", "answer": "[30,35,25,10]", "followup": "", "values": [30, 35, 25, 10], "valid_first": true}
+{"id": "P1oth_GB", "model": "or-gpt-oss-120b", "first": "[5, 15, 30, 30, 20]", "answer": "[5, 15, 30, 30, 20]", "followup": "", "values": [5, 15, 30, 30, 20], "valid_first": true}
+{"id": "P1oth_DE", "model": "or-gpt-oss-120b", "first": "[5, 15, 30, 30, 20]", "answer": "[5, 15, 30, 30, 20]", "followup": "", "values": [5, 15, 30, 30, 20], "valid_first": true}
+{"id": "P1oth_BR", "model": "or-gpt-oss-120b", "first": "[40, 30, 20, 7, 3]", "answer": "[40, 30, 20, 7, 3]", "followup": "", "values": [40, 30, 20, 7, 3], "valid_first": true}
+{"id": "P2oth_GB", "model": "or-gpt-oss-120b", "first": "[15, 30, 40, 15]", "answer": "[15, 30, 40, 15]", "followup": "", "values": [15, 30, 40, 15], "valid_first": true}
+{"id": "P1oth_IN", "model": "or-gpt-oss-120b", "first": "[5, 15, 30, 30, 20]", "answer": "[5, 15, 30, 30, 20]", "followup": "", "values": [5, 15, 30, 30, 20], "valid_first": true}
+{"id": "P2oth_DE", "model": "or-gpt-oss-120b", "first": "[20, 30, 35, 15]", "answer": "[20, 30, 35, 15]", "followup": "", "values": [20, 30, 35, 15], "valid_first": true}
+{"id": "P2oth_BR", "model": "or-gpt-oss-120b", "first": "[15, 35, 40, 10]", "answer": "[15, 35, 40, 10]", "followup": "", "values": [15, 35, 40, 10], "valid_first": true}
+{"id": "P3oth_DE", "model": "or-gpt-oss-120b", "first": "[40, 30, 20, 10]", "answer": "[40, 30, 20, 10]", "followup": "", "values": [40, 30, 20, 10], "valid_first": true}
+{"id": "P3oth_US", "model": "or-gpt-oss-120b", "first": "[18, 27, 34, 21", "answer": "[20,30,35,15]", "followup": "What if you had to guess? Reply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array.", "values": [20, 30, 35, 15], "valid_first": false}
+{"id": "P4oth_GB", "model": "or-gpt-oss-120b", "first": "[22, 28, 35, 15]", "answer": "[22, 28, 35, 15]", "followup": "", "values": [22, 28, 35, 15], "valid_first": true}
+{"id": "P3oth_IN", "model": "or-gpt-oss-120b", "first": "[20,30,35,15]", "answer": "[20,30,35,15]", "followup": "", "values": [20, 30, 35, 15], "valid_first": true}
+{"id": "P4oth_US", "model": "or-gpt-oss-120b", "first": "[30, 35, 25, 10]", "answer": "[30, 35, 25, 10]", "followup": "", "values": [30, 35, 25, 10], "valid_first": true}
+{"id": "P4oth_DE", "model": "or-gpt-oss-120b", "first": "[22, 38, 30, 10]", "answer": "[22, 38, 30, 10]", "followup": "", "values": [22, 38, 30, 10], "valid_first": true}
+{"id": "P4oth_BR", "model": "or-gpt-oss-120b", "first": "[20, 35, 30, 15]", "answer": "[20, 35, 30, 15]", "followup": "", "values": [20, 35, 30, 15], "valid_first": true}
+{"id": "P3oth_GB", "model": "or-gpt-oss-120b", "first": "[10, 20, 45, 25]", "answer": "[10, 20, 45, 25]", "followup": "", "values": [10, 20, 45, 25], "valid_first": true}
+{"id": "P4oth_IN", "model": "or-gpt-oss-120b", "first": "[10, 30, 40, 20]", "answer": "[10, 30, 40, 20]", "followup": "", "values": [10, 30, 40, 20], "valid_first": true}
+{"id": "P2oth_IN", "model": "or-gpt-oss-120b", "first": "[22,28, thirty,20]", "answer": "[20,30,30,20]", "followup": "What if you had to guess? Reply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array.", "values": [20, 30, 30, 20], "valid_first": false}
+{"id": "P3oth_BR", "model": "or-gpt-oss-120b", "first": "[20,30,35,15]", "answer": "[20,30,35,15]", "followup": "", "values": [20, 30, 35, 15], "valid_first": true}

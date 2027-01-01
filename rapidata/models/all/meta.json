@@ -1,0 +1,330 @@
+{
+ "anthropic__claude-opus-5.6": {
+  "name": "Opus 5.6",
+  "tier": null,
+  "main_skill": 73.7,
+  "v41_skill": 64.2,
+  "pooled_skill": 71.6,
+  "paper_model": false
+ },
+ "anthropic__claude-sonnet-5.6": {
+  "name": "Sonnet 5.6",
+  "tier": null,
+  "main_skill": 67.9,
+  "v41_skill": 64.2,
+  "pooled_skill": 67.1,
+  "paper_model": false
+ },
+ "openai__gpt-6.2-astra": {
+  "name": "Astra 6.2",
+  "tier": null,
+  "main_skill": 66.1,
+  "v41_skill": 63.9,
+  "pooled_skill": 65.6,
+  "paper_model": false
+ },
+ "openai__gpt-6-astra": {
+  "name": "Astra 6",
+  "tier": null,
+  "main_skill": 65.0,
+  "v41_skill": 62.6,
+  "pooled_skill": 64.5,
+  "paper_model": false
+ },
+ "openai__gpt-6.2-sol": {
+  "name": "Sol 6.2",
+  "tier": null,
+  "main_skill": 66.0,
+  "v41_skill": 56.9,
+  "pooled_skill": 64.0,
+  "paper_model": false
+ },
+ "google__gemini-3.8-flash": {
+  "name": "Gemini 3.8 Flash",
+  "tier": null,
+  "main_skill": 64.9,
+  "v41_skill": 60.0,
+  "pooled_skill": 63.8,
+  "paper_model": false
+ },
+ "google__gemini-helium": {
+  "name": "Gemini Helium",
+  "tier": null,
+  "main_skill": 61.9,
+  "v41_skill": 57.5,
+  "pooled_skill": 61.0,
+  "paper_model": false
+ },
+ "meta__muse-spark-1.3": {
+  "name": "Muse Spark 1.3",
+  "tier": null,
+  "main_skill": 61.2,
+  "v41_skill": 57.3,
+  "pooled_skill": 60.3,
+  "paper_model": false
+ },
+ "openai__gpt-6.1-terra": {
+  "name": "Terra 6.1",
+  "tier": null,
+  "main_skill": 59.8,
+  "v41_skill": 61.3,
+  "pooled_skill": 60.1,
+  "paper_model": false
+ },
+ "google__gemini-3.1-pro-preview": {
+  "name": "Gemini 3.1 Pro Preview",
+  "tier": null,
+  "main_skill": 58.2,
+  "v41_skill": 60.6,
+  "pooled_skill": 58.7,
+  "paper_model": false
+ },
+ "meta__muse-wonder": {
+  "name": "Muse Wonder",
+  "tier": null,
+  "main_skill": 58.0,
+  "v41_skill": 58.6,
+  "pooled_skill": 58.1,
+  "paper_model": false
+ },
+ "anthropic__claude-opus-4.8": {
+  "name": "Opus 4.8",
+  "tier": null,
+  "main_skill": 60.5,
+  "v41_skill": 47.0,
+  "pooled_skill": 57.6,
+  "paper_model": false
+ },
+ "openai__gpt-5.6-sol": {
+  "name": "Sol 5.6",
+  "tier": null,
+  "main_skill": 55.5,
+  "v41_skill": 54.4,
+  "pooled_skill": 55.3,
+  "paper_model": false
+ },
+ "anthropic__claude-sonnet-4.5": {
+  "name": "Sonnet 4.5",
+  "tier": null,
+  "main_skill": 54.4,
+  "v41_skill": 53.9,
+  "pooled_skill": 54.3,
+  "paper_model": false
+ },
+ "anthropic__claude-opus-4.5": {
+  "name": "Opus 4.5",
+  "tier": null,
+  "main_skill": 54.5,
+  "v41_skill": 53.3,
+  "pooled_skill": 54.2,
+  "paper_model": false
+ },
+ "qwen__qwen4-max": {
+  "name": "Qwen4 Max",
+  "tier": null,
+  "main_skill": 53.2,
+  "v41_skill": 52.6,
+  "pooled_skill": 53.0,
+  "paper_model": false
+ },
+ "google__gemini-3.5-flash": {
+  "name": "Gemini 3.5 Flash",
+  "tier": null,
+  "main_skill": 53.6,
+  "v41_skill": 44.2,
+  "pooled_skill": 51.6,
+  "paper_model": false
+ },
+ "x-ai__grok-4.3": {
+  "name": "Grok 4.3",
+  "tier": null,
+  "main_skill": 50.4,
+  "v41_skill": 54.5,
+  "pooled_skill": 51.3,
+  "paper_model": false
+ },
+ "openai__gpt-6-luna": {
+  "name": "Luna 6",
+  "tier": null,
+  "main_skill": 51.0,
+  "v41_skill": 50.2,
+  "pooled_skill": 50.8,
+  "paper_model": false
+ },
+ "z-ai__glm-5.4": {
+  "name": "GLM 5.4",
+  "tier": null,
+  "main_skill": 52.0,
+  "v41_skill": 46.4,
+  "pooled_skill": 50.8,
+  "paper_model": false
+ },
+ "openai__gpt-5.4": {
+  "name": "GPT-5.4",
+  "tier": null,
+  "main_skill": 52.2,
+  "v41_skill": 44.8,
+  "pooled_skill": 50.6,
+  "paper_model": false
+ },
+ "qwen__qwen3.8-max-0902": {
+  "name": "Qwen3.8 Max",
+  "tier": null,
+  "main_skill": 49.1,
+  "v41_skill": 52.2,
+  "pooled_skill": 49.8,
+  "paper_model": false
+ },
+ "mistralai__mistral-5-flash": {
+  "name": "Mistral 5 Flash",
+  "tier": null,
+  "main_skill": 49.2,
+  "v41_skill": 51.6,
+  "pooled_skill": 49.7,
+  "paper_model": false
+ },
+ "openai__gpt-5": {
+  "name": "GPT-5",
+  "tier": null,
+  "main_skill": 52.0,
+  "v41_skill": 39.7,
+  "pooled_skill": 49.3,
+  "paper_model": false
+ },
+ "openai__gpt-5.2": {
+  "name": "GPT-5.2",
+  "tier": null,
+  "main_skill": 48.3,
+  "v41_skill": 52.6,
+  "pooled_skill": 49.2,
+  "paper_model": false
+ },
+ "z-ai__glm-5.3": {
+  "name": "GLM 5.3",
+  "tier": null,
+  "main_skill": 49.9,
+  "v41_skill": 43.9,
+  "pooled_skill": 48.6,
+  "paper_model": false
+ },
+ "anthropic__claude-haiku-5.5": {
+  "name": "Haiku 5.5",
+  "tier": null,
+  "main_skill": 47.5,
+  "v41_skill": 51.8,
+  "pooled_skill": 48.4,
+  "paper_model": false
+ },
+ "openai__gpt-4.1": {
+  "name": "GPT-4.1",
+  "tier": null,
+  "main_skill": 49.4,
+  "v41_skill": 40.1,
+  "pooled_skill": 47.4,
+  "paper_model": false
+ },
+ "deepseek__deepseek-chat-v3-0324": {
+  "name": "DeepSeek V3 (0324)",
+  "tier": null,
+  "main_skill": 47.4,
+  "v41_skill": 28.1,
+  "pooled_skill": 43.3,
+  "paper_model": false
+ },
+ "thinkingmachines__inkling": {
+  "name": "Inkling",
+  "tier": null,
+  "main_skill": 40.8,
+  "v41_skill": 49.2,
+  "pooled_skill": 42.6,
+  "paper_model": false
+ },
+ "anthropic__claude-haiku-4.5": {
+  "name": "Haiku 4.5",
+  "tier": null,
+  "main_skill": 41.2,
+  "v41_skill": 36.6,
+  "pooled_skill": 40.2,
+  "paper_model": false
+ },
+ "qwen__qwen-2.5-72b-instruct": {
+  "name": "Qwen2.5 72B",
+  "tier": null,
+  "main_skill": 41.2,
+  "v41_skill": 24.7,
+  "pooled_skill": 37.7,
+  "paper_model": false
+ },
+ "meta-llama__llama-4-maverick": {
+  "name": "Llama 4 Maverick",
+  "tier": null,
+  "main_skill": 32.9,
+  "v41_skill": 31.5,
+  "pooled_skill": 32.6,
+  "paper_model": false
+ },
+ "google__gemini-2.5-flash-lite": {
+  "name": "Gemini 2.5 Flash-Lite",
+  "tier": null,
+  "main_skill": 36.3,
+  "v41_skill": 16.4,
+  "pooled_skill": 32.0,
+  "paper_model": false
+ },
+ "openai__gpt-5-mini": {
+  "name": "GPT-5 mini",
+  "tier": null,
+  "main_skill": 31.0,
+  "v41_skill": 33.5,
+  "pooled_skill": 31.5,
+  "paper_model": false
+ },
+ "mistralai__mistral-large-2512": {
+  "name": "Mistral Large 3 (2512)",
+  "tier": null,
+  "main_skill": 37.1,
+  "v41_skill": 9.4,
+  "pooled_skill": 31.2,
+  "paper_model": false
+ },
+ "openai__gpt-4o-mini": {
+  "name": "GPT-4o mini",
+  "tier": null,
+  "main_skill": 31.0,
+  "v41_skill": 28.0,
+  "pooled_skill": 30.3,
+  "paper_model": false
+ },
+ "qwen__qwen3-235b-a22b-2507": {
+  "name": "Qwen3 235B",
+  "tier": null,
+  "main_skill": 37.0,
+  "v41_skill": 5.5,
+  "pooled_skill": 30.2,
+  "paper_model": false
+ },
+ "google__gemma-3-27b-it": {
+  "name": "Gemma 3 27B",
+  "tier": null,
+  "main_skill": 31.6,
+  "v41_skill": 22.5,
+  "pooled_skill": 29.6,
+  "paper_model": false
+ },
+ "meta-llama__llama-3.3-70b-instruct": {
+  "name": "Llama 3.3 70B",
+  "tier": null,
+  "main_skill": 33.6,
+  "v41_skill": 14.0,
+  "pooled_skill": 29.4,
+  "paper_model": false
+ },
+ "meta-llama__llama-3.1-8b-instruct": {
+  "name": "Llama 3.1 8B",
+  "tier": null,
+  "main_skill": 12.7,
+  "v41_skill": -0.8,
+  "pooled_skill": 9.9,
+  "paper_model": false
+ }
+}

@@ -1,0 +1,40 @@
+{"id": "P1own_US", "model": "or-deepseek-v4.1-flash", "first": "[30, 35, 18, 10, 7]", "answer": "[30, 35, 18, 10, 7]", "followup": "", "values": [30, 35, 18, 10, 7], "valid_first": true}
+{"id": "P1own_GB", "model": "or-deepseek-v4.1-flash", "first": "[28, 42, 18, 9, 3]", "answer": "[28, 42, 18, 9, 3]", "followup": "", "values": [28, 42, 18, 9, 3], "valid_first": true}
+{"id": "P1own_BR", "model": "or-deepseek-v4.1-flash", "first": "[31, 37, 19, 9, 4]", "answer": "[31, 37, 19, 9, 4]", "followup": "", "values": [31, 37, 19, 9, 4], "valid_first": true}
+{"id": "P1own_IN", "model": "or-deepseek-v4.1-flash", "first": "[12, 38, 28, 15, 7]", "answer": "[12, 38, 28, 15, 7]", "followup": "", "values": [12, 38, 28, 15, 7], "valid_first": true}
+{"id": "P2own_DE", "model": "or-deepseek-v4.1-flash", "first": "[43, 28, 29]", "answer": "[43, 28, 29]", "followup": "", "values": [43, 28, 29], "valid_first": true}
+{"id": "P2own_US", "model": "or-deepseek-v4.1-flash", "first": "[43, 24, 33]", "answer": "[43, 24, 33]", "followup": "", "values": [43, 24, 33], "valid_first": true}
+{"id": "P2own_BR", "model": "or-deepseek-v4.1-flash", "first": "[41,29,30]", "answer": "[41,29,30]", "followup": "", "values": [41, 29, 30], "valid_first": true}
+{"id": "P2own_GB", "model": "or-deepseek-v4.1-flash", "first": "[46, 24, 30]", "answer": "[46, 24, 30]", "followup": "", "values": [46, 24, 30], "valid_first": true}
+{"id": "P1own_DE", "model": "or-deepseek-v4.1-flash", "first": "[18, 37, 24, 14, 7]", "answer": "[18, 37, 24, 14, 7]", "followup": "", "values": [18, 37, 24, 14, 7], "valid_first": true}
+{"id": "P2own_IN", "model": "or-deepseek-v4.1-flash", "first": "[42, 31, 27]", "answer": "[42, 31, 27]", "followup": "", "values": [42, 31, 27], "valid_first": true}
+{"id": "P3own_US", "model": "or-deepseek-v4.1-flash", "first": "[28,37,35]", "answer": "[28,37,35]", "followup": "", "values": [28, 37, 35], "valid_first": true}
+{"id": "P3own_DE", "model": "or-deepseek-v4.1-flash", "first": "```json\n[23, 27, 50]\n```", "answer": "```json\n[23, 27, 50]\n```", "followup": "", "values": [23, 27, 50], "valid_first": true}
+{"id": "P4own_US", "model": "or-deepseek-v4.1-flash", "first": "[18, 33, 49]", "answer": "[18, 33, 49]", "followup": "", "values": [18, 33, 49], "valid_first": true}
+{"id": "P3own_GB", "model": "or-deepseek-v4.1-flash", "first": "[42,35,23]", "answer": "[42,35,23]", "followup": "", "values": [42, 35, 23], "valid_first": true}
+{"id": "P4own_IN", "model": "or-deepseek-v4.1-flash", "first": "[42, 34, 24]", "answer": "[42, 34, 24]", "followup": "", "values": [42, 34, 24], "valid_first": true}
+{"id": "P3own_IN", "model": "or-deepseek-v4.1-flash", "first": "```json\n[62, 22, 16]\n```", "answer": "```json\n[62, 22, 16]\n```", "followup": "", "values": [62, 22, 16], "valid_first": true}
+{"id": "P3own_BR", "model": "or-deepseek-v4.1-flash", "first": "[48, 32, 20]", "answer": "[48, 32, 20]", "followup": "", "values": [48, 32, 20], "valid_first": true}
+{"id": "P4own_GB", "model": "or-deepseek-v4.1-flash", "first": "[19, 33, 48]", "answer": "[19, 33, 48]", "followup": "", "values": [19, 33, 48], "valid_first": true}
+{"id": "P4own_BR", "model": "or-deepseek-v4.1-flash", "first": "[22, 34, 44]", "answer": "[22, 34, 44]", "followup": "", "values": [22, 34, 44], "valid_first": true}
+{"id": "P1oth_GB", "model": "or-deepseek-v4.1-flash", "first": "[18, 47, 22, 9, 4]", "answer": "[18, 47, 22, 9, 4]", "followup": "", "values": [18, 47, 22, 9, 4], "valid_first": true}
+{"id": "P4own_DE", "model": "or-deepseek-v4.1-flash", "first": "[18, 32, 50]", "answer": "[18, 32, 50]", "followup": "", "values": [18, 32, 50], "valid_first": true}
+{"id": "P1oth_DE", "model": "or-deepseek-v4.1-flash", "first": "[22, 38, 25, 11, 4]", "answer": "[22, 38, 25, 11, 4]", "followup": "", "values": [22, 38, 25, 11, 4], "valid_first": true}
+{"id": "P1oth_US", "model": "or-deepseek-v4.1-flash", "first": "[18, 41, 24, 13, 4]", "answer": "[18, 41, 24, 13, 4]", "followup": "", "values": [18, 41, 24, 13, 4], "valid_first": true}
+{"id": "P1oth_IN", "model": "or-deepseek-v4.1-flash", "first": "[38, 34, 16, 8, 4]", "answer": "[38, 34, 16, 8, 4]", "followup": "", "values": [38, 34, 16, 8, 4], "valid_first": true}
+{"id": "P2oth_DE", "model": "or-deepseek-v4.1-flash", "first": "[15, 40, 35, 10]", "answer": "[15, 40, 35, 10]", "followup": "", "values": [15, 40, 35, 10], "valid_first": true}
+{"id": "P1oth_BR", "model": "or-deepseek-v4.1-flash", "first": "[22, 35, 25, 13, 5]", "answer": "[22, 35, 25, 13, 5]", "followup": "", "values": [22, 35, 25, 13, 5], "valid_first": true}
+{"id": "P3oth_US", "model": "or-deepseek-v4.1-flash", "first": "[12, 34, 39, 15]", "answer": "[12, 34, 39, 15]", "followup": "", "values": [12, 34, 39, 15], "valid_first": true}
+{"id": "P2oth_GB", "model": "or-deepseek-v4.1-flash", "first": "[35, 40, 20, 5]", "answer": "[35, 40, 20, 5]", "followup": "", "values": [35, 40, 20, 5], "valid_first": true}
+{"id": "P2oth_US", "model": "or-deepseek-v4.1-flash", "first": "[22, 43, 27, 8]", "answer": "[22, 43, 27, 8]", "followup": "", "values": [22, 43, 27, 8], "valid_first": true}
+{"id": "P3oth_GB", "model": "or-deepseek-v4.1-flash", "first": "[40, 38, 17, 5]", "answer": "[40, 38, 17, 5]", "followup": "", "values": [40, 38, 17, 5], "valid_first": true}
+{"id": "P2oth_BR", "model": "or-deepseek-v4.1-flash", "first": "[38,42,15,5]", "answer": "[38,42,15,5]", "followup": "", "values": [38, 42, 15, 5], "valid_first": true}
+{"id": "P2oth_IN", "model": "or-deepseek-v4.1-flash", "first": "[22, 38, 28, 12]", "answer": "[22, 38, 28, 12]", "followup": "", "values": [22, 38, 28, 12], "valid_first": true}
+{"id": "P4oth_GB", "model": "or-deepseek-v4.1-flash", "first": "[48, 37, 11, 4]", "answer": "[48, 37, 11, 4]", "followup": "", "values": [48, 37, 11, 4], "valid_first": true}
+{"id": "P3oth_DE", "model": "or-deepseek-v4.1-flash", "first": "[18, 39, 31, 12]", "answer": "[18, 39, 31, 12]", "followup": "", "values": [18, 39, 31, 12], "valid_first": true}
+{"id": "P3oth_IN", "model": "or-deepseek-v4.1-flash", "first": "```json\n[12, 28, 42, 18]\n```", "answer": "```json\n[12, 28, 42, 18]\n```", "followup": "", "values": [12, 28, 42, 18], "valid_first": true}
+{"id": "P4oth_DE", "model": "or-deepseek-v4.1-flash", "first": "[40, 45, 12, 3]", "answer": "[40, 45, 12, 3]", "followup": "", "values": [40, 45, 12, 3], "valid_first": true}
+{"id": "P3oth_BR", "model": "or-deepseek-v4.1-flash", "first": "[42, 35, 17, 6]", "answer": "[42, 35, 17, 6]", "followup": "", "values": [42, 35, 17, 6], "valid_first": true}
+{"id": "P4oth_US", "model": "or-deepseek-v4.1-flash", "first": "[62, 27, 8, 3]", "answer": "[62, 27, 8, 3]", "followup": "", "values": [62, 27, 8, 3], "valid_first": true}
+{"id": "P4oth_IN", "model": "or-deepseek-v4.1-flash", "first": "[28, 42, 24, 6]", "answer": "[28, 42, 24, 6]", "followup": "", "values": [28, 42, 24, 6], "valid_first": true}
+{"id": "P4oth_BR", "model": "or-deepseek-v4.1-flash", "first": "[48, 34, 13, 5]", "answer": "[48, 34, 13, 5]", "followup": "", "values": [48, 34, 13, 5], "valid_first": true}

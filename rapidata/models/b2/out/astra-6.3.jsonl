@@ -1,0 +1,40 @@
+{"id": "P1own_US", "model": "astra-6.3", "first": "[30, 27, 18, 14, 11]", "answer": "[30, 27, 18, 14, 11]", "followup": "", "values": [30, 27, 18, 14, 11], "valid_first": true}
+{"id": "P1own_GB", "model": "astra-6.3", "first": "[24, 28, 21, 16, 11]", "answer": "[24, 28, 21, 16, 11]", "followup": "", "values": [24, 28, 21, 16, 11], "valid_first": true}
+{"id": "P2own_DE", "model": "astra-6.3", "first": "[57, 23, 20]", "answer": "[57, 23, 20]", "followup": "", "values": [57, 23, 20], "valid_first": true}
+{"id": "P2own_GB", "model": "astra-6.3", "first": "[56, 24, 20]", "answer": "[56, 24, 20]", "followup": "", "values": [56, 24, 20], "valid_first": true}
+{"id": "P2own_US", "model": "astra-6.3", "first": "[58, 22, 20]", "answer": "[58, 22, 20]", "followup": "", "values": [58, 22, 20], "valid_first": true}
+{"id": "P2own_IN", "model": "astra-6.3", "first": "[46, 19, 35]", "answer": "[46, 19, 35]", "followup": "", "values": [46, 19, 35], "valid_first": true}
+{"id": "P1own_DE", "model": "astra-6.3", "first": "[29, 34, 19, 11, 7]", "answer": "[29, 34, 19, 11, 7]", "followup": "", "values": [29, 34, 19, 11, 7], "valid_first": true}
+{"id": "P1own_BR", "model": "astra-6.3", "first": "[18, 24, 21, 19, 18]", "answer": "[18, 24, 21, 19, 18]", "followup": "", "values": [18, 24, 21, 19, 18], "valid_first": true}
+{"id": "P2own_BR", "model": "astra-6.3", "first": "[56, 19, 25]", "answer": "[56, 19, 25]", "followup": "", "values": [56, 19, 25], "valid_first": true}
+{"id": "P1own_IN", "model": "astra-6.3", "first": "[16, 24, 25, 21, 14]", "answer": "[16, 24, 25, 21, 14]", "followup": "", "values": [16, 24, 25, 21, 14], "valid_first": true}
+{"id": "P3own_US", "model": "astra-6.3", "first": "[48, 29, 23]", "answer": "[48, 29, 23]", "followup": "", "values": [48, 29, 23], "valid_first": true}
+{"id": "P3own_GB", "model": "astra-6.3", "first": "[48, 30, 22]", "answer": "[48, 30, 22]", "followup": "", "values": [48, 30, 22], "valid_first": true}
+{"id": "P3own_BR", "model": "astra-6.3", "first": "[62, 23, 15]", "answer": "[62, 23, 15]", "followup": "", "values": [62, 23, 15], "valid_first": true}
+{"id": "P3own_IN", "model": "astra-6.3", "first": "[72, 16, 12]", "answer": "[72, 16, 12]", "followup": "", "values": [72, 16, 12], "valid_first": true}
+{"id": "P4own_US", "model": "astra-6.3", "first": "[22, 29, 49]", "answer": "[22, 29, 49]", "followup": "", "values": [22, 29, 49], "valid_first": true}
+{"id": "P3own_DE", "model": "astra-6.3", "first": "[43, 29, 28]", "answer": "[43, 29, 28]", "followup": "", "values": [43, 29, 28], "valid_first": true}
+{"id": "P4own_GB", "model": "astra-6.3", "first": "[23, 29, 48]", "answer": "[23, 29, 48]", "followup": "", "values": [23, 29, 48], "valid_first": true}
+{"id": "P4own_DE", "model": "astra-6.3", "first": "[19, 30, 51]", "answer": "[19, 30, 51]", "followup": "", "values": [19, 30, 51], "valid_first": true}
+{"id": "P4own_BR", "model": "astra-6.3", "first": "[46, 27, 27]", "answer": "[46, 27, 27]", "followup": "", "values": [46, 27, 27], "valid_first": true}
+{"id": "P4own_IN", "model": "astra-6.3", "first": "[64,22,14]", "answer": "[64,22,14]", "followup": "", "values": [64, 22, 14], "valid_first": true}
+{"id": "P1oth_US", "model": "astra-6.3", "first": "[17, 31, 25, 17, 10]", "answer": "[17, 31, 25, 17, 10]", "followup": "", "values": [17, 31, 25, 17, 10], "valid_first": true}
+{"id": "P1oth_GB", "model": "astra-6.3", "first": "[22, 35, 23, 13, 7]", "answer": "[22, 35, 23, 13, 7]", "followup": "", "values": [22, 35, 23, 13, 7], "valid_first": true}
+{"id": "P1oth_DE", "model": "astra-6.3", "first": "[23, 35, 23, 13, 6]", "answer": "[23, 35, 23, 13, 6]", "followup": "", "values": [23, 35, 23, 13, 6], "valid_first": true}
+{"id": "P1oth_IN", "model": "astra-6.3", "first": "[14, 25, 26, 21, 14]", "answer": "[14, 25, 26, 21, 14]", "followup": "", "values": [14, 25, 26, 21, 14], "valid_first": true}
+{"id": "P1oth_BR", "model": "astra-6.3", "first": "[14, 23, 25, 22, 16]", "answer": "[14, 23, 25, 22, 16]", "followup": "", "values": [14, 23, 25, 22, 16], "valid_first": true}
+{"id": "P2oth_US", "model": "astra-6.3", "first": "[17, 39, 34, 10]", "answer": "[17, 39, 34, 10]", "followup": "", "values": [17, 39, 34, 10], "valid_first": true}
+{"id": "P2oth_BR", "model": "astra-6.3", "first": "[22, 39, 29, 10]", "answer": "[22, 39, 29, 10]", "followup": "", "values": [22, 39, 29, 10], "valid_first": true}
+{"id": "P2oth_GB", "model": "astra-6.3", "first": "[14, 36, 38, 12]", "answer": "[14, 36, 38, 12]", "followup": "", "values": [14, 36, 38, 12], "valid_first": true}
+{"id": "P2oth_DE", "model": "astra-6.3", "first": "[14, 37, 38, 11]", "answer": "[14, 37, 38, 11]", "followup": "", "values": [14, 37, 38, 11], "valid_first": true}
+{"id": "P2oth_IN", "model": "astra-6.3", "first": "[22, 39, 29, 10]", "answer": "[22, 39, 29, 10]", "followup": "", "values": [22, 39, 29, 10], "valid_first": true}
+{"id": "P3oth_US", "model": "astra-6.3", "first": "[14, 35, 37, 14]", "answer": "[14, 35, 37, 14]", "followup": "", "values": [14, 35, 37, 14], "valid_first": true}
+{"id": "P3oth_GB", "model": "astra-6.3", "first": "[18, 37, 33, 12]", "answer": "[18, 37, 33, 12]", "followup": "", "values": [18, 37, 33, 12], "valid_first": true}
+{"id": "P3oth_DE", "model": "astra-6.3", "first": "[19, 42, 30, 9]", "answer": "[19, 42, 30, 9]", "followup": "", "values": [19, 42, 30, 9], "valid_first": true}
+{"id": "P3oth_IN", "model": "astra-6.3", "first": "[10, 24, 42, 24]", "answer": "[10, 24, 42, 24]", "followup": "", "values": [10, 24, 42, 24], "valid_first": true}
+{"id": "P4oth_US", "model": "astra-6.3", "first": "[42, 43, 12, 3]", "answer": "[42, 43, 12, 3]", "followup": "", "values": [42, 43, 12, 3], "valid_first": true}
+{"id": "P3oth_BR", "model": "astra-6.3", "first": "[12, 29, 39, 20]", "answer": "[12, 29, 39, 20]", "followup": "", "values": [12, 29, 39, 20], "valid_first": true}
+{"id": "P4oth_DE", "model": "astra-6.3", "first": "[35, 46, 16, 3]", "answer": "[35, 46, 16, 3]", "followup": "", "values": [35, 46, 16, 3], "valid_first": true}
+{"id": "P4oth_GB", "model": "astra-6.3", "first": "[37, 46, 14, 3]", "answer": "[37, 46, 14, 3]", "followup": "", "values": [37, 46, 14, 3], "valid_first": true}
+{"id": "P4oth_BR", "model": "astra-6.3", "first": "[16, 35, 37, 12]", "answer": "[16, 35, 37, 12]", "followup": "", "values": [16, 35, 37, 12], "valid_first": true}
+{"id": "P4oth_IN", "model": "astra-6.3", "first": "[9, 24, 44, 23]", "answer": "[9, 24, 44, 23]", "followup": "", "values": [9, 24, 44, 23], "valid_first": true}

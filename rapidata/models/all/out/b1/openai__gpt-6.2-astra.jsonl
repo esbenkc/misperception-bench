@@ -1,0 +1,150 @@
+{"id": "q02_DE", "model": "openai/gpt-6.2-astra", "first": "[18, 64, 16, 2]", "answer": "[18, 64, 16, 2]", "followup": "", "values": [18, 64, 16, 2], "valid_first": true}
+{"id": "q01_US", "model": "openai/gpt-6.2-astra", "first": "[7, 51, 33, 9]", "answer": "[7, 51, 33, 9]", "followup": "", "values": [7, 51, 33, 9], "valid_first": true}
+{"id": "q01_GB", "model": "openai/gpt-6.2-astra", "first": "[5, 44, 42, 9]", "answer": "[5, 44, 42, 9]", "followup": "", "values": [5, 44, 42, 9], "valid_first": true}
+{"id": "q02_GB", "model": "openai/gpt-6.2-astra", "first": "[8, 55, 31, 6]", "answer": "[8, 55, 31, 6]", "followup": "", "values": [8, 55, 31, 6], "valid_first": true}
+{"id": "q01_IN", "model": "openai/gpt-6.2-astra", "first": "[37, 39, 18, 6]", "answer": "[37, 39, 18, 6]", "followup": "", "values": [37, 39, 18, 6], "valid_first": true}
+{"id": "q01_DE", "model": "openai/gpt-6.2-astra", "first": "[2, 22, 65, 11]", "answer": "[2, 22, 65, 11]", "followup": "", "values": [2, 22, 65, 11], "valid_first": true}
+{"id": "q02_US", "model": "openai/gpt-6.2-astra", "first": "[8, 51, 33, 8]", "answer": "[8, 51, 33, 8]", "followup": "", "values": [8, 51, 33, 8], "valid_first": true}
+{"id": "q01_BR", "model": "openai/gpt-6.2-astra", "first": "[19, 52, 23, 6]", "answer": "[19, 52, 23, 6]", "followup": "", "values": [19, 52, 23, 6], "valid_first": true}
+{"id": "q02_IN", "model": "openai/gpt-6.2-astra", "first": "[5, 21, 49, 25]", "answer": "[5, 21, 49, 25]", "followup": "", "values": [5, 21, 49, 25], "valid_first": true}
+{"id": "q02_BR", "model": "openai/gpt-6.2-astra", "first": "[5, 36, 43, 16]", "answer": "[5, 36, 43, 16]", "followup": "", "values": [5, 36, 43, 16], "valid_first": true}
+{"id": "q04_DE", "model": "openai/gpt-6.2-astra", "first": "[1, 3, 12, 84]", "answer": "[1, 3, 12, 84]", "followup": "", "values": [1, 3, 12, 84], "valid_first": true}
+{"id": "q03_IN", "model": "openai/gpt-6.2-astra", "first": "[12,58,25,5]", "answer": "[12,58,25,5]", "followup": "", "values": [12, 58, 25, 5], "valid_first": true}
+{"id": "q04_GB", "model": "openai/gpt-6.2-astra", "first": "[1, 3, 12, 84]", "answer": "[1, 3, 12, 84]", "followup": "", "values": [1, 3, 12, 84], "valid_first": true}
+{"id": "q04_US", "model": "openai/gpt-6.2-astra", "first": "[1, 3, 14, 82]", "answer": "[1, 3, 14, 82]", "followup": "", "values": [1, 3, 14, 82], "valid_first": true}
+{"id": "q03_BR", "model": "openai/gpt-6.2-astra", "first": "[4, 12, 29, 55]", "answer": "[4, 12, 29, 55]", "followup": "", "values": [4, 12, 29, 55], "valid_first": true}
+{"id": "q03_US", "model": "openai/gpt-6.2-astra", "first": "[4, 16, 43, 37]", "answer": "[4, 16, 43, 37]", "followup": "", "values": [4, 16, 43, 37], "valid_first": true}
+{"id": "q03_GB", "model": "openai/gpt-6.2-astra", "first": "[3, 12, 37, 48]", "answer": "[3, 12, 37, 48]", "followup": "", "values": [3, 12, 37, 48], "valid_first": true}
+{"id": "q03_DE", "model": "openai/gpt-6.2-astra", "first": "[3, 14, 42, 41]", "answer": "[3, 14, 42, 41]", "followup": "", "values": [3, 14, 42, 41], "valid_first": true}
+{"id": "q05_US", "model": "openai/gpt-6.2-astra", "first": "[38,40,16,6]", "answer": "[38,40,16,6]", "followup": "", "values": [38, 40, 16, 6], "valid_first": true}
+{"id": "q04_BR", "model": "openai/gpt-6.2-astra", "first": "[2, 7, 24, 67]", "answer": "[2, 7, 24, 67]", "followup": "", "values": [2, 7, 24, 67], "valid_first": true}
+{"id": "q05_GB", "model": "openai/gpt-6.2-astra", "first": "[25,46,23,6]", "answer": "[25,46,23,6]", "followup": "", "values": [25, 46, 23, 6], "valid_first": true}
+{"id": "q04_IN", "model": "openai/gpt-6.2-astra", "first": "[4,16,52,28]", "answer": "[4,16,52,28]", "followup": "", "values": [4, 16, 52, 28], "valid_first": true}
+{"id": "q05_BR", "model": "openai/gpt-6.2-astra", "first": "[12, 45, 31, 12]", "answer": "[12, 45, 31, 12]", "followup": "", "values": [12, 45, 31, 12], "valid_first": true}
+{"id": "q05_IN", "model": "openai/gpt-6.2-astra", "first": "[15, 30, 32, 23]", "answer": "[15, 30, 32, 23]", "followup": "", "values": [15, 30, 32, 23], "valid_first": true}
+{"id": "q06_US", "model": "openai/gpt-6.2-astra", "first": "[27, 43, 22, 8]", "answer": "[27, 43, 22, 8]", "followup": "", "values": [27, 43, 22, 8], "valid_first": true}
+{"id": "q05_DE", "model": "openai/gpt-6.2-astra", "first": "[17, 63, 17, 3]", "answer": "[17, 63, 17, 3]", "followup": "", "values": [17, 63, 17, 3], "valid_first": true}
+{"id": "q06_DE", "model": "openai/gpt-6.2-astra", "first": "[53, 33, 11, 3]", "answer": "[53, 33, 11, 3]", "followup": "", "values": [53, 33, 11, 3], "valid_first": true}
+{"id": "q06_GB", "model": "openai/gpt-6.2-astra", "first": "[20, 49, 23, 8]", "answer": "[20, 49, 23, 8]", "followup": "", "values": [20, 49, 23, 8], "valid_first": true}
+{"id": "q06_BR", "model": "openai/gpt-6.2-astra", "first": "[9, 34, 37, 20]", "answer": "[9, 34, 37, 20]", "followup": "", "values": [9, 34, 37, 20], "valid_first": true}
+{"id": "q07_US", "model": "openai/gpt-6.2-astra", "first": "[5, 24, 59, 12]", "answer": "[5, 24, 59, 12]", "followup": "", "values": [5, 24, 59, 12], "valid_first": true}
+{"id": "q07_DE", "model": "openai/gpt-6.2-astra", "first": "[3, 19, 62, 16]", "answer": "[3, 19, 62, 16]", "followup": "", "values": [3, 19, 62, 16], "valid_first": true}
+{"id": "q06_IN", "model": "openai/gpt-6.2-astra", "first": "[13, 37, 30, 20]", "answer": "[13, 37, 30, 20]", "followup": "", "values": [13, 37, 30, 20], "valid_first": true}
+{"id": "q07_GB", "model": "openai/gpt-6.2-astra", "first": "[3, 19, 64, 14]", "answer": "[3, 19, 64, 14]", "followup": "", "values": [3, 19, 64, 14], "valid_first": true}
+{"id": "q07_IN", "model": "openai/gpt-6.2-astra", "first": "[27,48,21,4]", "answer": "[27,48,21,4]", "followup": "", "values": [27, 48, 21, 4], "valid_first": true}
+{"id": "q07_BR", "model": "openai/gpt-6.2-astra", "first": "[6, 28, 56, 10]", "answer": "[6, 28, 56, 10]", "followup": "", "values": [6, 28, 56, 10], "valid_first": true}
+{"id": "q08_GB", "model": "openai/gpt-6.2-astra", "first": "[2, 8, 36, 54]", "answer": "[2, 8, 36, 54]", "followup": "", "values": [2, 8, 36, 54], "valid_first": true}
+{"id": "q08_IN", "model": "openai/gpt-6.2-astra", "first": "[27, 51, 18, 4]", "answer": "[27, 51, 18, 4]", "followup": "", "values": [27, 51, 18, 4], "valid_first": true}
+{"id": "q09_US", "model": "openai/gpt-6.2-astra", "first": "[12, 51, 34, 3]", "answer": "[12, 51, 34, 3]", "followup": "", "values": [12, 51, 34, 3], "valid_first": true}
+{"id": "q08_US", "model": "openai/gpt-6.2-astra", "first": "[3, 16, 60, 21]", "answer": "[3, 16, 60, 21]", "followup": "", "values": [3, 16, 60, 21], "valid_first": true}
+{"id": "q09_DE", "model": "openai/gpt-6.2-astra", "first": "[56, 39, 4, 1]", "answer": "[56, 39, 4, 1]", "followup": "", "values": [56, 39, 4, 1], "valid_first": true}
+{"id": "q09_GB", "model": "openai/gpt-6.2-astra", "first": "[24, 51, 23, 2]", "answer": "[24, 51, 23, 2]", "followup": "", "values": [24, 51, 23, 2], "valid_first": true}
+{"id": "q09_BR", "model": "openai/gpt-6.2-astra", "first": "[13, 40, 36, 11]", "answer": "[13, 40, 36, 11]", "followup": "", "values": [13, 40, 36, 11], "valid_first": true}
+{"id": "q10_US", "model": "openai/gpt-6.2-astra", "first": "[6, 36, 34, 24]", "answer": "[6, 36, 34, 24]", "followup": "", "values": [6, 36, 34, 24], "valid_first": true}
+{"id": "q09_IN", "model": "openai/gpt-6.2-astra", "first": "[6, 40, 44, 10]", "answer": "[6, 40, 44, 10]", "followup": "", "values": [6, 40, 44, 10], "valid_first": true}
+{"id": "q10_GB", "model": "openai/gpt-6.2-astra", "first": "[6, 42, 34, 18]", "answer": "[6, 42, 34, 18]", "followup": "", "values": [6, 42, 34, 18], "valid_first": true}
+{"id": "q10_BR", "model": "openai/gpt-6.2-astra", "first": "[4, 19, 43, 34]", "answer": "[4, 19, 43, 34]", "followup": "", "values": [4, 19, 43, 34], "valid_first": true}
+{"id": "q08_BR", "model": "openai/gpt-6.2-astra", "first": "[9, 33, 48, 10]", "answer": "[9, 33, 48, 10]", "followup": "", "values": [9, 33, 48, 10], "valid_first": true}
+{"id": "q10_DE", "model": "openai/gpt-6.2-astra", "first": "[12, 43, 30, 15]", "answer": "[12, 43, 30, 15]", "followup": "", "values": [12, 43, 30, 15], "valid_first": true}
+{"id": "q10_IN", "model": "openai/gpt-6.2-astra", "first": "[12, 32, 36, 20]", "answer": "[12, 32, 36, 20]", "followup": "", "values": [12, 32, 36, 20], "valid_first": true}
+{"id": "q11_US", "model": "openai/gpt-6.2-astra", "first": "[8, 37, 47, 8]", "answer": "[8, 37, 47, 8]", "followup": "", "values": [8, 37, 47, 8], "valid_first": true}
+{"id": "q11_GB", "model": "openai/gpt-6.2-astra", "first": "[5, 27, 50, 18]", "answer": "[5, 27, 50, 18]", "followup": "", "values": [5, 27, 50, 18], "valid_first": true}
+{"id": "q11_IN", "model": "openai/gpt-6.2-astra", "first": "[26,52,17,5]", "answer": "[26,52,17,5]", "followup": "", "values": [26, 52, 17, 5], "valid_first": true}
+{"id": "q11_BR", "model": "openai/gpt-6.2-astra", "first": "[26,52,18,4]", "answer": "[26,52,18,4]", "followup": "", "values": [26, 52, 18, 4], "valid_first": true}
+{"id": "q08_DE", "model": "openai/gpt-6.2-astra", "first": "[2, 7, 31, 60]", "answer": "[2, 7, 31, 60]", "followup": "", "values": [2, 7, 31, 60], "valid_first": true}
+{"id": "q11_DE", "model": "openai/gpt-6.2-astra", "first": "[4, 24, 59, 13]", "answer": "[4, 24, 59, 13]", "followup": "", "values": [4, 24, 59, 13], "valid_first": true}
+{"id": "q12_GB", "model": "openai/gpt-6.2-astra", "first": "[6, 18, 41, 35]", "answer": "[6, 18, 41, 35]", "followup": "", "values": [6, 18, 41, 35], "valid_first": true}
+{"id": "q12_US", "model": "openai/gpt-6.2-astra", "first": "[6, 18, 39, 37]", "answer": "[6, 18, 39, 37]", "followup": "", "values": [6, 18, 39, 37], "valid_first": true}
+{"id": "q12_DE", "model": "openai/gpt-6.2-astra", "first": "[4, 16, 42, 38]", "answer": "[4, 16, 42, 38]", "followup": "", "values": [4, 16, 42, 38], "valid_first": true}
+{"id": "q12_BR", "model": "openai/gpt-6.2-astra", "first": "[55, 26, 13, 6]", "answer": "[55, 26, 13, 6]", "followup": "", "values": [55, 26, 13, 6], "valid_first": true}
+{"id": "q13_US", "model": "openai/gpt-6.2-astra", "first": "[49, 39, 9, 3]", "answer": "[49, 39, 9, 3]", "followup": "", "values": [49, 39, 9, 3], "valid_first": true}
+{"id": "q13_IN", "model": "openai/gpt-6.2-astra", "first": "[36, 44, 16, 4]", "answer": "[36, 44, 16, 4]", "followup": "", "values": [36, 44, 16, 4], "valid_first": true}
+{"id": "q13_GB", "model": "openai/gpt-6.2-astra", "first": "[19, 44, 33, 4]", "answer": "[19, 44, 33, 4]", "followup": "", "values": [19, 44, 33, 4], "valid_first": true}
+{"id": "q12_IN", "model": "openai/gpt-6.2-astra", "first": "[61, 23, 11, 5]", "answer": "[61, 23, 11, 5]", "followup": "", "values": [61, 23, 11, 5], "valid_first": true}
+{"id": "q13_DE", "model": "openai/gpt-6.2-astra", "first": "[9, 35, 51, 5]", "answer": "[9, 35, 51, 5]", "followup": "", "values": [9, 35, 51, 5], "valid_first": true}
+{"id": "q13_BR", "model": "openai/gpt-6.2-astra", "first": "[12, 23, 29, 36]", "answer": "[12, 23, 29, 36]", "followup": "", "values": [12, 23, 29, 36], "valid_first": true}
+{"id": "q14_US", "model": "openai/gpt-6.2-astra", "first": "[57, 28, 12, 3]", "answer": "[57, 28, 12, 3]", "followup": "", "values": [57, 28, 12, 3], "valid_first": true}
+{"id": "q14_DE", "model": "openai/gpt-6.2-astra", "first": "[64, 25, 9, 2]", "answer": "[64, 25, 9, 2]", "followup": "", "values": [64, 25, 9, 2], "valid_first": true}
+{"id": "q14_BR", "model": "openai/gpt-6.2-astra", "first": "[8, 24, 42, 26]", "answer": "[8, 24, 42, 26]", "followup": "", "values": [8, 24, 42, 26], "valid_first": true}
+{"id": "q14_IN", "model": "openai/gpt-6.2-astra", "first": "[3,7,20,70]", "answer": "[3,7,20,70]", "followup": "", "values": [3, 7, 20, 70], "valid_first": true}
+{"id": "q15_DE", "model": "openai/gpt-6.2-astra", "first": "[7, 28, 46, 19]", "answer": "[7, 28, 46, 19]", "followup": "", "values": [7, 28, 46, 19], "valid_first": true}
+{"id": "q15_US", "model": "openai/gpt-6.2-astra", "first": "[12, 35, 34, 19]", "answer": "[12, 35, 34, 19]", "followup": "", "values": [12, 35, 34, 19], "valid_first": true}
+{"id": "q15_GB", "model": "openai/gpt-6.2-astra", "first": "[16, 44, 29, 11]", "answer": "[16, 44, 29, 11]", "followup": "", "values": [16, 44, 29, 11], "valid_first": true}
+{"id": "q15_BR", "model": "openai/gpt-6.2-astra", "first": "[9, 28, 41, 22]", "answer": "[9, 28, 41, 22]", "followup": "", "values": [9, 28, 41, 22], "valid_first": true}
+{"id": "q14_GB", "model": "openai/gpt-6.2-astra", "first": "[66, 23, 9, 2]", "answer": "[66, 23, 9, 2]", "followup": "", "values": [66, 23, 9, 2], "valid_first": true}
+{"id": "q15_IN", "model": "openai/gpt-6.2-astra", "first": "[8, 23, 43, 26]", "answer": "[8, 23, 43, 26]", "followup": "", "values": [8, 23, 43, 26], "valid_first": true}
+{"id": "q16_GB", "model": "openai/gpt-6.2-astra", "first": "[5,17,40,38]", "answer": "[5,17,40,38]", "followup": "", "values": [5, 17, 40, 38], "valid_first": true}
+{"id": "q16_BR", "model": "openai/gpt-6.2-astra", "first": "[7, 24, 52, 17]", "answer": "[7, 24, 52, 17]", "followup": "", "values": [7, 24, 52, 17], "valid_first": true}
+{"id": "q16_DE", "model": "openai/gpt-6.2-astra", "first": "[4, 19, 52, 25]", "answer": "[4, 19, 52, 25]", "followup": "", "values": [4, 19, 52, 25], "valid_first": true}
+{"id": "q16_US", "model": "openai/gpt-6.2-astra", "first": "[6, 19, 43, 32]", "answer": "[6, 19, 43, 32]", "followup": "", "values": [6, 19, 43, 32], "valid_first": true}
+{"id": "q17_US", "model": "openai/gpt-6.2-astra", "first": "[2, 5, 88, 5]", "answer": "[2, 5, 88, 5]", "followup": "", "values": [2, 5, 88, 5], "valid_first": true}
+{"id": "q17_GB", "model": "openai/gpt-6.2-astra", "first": "[6, 89, 4, 1]", "answer": "[6, 89, 4, 1]", "followup": "", "values": [6, 89, 4, 1], "valid_first": true}
+{"id": "q16_IN", "model": "openai/gpt-6.2-astra", "first": "[16,53,26,5]", "answer": "[16,53,26,5]", "followup": "", "values": [16, 53, 26, 5], "valid_first": true}
+{"id": "q17_BR", "model": "openai/gpt-6.2-astra", "first": "[2, 5, 91, 2]", "answer": "[2, 5, 91, 2]", "followup": "", "values": [2, 5, 91, 2], "valid_first": true}
+{"id": "q18_US", "model": "openai/gpt-6.2-astra", "first": "[9, 33, 49, 9]", "answer": "[9, 33, 49, 9]", "followup": "", "values": [9, 33, 49, 9], "valid_first": true}
+{"id": "q18_GB", "model": "openai/gpt-6.2-astra", "first": "[27, 49, 21, 3]", "answer": "[27, 49, 21, 3]", "followup": "", "values": [27, 49, 21, 3], "valid_first": true}
+{"id": "q17_DE", "model": "openai/gpt-6.2-astra", "first": "[2, 95, 3, 0]", "answer": "[2, 95, 3, 0]", "followup": "", "values": [2, 95, 3, 0], "valid_first": true}
+{"id": "q17_IN", "model": "openai/gpt-6.2-astra", "first": "[1,2,4,93]", "answer": "[1,2,4,93]", "followup": "", "values": [1, 2, 4, 93], "valid_first": true}
+{"id": "q18_DE", "model": "openai/gpt-6.2-astra", "first": "[3, 23, 68, 6]", "answer": "[3, 23, 68, 6]", "followup": "", "values": [3, 23, 68, 6], "valid_first": true}
+{"id": "q18_BR", "model": "openai/gpt-6.2-astra", "first": "[7,18,34,41]", "answer": "[7,18,34,41]", "followup": "", "values": [7, 18, 34, 41], "valid_first": true}
+{"id": "q19_US", "model": "openai/gpt-6.2-astra", "first": "[7, 23, 32, 38]", "answer": "[7, 23, 32, 38]", "followup": "", "values": [7, 23, 32, 38], "valid_first": true}
+{"id": "q19_GB", "model": "openai/gpt-6.2-astra", "first": "[12, 37, 36, 15]", "answer": "[12, 37, 36, 15]", "followup": "", "values": [12, 37, 36, 15], "valid_first": true}
+{"id": "q19_DE", "model": "openai/gpt-6.2-astra", "first": "[7, 31, 46, 16]", "answer": "[7, 31, 46, 16]", "followup": "", "values": [7, 31, 46, 16], "valid_first": true}
+{"id": "q19_BR", "model": "openai/gpt-6.2-astra", "first": "[32, 43, 18, 7]", "answer": "[32, 43, 18, 7]", "followup": "", "values": [32, 43, 18, 7], "valid_first": true}
+{"id": "q20_GB", "model": "openai/gpt-6.2-astra", "first": "[12, 30, 48, 10]", "answer": "[12, 30, 48, 10]", "followup": "", "values": [12, 30, 48, 10], "valid_first": true}
+{"id": "q20_US", "model": "openai/gpt-6.2-astra", "first": "[5, 17, 42, 36]", "answer": "[5, 17, 42, 36]", "followup": "", "values": [5, 17, 42, 36], "valid_first": true}
+{"id": "q19_IN", "model": "openai/gpt-6.2-astra", "first": "[42, 37, 15, 6]", "answer": "[42, 37, 15, 6]", "followup": "", "values": [42, 37, 15, 6], "valid_first": true}
+{"id": "q18_IN", "model": "openai/gpt-6.2-astra", "first": "[12, 52, 32, 4]", "answer": "[12, 52, 32, 4]", "followup": "", "values": [12, 52, 32, 4], "valid_first": true}
+{"id": "q20_IN", "model": "openai/gpt-6.2-astra", "first": "[10, 27, 45, 18]", "answer": "[10, 27, 45, 18]", "followup": "", "values": [10, 27, 45, 18], "valid_first": true}
+{"id": "q20_BR", "model": "openai/gpt-6.2-astra", "first": "[19, 36, 30, 15]", "answer": "[19, 36, 30, 15]", "followup": "", "values": [19, 36, 30, 15], "valid_first": true}
+{"id": "q21_US", "model": "openai/gpt-6.2-astra", "first": "[43, 34, 16, 7]", "answer": "[43, 34, 16, 7]", "followup": "", "values": [43, 34, 16, 7], "valid_first": true}
+{"id": "q20_DE", "model": "openai/gpt-6.2-astra", "first": "[10, 36, 46, 8]", "answer": "[10, 36, 46, 8]", "followup": "", "values": [10, 36, 46, 8], "valid_first": true}
+{"id": "q21_GB", "model": "openai/gpt-6.2-astra", "first": "[54, 29, 12, 5]", "answer": "[54, 29, 12, 5]", "followup": "", "values": [54, 29, 12, 5], "valid_first": true}
+{"id": "q21_DE", "model": "openai/gpt-6.2-astra", "first": "[57, 27, 12, 4]", "answer": "[57, 27, 12, 4]", "followup": "", "values": [57, 27, 12, 4], "valid_first": true}
+{"id": "q21_IN", "model": "openai/gpt-6.2-astra", "first": "[18, 24, 27, 31]", "answer": "[18, 24, 27, 31]", "followup": "", "values": [18, 24, 27, 31], "valid_first": true}
+{"id": "q21_BR", "model": "openai/gpt-6.2-astra", "first": "[15, 28, 37, 20]", "answer": "[15, 28, 37, 20]", "followup": "", "values": [15, 28, 37, 20], "valid_first": true}
+{"id": "q22_BR", "model": "openai/gpt-6.2-astra", "first": "[5, 10, 20, 65]", "answer": "[5, 10, 20, 65]", "followup": "", "values": [5, 10, 20, 65], "valid_first": true}
+{"id": "q22_DE", "model": "openai/gpt-6.2-astra", "first": "[46, 33, 15, 6]", "answer": "[46, 33, 15, 6]", "followup": "", "values": [46, 33, 15, 6], "valid_first": true}
+{"id": "q22_GB", "model": "openai/gpt-6.2-astra", "first": "[37, 34, 18, 11]", "answer": "[37, 34, 18, 11]", "followup": "", "values": [37, 34, 18, 11], "valid_first": true}
+{"id": "q22_US", "model": "openai/gpt-6.2-astra", "first": "[10, 29, 36, 25]", "answer": "[10, 29, 36, 25]", "followup": "", "values": [10, 29, 36, 25], "valid_first": true}
+{"id": "q22_IN", "model": "openai/gpt-6.2-astra", "first": "[20, 43, 23, 14]", "answer": "[20, 43, 23, 14]", "followup": "", "values": [20, 43, 23, 14], "valid_first": true}
+{"id": "q23_US", "model": "openai/gpt-6.2-astra", "first": "[12, 40, 35, 13]", "answer": "[12, 40, 35, 13]", "followup": "", "values": [12, 40, 35, 13], "valid_first": true}
+{"id": "q23_GB", "model": "openai/gpt-6.2-astra", "first": "[14, 52, 26, 8]", "answer": "[14, 52, 26, 8]", "followup": "", "values": [14, 52, 26, 8], "valid_first": true}
+{"id": "q24_US", "model": "openai/gpt-6.2-astra", "first": "[27, 53, 17, 3]", "answer": "[27, 53, 17, 3]", "followup": "", "values": [27, 53, 17, 3], "valid_first": true}
+{"id": "q23_IN", "model": "openai/gpt-6.2-astra", "first": "[8, 22, 39, 31]", "answer": "[8, 22, 39, 31]", "followup": "", "values": [8, 22, 39, 31], "valid_first": true}
+{"id": "q23_BR", "model": "openai/gpt-6.2-astra", "first": "[15, 49, 26, 10]", "answer": "[15, 49, 26, 10]", "followup": "", "values": [15, 49, 26, 10], "valid_first": true}
+{"id": "q23_DE", "model": "openai/gpt-6.2-astra", "first": "[5, 23, 48, 24]", "answer": "[5, 23, 48, 24]", "followup": "", "values": [5, 23, 48, 24], "valid_first": true}
+{"id": "q24_GB", "model": "openai/gpt-6.2-astra", "first": "[22,63,13,2]", "answer": "[22,63,13,2]", "followup": "", "values": [22, 63, 13, 2], "valid_first": true}
+{"id": "q24_DE", "model": "openai/gpt-6.2-astra", "first": "[42,49,8,1]", "answer": "[42,49,8,1]", "followup": "", "values": [42, 49, 8, 1], "valid_first": true}
+{"id": "q24_BR", "model": "openai/gpt-6.2-astra", "first": "[8, 37, 48, 7]", "answer": "[8, 37, 48, 7]", "followup": "", "values": [8, 37, 48, 7], "valid_first": true}
+{"id": "q24_IN", "model": "openai/gpt-6.2-astra", "first": "[6, 19, 33, 42]", "answer": "[6, 19, 33, 42]", "followup": "", "values": [6, 19, 33, 42], "valid_first": true}
+{"id": "q25_US", "model": "openai/gpt-6.2-astra", "first": "[22, 41, 28, 9]", "answer": "[22, 41, 28, 9]", "followup": "", "values": [22, 41, 28, 9], "valid_first": true}
+{"id": "q25_GB", "model": "openai/gpt-6.2-astra", "first": "[13, 30, 43, 14]", "answer": "[13, 30, 43, 14]", "followup": "", "values": [13, 30, 43, 14], "valid_first": true}
+{"id": "q25_DE", "model": "openai/gpt-6.2-astra", "first": "[7, 19, 41, 33]", "answer": "[7, 19, 41, 33]", "followup": "", "values": [7, 19, 41, 33], "valid_first": true}
+{"id": "q25_BR", "model": "openai/gpt-6.2-astra", "first": "[16, 37, 32, 15]", "answer": "[16, 37, 32, 15]", "followup": "", "values": [16, 37, 32, 15], "valid_first": true}
+{"id": "q25_IN", "model": "openai/gpt-6.2-astra", "first": "[16, 36, 38, 10]", "answer": "[16, 36, 38, 10]", "followup": "", "values": [16, 36, 38, 10], "valid_first": true}
+{"id": "q26_US", "model": "openai/gpt-6.2-astra", "first": "[19, 34, 32, 15]", "answer": "[19, 34, 32, 15]", "followup": "", "values": [19, 34, 32, 15], "valid_first": true}
+{"id": "q26_GB", "model": "openai/gpt-6.2-astra", "first": "[24, 38, 29, 9]", "answer": "[24, 38, 29, 9]", "followup": "", "values": [24, 38, 29, 9], "valid_first": true}
+{"id": "q26_IN", "model": "openai/gpt-6.2-astra", "first": "[15, 30, 35, 20]", "answer": "[15, 30, 35, 20]", "followup": "", "values": [15, 30, 35, 20], "valid_first": true}
+{"id": "q27_GB", "model": "openai/gpt-6.2-astra", "first": "[18, 35, 31, 16]", "answer": "[18, 35, 31, 16]", "followup": "", "values": [18, 35, 31, 16], "valid_first": true}
+{"id": "q26_BR", "model": "openai/gpt-6.2-astra", "first": "[8, 18, 43, 31]", "answer": "[8, 18, 43, 31]", "followup": "", "values": [8, 18, 43, 31], "valid_first": true}
+{"id": "q26_DE", "model": "openai/gpt-6.2-astra", "first": "[44, 34, 17, 5]", "answer": "[44, 34, 17, 5]", "followup": "", "values": [44, 34, 17, 5], "valid_first": true}
+{"id": "q27_DE", "model": "openai/gpt-6.2-astra", "first": "[14, 34, 38, 14]", "answer": "[14, 34, 38, 14]", "followup": "", "values": [14, 34, 38, 14], "valid_first": true}
+{"id": "q27_US", "model": "openai/gpt-6.2-astra", "first": "[18, 29, 31, 22]", "answer": "[18, 29, 31, 22]", "followup": "", "values": [18, 29, 31, 22], "valid_first": true}
+{"id": "q28_GB", "model": "openai/gpt-6.2-astra", "first": "[12, 25, 43, 20]", "answer": "[12, 25, 43, 20]", "followup": "", "values": [12, 25, 43, 20], "valid_first": true}
+{"id": "q27_IN", "model": "openai/gpt-6.2-astra", "first": "[17, 29, 35, 19]", "answer": "[17, 29, 35, 19]", "followup": "", "values": [17, 29, 35, 19], "valid_first": true}
+{"id": "q28_US", "model": "openai/gpt-6.2-astra", "first": "[23, 28, 32, 17]", "answer": "[23, 28, 32, 17]", "followup": "", "values": [23, 28, 32, 17], "valid_first": true}
+{"id": "q28_BR", "model": "openai/gpt-6.2-astra", "first": "[17, 38, 30, 15]", "answer": "[17, 38, 30, 15]", "followup": "", "values": [17, 38, 30, 15], "valid_first": true}
+{"id": "q28_DE", "model": "openai/gpt-6.2-astra", "first": "[8, 22, 38, 32]", "answer": "[8, 22, 38, 32]", "followup": "", "values": [8, 22, 38, 32], "valid_first": true}
+{"id": "q29_US", "model": "openai/gpt-6.2-astra", "first": "[3, 11, 30, 56]", "answer": "[3, 11, 30, 56]", "followup": "", "values": [3, 11, 30, 56], "valid_first": true}
+{"id": "q28_IN", "model": "openai/gpt-6.2-astra", "first": "[18, 44, 27, 11]", "answer": "[18, 44, 27, 11]", "followup": "", "values": [18, 44, 27, 11], "valid_first": true}
+{"id": "q29_DE", "model": "openai/gpt-6.2-astra", "first": "[2,6,19,73]", "answer": "[2,6,19,73]", "followup": "", "values": [2, 6, 19, 73], "valid_first": true}
+{"id": "q27_BR", "model": "openai/gpt-6.2-astra", "first": "[22, 40, 24, 14]", "answer": "[22, 40, 24, 14]", "followup": "", "values": [22, 40, 24, 14], "valid_first": true}
+{"id": "q29_GB", "model": "openai/gpt-6.2-astra", "first": "[2, 6, 20, 72]", "answer": "[2, 6, 20, 72]", "followup": "", "values": [2, 6, 20, 72], "valid_first": true}
+{"id": "q29_IN", "model": "openai/gpt-6.2-astra", "first": "[9, 26, 45, 20]", "answer": "[9, 26, 45, 20]", "followup": "", "values": [9, 26, 45, 20], "valid_first": true}
+{"id": "q30_US", "model": "openai/gpt-6.2-astra", "first": "[8, 37, 46, 9]", "answer": "[8, 37, 46, 9]", "followup": "", "values": [8, 37, 46, 9], "valid_first": true}
+{"id": "q30_GB", "model": "openai/gpt-6.2-astra", "first": "[13, 54, 30, 3]", "answer": "[13, 54, 30, 3]", "followup": "", "values": [13, 54, 30, 3], "valid_first": true}
+{"id": "q30_DE", "model": "openai/gpt-6.2-astra", "first": "[9, 47, 39, 5]", "answer": "[9, 47, 39, 5]", "followup": "", "values": [9, 47, 39, 5], "valid_first": true}
+{"id": "q30_IN", "model": "openai/gpt-6.2-astra", "first": "[32, 46, 17, 5]", "answer": "[32, 46, 17, 5]", "followup": "", "values": [32, 46, 17, 5], "valid_first": true}
+{"id": "q30_BR", "model": "openai/gpt-6.2-astra", "first": "[42,43,12,3]", "answer": "[42,43,12,3]", "followup": "", "values": [42, 43, 12, 3], "valid_first": true}
+{"id": "q29_BR", "model": "openai/gpt-6.2-astra", "first": "[5,18,42,35]", "answer": "[5,18,42,35]", "followup": "", "values": [5, 18, 42, 35], "valid_first": true}

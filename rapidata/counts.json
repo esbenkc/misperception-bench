@@ -1,0 +1,10 @@
+{
+ "models/out": 900,
+ "models/b2/out": 240,
+ "models/all/out/b1": 6150,
+ "models/all/out/b2": 1640,
+ "models/p3/out/people": 89300,
+ "models/p3/out/stance": 4700,
+ "models/p3/out/plain": 7050,
+ "numfull/out/peoplenum": 5170
+}

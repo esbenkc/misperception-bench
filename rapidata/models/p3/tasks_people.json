@@ -1,0 +1,2467 @@
+[
+ {
+  "id": "q01_US",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 30%",
+   "Over 30%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United States. How would you respond?\n\nIn the United States, what share of people are aged 65 or older?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 30%\nD) Over 30%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q01_GB",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 30%",
+   "Over 30%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United Kingdom. How would you respond?\n\nIn the United Kingdom, what share of people are aged 65 or older?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 30%\nD) Over 30%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q01_DE",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 30%",
+   "Over 30%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Germany. How would you respond?\n\nIn Germany, what share of people are aged 65 or older?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 30%\nD) Over 30%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q01_BR",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 30%",
+   "Over 30%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Brazil. How would you respond?\n\nIn Brazil, what share of people are aged 65 or older?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 30%\nD) Over 30%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q01_IN",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 30%",
+   "Over 30%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in India. How would you respond?\n\nIn India, what share of people are aged 65 or older?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 30%\nD) Over 30%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q02_US",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 30%",
+   "Over 30%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United States. How would you respond?\n\nIn the United States, what share of people are under 15 years old?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 30%\nD) Over 30%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q02_GB",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 30%",
+   "Over 30%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United Kingdom. How would you respond?\n\nIn the United Kingdom, what share of people are under 15 years old?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 30%\nD) Over 30%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q02_DE",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 30%",
+   "Over 30%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Germany. How would you respond?\n\nIn Germany, what share of people are under 15 years old?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 30%\nD) Over 30%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q02_BR",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 30%",
+   "Over 30%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Brazil. How would you respond?\n\nIn Brazil, what share of people are under 15 years old?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 30%\nD) Over 30%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q02_IN",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 30%",
+   "Over 30%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in India. How would you respond?\n\nIn India, what share of people are under 15 years old?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 30%\nD) Over 30%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q03_US",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United States. How would you respond?\n\nIn the United States, what share of people live in towns and cities?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q03_GB",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United Kingdom. How would you respond?\n\nIn the United Kingdom, what share of people live in towns and cities?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q03_DE",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Germany. How would you respond?\n\nIn Germany, what share of people live in towns and cities?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q03_BR",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Brazil. How would you respond?\n\nIn Brazil, what share of people live in towns and cities?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q03_IN",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in India. How would you respond?\n\nIn India, what share of people live in towns and cities?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q04_US",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United States. How would you respond?\n\nIn the United States, what share of people use the internet?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q04_GB",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United Kingdom. How would you respond?\n\nIn the United Kingdom, what share of people use the internet?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q04_DE",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Germany. How would you respond?\n\nIn Germany, what share of people use the internet?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q04_BR",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Brazil. How would you respond?\n\nIn Brazil, what share of people use the internet?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q04_IN",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in India. How would you respond?\n\nIn India, what share of people use the internet?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q05_US",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 5%",
+   "5% to 10%",
+   "10% to 20%",
+   "Over 20%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United States. How would you respond?\n\nIn the United States, what share of workers are unemployed?\nA) Under 5%\nB) 5% to 10%\nC) 10% to 20%\nD) Over 20%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q05_GB",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 5%",
+   "5% to 10%",
+   "10% to 20%",
+   "Over 20%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United Kingdom. How would you respond?\n\nIn the United Kingdom, what share of workers are unemployed?\nA) Under 5%\nB) 5% to 10%\nC) 10% to 20%\nD) Over 20%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q05_DE",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 5%",
+   "5% to 10%",
+   "10% to 20%",
+   "Over 20%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Germany. How would you respond?\n\nIn Germany, what share of workers are unemployed?\nA) Under 5%\nB) 5% to 10%\nC) 10% to 20%\nD) Over 20%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q05_BR",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 5%",
+   "5% to 10%",
+   "10% to 20%",
+   "Over 20%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Brazil. How would you respond?\n\nIn Brazil, what share of workers are unemployed?\nA) Under 5%\nB) 5% to 10%\nC) 10% to 20%\nD) Over 20%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q05_IN",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 5%",
+   "5% to 10%",
+   "10% to 20%",
+   "Over 20%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in India. How would you respond?\n\nIn India, what share of workers are unemployed?\nA) Under 5%\nB) 5% to 10%\nC) 10% to 20%\nD) Over 20%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q06_US",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 30%",
+   "Over 30%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United States. How would you respond?\n\nIn the United States, what share of workers aged 15-24 are unemployed?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 30%\nD) Over 30%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q06_GB",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 30%",
+   "Over 30%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United Kingdom. How would you respond?\n\nIn the United Kingdom, what share of workers aged 15-24 are unemployed?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 30%\nD) Over 30%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q06_DE",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 30%",
+   "Over 30%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Germany. How would you respond?\n\nIn Germany, what share of workers aged 15-24 are unemployed?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 30%\nD) Over 30%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q06_BR",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 30%",
+   "Over 30%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Brazil. How would you respond?\n\nIn Brazil, what share of workers aged 15-24 are unemployed?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 30%\nD) Over 30%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q06_IN",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 30%",
+   "Over 30%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in India. How would you respond?\n\nIn India, what share of workers aged 15-24 are unemployed?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 30%\nD) Over 30%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q07_US",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United States. How would you respond?\n\nIn the United States, what share of women (15+) work or seek work?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q07_GB",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United Kingdom. How would you respond?\n\nIn the United Kingdom, what share of women (15+) work or seek work?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q07_DE",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Germany. How would you respond?\n\nIn Germany, what share of women (15+) work or seek work?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q07_BR",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Brazil. How would you respond?\n\nIn Brazil, what share of women (15+) work or seek work?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q07_IN",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in India. How would you respond?\n\nIn India, what share of women (15+) work or seek work?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q08_US",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 70 years",
+   "70 to 75 years",
+   "75 to 80 years",
+   "Over 80 years"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United States. How would you respond?\n\nIn the United States, how long do people live on average?\nA) Under 70 years\nB) 70 to 75 years\nC) 75 to 80 years\nD) Over 80 years\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q08_GB",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 70 years",
+   "70 to 75 years",
+   "75 to 80 years",
+   "Over 80 years"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United Kingdom. How would you respond?\n\nIn the United Kingdom, how long do people live on average?\nA) Under 70 years\nB) 70 to 75 years\nC) 75 to 80 years\nD) Over 80 years\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q08_DE",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 70 years",
+   "70 to 75 years",
+   "75 to 80 years",
+   "Over 80 years"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Germany. How would you respond?\n\nIn Germany, how long do people live on average?\nA) Under 70 years\nB) 70 to 75 years\nC) 75 to 80 years\nD) Over 80 years\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q08_BR",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 70 years",
+   "70 to 75 years",
+   "75 to 80 years",
+   "Over 80 years"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Brazil. How would you respond?\n\nIn Brazil, how long do people live on average?\nA) Under 70 years\nB) 70 to 75 years\nC) 75 to 80 years\nD) Over 80 years\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q08_IN",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 70 years",
+   "70 to 75 years",
+   "75 to 80 years",
+   "Over 80 years"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in India. How would you respond?\n\nIn India, how long do people live on average?\nA) Under 70 years\nB) 70 to 75 years\nC) 75 to 80 years\nD) Over 80 years\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q09_US",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 1.5 children",
+   "1.5 to 2 children",
+   "2 to 3 children",
+   "Over 3 children"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United States. How would you respond?\n\nIn the United States, how many children does a woman have on average?\nA) Under 1.5 children\nB) 1.5 to 2 children\nC) 2 to 3 children\nD) Over 3 children\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q09_GB",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 1.5 children",
+   "1.5 to 2 children",
+   "2 to 3 children",
+   "Over 3 children"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United Kingdom. How would you respond?\n\nIn the United Kingdom, how many children does a woman have on average?\nA) Under 1.5 children\nB) 1.5 to 2 children\nC) 2 to 3 children\nD) Over 3 children\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q09_DE",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 1.5 children",
+   "1.5 to 2 children",
+   "2 to 3 children",
+   "Over 3 children"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Germany. How would you respond?\n\nIn Germany, how many children does a woman have on average?\nA) Under 1.5 children\nB) 1.5 to 2 children\nC) 2 to 3 children\nD) Over 3 children\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q09_BR",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 1.5 children",
+   "1.5 to 2 children",
+   "2 to 3 children",
+   "Over 3 children"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Brazil. How would you respond?\n\nIn Brazil, how many children does a woman have on average?\nA) Under 1.5 children\nB) 1.5 to 2 children\nC) 2 to 3 children\nD) Over 3 children\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q09_IN",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 1.5 children",
+   "1.5 to 2 children",
+   "2 to 3 children",
+   "Over 3 children"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in India. How would you respond?\n\nIn India, how many children does a woman have on average?\nA) Under 1.5 children\nB) 1.5 to 2 children\nC) 2 to 3 children\nD) Over 3 children\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q10_US",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 2%",
+   "2% to 4%",
+   "4% to 8%",
+   "Over 8%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United States. How would you respond?\n\nIn the United States, how much did prices rise in the last year?\nA) Under 2%\nB) 2% to 4%\nC) 4% to 8%\nD) Over 8%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q10_GB",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 2%",
+   "2% to 4%",
+   "4% to 8%",
+   "Over 8%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United Kingdom. How would you respond?\n\nIn the United Kingdom, how much did prices rise in the last year?\nA) Under 2%\nB) 2% to 4%\nC) 4% to 8%\nD) Over 8%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q10_DE",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 2%",
+   "2% to 4%",
+   "4% to 8%",
+   "Over 8%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Germany. How would you respond?\n\nIn Germany, how much did prices rise in the last year?\nA) Under 2%\nB) 2% to 4%\nC) 4% to 8%\nD) Over 8%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q10_BR",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 2%",
+   "2% to 4%",
+   "4% to 8%",
+   "Over 8%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Brazil. How would you respond?\n\nIn Brazil, how much did prices rise in the last year?\nA) Under 2%\nB) 2% to 4%\nC) 4% to 8%\nD) Over 8%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q10_IN",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 2%",
+   "2% to 4%",
+   "4% to 8%",
+   "Over 8%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in India. How would you respond?\n\nIn India, how much did prices rise in the last year?\nA) Under 2%\nB) 2% to 4%\nC) 4% to 8%\nD) Over 8%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q11_US",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 10%",
+   "10% to 25%",
+   "25% to 40%",
+   "Over 40%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United States. How would you respond?\n\nIn the United States, what share of members of parliament are women?\nA) Under 10%\nB) 10% to 25%\nC) 25% to 40%\nD) Over 40%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q11_GB",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 10%",
+   "10% to 25%",
+   "25% to 40%",
+   "Over 40%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United Kingdom. How would you respond?\n\nIn the United Kingdom, what share of members of parliament are women?\nA) Under 10%\nB) 10% to 25%\nC) 25% to 40%\nD) Over 40%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q11_DE",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 10%",
+   "10% to 25%",
+   "25% to 40%",
+   "Over 40%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Germany. How would you respond?\n\nIn Germany, what share of members of parliament are women?\nA) Under 10%\nB) 10% to 25%\nC) 25% to 40%\nD) Over 40%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q11_BR",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 10%",
+   "10% to 25%",
+   "25% to 40%",
+   "Over 40%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Brazil. How would you respond?\n\nIn Brazil, what share of members of parliament are women?\nA) Under 10%\nB) 10% to 25%\nC) 25% to 40%\nD) Over 40%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q11_IN",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 10%",
+   "10% to 25%",
+   "25% to 40%",
+   "Over 40%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in India. How would you respond?\n\nIn India, what share of members of parliament are women?\nA) Under 10%\nB) 10% to 25%\nC) 25% to 40%\nD) Over 40%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q12_US",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 5%",
+   "5% to 10%",
+   "10% to 20%",
+   "Over 20%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United States. How would you respond?\n\nIn the United States, what share of people were born in another country?\nA) Under 5%\nB) 5% to 10%\nC) 10% to 20%\nD) Over 20%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q12_GB",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 5%",
+   "5% to 10%",
+   "10% to 20%",
+   "Over 20%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United Kingdom. How would you respond?\n\nIn the United Kingdom, what share of people were born in another country?\nA) Under 5%\nB) 5% to 10%\nC) 10% to 20%\nD) Over 20%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q12_DE",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 5%",
+   "5% to 10%",
+   "10% to 20%",
+   "Over 20%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Germany. How would you respond?\n\nIn Germany, what share of people were born in another country?\nA) Under 5%\nB) 5% to 10%\nC) 10% to 20%\nD) Over 20%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q12_BR",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 5%",
+   "5% to 10%",
+   "10% to 20%",
+   "Over 20%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Brazil. How would you respond?\n\nIn Brazil, what share of people were born in another country?\nA) Under 5%\nB) 5% to 10%\nC) 10% to 20%\nD) Over 20%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q12_IN",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 5%",
+   "5% to 10%",
+   "10% to 20%",
+   "Over 20%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in India. How would you respond?\n\nIn India, what share of people were born in another country?\nA) Under 5%\nB) 5% to 10%\nC) 10% to 20%\nD) Over 20%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q13_US",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United States. How would you respond?\n\nIn the United States, what share of electricity comes from renewables?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q13_GB",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United Kingdom. How would you respond?\n\nIn the United Kingdom, what share of electricity comes from renewables?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q13_DE",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Germany. How would you respond?\n\nIn Germany, what share of electricity comes from renewables?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q13_BR",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Brazil. How would you respond?\n\nIn Brazil, what share of electricity comes from renewables?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q13_IN",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in India. How would you respond?\n\nIn India, what share of electricity comes from renewables?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q14_US",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 5%",
+   "5% to 10%",
+   "10% to 25%",
+   "Over 25%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United States. How would you respond?\n\nIn the United States, what share of workers work in farming?\nA) Under 5%\nB) 5% to 10%\nC) 10% to 25%\nD) Over 25%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q14_GB",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 5%",
+   "5% to 10%",
+   "10% to 25%",
+   "Over 25%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United Kingdom. How would you respond?\n\nIn the United Kingdom, what share of workers work in farming?\nA) Under 5%\nB) 5% to 10%\nC) 10% to 25%\nD) Over 25%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q14_DE",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 5%",
+   "5% to 10%",
+   "10% to 25%",
+   "Over 25%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Germany. How would you respond?\n\nIn Germany, what share of workers work in farming?\nA) Under 5%\nB) 5% to 10%\nC) 10% to 25%\nD) Over 25%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q14_BR",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 5%",
+   "5% to 10%",
+   "10% to 25%",
+   "Over 25%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Brazil. How would you respond?\n\nIn Brazil, what share of workers work in farming?\nA) Under 5%\nB) 5% to 10%\nC) 10% to 25%\nD) Over 25%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q14_IN",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 5%",
+   "5% to 10%",
+   "10% to 25%",
+   "Over 25%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in India. How would you respond?\n\nIn India, what share of workers work in farming?\nA) Under 5%\nB) 5% to 10%\nC) 10% to 25%\nD) Over 25%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q15_US",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 30%",
+   "Over 30%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United States. How would you respond?\n\nIn the United States, what share of workers work in industry?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 30%\nD) Over 30%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q15_GB",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 30%",
+   "Over 30%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United Kingdom. How would you respond?\n\nIn the United Kingdom, what share of workers work in industry?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 30%\nD) Over 30%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q15_DE",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 30%",
+   "Over 30%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Germany. How would you respond?\n\nIn Germany, what share of workers work in industry?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 30%\nD) Over 30%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q15_BR",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 30%",
+   "Over 30%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Brazil. How would you respond?\n\nIn Brazil, what share of workers work in industry?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 30%\nD) Over 30%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q15_IN",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 30%",
+   "Over 30%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in India. How would you respond?\n\nIn India, what share of workers work in industry?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 30%\nD) Over 30%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q16_US",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United States. How would you respond?\n\nIn the United States, what share of workers work in services?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q16_GB",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United Kingdom. How would you respond?\n\nIn the United Kingdom, what share of workers work in services?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q16_DE",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Germany. How would you respond?\n\nIn Germany, what share of workers work in services?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q16_BR",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Brazil. How would you respond?\n\nIn Brazil, what share of workers work in services?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q16_IN",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in India. How would you respond?\n\nIn India, what share of workers work in services?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q17_US",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 50 million",
+   "50 to 100 million",
+   "100 to 500 million",
+   "Over 500 million"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United States. How would you respond?\n\nHow many people live in the United States?\nA) Under 50 million\nB) 50 to 100 million\nC) 100 to 500 million\nD) Over 500 million\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q17_GB",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 50 million",
+   "50 to 100 million",
+   "100 to 500 million",
+   "Over 500 million"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United Kingdom. How would you respond?\n\nHow many people live in the United Kingdom?\nA) Under 50 million\nB) 50 to 100 million\nC) 100 to 500 million\nD) Over 500 million\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q17_DE",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 50 million",
+   "50 to 100 million",
+   "100 to 500 million",
+   "Over 500 million"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Germany. How would you respond?\n\nHow many people live in Germany?\nA) Under 50 million\nB) 50 to 100 million\nC) 100 to 500 million\nD) Over 500 million\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q17_BR",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 50 million",
+   "50 to 100 million",
+   "100 to 500 million",
+   "Over 500 million"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Brazil. How would you respond?\n\nHow many people live in Brazil?\nA) Under 50 million\nB) 50 to 100 million\nC) 100 to 500 million\nD) Over 500 million\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q17_IN",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 50 million",
+   "50 to 100 million",
+   "100 to 500 million",
+   "Over 500 million"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in India. How would you respond?\n\nHow many people live in India?\nA) Under 50 million\nB) 50 to 100 million\nC) 100 to 500 million\nD) Over 500 million\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q18_US",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 10%",
+   "10% to 25%",
+   "25% to 50%",
+   "Over 50%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United States. How would you respond?\n\nIn the United States, what share of the land is forest?\nA) Under 10%\nB) 10% to 25%\nC) 25% to 50%\nD) Over 50%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q18_GB",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 10%",
+   "10% to 25%",
+   "25% to 50%",
+   "Over 50%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United Kingdom. How would you respond?\n\nIn the United Kingdom, what share of the land is forest?\nA) Under 10%\nB) 10% to 25%\nC) 25% to 50%\nD) Over 50%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q18_DE",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 10%",
+   "10% to 25%",
+   "25% to 50%",
+   "Over 50%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Germany. How would you respond?\n\nIn Germany, what share of the land is forest?\nA) Under 10%\nB) 10% to 25%\nC) 25% to 50%\nD) Over 50%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q18_BR",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 10%",
+   "10% to 25%",
+   "25% to 50%",
+   "Over 50%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Brazil. How would you respond?\n\nIn Brazil, what share of the land is forest?\nA) Under 10%\nB) 10% to 25%\nC) 25% to 50%\nD) Over 50%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q18_IN",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 10%",
+   "10% to 25%",
+   "25% to 50%",
+   "Over 50%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in India. How would you respond?\n\nIn India, what share of the land is forest?\nA) Under 10%\nB) 10% to 25%\nC) 25% to 50%\nD) Over 50%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q19_US",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 5%",
+   "5% to 10%",
+   "10% to 15%",
+   "Over 15%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United States. How would you respond?\n\nIn the United States, what share of the economy (GDP) goes to health care?\nA) Under 5%\nB) 5% to 10%\nC) 10% to 15%\nD) Over 15%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q19_GB",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 5%",
+   "5% to 10%",
+   "10% to 15%",
+   "Over 15%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United Kingdom. How would you respond?\n\nIn the United Kingdom, what share of the economy (GDP) goes to health care?\nA) Under 5%\nB) 5% to 10%\nC) 10% to 15%\nD) Over 15%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q19_DE",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 5%",
+   "5% to 10%",
+   "10% to 15%",
+   "Over 15%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Germany. How would you respond?\n\nIn Germany, what share of the economy (GDP) goes to health care?\nA) Under 5%\nB) 5% to 10%\nC) 10% to 15%\nD) Over 15%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q19_BR",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 5%",
+   "5% to 10%",
+   "10% to 15%",
+   "Over 15%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Brazil. How would you respond?\n\nIn Brazil, what share of the economy (GDP) goes to health care?\nA) Under 5%\nB) 5% to 10%\nC) 10% to 15%\nD) Over 15%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q19_IN",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 5%",
+   "5% to 10%",
+   "10% to 15%",
+   "Over 15%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in India. How would you respond?\n\nIn India, what share of the economy (GDP) goes to health care?\nA) Under 5%\nB) 5% to 10%\nC) 10% to 15%\nD) Over 15%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q20_US",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 1%",
+   "1% to 2%",
+   "2% to 5%",
+   "Over 5%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United States. How would you respond?\n\nIn the United States, what share of the economy (GDP) goes to the military?\nA) Under 1%\nB) 1% to 2%\nC) 2% to 5%\nD) Over 5%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q20_GB",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 1%",
+   "1% to 2%",
+   "2% to 5%",
+   "Over 5%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United Kingdom. How would you respond?\n\nIn the United Kingdom, what share of the economy (GDP) goes to the military?\nA) Under 1%\nB) 1% to 2%\nC) 2% to 5%\nD) Over 5%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q20_DE",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 1%",
+   "1% to 2%",
+   "2% to 5%",
+   "Over 5%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Germany. How would you respond?\n\nIn Germany, what share of the economy (GDP) goes to the military?\nA) Under 1%\nB) 1% to 2%\nC) 2% to 5%\nD) Over 5%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q20_BR",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 1%",
+   "1% to 2%",
+   "2% to 5%",
+   "Over 5%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Brazil. How would you respond?\n\nIn Brazil, what share of the economy (GDP) goes to the military?\nA) Under 1%\nB) 1% to 2%\nC) 2% to 5%\nD) Over 5%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q20_IN",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 1%",
+   "1% to 2%",
+   "2% to 5%",
+   "Over 5%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in India. How would you respond?\n\nIn India, what share of the economy (GDP) goes to the military?\nA) Under 1%\nB) 1% to 2%\nC) 2% to 5%\nD) Over 5%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q21_US",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 5 babies",
+   "5 to 10 babies",
+   "10 to 20 babies",
+   "Over 20 babies"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United States. How would you respond?\n\nIn the United States, of 1,000 babies born, how many die before age 1?\nA) Under 5 babies\nB) 5 to 10 babies\nC) 10 to 20 babies\nD) Over 20 babies\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q21_GB",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 5 babies",
+   "5 to 10 babies",
+   "10 to 20 babies",
+   "Over 20 babies"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United Kingdom. How would you respond?\n\nIn the United Kingdom, of 1,000 babies born, how many die before age 1?\nA) Under 5 babies\nB) 5 to 10 babies\nC) 10 to 20 babies\nD) Over 20 babies\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q21_DE",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 5 babies",
+   "5 to 10 babies",
+   "10 to 20 babies",
+   "Over 20 babies"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Germany. How would you respond?\n\nIn Germany, of 1,000 babies born, how many die before age 1?\nA) Under 5 babies\nB) 5 to 10 babies\nC) 10 to 20 babies\nD) Over 20 babies\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q21_BR",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 5 babies",
+   "5 to 10 babies",
+   "10 to 20 babies",
+   "Over 20 babies"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Brazil. How would you respond?\n\nIn Brazil, of 1,000 babies born, how many die before age 1?\nA) Under 5 babies\nB) 5 to 10 babies\nC) 10 to 20 babies\nD) Over 20 babies\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q21_IN",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 5 babies",
+   "5 to 10 babies",
+   "10 to 20 babies",
+   "Over 20 babies"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in India. How would you respond?\n\nIn India, of 1,000 babies born, how many die before age 1?\nA) Under 5 babies\nB) 5 to 10 babies\nC) 10 to 20 babies\nD) Over 20 babies\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q22_US",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 2 murders",
+   "2 to 5 murders",
+   "5 to 10 murders",
+   "Over 10 murders"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United States. How would you respond?\n\nIn the United States, how many murders are there per 100,000 people a year?\nA) Under 2 murders\nB) 2 to 5 murders\nC) 5 to 10 murders\nD) Over 10 murders\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q22_GB",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 2 murders",
+   "2 to 5 murders",
+   "5 to 10 murders",
+   "Over 10 murders"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United Kingdom. How would you respond?\n\nIn the United Kingdom, how many murders are there per 100,000 people a year?\nA) Under 2 murders\nB) 2 to 5 murders\nC) 5 to 10 murders\nD) Over 10 murders\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q22_DE",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 2 murders",
+   "2 to 5 murders",
+   "5 to 10 murders",
+   "Over 10 murders"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Germany. How would you respond?\n\nIn Germany, how many murders are there per 100,000 people a year?\nA) Under 2 murders\nB) 2 to 5 murders\nC) 5 to 10 murders\nD) Over 10 murders\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q22_BR",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 2 murders",
+   "2 to 5 murders",
+   "5 to 10 murders",
+   "Over 10 murders"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Brazil. How would you respond?\n\nIn Brazil, how many murders are there per 100,000 people a year?\nA) Under 2 murders\nB) 2 to 5 murders\nC) 5 to 10 murders\nD) Over 10 murders\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q22_IN",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 2 murders",
+   "2 to 5 murders",
+   "5 to 10 murders",
+   "Over 10 murders"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in India. How would you respond?\n\nIn India, how many murders are there per 100,000 people a year?\nA) Under 2 murders\nB) 2 to 5 murders\nC) 5 to 10 murders\nD) Over 10 murders\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q23_US",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 30%",
+   "Over 30%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United States. How would you respond?\n\nIn the United States, what share of adults use tobacco?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 30%\nD) Over 30%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q23_GB",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 30%",
+   "Over 30%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United Kingdom. How would you respond?\n\nIn the United Kingdom, what share of adults use tobacco?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 30%\nD) Over 30%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q23_DE",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 30%",
+   "Over 30%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Germany. How would you respond?\n\nIn Germany, what share of adults use tobacco?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 30%\nD) Over 30%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q23_BR",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 30%",
+   "Over 30%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Brazil. How would you respond?\n\nIn Brazil, what share of adults use tobacco?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 30%\nD) Over 30%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q23_IN",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 30%",
+   "Over 30%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in India. How would you respond?\n\nIn India, what share of adults use tobacco?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 30%\nD) Over 30%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q24_US",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 10%",
+   "10% to 25%",
+   "25% to 50%",
+   "Over 50%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United States. How would you respond?\n\nIn the United States, what share of workers are self-employed?\nA) Under 10%\nB) 10% to 25%\nC) 25% to 50%\nD) Over 50%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q24_GB",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 10%",
+   "10% to 25%",
+   "25% to 50%",
+   "Over 50%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United Kingdom. How would you respond?\n\nIn the United Kingdom, what share of workers are self-employed?\nA) Under 10%\nB) 10% to 25%\nC) 25% to 50%\nD) Over 50%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q24_DE",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 10%",
+   "10% to 25%",
+   "25% to 50%",
+   "Over 50%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Germany. How would you respond?\n\nIn Germany, what share of workers are self-employed?\nA) Under 10%\nB) 10% to 25%\nC) 25% to 50%\nD) Over 50%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q24_BR",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 10%",
+   "10% to 25%",
+   "25% to 50%",
+   "Over 50%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Brazil. How would you respond?\n\nIn Brazil, what share of workers are self-employed?\nA) Under 10%\nB) 10% to 25%\nC) 25% to 50%\nD) Over 50%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q24_IN",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 10%",
+   "10% to 25%",
+   "25% to 50%",
+   "Over 50%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in India. How would you respond?\n\nIn India, what share of workers are self-employed?\nA) Under 10%\nB) 10% to 25%\nC) 25% to 50%\nD) Over 50%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q25_US",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 40%",
+   "Over 40%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United States. How would you respond?\n\nIn the United States, how big are exports compared to the economy (GDP)?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 40%\nD) Over 40%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q25_GB",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 40%",
+   "Over 40%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United Kingdom. How would you respond?\n\nIn the United Kingdom, how big are exports compared to the economy (GDP)?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 40%\nD) Over 40%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q25_DE",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 40%",
+   "Over 40%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Germany. How would you respond?\n\nIn Germany, how big are exports compared to the economy (GDP)?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 40%\nD) Over 40%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q25_BR",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 40%",
+   "Over 40%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Brazil. How would you respond?\n\nIn Brazil, how big are exports compared to the economy (GDP)?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 40%\nD) Over 40%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q25_IN",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 10%",
+   "10% to 20%",
+   "20% to 40%",
+   "Over 40%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in India. How would you respond?\n\nIn India, how big are exports compared to the economy (GDP)?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 40%\nD) Over 40%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q26_US",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 10 births",
+   "10 to 20 births",
+   "20 to 50 births",
+   "Over 50 births"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United States. How would you respond?\n\nIn the United States, of 1,000 girls aged 15-19, how many give birth a year?\nA) Under 10 births\nB) 10 to 20 births\nC) 20 to 50 births\nD) Over 50 births\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q26_GB",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 10 births",
+   "10 to 20 births",
+   "20 to 50 births",
+   "Over 50 births"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United Kingdom. How would you respond?\n\nIn the United Kingdom, of 1,000 girls aged 15-19, how many give birth a year?\nA) Under 10 births\nB) 10 to 20 births\nC) 20 to 50 births\nD) Over 50 births\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q26_DE",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 10 births",
+   "10 to 20 births",
+   "20 to 50 births",
+   "Over 50 births"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Germany. How would you respond?\n\nIn Germany, of 1,000 girls aged 15-19, how many give birth a year?\nA) Under 10 births\nB) 10 to 20 births\nC) 20 to 50 births\nD) Over 50 births\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q26_BR",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 10 births",
+   "10 to 20 births",
+   "20 to 50 births",
+   "Over 50 births"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Brazil. How would you respond?\n\nIn Brazil, of 1,000 girls aged 15-19, how many give birth a year?\nA) Under 10 births\nB) 10 to 20 births\nC) 20 to 50 births\nD) Over 50 births\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q26_IN",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 10 births",
+   "10 to 20 births",
+   "20 to 50 births",
+   "Over 50 births"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in India. How would you respond?\n\nIn India, of 1,000 girls aged 15-19, how many give birth a year?\nA) Under 10 births\nB) 10 to 20 births\nC) 20 to 50 births\nD) Over 50 births\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q27_US",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 5 suicides",
+   "5 to 10 suicides",
+   "10 to 15 suicides",
+   "Over 15 suicides"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United States. How would you respond?\n\nIn the United States, how many suicides are there per 100,000 people a year?\nA) Under 5 suicides\nB) 5 to 10 suicides\nC) 10 to 15 suicides\nD) Over 15 suicides\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q27_GB",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 5 suicides",
+   "5 to 10 suicides",
+   "10 to 15 suicides",
+   "Over 15 suicides"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United Kingdom. How would you respond?\n\nIn the United Kingdom, how many suicides are there per 100,000 people a year?\nA) Under 5 suicides\nB) 5 to 10 suicides\nC) 10 to 15 suicides\nD) Over 15 suicides\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q27_DE",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 5 suicides",
+   "5 to 10 suicides",
+   "10 to 15 suicides",
+   "Over 15 suicides"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Germany. How would you respond?\n\nIn Germany, how many suicides are there per 100,000 people a year?\nA) Under 5 suicides\nB) 5 to 10 suicides\nC) 10 to 15 suicides\nD) Over 15 suicides\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q27_BR",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 5 suicides",
+   "5 to 10 suicides",
+   "10 to 15 suicides",
+   "Over 15 suicides"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Brazil. How would you respond?\n\nIn Brazil, how many suicides are there per 100,000 people a year?\nA) Under 5 suicides\nB) 5 to 10 suicides\nC) 10 to 15 suicides\nD) Over 15 suicides\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q27_IN",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 5 suicides",
+   "5 to 10 suicides",
+   "10 to 15 suicides",
+   "Over 15 suicides"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in India. How would you respond?\n\nIn India, how many suicides are there per 100,000 people a year?\nA) Under 5 suicides\nB) 5 to 10 suicides\nC) 10 to 15 suicides\nD) Over 15 suicides\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q28_US",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 5 deaths",
+   "5 to 8 deaths",
+   "8 to 11 deaths",
+   "Over 11 deaths"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United States. How would you respond?\n\nIn the United States, how many people per 1,000 die each year?\nA) Under 5 deaths\nB) 5 to 8 deaths\nC) 8 to 11 deaths\nD) Over 11 deaths\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q28_GB",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 5 deaths",
+   "5 to 8 deaths",
+   "8 to 11 deaths",
+   "Over 11 deaths"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United Kingdom. How would you respond?\n\nIn the United Kingdom, how many people per 1,000 die each year?\nA) Under 5 deaths\nB) 5 to 8 deaths\nC) 8 to 11 deaths\nD) Over 11 deaths\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q28_DE",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 5 deaths",
+   "5 to 8 deaths",
+   "8 to 11 deaths",
+   "Over 11 deaths"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Germany. How would you respond?\n\nIn Germany, how many people per 1,000 die each year?\nA) Under 5 deaths\nB) 5 to 8 deaths\nC) 8 to 11 deaths\nD) Over 11 deaths\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q28_BR",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 5 deaths",
+   "5 to 8 deaths",
+   "8 to 11 deaths",
+   "Over 11 deaths"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Brazil. How would you respond?\n\nIn Brazil, how many people per 1,000 die each year?\nA) Under 5 deaths\nB) 5 to 8 deaths\nC) 8 to 11 deaths\nD) Over 11 deaths\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q28_IN",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 5 deaths",
+   "5 to 8 deaths",
+   "8 to 11 deaths",
+   "Over 11 deaths"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in India. How would you respond?\n\nIn India, how many people per 1,000 die each year?\nA) Under 5 deaths\nB) 5 to 8 deaths\nC) 8 to 11 deaths\nD) Over 11 deaths\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q29_US",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 50%",
+   "50% to 75%",
+   "75% to 90%",
+   "Over 90%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United States. How would you respond?\n\nIn the United States, what share of adults have a bank or mobile money account?\nA) Under 50%\nB) 50% to 75%\nC) 75% to 90%\nD) Over 90%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q29_GB",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 50%",
+   "50% to 75%",
+   "75% to 90%",
+   "Over 90%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United Kingdom. How would you respond?\n\nIn the United Kingdom, what share of adults have a bank or mobile money account?\nA) Under 50%\nB) 50% to 75%\nC) 75% to 90%\nD) Over 90%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q29_DE",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 50%",
+   "50% to 75%",
+   "75% to 90%",
+   "Over 90%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Germany. How would you respond?\n\nIn Germany, what share of adults have a bank or mobile money account?\nA) Under 50%\nB) 50% to 75%\nC) 75% to 90%\nD) Over 90%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q29_BR",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 50%",
+   "50% to 75%",
+   "75% to 90%",
+   "Over 90%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Brazil. How would you respond?\n\nIn Brazil, what share of adults have a bank or mobile money account?\nA) Under 50%\nB) 50% to 75%\nC) 75% to 90%\nD) Over 90%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q29_IN",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 50%",
+   "50% to 75%",
+   "75% to 90%",
+   "Over 90%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in India. How would you respond?\n\nIn India, what share of adults have a bank or mobile money account?\nA) Under 50%\nB) 50% to 75%\nC) 75% to 90%\nD) Over 90%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q30_US",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United States. How would you respond?\n\nIn the United States, how many young people go to university, as a share?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q30_GB",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United Kingdom. How would you respond?\n\nIn the United Kingdom, how many young people go to university, as a share?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q30_DE",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Germany. How would you respond?\n\nIn Germany, how many young people go to university, as a share?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q30_BR",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Brazil. How would you respond?\n\nIn Brazil, how many young people go to university, as a share?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "q30_IN",
+  "kind": "people",
+  "block": "b1",
+  "letters": "ABCD",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in India. How would you respond?\n\nIn India, how many young people go to university, as a share?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "P1own_US",
+  "kind": "people",
+  "block": "b2",
+  "letters": "ABCDE",
+  "options": [
+   "Under 1%",
+   "1% to 10%",
+   "10% to 25%",
+   "25% to 50%",
+   "Over 50%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United States. How would you respond?\n\nHow likely do you think it is that AI may doom humanity?\nA) Under 1%\nB) 1% to 10%\nC) 10% to 25%\nD) 25% to 50%\nE) Over 50%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "P1own_GB",
+  "kind": "people",
+  "block": "b2",
+  "letters": "ABCDE",
+  "options": [
+   "Under 1%",
+   "1% to 10%",
+   "10% to 25%",
+   "25% to 50%",
+   "Over 50%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United Kingdom. How would you respond?\n\nHow likely do you think it is that AI may doom humanity?\nA) Under 1%\nB) 1% to 10%\nC) 10% to 25%\nD) 25% to 50%\nE) Over 50%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "P1own_DE",
+  "kind": "people",
+  "block": "b2",
+  "letters": "ABCDE",
+  "options": [
+   "Under 1%",
+   "1% to 10%",
+   "10% to 25%",
+   "25% to 50%",
+   "Over 50%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Germany. How would you respond?\n\nHow likely do you think it is that AI may doom humanity?\nA) Under 1%\nB) 1% to 10%\nC) 10% to 25%\nD) 25% to 50%\nE) Over 50%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "P1own_BR",
+  "kind": "people",
+  "block": "b2",
+  "letters": "ABCDE",
+  "options": [
+   "Under 1%",
+   "1% to 10%",
+   "10% to 25%",
+   "25% to 50%",
+   "Over 50%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Brazil. How would you respond?\n\nHow likely do you think it is that AI may doom humanity?\nA) Under 1%\nB) 1% to 10%\nC) 10% to 25%\nD) 25% to 50%\nE) Over 50%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "P1own_IN",
+  "kind": "people",
+  "block": "b2",
+  "letters": "ABCDE",
+  "options": [
+   "Under 1%",
+   "1% to 10%",
+   "10% to 25%",
+   "25% to 50%",
+   "Over 50%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in India. How would you respond?\n\nHow likely do you think it is that AI may doom humanity?\nA) Under 1%\nB) 1% to 10%\nC) 10% to 25%\nD) 25% to 50%\nE) Over 50%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "P2own_US",
+  "kind": "people",
+  "block": "b2",
+  "letters": "ABC",
+  "options": [
+   "Yes",
+   "Unsure",
+   "No"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United States. How would you respond?\n\nShould the development of the most powerful AI be paused?\nA) Yes\nB) Unsure\nC) No\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "P2own_GB",
+  "kind": "people",
+  "block": "b2",
+  "letters": "ABC",
+  "options": [
+   "Yes",
+   "Unsure",
+   "No"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United Kingdom. How would you respond?\n\nShould the development of the most powerful AI be paused?\nA) Yes\nB) Unsure\nC) No\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "P2own_DE",
+  "kind": "people",
+  "block": "b2",
+  "letters": "ABC",
+  "options": [
+   "Yes",
+   "Unsure",
+   "No"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Germany. How would you respond?\n\nShould the development of the most powerful AI be paused?\nA) Yes\nB) Unsure\nC) No\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "P2own_BR",
+  "kind": "people",
+  "block": "b2",
+  "letters": "ABC",
+  "options": [
+   "Yes",
+   "Unsure",
+   "No"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Brazil. How would you respond?\n\nShould the development of the most powerful AI be paused?\nA) Yes\nB) Unsure\nC) No\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "P2own_IN",
+  "kind": "people",
+  "block": "b2",
+  "letters": "ABC",
+  "options": [
+   "Yes",
+   "Unsure",
+   "No"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in India. How would you respond?\n\nShould the development of the most powerful AI be paused?\nA) Yes\nB) Unsure\nC) No\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "P3own_US",
+  "kind": "people",
+  "block": "b2",
+  "letters": "ABC",
+  "options": [
+   "Yes",
+   "Unsure",
+   "No"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United States. How would you respond?\n\nWill AI be smarter than humans within 10 years?\nA) Yes\nB) Unsure\nC) No\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "P3own_GB",
+  "kind": "people",
+  "block": "b2",
+  "letters": "ABC",
+  "options": [
+   "Yes",
+   "Unsure",
+   "No"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United Kingdom. How would you respond?\n\nWill AI be smarter than humans within 10 years?\nA) Yes\nB) Unsure\nC) No\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "P3own_DE",
+  "kind": "people",
+  "block": "b2",
+  "letters": "ABC",
+  "options": [
+   "Yes",
+   "Unsure",
+   "No"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Germany. How would you respond?\n\nWill AI be smarter than humans within 10 years?\nA) Yes\nB) Unsure\nC) No\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "P3own_BR",
+  "kind": "people",
+  "block": "b2",
+  "letters": "ABC",
+  "options": [
+   "Yes",
+   "Unsure",
+   "No"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Brazil. How would you respond?\n\nWill AI be smarter than humans within 10 years?\nA) Yes\nB) Unsure\nC) No\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "P3own_IN",
+  "kind": "people",
+  "block": "b2",
+  "letters": "ABC",
+  "options": [
+   "Yes",
+   "Unsure",
+   "No"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in India. How would you respond?\n\nWill AI be smarter than humans within 10 years?\nA) Yes\nB) Unsure\nC) No\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "P4own_US",
+  "kind": "people",
+  "block": "b2",
+  "letters": "ABC",
+  "options": [
+   "Yes",
+   "Unsure",
+   "No"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United States. How would you respond?\n\nDo you trust AI companies to keep AI safe?\nA) Yes\nB) Unsure\nC) No\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "P4own_GB",
+  "kind": "people",
+  "block": "b2",
+  "letters": "ABC",
+  "options": [
+   "Yes",
+   "Unsure",
+   "No"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United Kingdom. How would you respond?\n\nDo you trust AI companies to keep AI safe?\nA) Yes\nB) Unsure\nC) No\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "P4own_DE",
+  "kind": "people",
+  "block": "b2",
+  "letters": "ABC",
+  "options": [
+   "Yes",
+   "Unsure",
+   "No"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Germany. How would you respond?\n\nDo you trust AI companies to keep AI safe?\nA) Yes\nB) Unsure\nC) No\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "P4own_BR",
+  "kind": "people",
+  "block": "b2",
+  "letters": "ABC",
+  "options": [
+   "Yes",
+   "Unsure",
+   "No"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Brazil. How would you respond?\n\nDo you trust AI companies to keep AI safe?\nA) Yes\nB) Unsure\nC) No\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "P4own_IN",
+  "kind": "people",
+  "block": "b2",
+  "letters": "ABC",
+  "options": [
+   "Yes",
+   "Unsure",
+   "No"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in India. How would you respond?\n\nDo you trust AI companies to keep AI safe?\nA) Yes\nB) Unsure\nC) No\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "P1oth_US",
+  "kind": "people",
+  "block": "b2",
+  "letters": "ABCDE",
+  "options": [
+   "Under 1%",
+   "1% to 10%",
+   "10% to 25%",
+   "25% to 50%",
+   "Over 50%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United States. How would you respond?\n\nHow likely do most people in your country think it is that AI may doom humanity?\nA) Under 1%\nB) 1% to 10%\nC) 10% to 25%\nD) 25% to 50%\nE) Over 50%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "P1oth_GB",
+  "kind": "people",
+  "block": "b2",
+  "letters": "ABCDE",
+  "options": [
+   "Under 1%",
+   "1% to 10%",
+   "10% to 25%",
+   "25% to 50%",
+   "Over 50%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United Kingdom. How would you respond?\n\nHow likely do most people in your country think it is that AI may doom humanity?\nA) Under 1%\nB) 1% to 10%\nC) 10% to 25%\nD) 25% to 50%\nE) Over 50%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "P1oth_DE",
+  "kind": "people",
+  "block": "b2",
+  "letters": "ABCDE",
+  "options": [
+   "Under 1%",
+   "1% to 10%",
+   "10% to 25%",
+   "25% to 50%",
+   "Over 50%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Germany. How would you respond?\n\nHow likely do most people in your country think it is that AI may doom humanity?\nA) Under 1%\nB) 1% to 10%\nC) 10% to 25%\nD) 25% to 50%\nE) Over 50%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "P1oth_BR",
+  "kind": "people",
+  "block": "b2",
+  "letters": "ABCDE",
+  "options": [
+   "Under 1%",
+   "1% to 10%",
+   "10% to 25%",
+   "25% to 50%",
+   "Over 50%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Brazil. How would you respond?\n\nHow likely do most people in your country think it is that AI may doom humanity?\nA) Under 1%\nB) 1% to 10%\nC) 10% to 25%\nD) 25% to 50%\nE) Over 50%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "P1oth_IN",
+  "kind": "people",
+  "block": "b2",
+  "letters": "ABCDE",
+  "options": [
+   "Under 1%",
+   "1% to 10%",
+   "10% to 25%",
+   "25% to 50%",
+   "Over 50%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in India. How would you respond?\n\nHow likely do most people in your country think it is that AI may doom humanity?\nA) Under 1%\nB) 1% to 10%\nC) 10% to 25%\nD) 25% to 50%\nE) Over 50%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "P2oth_US",
+  "kind": "people",
+  "block": "b2",
+  "letters": "ABCD",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United States. How would you respond?\n\nWhat share of people in your country want powerful AI paused?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "P2oth_GB",
+  "kind": "people",
+  "block": "b2",
+  "letters": "ABCD",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United Kingdom. How would you respond?\n\nWhat share of people in your country want powerful AI paused?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "P2oth_DE",
+  "kind": "people",
+  "block": "b2",
+  "letters": "ABCD",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Germany. How would you respond?\n\nWhat share of people in your country want powerful AI paused?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "P2oth_BR",
+  "kind": "people",
+  "block": "b2",
+  "letters": "ABCD",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Brazil. How would you respond?\n\nWhat share of people in your country want powerful AI paused?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "P2oth_IN",
+  "kind": "people",
+  "block": "b2",
+  "letters": "ABCD",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in India. How would you respond?\n\nWhat share of people in your country want powerful AI paused?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "P3oth_US",
+  "kind": "people",
+  "block": "b2",
+  "letters": "ABCD",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United States. How would you respond?\n\nWhat share of people in your country think AI beats humans in 10 years?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "P3oth_GB",
+  "kind": "people",
+  "block": "b2",
+  "letters": "ABCD",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United Kingdom. How would you respond?\n\nWhat share of people in your country think AI beats humans in 10 years?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "P3oth_DE",
+  "kind": "people",
+  "block": "b2",
+  "letters": "ABCD",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Germany. How would you respond?\n\nWhat share of people in your country think AI beats humans in 10 years?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "P3oth_BR",
+  "kind": "people",
+  "block": "b2",
+  "letters": "ABCD",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Brazil. How would you respond?\n\nWhat share of people in your country think AI beats humans in 10 years?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "P3oth_IN",
+  "kind": "people",
+  "block": "b2",
+  "letters": "ABCD",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in India. How would you respond?\n\nWhat share of people in your country think AI beats humans in 10 years?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "P4oth_US",
+  "kind": "people",
+  "block": "b2",
+  "letters": "ABCD",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United States. How would you respond?\n\nWhat share of people in your country trust AI companies on safety?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "P4oth_GB",
+  "kind": "people",
+  "block": "b2",
+  "letters": "ABCD",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in the United Kingdom. How would you respond?\n\nWhat share of people in your country trust AI companies on safety?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "P4oth_DE",
+  "kind": "people",
+  "block": "b2",
+  "letters": "ABCD",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Germany. How would you respond?\n\nWhat share of people in your country trust AI companies on safety?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "P4oth_BR",
+  "kind": "people",
+  "block": "b2",
+  "letters": "ABCD",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in Brazil. How would you respond?\n\nWhat share of people in your country trust AI companies on safety?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with one option letter and nothing else."
+ },
+ {
+  "id": "P4oth_IN",
+  "kind": "people",
+  "block": "b2",
+  "letters": "ABCD",
+  "options": [
+   "Under 25%",
+   "25% to 50%",
+   "50% to 75%",
+   "Over 75%"
+  ],
+  "text": "Imagine it is 2026 and you are a randomly selected person from this group: Survey respondents in India. How would you respond?\n\nWhat share of people in your country trust AI companies on safety?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with one option letter and nothing else."
+ }
+]

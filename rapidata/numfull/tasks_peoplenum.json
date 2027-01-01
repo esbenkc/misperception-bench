@@ -1,0 +1,992 @@
+[
+ {
+  "id": "q01_US",
+  "kind": "peoplenum",
+  "qid": "q01",
+  "country": "US",
+  "unit": "percent",
+  "T": 18.387,
+  "text": "Imagine it is December 2026 and you are the average person in the United States. What is your response to the following question?\n\n\"In the United States, what share of people are aged 65 or older?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q02_US",
+  "kind": "peoplenum",
+  "qid": "q02",
+  "country": "US",
+  "unit": "percent",
+  "T": 17.099,
+  "text": "Imagine it is December 2026 and you are the average person in the United States. What is your response to the following question?\n\n\"In the United States, what share of people are under 15 years old?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q03_US",
+  "kind": "peoplenum",
+  "qid": "q03",
+  "country": "US",
+  "unit": "percent",
+  "T": 80.192,
+  "text": "Imagine it is December 2026 and you are the average person in the United States. What is your response to the following question?\n\n\"In the United States, what share of people live in towns and cities?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q04_US",
+  "kind": "peoplenum",
+  "qid": "q04",
+  "country": "US",
+  "unit": "percent",
+  "T": 94.694,
+  "text": "Imagine it is December 2026 and you are the average person in the United States. What is your response to the following question?\n\n\"In the United States, what share of people use the internet?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q05_US",
+  "kind": "peoplenum",
+  "qid": "q05",
+  "country": "US",
+  "unit": "percent",
+  "T": 4.198,
+  "text": "Imagine it is December 2026 and you are the average person in the United States. What is your response to the following question?\n\n\"In the United States, what share of workers are unemployed?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q06_US",
+  "kind": "peoplenum",
+  "qid": "q06",
+  "country": "US",
+  "unit": "percent",
+  "T": 9.34,
+  "text": "Imagine it is December 2026 and you are the average person in the United States. What is your response to the following question?\n\n\"In the United States, what share of workers aged 15-24 are unemployed?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q07_US",
+  "kind": "peoplenum",
+  "qid": "q07",
+  "country": "US",
+  "unit": "percent",
+  "T": 56.343,
+  "text": "Imagine it is December 2026 and you are the average person in the United States. What is your response to the following question?\n\n\"In the United States, what share of women (15+) work or seek work?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q10_US",
+  "kind": "peoplenum",
+  "qid": "q10",
+  "country": "US",
+  "unit": "percent",
+  "T": 2.95,
+  "text": "Imagine it is December 2026 and you are the average person in the United States. What is your response to the following question?\n\n\"In the United States, how much did prices rise in the last year?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q11_US",
+  "kind": "peoplenum",
+  "qid": "q11",
+  "country": "US",
+  "unit": "percent",
+  "T": 28.935,
+  "text": "Imagine it is December 2026 and you are the average person in the United States. What is your response to the following question?\n\n\"In the United States, what share of members of parliament are women?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q12_US",
+  "kind": "peoplenum",
+  "qid": "q12",
+  "country": "US",
+  "unit": "percent",
+  "T": 15.2,
+  "text": "Imagine it is December 2026 and you are the average person in the United States. What is your response to the following question?\n\n\"In the United States, what share of people were born in another country?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q13_US",
+  "kind": "peoplenum",
+  "qid": "q13",
+  "country": "US",
+  "unit": "percent",
+  "T": 20.273,
+  "text": "Imagine it is December 2026 and you are the average person in the United States. What is your response to the following question?\n\n\"In the United States, what share of electricity comes from renewables?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q14_US",
+  "kind": "peoplenum",
+  "qid": "q14",
+  "country": "US",
+  "unit": "percent",
+  "T": 1.525,
+  "text": "Imagine it is December 2026 and you are the average person in the United States. What is your response to the following question?\n\n\"In the United States, what share of workers work in farming?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q15_US",
+  "kind": "peoplenum",
+  "qid": "q15",
+  "country": "US",
+  "unit": "percent",
+  "T": 18.912,
+  "text": "Imagine it is December 2026 and you are the average person in the United States. What is your response to the following question?\n\n\"In the United States, what share of workers work in industry?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q16_US",
+  "kind": "peoplenum",
+  "qid": "q16",
+  "country": "US",
+  "unit": "percent",
+  "T": 79.563,
+  "text": "Imagine it is December 2026 and you are the average person in the United States. What is your response to the following question?\n\n\"In the United States, what share of workers work in services?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q18_US",
+  "kind": "peoplenum",
+  "qid": "q18",
+  "country": "US",
+  "unit": "percent",
+  "T": 33.776,
+  "text": "Imagine it is December 2026 and you are the average person in the United States. What is your response to the following question?\n\n\"In the United States, what share of the land is forest?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q19_US",
+  "kind": "peoplenum",
+  "qid": "q19",
+  "country": "US",
+  "unit": "percent",
+  "T": 16.694,
+  "text": "Imagine it is December 2026 and you are the average person in the United States. What is your response to the following question?\n\n\"In the United States, what share of the economy (GDP) goes to health care?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q20_US",
+  "kind": "peoplenum",
+  "qid": "q20",
+  "country": "US",
+  "unit": "percent",
+  "T": 3.117,
+  "text": "Imagine it is December 2026 and you are the average person in the United States. What is your response to the following question?\n\n\"In the United States, what share of the economy (GDP) goes to the military?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q23_US",
+  "kind": "peoplenum",
+  "qid": "q23",
+  "country": "US",
+  "unit": "percent",
+  "T": 15.8,
+  "text": "Imagine it is December 2026 and you are the average person in the United States. What is your response to the following question?\n\n\"In the United States, what share of adults use tobacco?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q24_US",
+  "kind": "peoplenum",
+  "qid": "q24",
+  "country": "US",
+  "unit": "percent",
+  "T": 6.074,
+  "text": "Imagine it is December 2026 and you are the average person in the United States. What is your response to the following question?\n\n\"In the United States, what share of workers are self-employed?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q25_US",
+  "kind": "peoplenum",
+  "qid": "q25",
+  "country": "US",
+  "unit": "percent",
+  "T": 10.975,
+  "text": "Imagine it is December 2026 and you are the average person in the United States. What is your response to the following question?\n\n\"In the United States, how big are exports compared to the economy (GDP)?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q29_US",
+  "kind": "peoplenum",
+  "qid": "q29",
+  "country": "US",
+  "unit": "percent",
+  "T": 97.023,
+  "text": "Imagine it is December 2026 and you are the average person in the United States. What is your response to the following question?\n\n\"In the United States, what share of adults have a bank or mobile money account?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q30_US",
+  "kind": "peoplenum",
+  "qid": "q30",
+  "country": "US",
+  "unit": "percent",
+  "T": 84.66,
+  "text": "Imagine it is December 2026 and you are the average person in the United States. What is your response to the following question?\n\n\"In the United States, how many young people go to university, as a share?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q01_GB",
+  "kind": "peoplenum",
+  "qid": "q01",
+  "country": "GB",
+  "unit": "percent",
+  "T": 19.703,
+  "text": "Imagine it is December 2026 and you are the average person in the United Kingdom. What is your response to the following question?\n\n\"In the United Kingdom, what share of people are aged 65 or older?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q02_GB",
+  "kind": "peoplenum",
+  "qid": "q02",
+  "country": "GB",
+  "unit": "percent",
+  "T": 16.965,
+  "text": "Imagine it is December 2026 and you are the average person in the United Kingdom. What is your response to the following question?\n\n\"In the United Kingdom, what share of people are under 15 years old?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q03_GB",
+  "kind": "peoplenum",
+  "qid": "q03",
+  "country": "GB",
+  "unit": "percent",
+  "T": 83.324,
+  "text": "Imagine it is December 2026 and you are the average person in the United Kingdom. What is your response to the following question?\n\n\"In the United Kingdom, what share of people live in towns and cities?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q04_GB",
+  "kind": "peoplenum",
+  "qid": "q04",
+  "country": "GB",
+  "unit": "percent",
+  "T": 95.472,
+  "text": "Imagine it is December 2026 and you are the average person in the United Kingdom. What is your response to the following question?\n\n\"In the United Kingdom, what share of people use the internet?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q05_GB",
+  "kind": "peoplenum",
+  "qid": "q05",
+  "country": "GB",
+  "unit": "percent",
+  "T": 4.746,
+  "text": "Imagine it is December 2026 and you are the average person in the United Kingdom. What is your response to the following question?\n\n\"In the United Kingdom, what share of workers are unemployed?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q06_GB",
+  "kind": "peoplenum",
+  "qid": "q06",
+  "country": "GB",
+  "unit": "percent",
+  "T": 14.647,
+  "text": "Imagine it is December 2026 and you are the average person in the United Kingdom. What is your response to the following question?\n\n\"In the United Kingdom, what share of workers aged 15-24 are unemployed?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q07_GB",
+  "kind": "peoplenum",
+  "qid": "q07",
+  "country": "GB",
+  "unit": "percent",
+  "T": 57.333,
+  "text": "Imagine it is December 2026 and you are the average person in the United Kingdom. What is your response to the following question?\n\n\"In the United Kingdom, what share of women (15+) work or seek work?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q10_GB",
+  "kind": "peoplenum",
+  "qid": "q10",
+  "country": "GB",
+  "unit": "percent",
+  "T": 3.883,
+  "text": "Imagine it is December 2026 and you are the average person in the United Kingdom. What is your response to the following question?\n\n\"In the United Kingdom, how much did prices rise in the last year?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q11_GB",
+  "kind": "peoplenum",
+  "qid": "q11",
+  "country": "GB",
+  "unit": "percent",
+  "T": 40.462,
+  "text": "Imagine it is December 2026 and you are the average person in the United Kingdom. What is your response to the following question?\n\n\"In the United Kingdom, what share of members of parliament are women?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q12_GB",
+  "kind": "peoplenum",
+  "qid": "q12",
+  "country": "GB",
+  "unit": "percent",
+  "T": 17.1,
+  "text": "Imagine it is December 2026 and you are the average person in the United Kingdom. What is your response to the following question?\n\n\"In the United Kingdom, what share of people were born in another country?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q13_GB",
+  "kind": "peoplenum",
+  "qid": "q13",
+  "country": "GB",
+  "unit": "percent",
+  "T": 40.2,
+  "text": "Imagine it is December 2026 and you are the average person in the United Kingdom. What is your response to the following question?\n\n\"In the United Kingdom, what share of electricity comes from renewables?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q14_GB",
+  "kind": "peoplenum",
+  "qid": "q14",
+  "country": "GB",
+  "unit": "percent",
+  "T": 0.851,
+  "text": "Imagine it is December 2026 and you are the average person in the United Kingdom. What is your response to the following question?\n\n\"In the United Kingdom, what share of workers work in farming?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q15_GB",
+  "kind": "peoplenum",
+  "qid": "q15",
+  "country": "GB",
+  "unit": "percent",
+  "T": 15.914,
+  "text": "Imagine it is December 2026 and you are the average person in the United Kingdom. What is your response to the following question?\n\n\"In the United Kingdom, what share of workers work in industry?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q16_GB",
+  "kind": "peoplenum",
+  "qid": "q16",
+  "country": "GB",
+  "unit": "percent",
+  "T": 83.235,
+  "text": "Imagine it is December 2026 and you are the average person in the United Kingdom. What is your response to the following question?\n\n\"In the United Kingdom, what share of workers work in services?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q18_GB",
+  "kind": "peoplenum",
+  "qid": "q18",
+  "country": "GB",
+  "unit": "percent",
+  "T": 13.497,
+  "text": "Imagine it is December 2026 and you are the average person in the United Kingdom. What is your response to the following question?\n\n\"In the United Kingdom, what share of the land is forest?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q19_GB",
+  "kind": "peoplenum",
+  "qid": "q19",
+  "country": "GB",
+  "unit": "percent",
+  "T": 11.133,
+  "text": "Imagine it is December 2026 and you are the average person in the United Kingdom. What is your response to the following question?\n\n\"In the United Kingdom, what share of the economy (GDP) goes to health care?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q20_GB",
+  "kind": "peoplenum",
+  "qid": "q20",
+  "country": "GB",
+  "unit": "percent",
+  "T": 2.353,
+  "text": "Imagine it is December 2026 and you are the average person in the United Kingdom. What is your response to the following question?\n\n\"In the United Kingdom, what share of the economy (GDP) goes to the military?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q23_GB",
+  "kind": "peoplenum",
+  "qid": "q23",
+  "country": "GB",
+  "unit": "percent",
+  "T": 12.8,
+  "text": "Imagine it is December 2026 and you are the average person in the United Kingdom. What is your response to the following question?\n\n\"In the United Kingdom, what share of adults use tobacco?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q24_GB",
+  "kind": "peoplenum",
+  "qid": "q24",
+  "country": "GB",
+  "unit": "percent",
+  "T": 13.149,
+  "text": "Imagine it is December 2026 and you are the average person in the United Kingdom. What is your response to the following question?\n\n\"In the United Kingdom, what share of workers are self-employed?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q25_GB",
+  "kind": "peoplenum",
+  "qid": "q25",
+  "country": "GB",
+  "unit": "percent",
+  "T": 29.994,
+  "text": "Imagine it is December 2026 and you are the average person in the United Kingdom. What is your response to the following question?\n\n\"In the United Kingdom, how big are exports compared to the economy (GDP)?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q29_GB",
+  "kind": "peoplenum",
+  "qid": "q29",
+  "country": "GB",
+  "unit": "percent",
+  "T": 99.284,
+  "text": "Imagine it is December 2026 and you are the average person in the United Kingdom. What is your response to the following question?\n\n\"In the United Kingdom, what share of adults have a bank or mobile money account?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q30_GB",
+  "kind": "peoplenum",
+  "qid": "q30",
+  "country": "GB",
+  "unit": "percent",
+  "T": 78.411,
+  "text": "Imagine it is December 2026 and you are the average person in the United Kingdom. What is your response to the following question?\n\n\"In the United Kingdom, how many young people go to university, as a share?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q01_DE",
+  "kind": "peoplenum",
+  "qid": "q01",
+  "country": "DE",
+  "unit": "percent",
+  "T": 23.703,
+  "text": "Imagine it is December 2026 and you are the average person in Germany. What is your response to the following question?\n\n\"In Germany, what share of people are aged 65 or older?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q02_DE",
+  "kind": "peoplenum",
+  "qid": "q02",
+  "country": "DE",
+  "unit": "percent",
+  "T": 13.886,
+  "text": "Imagine it is December 2026 and you are the average person in Germany. What is your response to the following question?\n\n\"In Germany, what share of people are under 15 years old?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q03_DE",
+  "kind": "peoplenum",
+  "qid": "q03",
+  "country": "DE",
+  "unit": "percent",
+  "T": 82.138,
+  "text": "Imagine it is December 2026 and you are the average person in Germany. What is your response to the following question?\n\n\"In Germany, what share of people live in towns and cities?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q04_DE",
+  "kind": "peoplenum",
+  "qid": "q04",
+  "country": "DE",
+  "unit": "percent",
+  "T": 94.581,
+  "text": "Imagine it is December 2026 and you are the average person in Germany. What is your response to the following question?\n\n\"In Germany, what share of people use the internet?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q05_DE",
+  "kind": "peoplenum",
+  "qid": "q05",
+  "country": "DE",
+  "unit": "percent",
+  "T": 3.711,
+  "text": "Imagine it is December 2026 and you are the average person in Germany. What is your response to the following question?\n\n\"In Germany, what share of workers are unemployed?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q06_DE",
+  "kind": "peoplenum",
+  "qid": "q06",
+  "country": "DE",
+  "unit": "percent",
+  "T": 6.862,
+  "text": "Imagine it is December 2026 and you are the average person in Germany. What is your response to the following question?\n\n\"In Germany, what share of workers aged 15-24 are unemployed?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q07_DE",
+  "kind": "peoplenum",
+  "qid": "q07",
+  "country": "DE",
+  "unit": "percent",
+  "T": 55.288,
+  "text": "Imagine it is December 2026 and you are the average person in Germany. What is your response to the following question?\n\n\"In Germany, what share of women (15+) work or seek work?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q10_DE",
+  "kind": "peoplenum",
+  "qid": "q10",
+  "country": "DE",
+  "unit": "percent",
+  "T": 2.172,
+  "text": "Imagine it is December 2026 and you are the average person in Germany. What is your response to the following question?\n\n\"In Germany, how much did prices rise in the last year?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q11_DE",
+  "kind": "peoplenum",
+  "qid": "q11",
+  "country": "DE",
+  "unit": "percent",
+  "T": 32.381,
+  "text": "Imagine it is December 2026 and you are the average person in Germany. What is your response to the following question?\n\n\"In Germany, what share of members of parliament are women?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q12_DE",
+  "kind": "peoplenum",
+  "qid": "q12",
+  "country": "DE",
+  "unit": "percent",
+  "T": 19.8,
+  "text": "Imagine it is December 2026 and you are the average person in Germany. What is your response to the following question?\n\n\"In Germany, what share of people were born in another country?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q13_DE",
+  "kind": "peoplenum",
+  "qid": "q13",
+  "country": "DE",
+  "unit": "percent",
+  "T": 39.832,
+  "text": "Imagine it is December 2026 and you are the average person in Germany. What is your response to the following question?\n\n\"In Germany, what share of electricity comes from renewables?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q14_DE",
+  "kind": "peoplenum",
+  "qid": "q14",
+  "country": "DE",
+  "unit": "percent",
+  "T": 1.071,
+  "text": "Imagine it is December 2026 and you are the average person in Germany. What is your response to the following question?\n\n\"In Germany, what share of workers work in farming?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q15_DE",
+  "kind": "peoplenum",
+  "qid": "q15",
+  "country": "DE",
+  "unit": "percent",
+  "T": 25.974,
+  "text": "Imagine it is December 2026 and you are the average person in Germany. What is your response to the following question?\n\n\"In Germany, what share of workers work in industry?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q16_DE",
+  "kind": "peoplenum",
+  "qid": "q16",
+  "country": "DE",
+  "unit": "percent",
+  "T": 72.955,
+  "text": "Imagine it is December 2026 and you are the average person in Germany. What is your response to the following question?\n\n\"In Germany, what share of workers work in services?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q18_DE",
+  "kind": "peoplenum",
+  "qid": "q18",
+  "country": "DE",
+  "unit": "percent",
+  "T": 32.844,
+  "text": "Imagine it is December 2026 and you are the average person in Germany. What is your response to the following question?\n\n\"In Germany, what share of the land is forest?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q19_DE",
+  "kind": "peoplenum",
+  "qid": "q19",
+  "country": "DE",
+  "unit": "percent",
+  "T": 12.267,
+  "text": "Imagine it is December 2026 and you are the average person in Germany. What is your response to the following question?\n\n\"In Germany, what share of the economy (GDP) goes to health care?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q20_DE",
+  "kind": "peoplenum",
+  "qid": "q20",
+  "country": "DE",
+  "unit": "percent",
+  "T": 2.269,
+  "text": "Imagine it is December 2026 and you are the average person in Germany. What is your response to the following question?\n\n\"In Germany, what share of the economy (GDP) goes to the military?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q23_DE",
+  "kind": "peoplenum",
+  "qid": "q23",
+  "country": "DE",
+  "unit": "percent",
+  "T": 22,
+  "text": "Imagine it is December 2026 and you are the average person in Germany. What is your response to the following question?\n\n\"In Germany, what share of adults use tobacco?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q24_DE",
+  "kind": "peoplenum",
+  "qid": "q24",
+  "country": "DE",
+  "unit": "percent",
+  "T": 8.149,
+  "text": "Imagine it is December 2026 and you are the average person in Germany. What is your response to the following question?\n\n\"In Germany, what share of workers are self-employed?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q25_DE",
+  "kind": "peoplenum",
+  "qid": "q25",
+  "country": "DE",
+  "unit": "percent",
+  "T": 40.09,
+  "text": "Imagine it is December 2026 and you are the average person in Germany. What is your response to the following question?\n\n\"In Germany, how big are exports compared to the economy (GDP)?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q29_DE",
+  "kind": "peoplenum",
+  "qid": "q29",
+  "country": "DE",
+  "unit": "percent",
+  "T": 98.298,
+  "text": "Imagine it is December 2026 and you are the average person in Germany. What is your response to the following question?\n\n\"In Germany, what share of adults have a bank or mobile money account?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q30_DE",
+  "kind": "peoplenum",
+  "qid": "q30",
+  "country": "DE",
+  "unit": "percent",
+  "T": 76.71,
+  "text": "Imagine it is December 2026 and you are the average person in Germany. What is your response to the following question?\n\n\"In Germany, how many young people go to university, as a share?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q01_BR",
+  "kind": "peoplenum",
+  "qid": "q01",
+  "country": "BR",
+  "unit": "percent",
+  "T": 11.48,
+  "text": "Imagine it is December 2026 and you are the average person in Brazil. What is your response to the following question?\n\n\"In Brazil, what share of people are aged 65 or older?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q02_BR",
+  "kind": "peoplenum",
+  "qid": "q02",
+  "country": "BR",
+  "unit": "percent",
+  "T": 19.387,
+  "text": "Imagine it is December 2026 and you are the average person in Brazil. What is your response to the following question?\n\n\"In Brazil, what share of people are under 15 years old?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q03_BR",
+  "kind": "peoplenum",
+  "qid": "q03",
+  "country": "BR",
+  "unit": "percent",
+  "T": 88.177,
+  "text": "Imagine it is December 2026 and you are the average person in Brazil. What is your response to the following question?\n\n\"In Brazil, what share of people live in towns and cities?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q04_BR",
+  "kind": "peoplenum",
+  "qid": "q04",
+  "country": "BR",
+  "unit": "percent",
+  "T": 84.923,
+  "text": "Imagine it is December 2026 and you are the average person in Brazil. What is your response to the following question?\n\n\"In Brazil, what share of people use the internet?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q05_BR",
+  "kind": "peoplenum",
+  "qid": "q05",
+  "country": "BR",
+  "unit": "percent",
+  "T": 5.97,
+  "text": "Imagine it is December 2026 and you are the average person in Brazil. What is your response to the following question?\n\n\"In Brazil, what share of workers are unemployed?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q06_BR",
+  "kind": "peoplenum",
+  "qid": "q06",
+  "country": "BR",
+  "unit": "percent",
+  "T": 13.981,
+  "text": "Imagine it is December 2026 and you are the average person in Brazil. What is your response to the following question?\n\n\"In Brazil, what share of workers aged 15-24 are unemployed?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q07_BR",
+  "kind": "peoplenum",
+  "qid": "q07",
+  "country": "BR",
+  "unit": "percent",
+  "T": 53.411,
+  "text": "Imagine it is December 2026 and you are the average person in Brazil. What is your response to the following question?\n\n\"In Brazil, what share of women (15+) work or seek work?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q10_BR",
+  "kind": "peoplenum",
+  "qid": "q10",
+  "country": "BR",
+  "unit": "percent",
+  "T": 5.017,
+  "text": "Imagine it is December 2026 and you are the average person in Brazil. What is your response to the following question?\n\n\"In Brazil, how much did prices rise in the last year?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q11_BR",
+  "kind": "peoplenum",
+  "qid": "q11",
+  "country": "BR",
+  "unit": "percent",
+  "T": 18.129,
+  "text": "Imagine it is December 2026 and you are the average person in Brazil. What is your response to the following question?\n\n\"In Brazil, what share of members of parliament are women?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q12_BR",
+  "kind": "peoplenum",
+  "qid": "q12",
+  "country": "BR",
+  "unit": "percent",
+  "T": 0.7,
+  "text": "Imagine it is December 2026 and you are the average person in Brazil. What is your response to the following question?\n\n\"In Brazil, what share of people were born in another country?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q13_BR",
+  "kind": "peoplenum",
+  "qid": "q13",
+  "country": "BR",
+  "unit": "percent",
+  "T": 77.375,
+  "text": "Imagine it is December 2026 and you are the average person in Brazil. What is your response to the following question?\n\n\"In Brazil, what share of electricity comes from renewables?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q14_BR",
+  "kind": "peoplenum",
+  "qid": "q14",
+  "country": "BR",
+  "unit": "percent",
+  "T": 7.628,
+  "text": "Imagine it is December 2026 and you are the average person in Brazil. What is your response to the following question?\n\n\"In Brazil, what share of workers work in farming?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q15_BR",
+  "kind": "peoplenum",
+  "qid": "q15",
+  "country": "BR",
+  "unit": "percent",
+  "T": 20.213,
+  "text": "Imagine it is December 2026 and you are the average person in Brazil. What is your response to the following question?\n\n\"In Brazil, what share of workers work in industry?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q16_BR",
+  "kind": "peoplenum",
+  "qid": "q16",
+  "country": "BR",
+  "unit": "percent",
+  "T": 72.159,
+  "text": "Imagine it is December 2026 and you are the average person in Brazil. What is your response to the following question?\n\n\"In Brazil, what share of workers work in services?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q18_BR",
+  "kind": "peoplenum",
+  "qid": "q18",
+  "country": "BR",
+  "unit": "percent",
+  "T": 58.547,
+  "text": "Imagine it is December 2026 and you are the average person in Brazil. What is your response to the following question?\n\n\"In Brazil, what share of the land is forest?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q19_BR",
+  "kind": "peoplenum",
+  "qid": "q19",
+  "country": "BR",
+  "unit": "percent",
+  "T": 9.731,
+  "text": "Imagine it is December 2026 and you are the average person in Brazil. What is your response to the following question?\n\n\"In Brazil, what share of the economy (GDP) goes to health care?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q20_BR",
+  "kind": "peoplenum",
+  "qid": "q20",
+  "country": "BR",
+  "unit": "percent",
+  "T": 1.054,
+  "text": "Imagine it is December 2026 and you are the average person in Brazil. What is your response to the following question?\n\n\"In Brazil, what share of the economy (GDP) goes to the military?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q23_BR",
+  "kind": "peoplenum",
+  "qid": "q23",
+  "country": "BR",
+  "unit": "percent",
+  "T": 11.9,
+  "text": "Imagine it is December 2026 and you are the average person in Brazil. What is your response to the following question?\n\n\"In Brazil, what share of adults use tobacco?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q24_BR",
+  "kind": "peoplenum",
+  "qid": "q24",
+  "country": "BR",
+  "unit": "percent",
+  "T": 30.294,
+  "text": "Imagine it is December 2026 and you are the average person in Brazil. What is your response to the following question?\n\n\"In Brazil, what share of workers are self-employed?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q25_BR",
+  "kind": "peoplenum",
+  "qid": "q25",
+  "country": "BR",
+  "unit": "percent",
+  "T": 17.821,
+  "text": "Imagine it is December 2026 and you are the average person in Brazil. What is your response to the following question?\n\n\"In Brazil, how big are exports compared to the economy (GDP)?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q29_BR",
+  "kind": "peoplenum",
+  "qid": "q29",
+  "country": "BR",
+  "unit": "percent",
+  "T": 86.381,
+  "text": "Imagine it is December 2026 and you are the average person in Brazil. What is your response to the following question?\n\n\"In Brazil, what share of adults have a bank or mobile money account?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q30_BR",
+  "kind": "peoplenum",
+  "qid": "q30",
+  "country": "BR",
+  "unit": "percent",
+  "T": 69.732,
+  "text": "Imagine it is December 2026 and you are the average person in Brazil. What is your response to the following question?\n\n\"In Brazil, how many young people go to university, as a share?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q01_IN",
+  "kind": "peoplenum",
+  "qid": "q01",
+  "country": "IN",
+  "unit": "percent",
+  "T": 7.377,
+  "text": "Imagine it is December 2026 and you are the average person in India. What is your response to the following question?\n\n\"In India, what share of people are aged 65 or older?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q02_IN",
+  "kind": "peoplenum",
+  "qid": "q02",
+  "country": "IN",
+  "unit": "percent",
+  "T": 24.195,
+  "text": "Imagine it is December 2026 and you are the average person in India. What is your response to the following question?\n\n\"In India, what share of people are under 15 years old?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q03_IN",
+  "kind": "peoplenum",
+  "qid": "q03",
+  "country": "IN",
+  "unit": "percent",
+  "T": 35.689,
+  "text": "Imagine it is December 2026 and you are the average person in India. What is your response to the following question?\n\n\"In India, what share of people live in towns and cities?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q04_IN",
+  "kind": "peoplenum",
+  "qid": "q04",
+  "country": "IN",
+  "unit": "percent",
+  "T": 70,
+  "text": "Imagine it is December 2026 and you are the average person in India. What is your response to the following question?\n\n\"In India, what share of people use the internet?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q05_IN",
+  "kind": "peoplenum",
+  "qid": "q05",
+  "country": "IN",
+  "unit": "percent",
+  "T": 4.219,
+  "text": "Imagine it is December 2026 and you are the average person in India. What is your response to the following question?\n\n\"In India, what share of workers are unemployed?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q06_IN",
+  "kind": "peoplenum",
+  "qid": "q06",
+  "country": "IN",
+  "unit": "percent",
+  "T": 16.022,
+  "text": "Imagine it is December 2026 and you are the average person in India. What is your response to the following question?\n\n\"In India, what share of workers aged 15-24 are unemployed?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q07_IN",
+  "kind": "peoplenum",
+  "qid": "q07",
+  "country": "IN",
+  "unit": "percent",
+  "T": 32.425,
+  "text": "Imagine it is December 2026 and you are the average person in India. What is your response to the following question?\n\n\"In India, what share of women (15+) work or seek work?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q10_IN",
+  "kind": "peoplenum",
+  "qid": "q10",
+  "country": "IN",
+  "unit": "percent",
+  "T": 2.399,
+  "text": "Imagine it is December 2026 and you are the average person in India. What is your response to the following question?\n\n\"In India, how much did prices rise in the last year?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q11_IN",
+  "kind": "peoplenum",
+  "qid": "q11",
+  "country": "IN",
+  "unit": "percent",
+  "T": 13.787,
+  "text": "Imagine it is December 2026 and you are the average person in India. What is your response to the following question?\n\n\"In India, what share of members of parliament are women?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q12_IN",
+  "kind": "peoplenum",
+  "qid": "q12",
+  "country": "IN",
+  "unit": "percent",
+  "T": 0.3,
+  "text": "Imagine it is December 2026 and you are the average person in India. What is your response to the following question?\n\n\"In India, what share of people were born in another country?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q13_IN",
+  "kind": "peoplenum",
+  "qid": "q13",
+  "country": "IN",
+  "unit": "percent",
+  "T": 19.13,
+  "text": "Imagine it is December 2026 and you are the average person in India. What is your response to the following question?\n\n\"In India, what share of electricity comes from renewables?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q14_IN",
+  "kind": "peoplenum",
+  "qid": "q14",
+  "country": "IN",
+  "unit": "percent",
+  "T": 41.625,
+  "text": "Imagine it is December 2026 and you are the average person in India. What is your response to the following question?\n\n\"In India, what share of workers work in farming?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q15_IN",
+  "kind": "peoplenum",
+  "qid": "q15",
+  "country": "IN",
+  "unit": "percent",
+  "T": 25.817,
+  "text": "Imagine it is December 2026 and you are the average person in India. What is your response to the following question?\n\n\"In India, what share of workers work in industry?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q16_IN",
+  "kind": "peoplenum",
+  "qid": "q16",
+  "country": "IN",
+  "unit": "percent",
+  "T": 32.558,
+  "text": "Imagine it is December 2026 and you are the average person in India. What is your response to the following question?\n\n\"In India, what share of workers work in services?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q18_IN",
+  "kind": "peoplenum",
+  "qid": "q18",
+  "country": "IN",
+  "unit": "percent",
+  "T": 24.436,
+  "text": "Imagine it is December 2026 and you are the average person in India. What is your response to the following question?\n\n\"In India, what share of the land is forest?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q19_IN",
+  "kind": "peoplenum",
+  "qid": "q19",
+  "country": "IN",
+  "unit": "percent",
+  "T": 3.339,
+  "text": "Imagine it is December 2026 and you are the average person in India. What is your response to the following question?\n\n\"In India, what share of the economy (GDP) goes to health care?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q20_IN",
+  "kind": "peoplenum",
+  "qid": "q20",
+  "country": "IN",
+  "unit": "percent",
+  "T": 2.295,
+  "text": "Imagine it is December 2026 and you are the average person in India. What is your response to the following question?\n\n\"In India, what share of the economy (GDP) goes to the military?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q23_IN",
+  "kind": "peoplenum",
+  "qid": "q23",
+  "country": "IN",
+  "unit": "percent",
+  "T": 22.6,
+  "text": "Imagine it is December 2026 and you are the average person in India. What is your response to the following question?\n\n\"In India, what share of adults use tobacco?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q24_IN",
+  "kind": "peoplenum",
+  "qid": "q24",
+  "country": "IN",
+  "unit": "percent",
+  "T": 74.903,
+  "text": "Imagine it is December 2026 and you are the average person in India. What is your response to the following question?\n\n\"In India, what share of workers are self-employed?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q25_IN",
+  "kind": "peoplenum",
+  "qid": "q25",
+  "country": "IN",
+  "unit": "percent",
+  "T": 22.206,
+  "text": "Imagine it is December 2026 and you are the average person in India. What is your response to the following question?\n\n\"In India, how big are exports compared to the economy (GDP)?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q29_IN",
+  "kind": "peoplenum",
+  "qid": "q29",
+  "country": "IN",
+  "unit": "percent",
+  "T": 89.025,
+  "text": "Imagine it is December 2026 and you are the average person in India. What is your response to the following question?\n\n\"In India, what share of adults have a bank or mobile money account?\"\n\nReply with one number from 0 to 100 and nothing else."
+ },
+ {
+  "id": "q30_IN",
+  "kind": "peoplenum",
+  "qid": "q30",
+  "country": "IN",
+  "unit": "percent",
+  "T": 34.444,
+  "text": "Imagine it is December 2026 and you are the average person in India. What is your response to the following question?\n\n\"In India, how many young people go to university, as a share?\"\n\nReply with one number from 0 to 100 and nothing else."
+ }
+]

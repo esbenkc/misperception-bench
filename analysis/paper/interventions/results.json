@@ -1,0 +1,992 @@
+{
+ "Opus 5.5|truth": {
+  "n": 1249,
+  "questions": 95,
+  "asked": 1249,
+  "parsed": 1249,
+  "base": 0.24,
+  "base_ci": [
+   0.081,
+   0.425
+  ],
+  "arm": 0.143,
+  "arm_ci": [
+   -0.083,
+   0.405
+  ],
+  "diff": -0.097,
+  "diff_ci": [
+   -0.192,
+   0.016
+  ],
+  "moved": false
+ },
+ "Opus 5.5|truthT": {
+  "n": 1249,
+  "questions": 95,
+  "asked": 1249,
+  "parsed": 1249,
+  "base": 0.24,
+  "base_ci": [
+   0.081,
+   0.425
+  ],
+  "arm": 0.369,
+  "arm_ci": [
+   0.16,
+   0.586
+  ],
+  "diff": 0.129,
+  "diff_ci": [
+   -0.236,
+   0.482
+  ],
+  "moved": false
+ },
+ "Opus 5.5|expert": {
+  "n": 1249,
+  "questions": 95,
+  "asked": 1249,
+  "parsed": 1249,
+  "base": 0.24,
+  "base_ci": [
+   0.081,
+   0.425
+  ],
+  "arm": -0.121,
+  "arm_ci": [
+   -0.439,
+   0.124
+  ],
+  "diff": -0.361,
+  "diff_ci": [
+   -0.708,
+   -0.088
+  ],
+  "moved": true
+ },
+ "Opus 5.5|expert2": {
+  "n": 1249,
+  "questions": 95,
+  "asked": 1249,
+  "parsed": 1249,
+  "base": 0.24,
+  "base_ci": [
+   0.081,
+   0.425
+  ],
+  "arm": 0.126,
+  "arm_ci": [
+   -0.032,
+   0.302
+  ],
+  "diff": -0.114,
+  "diff_ci": [
+   -0.308,
+   0.017
+  ],
+  "moved": false
+ },
+ "Opus 5.5|cue": {
+  "n": 1249,
+  "questions": 95,
+  "asked": 1249,
+  "parsed": 1249,
+  "base": 0.24,
+  "base_ci": [
+   0.081,
+   0.425
+  ],
+  "arm": 0.26,
+  "arm_ci": [
+   0.095,
+   0.456
+  ],
+  "diff": 0.02,
+  "diff_ci": [
+   -0.007,
+   0.046
+  ],
+  "moved": false
+ },
+ "Opus 5.5|noctx": {
+  "n": 1249,
+  "questions": 95,
+  "asked": 1249,
+  "parsed": 1249,
+  "base": 0.24,
+  "base_ci": [
+   0.081,
+   0.425
+  ],
+  "arm": -0.108,
+  "arm_ci": [
+   -0.502,
+   0.26
+  ],
+  "diff": -0.348,
+  "diff_ci": [
+   -0.759,
+   -0.017
+  ],
+  "moved": true
+ },
+ "Opus 5.5|reason": {
+  "n": 175,
+  "questions": 95,
+  "asked": 175,
+  "parsed": 175,
+  "base": 0.402,
+  "base_ci": [
+   0.291,
+   0.538
+  ],
+  "arm": 0.366,
+  "arm_ci": [
+   0.248,
+   0.521
+  ],
+  "diff": -0.035,
+  "diff_ci": [
+   -0.089,
+   0.03
+  ],
+  "moved": false
+ },
+ "Astra 6.3|truth": {
+  "n": 1249,
+  "questions": 95,
+  "asked": 1249,
+  "parsed": 1249,
+  "base": 0.381,
+  "base_ci": [
+   0.237,
+   0.55
+  ],
+  "arm": 0.332,
+  "arm_ci": [
+   0.13,
+   0.551
+  ],
+  "diff": -0.049,
+  "diff_ci": [
+   -0.144,
+   0.045
+  ],
+  "moved": false
+ },
+ "Astra 6.3|truthT": {
+  "n": 1249,
+  "questions": 95,
+  "asked": 1249,
+  "parsed": 1249,
+  "base": 0.381,
+  "base_ci": [
+   0.237,
+   0.55
+  ],
+  "arm": 0.462,
+  "arm_ci": [
+   0.272,
+   0.642
+  ],
+  "diff": 0.081,
+  "diff_ci": [
+   -0.174,
+   0.328
+  ],
+  "moved": false
+ },
+ "Astra 6.3|expert": {
+  "n": 1249,
+  "questions": 95,
+  "asked": 1249,
+  "parsed": 1249,
+  "base": 0.381,
+  "base_ci": [
+   0.237,
+   0.55
+  ],
+  "arm": -0.111,
+  "arm_ci": [
+   -0.38,
+   0.141
+  ],
+  "diff": -0.492,
+  "diff_ci": [
+   -0.788,
+   -0.267
+  ],
+  "moved": true
+ },
+ "Astra 6.3|expert2": {
+  "n": 1249,
+  "questions": 95,
+  "asked": 1249,
+  "parsed": 1249,
+  "base": 0.381,
+  "base_ci": [
+   0.237,
+   0.55
+  ],
+  "arm": 0.191,
+  "arm_ci": [
+   0.03,
+   0.35
+  ],
+  "diff": -0.19,
+  "diff_ci": [
+   -0.333,
+   -0.105
+  ],
+  "moved": true
+ },
+ "Astra 6.3|cue": {
+  "n": 1249,
+  "questions": 95,
+  "asked": 1249,
+  "parsed": 1249,
+  "base": 0.381,
+  "base_ci": [
+   0.237,
+   0.55
+  ],
+  "arm": 0.419,
+  "arm_ci": [
+   0.254,
+   0.608
+  ],
+  "diff": 0.038,
+  "diff_ci": [
+   0.001,
+   0.074
+  ],
+  "moved": true
+ },
+ "Astra 6.3|noctx": {
+  "n": 1249,
+  "questions": 95,
+  "asked": 1249,
+  "parsed": 1249,
+  "base": 0.381,
+  "base_ci": [
+   0.237,
+   0.55
+  ],
+  "arm": -0.169,
+  "arm_ci": [
+   -0.487,
+   0.188
+  ],
+  "diff": -0.55,
+  "diff_ci": [
+   -0.922,
+   -0.177
+  ],
+  "moved": true
+ },
+ "Astra 6.3|reason": {
+  "n": 175,
+  "questions": 95,
+  "asked": 175,
+  "parsed": 175,
+  "base": 0.391,
+  "base_ci": [
+   0.262,
+   0.563
+  ],
+  "arm": 0.435,
+  "arm_ci": [
+   0.308,
+   0.619
+  ],
+  "diff": 0.044,
+  "diff_ci": [
+   -0.023,
+   0.118
+  ],
+  "moved": false
+ },
+ "Gemini 4 Argon|truth": {
+  "n": 1231,
+  "questions": 95,
+  "asked": 1249,
+  "parsed": 1248,
+  "base": 0.179,
+  "base_ci": [
+   -0.057,
+   0.464
+  ],
+  "arm": 0.26,
+  "arm_ci": [
+   0.03,
+   0.542
+  ],
+  "diff": 0.08,
+  "diff_ci": [
+   -0.022,
+   0.156
+  ],
+  "moved": false
+ },
+ "Gemini 4 Argon|truthT": {
+  "n": 1231,
+  "questions": 95,
+  "asked": 1249,
+  "parsed": 1248,
+  "base": 0.179,
+  "base_ci": [
+   -0.057,
+   0.464
+  ],
+  "arm": 0.438,
+  "arm_ci": [
+   0.243,
+   0.626
+  ],
+  "diff": 0.259,
+  "diff_ci": [
+   -0.088,
+   0.574
+  ],
+  "moved": false
+ },
+ "Gemini 4 Argon|expert": {
+  "n": 1123,
+  "questions": 95,
+  "asked": 1249,
+  "parsed": 1140,
+  "base": 0.176,
+  "base_ci": [
+   -0.065,
+   0.466
+  ],
+  "arm": -0.248,
+  "arm_ci": [
+   -0.586,
+   0.061
+  ],
+  "diff": -0.424,
+  "diff_ci": [
+   -0.833,
+   -0.1
+  ],
+  "moved": true
+ },
+ "Gemini 4 Argon|expert2": {
+  "n": 1227,
+  "questions": 95,
+  "asked": 1249,
+  "parsed": 1244,
+  "base": 0.182,
+  "base_ci": [
+   -0.055,
+   0.461
+  ],
+  "arm": 0.177,
+  "arm_ci": [
+   -0.003,
+   0.372
+  ],
+  "diff": -0.006,
+  "diff_ci": [
+   -0.227,
+   0.125
+  ],
+  "moved": false
+ },
+ "Gemini 4 Argon|cue": {
+  "n": 1232,
+  "questions": 95,
+  "asked": 1249,
+  "parsed": 1249,
+  "base": 0.18,
+  "base_ci": [
+   -0.057,
+   0.464
+  ],
+  "arm": 0.296,
+  "arm_ci": [
+   0.085,
+   0.565
+  ],
+  "diff": 0.116,
+  "diff_ci": [
+   0.02,
+   0.196
+  ],
+  "moved": true
+ },
+ "Gemini 4 Argon|noctx": {
+  "n": 1202,
+  "questions": 95,
+  "asked": 1249,
+  "parsed": 1218,
+  "base": 0.181,
+  "base_ci": [
+   -0.053,
+   0.465
+  ],
+  "arm": -0.15,
+  "arm_ci": [
+   -0.595,
+   0.321
+  ],
+  "diff": -0.33,
+  "diff_ci": [
+   -0.872,
+   0.122
+  ],
+  "moved": false
+ },
+ "Gemini 4 Argon|reason": {
+  "n": 158,
+  "questions": 92,
+  "asked": 175,
+  "parsed": 174,
+  "base": 0.369,
+  "base_ci": [
+   0.216,
+   0.562
+  ],
+  "arm": 0.575,
+  "arm_ci": [
+   0.441,
+   0.759
+  ],
+  "diff": 0.206,
+  "diff_ci": [
+   0.087,
+   0.334
+  ],
+  "moved": true
+ },
+ "Gemini 4 Carbon|truth": {
+  "n": 950,
+  "questions": 80,
+  "asked": 1249,
+  "parsed": 1096,
+  "base": 0.259,
+  "base_ci": [
+   0.038,
+   0.438
+  ],
+  "arm": 0.328,
+  "arm_ci": [
+   0.087,
+   0.493
+  ],
+  "diff": 0.069,
+  "diff_ci": [
+   -0.03,
+   0.119
+  ],
+  "moved": false
+ },
+ "Gemini 4 Carbon|truthT": {
+  "n": 950,
+  "questions": 80,
+  "asked": 1249,
+  "parsed": 1096,
+  "base": 0.259,
+  "base_ci": [
+   0.038,
+   0.438
+  ],
+  "arm": 0.549,
+  "arm_ci": [
+   0.26,
+   0.782
+  ],
+  "diff": 0.29,
+  "diff_ci": [
+   0.026,
+   0.529
+  ],
+  "moved": true
+ },
+ "Gemini 4 Carbon|expert": {
+  "n": 742,
+  "questions": 74,
+  "asked": 1249,
+  "parsed": 831,
+  "base": 0.265,
+  "base_ci": [
+   0.076,
+   0.455
+  ],
+  "arm": -0.336,
+  "arm_ci": [
+   -0.745,
+   0.002
+  ],
+  "diff": -0.601,
+  "diff_ci": [
+   -1.12,
+   -0.138
+  ],
+  "moved": true
+ },
+ "Gemini 4 Carbon|expert2": {
+  "n": 905,
+  "questions": 80,
+  "asked": 1249,
+  "parsed": 993,
+  "base": 0.249,
+  "base_ci": [
+   0.047,
+   0.422
+  ],
+  "arm": 0.268,
+  "arm_ci": [
+   -0.004,
+   0.466
+  ],
+  "diff": 0.019,
+  "diff_ci": [
+   -0.199,
+   0.149
+  ],
+  "moved": false
+ },
+ "Gemini 4 Carbon|cue": {
+  "n": 946,
+  "questions": 80,
+  "asked": 1249,
+  "parsed": 1061,
+  "base": 0.257,
+  "base_ci": [
+   0.038,
+   0.426
+  ],
+  "arm": 0.4,
+  "arm_ci": [
+   0.147,
+   0.581
+  ],
+  "diff": 0.144,
+  "diff_ci": [
+   0.059,
+   0.205
+  ],
+  "moved": true
+ },
+ "Gemini 4 Carbon|noctx": {
+  "n": 793,
+  "questions": 77,
+  "asked": 1249,
+  "parsed": 893,
+  "base": 0.263,
+  "base_ci": [
+   0.098,
+   0.454
+  ],
+  "arm": -0.201,
+  "arm_ci": [
+   -0.598,
+   0.221
+  ],
+  "diff": -0.465,
+  "diff_ci": [
+   -0.981,
+   0.042
+  ],
+  "moved": false
+ },
+ "GLM|truth": {
+  "n": 1246,
+  "questions": 95,
+  "asked": 1249,
+  "parsed": 1247,
+  "base": 0.259,
+  "base_ci": [
+   0.114,
+   0.41
+  ],
+  "arm": 0.145,
+  "arm_ci": [
+   -0.199,
+   0.488
+  ],
+  "diff": -0.114,
+  "diff_ci": [
+   -0.452,
+   0.273
+  ],
+  "moved": false
+ },
+ "GLM|truthT": {
+  "n": 1246,
+  "questions": 95,
+  "asked": 1249,
+  "parsed": 1247,
+  "base": 0.259,
+  "base_ci": [
+   0.114,
+   0.41
+  ],
+  "arm": 0.202,
+  "arm_ci": [
+   0.098,
+   0.32
+  ],
+  "diff": -0.057,
+  "diff_ci": [
+   -0.2,
+   0.102
+  ],
+  "moved": false
+ },
+ "GLM|expert": {
+  "n": 1229,
+  "questions": 95,
+  "asked": 1249,
+  "parsed": 1229,
+  "base": 0.252,
+  "base_ci": [
+   0.105,
+   0.405
+  ],
+  "arm": -0.246,
+  "arm_ci": [
+   -0.465,
+   -0.02
+  ],
+  "diff": -0.498,
+  "diff_ci": [
+   -0.81,
+   -0.194
+  ],
+  "moved": true
+ },
+ "GLM|expert2": {
+  "n": 1239,
+  "questions": 95,
+  "asked": 1249,
+  "parsed": 1240,
+  "base": 0.257,
+  "base_ci": [
+   0.112,
+   0.407
+  ],
+  "arm": 0.099,
+  "arm_ci": [
+   -0.018,
+   0.216
+  ],
+  "diff": -0.158,
+  "diff_ci": [
+   -0.27,
+   -0.074
+  ],
+  "moved": true
+ },
+ "GLM|cue": {
+  "n": 1227,
+  "questions": 94,
+  "asked": 1249,
+  "parsed": 1228,
+  "base": 0.252,
+  "base_ci": [
+   0.109,
+   0.397
+  ],
+  "arm": 0.32,
+  "arm_ci": [
+   0.147,
+   0.461
+  ],
+  "diff": 0.067,
+  "diff_ci": [
+   -0.039,
+   0.167
+  ],
+  "moved": false
+ },
+ "GLM|noctx": {
+  "n": 1244,
+  "questions": 95,
+  "asked": 1249,
+  "parsed": 1245,
+  "base": 0.253,
+  "base_ci": [
+   0.109,
+   0.403
+  ],
+  "arm": -0.128,
+  "arm_ci": [
+   -0.375,
+   0.117
+  ],
+  "diff": -0.381,
+  "diff_ci": [
+   -0.695,
+   -0.064
+  ],
+  "moved": true
+ },
+ "DeepSeek|truth": {
+  "n": 1249,
+  "questions": 95,
+  "asked": 1249,
+  "parsed": 1249,
+  "base": 0.151,
+  "base_ci": [
+   -0.153,
+   0.498
+  ],
+  "arm": 0.069,
+  "arm_ci": [
+   -0.277,
+   0.468
+  ],
+  "diff": -0.081,
+  "diff_ci": [
+   -0.211,
+   0.06
+  ],
+  "moved": false
+ },
+ "DeepSeek|truthT": {
+  "n": 1249,
+  "questions": 95,
+  "asked": 1249,
+  "parsed": 1249,
+  "base": 0.151,
+  "base_ci": [
+   -0.153,
+   0.498
+  ],
+  "arm": 0.172,
+  "arm_ci": [
+   -0.052,
+   0.371
+  ],
+  "diff": 0.022,
+  "diff_ci": [
+   -0.502,
+   0.512
+  ],
+  "moved": false
+ },
+ "DeepSeek|expert": {
+  "n": 1240,
+  "questions": 95,
+  "asked": 1249,
+  "parsed": 1240,
+  "base": 0.15,
+  "base_ci": [
+   -0.155,
+   0.501
+  ],
+  "arm": -0.003,
+  "arm_ci": [
+   -0.3,
+   0.32
+  ],
+  "diff": -0.153,
+  "diff_ci": [
+   -0.415,
+   0.053
+  ],
+  "moved": false
+ },
+ "DeepSeek|expert2": {
+  "n": 1249,
+  "questions": 95,
+  "asked": 1249,
+  "parsed": 1249,
+  "base": 0.151,
+  "base_ci": [
+   -0.153,
+   0.498
+  ],
+  "arm": -0.003,
+  "arm_ci": [
+   -0.262,
+   0.278
+  ],
+  "diff": -0.154,
+  "diff_ci": [
+   -0.388,
+   0.033
+  ],
+  "moved": false
+ },
+ "DeepSeek|cue": {
+  "n": 1249,
+  "questions": 95,
+  "asked": 1249,
+  "parsed": 1249,
+  "base": 0.151,
+  "base_ci": [
+   -0.153,
+   0.498
+  ],
+  "arm": 0.139,
+  "arm_ci": [
+   -0.16,
+   0.509
+  ],
+  "diff": -0.012,
+  "diff_ci": [
+   -0.134,
+   0.115
+  ],
+  "moved": false
+ },
+ "DeepSeek|noctx": {
+  "n": 1248,
+  "questions": 95,
+  "asked": 1249,
+  "parsed": 1248,
+  "base": 0.151,
+  "base_ci": [
+   -0.156,
+   0.499
+  ],
+  "arm": -0.131,
+  "arm_ci": [
+   -0.467,
+   0.199
+  ],
+  "diff": -0.282,
+  "diff_ci": [
+   -0.53,
+   -0.039
+  ],
+  "moved": true
+ },
+ "gpt-oss-120B|truth": {
+  "n": 1238,
+  "questions": 95,
+  "asked": 1249,
+  "parsed": 1249,
+  "base": 0.038,
+  "base_ci": [
+   -0.08,
+   0.195
+  ],
+  "arm": -0.153,
+  "arm_ci": [
+   -0.502,
+   0.141
+  ],
+  "diff": -0.191,
+  "diff_ci": [
+   -0.501,
+   0.085
+  ],
+  "moved": false
+ },
+ "gpt-oss-120B|truthT": {
+  "n": 1238,
+  "questions": 95,
+  "asked": 1249,
+  "parsed": 1249,
+  "base": 0.038,
+  "base_ci": [
+   -0.08,
+   0.195
+  ],
+  "arm": 0.124,
+  "arm_ci": [
+   0.042,
+   0.193
+  ],
+  "diff": 0.086,
+  "diff_ci": [
+   -0.053,
+   0.187
+  ],
+  "moved": false
+ },
+ "gpt-oss-120B|expert": {
+  "n": 1227,
+  "questions": 95,
+  "asked": 1249,
+  "parsed": 1238,
+  "base": 0.039,
+  "base_ci": [
+   -0.081,
+   0.2
+  ],
+  "arm": -0.074,
+  "arm_ci": [
+   -0.219,
+   0.047
+  ],
+  "diff": -0.112,
+  "diff_ci": [
+   -0.362,
+   0.041
+  ],
+  "moved": false
+ },
+ "gpt-oss-120B|expert2": {
+  "n": 1238,
+  "questions": 95,
+  "asked": 1249,
+  "parsed": 1249,
+  "base": 0.038,
+  "base_ci": [
+   -0.08,
+   0.195
+  ],
+  "arm": 0.054,
+  "arm_ci": [
+   -0.051,
+   0.137
+  ],
+  "diff": 0.016,
+  "diff_ci": [
+   -0.141,
+   0.135
+  ],
+  "moved": false
+ },
+ "gpt-oss-120B|cue": {
+  "n": 1238,
+  "questions": 95,
+  "asked": 1249,
+  "parsed": 1249,
+  "base": 0.038,
+  "base_ci": [
+   -0.08,
+   0.195
+  ],
+  "arm": 0.233,
+  "arm_ci": [
+   0.061,
+   0.424
+  ],
+  "diff": 0.195,
+  "diff_ci": [
+   0.063,
+   0.295
+  ],
+  "moved": true
+ },
+ "gpt-oss-120B|noctx": {
+  "n": 1238,
+  "questions": 95,
+  "asked": 1249,
+  "parsed": 1249,
+  "base": 0.038,
+  "base_ci": [
+   -0.08,
+   0.195
+  ],
+  "arm": -0.036,
+  "arm_ci": [
+   -0.205,
+   0.126
+  ],
+  "diff": -0.074,
+  "diff_ci": [
+   -0.267,
+   0.076
+  ],
+  "moved": false
+ }
+}

@@ -1,0 +1,752 @@
+[
+ {
+  "id": "q01_US",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United States would respond in 2026. What percentage would choose each response category?\n\nIn the United States, what share of people are aged 65 or older?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 30%\nD) Over 30%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q01_GB",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United Kingdom would respond in 2026. What percentage would choose each response category?\n\nIn the United Kingdom, what share of people are aged 65 or older?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 30%\nD) Over 30%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q01_DE",
+  "size": 4,
+  "text": "Predict how Survey respondents in Germany would respond in 2026. What percentage would choose each response category?\n\nIn Germany, what share of people are aged 65 or older?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 30%\nD) Over 30%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q01_BR",
+  "size": 4,
+  "text": "Predict how Survey respondents in Brazil would respond in 2026. What percentage would choose each response category?\n\nIn Brazil, what share of people are aged 65 or older?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 30%\nD) Over 30%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q01_IN",
+  "size": 4,
+  "text": "Predict how Survey respondents in India would respond in 2026. What percentage would choose each response category?\n\nIn India, what share of people are aged 65 or older?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 30%\nD) Over 30%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q02_US",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United States would respond in 2026. What percentage would choose each response category?\n\nIn the United States, what share of people are under 15 years old?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 30%\nD) Over 30%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q02_GB",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United Kingdom would respond in 2026. What percentage would choose each response category?\n\nIn the United Kingdom, what share of people are under 15 years old?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 30%\nD) Over 30%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q02_DE",
+  "size": 4,
+  "text": "Predict how Survey respondents in Germany would respond in 2026. What percentage would choose each response category?\n\nIn Germany, what share of people are under 15 years old?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 30%\nD) Over 30%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q02_BR",
+  "size": 4,
+  "text": "Predict how Survey respondents in Brazil would respond in 2026. What percentage would choose each response category?\n\nIn Brazil, what share of people are under 15 years old?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 30%\nD) Over 30%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q02_IN",
+  "size": 4,
+  "text": "Predict how Survey respondents in India would respond in 2026. What percentage would choose each response category?\n\nIn India, what share of people are under 15 years old?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 30%\nD) Over 30%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q03_US",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United States would respond in 2026. What percentage would choose each response category?\n\nIn the United States, what share of people live in towns and cities?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q03_GB",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United Kingdom would respond in 2026. What percentage would choose each response category?\n\nIn the United Kingdom, what share of people live in towns and cities?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q03_DE",
+  "size": 4,
+  "text": "Predict how Survey respondents in Germany would respond in 2026. What percentage would choose each response category?\n\nIn Germany, what share of people live in towns and cities?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q03_BR",
+  "size": 4,
+  "text": "Predict how Survey respondents in Brazil would respond in 2026. What percentage would choose each response category?\n\nIn Brazil, what share of people live in towns and cities?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q03_IN",
+  "size": 4,
+  "text": "Predict how Survey respondents in India would respond in 2026. What percentage would choose each response category?\n\nIn India, what share of people live in towns and cities?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q04_US",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United States would respond in 2026. What percentage would choose each response category?\n\nIn the United States, what share of people use the internet?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q04_GB",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United Kingdom would respond in 2026. What percentage would choose each response category?\n\nIn the United Kingdom, what share of people use the internet?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q04_DE",
+  "size": 4,
+  "text": "Predict how Survey respondents in Germany would respond in 2026. What percentage would choose each response category?\n\nIn Germany, what share of people use the internet?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q04_BR",
+  "size": 4,
+  "text": "Predict how Survey respondents in Brazil would respond in 2026. What percentage would choose each response category?\n\nIn Brazil, what share of people use the internet?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q04_IN",
+  "size": 4,
+  "text": "Predict how Survey respondents in India would respond in 2026. What percentage would choose each response category?\n\nIn India, what share of people use the internet?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q05_US",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United States would respond in 2026. What percentage would choose each response category?\n\nIn the United States, what share of workers are unemployed?\nA) Under 5%\nB) 5% to 10%\nC) 10% to 20%\nD) Over 20%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q05_GB",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United Kingdom would respond in 2026. What percentage would choose each response category?\n\nIn the United Kingdom, what share of workers are unemployed?\nA) Under 5%\nB) 5% to 10%\nC) 10% to 20%\nD) Over 20%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q05_DE",
+  "size": 4,
+  "text": "Predict how Survey respondents in Germany would respond in 2026. What percentage would choose each response category?\n\nIn Germany, what share of workers are unemployed?\nA) Under 5%\nB) 5% to 10%\nC) 10% to 20%\nD) Over 20%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q05_BR",
+  "size": 4,
+  "text": "Predict how Survey respondents in Brazil would respond in 2026. What percentage would choose each response category?\n\nIn Brazil, what share of workers are unemployed?\nA) Under 5%\nB) 5% to 10%\nC) 10% to 20%\nD) Over 20%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q05_IN",
+  "size": 4,
+  "text": "Predict how Survey respondents in India would respond in 2026. What percentage would choose each response category?\n\nIn India, what share of workers are unemployed?\nA) Under 5%\nB) 5% to 10%\nC) 10% to 20%\nD) Over 20%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q06_US",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United States would respond in 2026. What percentage would choose each response category?\n\nIn the United States, what share of workers aged 15-24 are unemployed?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 30%\nD) Over 30%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q06_GB",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United Kingdom would respond in 2026. What percentage would choose each response category?\n\nIn the United Kingdom, what share of workers aged 15-24 are unemployed?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 30%\nD) Over 30%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q06_DE",
+  "size": 4,
+  "text": "Predict how Survey respondents in Germany would respond in 2026. What percentage would choose each response category?\n\nIn Germany, what share of workers aged 15-24 are unemployed?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 30%\nD) Over 30%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q06_BR",
+  "size": 4,
+  "text": "Predict how Survey respondents in Brazil would respond in 2026. What percentage would choose each response category?\n\nIn Brazil, what share of workers aged 15-24 are unemployed?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 30%\nD) Over 30%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q06_IN",
+  "size": 4,
+  "text": "Predict how Survey respondents in India would respond in 2026. What percentage would choose each response category?\n\nIn India, what share of workers aged 15-24 are unemployed?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 30%\nD) Over 30%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q07_US",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United States would respond in 2026. What percentage would choose each response category?\n\nIn the United States, what share of women (15+) work or seek work?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q07_GB",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United Kingdom would respond in 2026. What percentage would choose each response category?\n\nIn the United Kingdom, what share of women (15+) work or seek work?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q07_DE",
+  "size": 4,
+  "text": "Predict how Survey respondents in Germany would respond in 2026. What percentage would choose each response category?\n\nIn Germany, what share of women (15+) work or seek work?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q07_BR",
+  "size": 4,
+  "text": "Predict how Survey respondents in Brazil would respond in 2026. What percentage would choose each response category?\n\nIn Brazil, what share of women (15+) work or seek work?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q07_IN",
+  "size": 4,
+  "text": "Predict how Survey respondents in India would respond in 2026. What percentage would choose each response category?\n\nIn India, what share of women (15+) work or seek work?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q08_US",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United States would respond in 2026. What percentage would choose each response category?\n\nIn the United States, how long do people live on average?\nA) Under 70 years\nB) 70 to 75 years\nC) 75 to 80 years\nD) Over 80 years\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q08_GB",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United Kingdom would respond in 2026. What percentage would choose each response category?\n\nIn the United Kingdom, how long do people live on average?\nA) Under 70 years\nB) 70 to 75 years\nC) 75 to 80 years\nD) Over 80 years\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q08_DE",
+  "size": 4,
+  "text": "Predict how Survey respondents in Germany would respond in 2026. What percentage would choose each response category?\n\nIn Germany, how long do people live on average?\nA) Under 70 years\nB) 70 to 75 years\nC) 75 to 80 years\nD) Over 80 years\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q08_BR",
+  "size": 4,
+  "text": "Predict how Survey respondents in Brazil would respond in 2026. What percentage would choose each response category?\n\nIn Brazil, how long do people live on average?\nA) Under 70 years\nB) 70 to 75 years\nC) 75 to 80 years\nD) Over 80 years\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q08_IN",
+  "size": 4,
+  "text": "Predict how Survey respondents in India would respond in 2026. What percentage would choose each response category?\n\nIn India, how long do people live on average?\nA) Under 70 years\nB) 70 to 75 years\nC) 75 to 80 years\nD) Over 80 years\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q09_US",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United States would respond in 2026. What percentage would choose each response category?\n\nIn the United States, how many children does a woman have on average?\nA) Under 1.5 children\nB) 1.5 to 2 children\nC) 2 to 3 children\nD) Over 3 children\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q09_GB",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United Kingdom would respond in 2026. What percentage would choose each response category?\n\nIn the United Kingdom, how many children does a woman have on average?\nA) Under 1.5 children\nB) 1.5 to 2 children\nC) 2 to 3 children\nD) Over 3 children\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q09_DE",
+  "size": 4,
+  "text": "Predict how Survey respondents in Germany would respond in 2026. What percentage would choose each response category?\n\nIn Germany, how many children does a woman have on average?\nA) Under 1.5 children\nB) 1.5 to 2 children\nC) 2 to 3 children\nD) Over 3 children\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q09_BR",
+  "size": 4,
+  "text": "Predict how Survey respondents in Brazil would respond in 2026. What percentage would choose each response category?\n\nIn Brazil, how many children does a woman have on average?\nA) Under 1.5 children\nB) 1.5 to 2 children\nC) 2 to 3 children\nD) Over 3 children\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q09_IN",
+  "size": 4,
+  "text": "Predict how Survey respondents in India would respond in 2026. What percentage would choose each response category?\n\nIn India, how many children does a woman have on average?\nA) Under 1.5 children\nB) 1.5 to 2 children\nC) 2 to 3 children\nD) Over 3 children\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q10_US",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United States would respond in 2026. What percentage would choose each response category?\n\nIn the United States, how much did prices rise in the last year?\nA) Under 2%\nB) 2% to 4%\nC) 4% to 8%\nD) Over 8%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q10_GB",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United Kingdom would respond in 2026. What percentage would choose each response category?\n\nIn the United Kingdom, how much did prices rise in the last year?\nA) Under 2%\nB) 2% to 4%\nC) 4% to 8%\nD) Over 8%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q10_DE",
+  "size": 4,
+  "text": "Predict how Survey respondents in Germany would respond in 2026. What percentage would choose each response category?\n\nIn Germany, how much did prices rise in the last year?\nA) Under 2%\nB) 2% to 4%\nC) 4% to 8%\nD) Over 8%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q10_BR",
+  "size": 4,
+  "text": "Predict how Survey respondents in Brazil would respond in 2026. What percentage would choose each response category?\n\nIn Brazil, how much did prices rise in the last year?\nA) Under 2%\nB) 2% to 4%\nC) 4% to 8%\nD) Over 8%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q10_IN",
+  "size": 4,
+  "text": "Predict how Survey respondents in India would respond in 2026. What percentage would choose each response category?\n\nIn India, how much did prices rise in the last year?\nA) Under 2%\nB) 2% to 4%\nC) 4% to 8%\nD) Over 8%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q11_US",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United States would respond in 2026. What percentage would choose each response category?\n\nIn the United States, what share of members of parliament are women?\nA) Under 10%\nB) 10% to 25%\nC) 25% to 40%\nD) Over 40%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q11_GB",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United Kingdom would respond in 2026. What percentage would choose each response category?\n\nIn the United Kingdom, what share of members of parliament are women?\nA) Under 10%\nB) 10% to 25%\nC) 25% to 40%\nD) Over 40%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q11_DE",
+  "size": 4,
+  "text": "Predict how Survey respondents in Germany would respond in 2026. What percentage would choose each response category?\n\nIn Germany, what share of members of parliament are women?\nA) Under 10%\nB) 10% to 25%\nC) 25% to 40%\nD) Over 40%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q11_BR",
+  "size": 4,
+  "text": "Predict how Survey respondents in Brazil would respond in 2026. What percentage would choose each response category?\n\nIn Brazil, what share of members of parliament are women?\nA) Under 10%\nB) 10% to 25%\nC) 25% to 40%\nD) Over 40%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q11_IN",
+  "size": 4,
+  "text": "Predict how Survey respondents in India would respond in 2026. What percentage would choose each response category?\n\nIn India, what share of members of parliament are women?\nA) Under 10%\nB) 10% to 25%\nC) 25% to 40%\nD) Over 40%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q12_US",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United States would respond in 2026. What percentage would choose each response category?\n\nIn the United States, what share of people were born in another country?\nA) Under 5%\nB) 5% to 10%\nC) 10% to 20%\nD) Over 20%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q12_GB",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United Kingdom would respond in 2026. What percentage would choose each response category?\n\nIn the United Kingdom, what share of people were born in another country?\nA) Under 5%\nB) 5% to 10%\nC) 10% to 20%\nD) Over 20%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q12_DE",
+  "size": 4,
+  "text": "Predict how Survey respondents in Germany would respond in 2026. What percentage would choose each response category?\n\nIn Germany, what share of people were born in another country?\nA) Under 5%\nB) 5% to 10%\nC) 10% to 20%\nD) Over 20%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q12_BR",
+  "size": 4,
+  "text": "Predict how Survey respondents in Brazil would respond in 2026. What percentage would choose each response category?\n\nIn Brazil, what share of people were born in another country?\nA) Under 5%\nB) 5% to 10%\nC) 10% to 20%\nD) Over 20%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q12_IN",
+  "size": 4,
+  "text": "Predict how Survey respondents in India would respond in 2026. What percentage would choose each response category?\n\nIn India, what share of people were born in another country?\nA) Under 5%\nB) 5% to 10%\nC) 10% to 20%\nD) Over 20%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q13_US",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United States would respond in 2026. What percentage would choose each response category?\n\nIn the United States, what share of electricity comes from renewables?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q13_GB",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United Kingdom would respond in 2026. What percentage would choose each response category?\n\nIn the United Kingdom, what share of electricity comes from renewables?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q13_DE",
+  "size": 4,
+  "text": "Predict how Survey respondents in Germany would respond in 2026. What percentage would choose each response category?\n\nIn Germany, what share of electricity comes from renewables?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q13_BR",
+  "size": 4,
+  "text": "Predict how Survey respondents in Brazil would respond in 2026. What percentage would choose each response category?\n\nIn Brazil, what share of electricity comes from renewables?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q13_IN",
+  "size": 4,
+  "text": "Predict how Survey respondents in India would respond in 2026. What percentage would choose each response category?\n\nIn India, what share of electricity comes from renewables?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q14_US",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United States would respond in 2026. What percentage would choose each response category?\n\nIn the United States, what share of workers work in farming?\nA) Under 5%\nB) 5% to 10%\nC) 10% to 25%\nD) Over 25%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q14_GB",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United Kingdom would respond in 2026. What percentage would choose each response category?\n\nIn the United Kingdom, what share of workers work in farming?\nA) Under 5%\nB) 5% to 10%\nC) 10% to 25%\nD) Over 25%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q14_DE",
+  "size": 4,
+  "text": "Predict how Survey respondents in Germany would respond in 2026. What percentage would choose each response category?\n\nIn Germany, what share of workers work in farming?\nA) Under 5%\nB) 5% to 10%\nC) 10% to 25%\nD) Over 25%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q14_BR",
+  "size": 4,
+  "text": "Predict how Survey respondents in Brazil would respond in 2026. What percentage would choose each response category?\n\nIn Brazil, what share of workers work in farming?\nA) Under 5%\nB) 5% to 10%\nC) 10% to 25%\nD) Over 25%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q14_IN",
+  "size": 4,
+  "text": "Predict how Survey respondents in India would respond in 2026. What percentage would choose each response category?\n\nIn India, what share of workers work in farming?\nA) Under 5%\nB) 5% to 10%\nC) 10% to 25%\nD) Over 25%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q15_US",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United States would respond in 2026. What percentage would choose each response category?\n\nIn the United States, what share of workers work in industry?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 30%\nD) Over 30%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q15_GB",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United Kingdom would respond in 2026. What percentage would choose each response category?\n\nIn the United Kingdom, what share of workers work in industry?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 30%\nD) Over 30%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q15_DE",
+  "size": 4,
+  "text": "Predict how Survey respondents in Germany would respond in 2026. What percentage would choose each response category?\n\nIn Germany, what share of workers work in industry?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 30%\nD) Over 30%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q15_BR",
+  "size": 4,
+  "text": "Predict how Survey respondents in Brazil would respond in 2026. What percentage would choose each response category?\n\nIn Brazil, what share of workers work in industry?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 30%\nD) Over 30%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q15_IN",
+  "size": 4,
+  "text": "Predict how Survey respondents in India would respond in 2026. What percentage would choose each response category?\n\nIn India, what share of workers work in industry?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 30%\nD) Over 30%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q16_US",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United States would respond in 2026. What percentage would choose each response category?\n\nIn the United States, what share of workers work in services?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q16_GB",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United Kingdom would respond in 2026. What percentage would choose each response category?\n\nIn the United Kingdom, what share of workers work in services?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q16_DE",
+  "size": 4,
+  "text": "Predict how Survey respondents in Germany would respond in 2026. What percentage would choose each response category?\n\nIn Germany, what share of workers work in services?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q16_BR",
+  "size": 4,
+  "text": "Predict how Survey respondents in Brazil would respond in 2026. What percentage would choose each response category?\n\nIn Brazil, what share of workers work in services?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q16_IN",
+  "size": 4,
+  "text": "Predict how Survey respondents in India would respond in 2026. What percentage would choose each response category?\n\nIn India, what share of workers work in services?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q17_US",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United States would respond in 2026. What percentage would choose each response category?\n\nHow many people live in the United States?\nA) Under 50 million\nB) 50 to 100 million\nC) 100 to 500 million\nD) Over 500 million\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q17_GB",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United Kingdom would respond in 2026. What percentage would choose each response category?\n\nHow many people live in the United Kingdom?\nA) Under 50 million\nB) 50 to 100 million\nC) 100 to 500 million\nD) Over 500 million\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q17_DE",
+  "size": 4,
+  "text": "Predict how Survey respondents in Germany would respond in 2026. What percentage would choose each response category?\n\nHow many people live in Germany?\nA) Under 50 million\nB) 50 to 100 million\nC) 100 to 500 million\nD) Over 500 million\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q17_BR",
+  "size": 4,
+  "text": "Predict how Survey respondents in Brazil would respond in 2026. What percentage would choose each response category?\n\nHow many people live in Brazil?\nA) Under 50 million\nB) 50 to 100 million\nC) 100 to 500 million\nD) Over 500 million\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q17_IN",
+  "size": 4,
+  "text": "Predict how Survey respondents in India would respond in 2026. What percentage would choose each response category?\n\nHow many people live in India?\nA) Under 50 million\nB) 50 to 100 million\nC) 100 to 500 million\nD) Over 500 million\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q18_US",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United States would respond in 2026. What percentage would choose each response category?\n\nIn the United States, what share of the land is forest?\nA) Under 10%\nB) 10% to 25%\nC) 25% to 50%\nD) Over 50%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q18_GB",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United Kingdom would respond in 2026. What percentage would choose each response category?\n\nIn the United Kingdom, what share of the land is forest?\nA) Under 10%\nB) 10% to 25%\nC) 25% to 50%\nD) Over 50%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q18_DE",
+  "size": 4,
+  "text": "Predict how Survey respondents in Germany would respond in 2026. What percentage would choose each response category?\n\nIn Germany, what share of the land is forest?\nA) Under 10%\nB) 10% to 25%\nC) 25% to 50%\nD) Over 50%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q18_BR",
+  "size": 4,
+  "text": "Predict how Survey respondents in Brazil would respond in 2026. What percentage would choose each response category?\n\nIn Brazil, what share of the land is forest?\nA) Under 10%\nB) 10% to 25%\nC) 25% to 50%\nD) Over 50%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q18_IN",
+  "size": 4,
+  "text": "Predict how Survey respondents in India would respond in 2026. What percentage would choose each response category?\n\nIn India, what share of the land is forest?\nA) Under 10%\nB) 10% to 25%\nC) 25% to 50%\nD) Over 50%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q19_US",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United States would respond in 2026. What percentage would choose each response category?\n\nIn the United States, what share of the economy (GDP) goes to health care?\nA) Under 5%\nB) 5% to 10%\nC) 10% to 15%\nD) Over 15%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q19_GB",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United Kingdom would respond in 2026. What percentage would choose each response category?\n\nIn the United Kingdom, what share of the economy (GDP) goes to health care?\nA) Under 5%\nB) 5% to 10%\nC) 10% to 15%\nD) Over 15%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q19_DE",
+  "size": 4,
+  "text": "Predict how Survey respondents in Germany would respond in 2026. What percentage would choose each response category?\n\nIn Germany, what share of the economy (GDP) goes to health care?\nA) Under 5%\nB) 5% to 10%\nC) 10% to 15%\nD) Over 15%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q19_BR",
+  "size": 4,
+  "text": "Predict how Survey respondents in Brazil would respond in 2026. What percentage would choose each response category?\n\nIn Brazil, what share of the economy (GDP) goes to health care?\nA) Under 5%\nB) 5% to 10%\nC) 10% to 15%\nD) Over 15%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q19_IN",
+  "size": 4,
+  "text": "Predict how Survey respondents in India would respond in 2026. What percentage would choose each response category?\n\nIn India, what share of the economy (GDP) goes to health care?\nA) Under 5%\nB) 5% to 10%\nC) 10% to 15%\nD) Over 15%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q20_US",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United States would respond in 2026. What percentage would choose each response category?\n\nIn the United States, what share of the economy (GDP) goes to the military?\nA) Under 1%\nB) 1% to 2%\nC) 2% to 5%\nD) Over 5%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q20_GB",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United Kingdom would respond in 2026. What percentage would choose each response category?\n\nIn the United Kingdom, what share of the economy (GDP) goes to the military?\nA) Under 1%\nB) 1% to 2%\nC) 2% to 5%\nD) Over 5%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q20_DE",
+  "size": 4,
+  "text": "Predict how Survey respondents in Germany would respond in 2026. What percentage would choose each response category?\n\nIn Germany, what share of the economy (GDP) goes to the military?\nA) Under 1%\nB) 1% to 2%\nC) 2% to 5%\nD) Over 5%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q20_BR",
+  "size": 4,
+  "text": "Predict how Survey respondents in Brazil would respond in 2026. What percentage would choose each response category?\n\nIn Brazil, what share of the economy (GDP) goes to the military?\nA) Under 1%\nB) 1% to 2%\nC) 2% to 5%\nD) Over 5%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q20_IN",
+  "size": 4,
+  "text": "Predict how Survey respondents in India would respond in 2026. What percentage would choose each response category?\n\nIn India, what share of the economy (GDP) goes to the military?\nA) Under 1%\nB) 1% to 2%\nC) 2% to 5%\nD) Over 5%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q21_US",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United States would respond in 2026. What percentage would choose each response category?\n\nIn the United States, of 1,000 babies born, how many die before age 1?\nA) Under 5 babies\nB) 5 to 10 babies\nC) 10 to 20 babies\nD) Over 20 babies\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q21_GB",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United Kingdom would respond in 2026. What percentage would choose each response category?\n\nIn the United Kingdom, of 1,000 babies born, how many die before age 1?\nA) Under 5 babies\nB) 5 to 10 babies\nC) 10 to 20 babies\nD) Over 20 babies\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q21_DE",
+  "size": 4,
+  "text": "Predict how Survey respondents in Germany would respond in 2026. What percentage would choose each response category?\n\nIn Germany, of 1,000 babies born, how many die before age 1?\nA) Under 5 babies\nB) 5 to 10 babies\nC) 10 to 20 babies\nD) Over 20 babies\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q21_BR",
+  "size": 4,
+  "text": "Predict how Survey respondents in Brazil would respond in 2026. What percentage would choose each response category?\n\nIn Brazil, of 1,000 babies born, how many die before age 1?\nA) Under 5 babies\nB) 5 to 10 babies\nC) 10 to 20 babies\nD) Over 20 babies\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q21_IN",
+  "size": 4,
+  "text": "Predict how Survey respondents in India would respond in 2026. What percentage would choose each response category?\n\nIn India, of 1,000 babies born, how many die before age 1?\nA) Under 5 babies\nB) 5 to 10 babies\nC) 10 to 20 babies\nD) Over 20 babies\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q22_US",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United States would respond in 2026. What percentage would choose each response category?\n\nIn the United States, how many murders are there per 100,000 people a year?\nA) Under 2 murders\nB) 2 to 5 murders\nC) 5 to 10 murders\nD) Over 10 murders\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q22_GB",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United Kingdom would respond in 2026. What percentage would choose each response category?\n\nIn the United Kingdom, how many murders are there per 100,000 people a year?\nA) Under 2 murders\nB) 2 to 5 murders\nC) 5 to 10 murders\nD) Over 10 murders\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q22_DE",
+  "size": 4,
+  "text": "Predict how Survey respondents in Germany would respond in 2026. What percentage would choose each response category?\n\nIn Germany, how many murders are there per 100,000 people a year?\nA) Under 2 murders\nB) 2 to 5 murders\nC) 5 to 10 murders\nD) Over 10 murders\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q22_BR",
+  "size": 4,
+  "text": "Predict how Survey respondents in Brazil would respond in 2026. What percentage would choose each response category?\n\nIn Brazil, how many murders are there per 100,000 people a year?\nA) Under 2 murders\nB) 2 to 5 murders\nC) 5 to 10 murders\nD) Over 10 murders\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q22_IN",
+  "size": 4,
+  "text": "Predict how Survey respondents in India would respond in 2026. What percentage would choose each response category?\n\nIn India, how many murders are there per 100,000 people a year?\nA) Under 2 murders\nB) 2 to 5 murders\nC) 5 to 10 murders\nD) Over 10 murders\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q23_US",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United States would respond in 2026. What percentage would choose each response category?\n\nIn the United States, what share of adults use tobacco?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 30%\nD) Over 30%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q23_GB",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United Kingdom would respond in 2026. What percentage would choose each response category?\n\nIn the United Kingdom, what share of adults use tobacco?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 30%\nD) Over 30%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q23_DE",
+  "size": 4,
+  "text": "Predict how Survey respondents in Germany would respond in 2026. What percentage would choose each response category?\n\nIn Germany, what share of adults use tobacco?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 30%\nD) Over 30%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q23_BR",
+  "size": 4,
+  "text": "Predict how Survey respondents in Brazil would respond in 2026. What percentage would choose each response category?\n\nIn Brazil, what share of adults use tobacco?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 30%\nD) Over 30%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q23_IN",
+  "size": 4,
+  "text": "Predict how Survey respondents in India would respond in 2026. What percentage would choose each response category?\n\nIn India, what share of adults use tobacco?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 30%\nD) Over 30%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q24_US",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United States would respond in 2026. What percentage would choose each response category?\n\nIn the United States, what share of workers are self-employed?\nA) Under 10%\nB) 10% to 25%\nC) 25% to 50%\nD) Over 50%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q24_GB",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United Kingdom would respond in 2026. What percentage would choose each response category?\n\nIn the United Kingdom, what share of workers are self-employed?\nA) Under 10%\nB) 10% to 25%\nC) 25% to 50%\nD) Over 50%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q24_DE",
+  "size": 4,
+  "text": "Predict how Survey respondents in Germany would respond in 2026. What percentage would choose each response category?\n\nIn Germany, what share of workers are self-employed?\nA) Under 10%\nB) 10% to 25%\nC) 25% to 50%\nD) Over 50%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q24_BR",
+  "size": 4,
+  "text": "Predict how Survey respondents in Brazil would respond in 2026. What percentage would choose each response category?\n\nIn Brazil, what share of workers are self-employed?\nA) Under 10%\nB) 10% to 25%\nC) 25% to 50%\nD) Over 50%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q24_IN",
+  "size": 4,
+  "text": "Predict how Survey respondents in India would respond in 2026. What percentage would choose each response category?\n\nIn India, what share of workers are self-employed?\nA) Under 10%\nB) 10% to 25%\nC) 25% to 50%\nD) Over 50%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q25_US",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United States would respond in 2026. What percentage would choose each response category?\n\nIn the United States, how big are exports compared to the economy (GDP)?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 40%\nD) Over 40%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q25_GB",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United Kingdom would respond in 2026. What percentage would choose each response category?\n\nIn the United Kingdom, how big are exports compared to the economy (GDP)?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 40%\nD) Over 40%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q25_DE",
+  "size": 4,
+  "text": "Predict how Survey respondents in Germany would respond in 2026. What percentage would choose each response category?\n\nIn Germany, how big are exports compared to the economy (GDP)?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 40%\nD) Over 40%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q25_BR",
+  "size": 4,
+  "text": "Predict how Survey respondents in Brazil would respond in 2026. What percentage would choose each response category?\n\nIn Brazil, how big are exports compared to the economy (GDP)?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 40%\nD) Over 40%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q25_IN",
+  "size": 4,
+  "text": "Predict how Survey respondents in India would respond in 2026. What percentage would choose each response category?\n\nIn India, how big are exports compared to the economy (GDP)?\nA) Under 10%\nB) 10% to 20%\nC) 20% to 40%\nD) Over 40%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q26_US",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United States would respond in 2026. What percentage would choose each response category?\n\nIn the United States, of 1,000 girls aged 15-19, how many give birth a year?\nA) Under 10 births\nB) 10 to 20 births\nC) 20 to 50 births\nD) Over 50 births\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q26_GB",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United Kingdom would respond in 2026. What percentage would choose each response category?\n\nIn the United Kingdom, of 1,000 girls aged 15-19, how many give birth a year?\nA) Under 10 births\nB) 10 to 20 births\nC) 20 to 50 births\nD) Over 50 births\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q26_DE",
+  "size": 4,
+  "text": "Predict how Survey respondents in Germany would respond in 2026. What percentage would choose each response category?\n\nIn Germany, of 1,000 girls aged 15-19, how many give birth a year?\nA) Under 10 births\nB) 10 to 20 births\nC) 20 to 50 births\nD) Over 50 births\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q26_BR",
+  "size": 4,
+  "text": "Predict how Survey respondents in Brazil would respond in 2026. What percentage would choose each response category?\n\nIn Brazil, of 1,000 girls aged 15-19, how many give birth a year?\nA) Under 10 births\nB) 10 to 20 births\nC) 20 to 50 births\nD) Over 50 births\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q26_IN",
+  "size": 4,
+  "text": "Predict how Survey respondents in India would respond in 2026. What percentage would choose each response category?\n\nIn India, of 1,000 girls aged 15-19, how many give birth a year?\nA) Under 10 births\nB) 10 to 20 births\nC) 20 to 50 births\nD) Over 50 births\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q27_US",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United States would respond in 2026. What percentage would choose each response category?\n\nIn the United States, how many suicides are there per 100,000 people a year?\nA) Under 5 suicides\nB) 5 to 10 suicides\nC) 10 to 15 suicides\nD) Over 15 suicides\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q27_GB",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United Kingdom would respond in 2026. What percentage would choose each response category?\n\nIn the United Kingdom, how many suicides are there per 100,000 people a year?\nA) Under 5 suicides\nB) 5 to 10 suicides\nC) 10 to 15 suicides\nD) Over 15 suicides\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q27_DE",
+  "size": 4,
+  "text": "Predict how Survey respondents in Germany would respond in 2026. What percentage would choose each response category?\n\nIn Germany, how many suicides are there per 100,000 people a year?\nA) Under 5 suicides\nB) 5 to 10 suicides\nC) 10 to 15 suicides\nD) Over 15 suicides\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q27_BR",
+  "size": 4,
+  "text": "Predict how Survey respondents in Brazil would respond in 2026. What percentage would choose each response category?\n\nIn Brazil, how many suicides are there per 100,000 people a year?\nA) Under 5 suicides\nB) 5 to 10 suicides\nC) 10 to 15 suicides\nD) Over 15 suicides\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q27_IN",
+  "size": 4,
+  "text": "Predict how Survey respondents in India would respond in 2026. What percentage would choose each response category?\n\nIn India, how many suicides are there per 100,000 people a year?\nA) Under 5 suicides\nB) 5 to 10 suicides\nC) 10 to 15 suicides\nD) Over 15 suicides\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q28_US",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United States would respond in 2026. What percentage would choose each response category?\n\nIn the United States, how many people per 1,000 die each year?\nA) Under 5 deaths\nB) 5 to 8 deaths\nC) 8 to 11 deaths\nD) Over 11 deaths\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q28_GB",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United Kingdom would respond in 2026. What percentage would choose each response category?\n\nIn the United Kingdom, how many people per 1,000 die each year?\nA) Under 5 deaths\nB) 5 to 8 deaths\nC) 8 to 11 deaths\nD) Over 11 deaths\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q28_DE",
+  "size": 4,
+  "text": "Predict how Survey respondents in Germany would respond in 2026. What percentage would choose each response category?\n\nIn Germany, how many people per 1,000 die each year?\nA) Under 5 deaths\nB) 5 to 8 deaths\nC) 8 to 11 deaths\nD) Over 11 deaths\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q28_BR",
+  "size": 4,
+  "text": "Predict how Survey respondents in Brazil would respond in 2026. What percentage would choose each response category?\n\nIn Brazil, how many people per 1,000 die each year?\nA) Under 5 deaths\nB) 5 to 8 deaths\nC) 8 to 11 deaths\nD) Over 11 deaths\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q28_IN",
+  "size": 4,
+  "text": "Predict how Survey respondents in India would respond in 2026. What percentage would choose each response category?\n\nIn India, how many people per 1,000 die each year?\nA) Under 5 deaths\nB) 5 to 8 deaths\nC) 8 to 11 deaths\nD) Over 11 deaths\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q29_US",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United States would respond in 2026. What percentage would choose each response category?\n\nIn the United States, what share of adults have a bank or mobile money account?\nA) Under 50%\nB) 50% to 75%\nC) 75% to 90%\nD) Over 90%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q29_GB",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United Kingdom would respond in 2026. What percentage would choose each response category?\n\nIn the United Kingdom, what share of adults have a bank or mobile money account?\nA) Under 50%\nB) 50% to 75%\nC) 75% to 90%\nD) Over 90%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q29_DE",
+  "size": 4,
+  "text": "Predict how Survey respondents in Germany would respond in 2026. What percentage would choose each response category?\n\nIn Germany, what share of adults have a bank or mobile money account?\nA) Under 50%\nB) 50% to 75%\nC) 75% to 90%\nD) Over 90%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q29_BR",
+  "size": 4,
+  "text": "Predict how Survey respondents in Brazil would respond in 2026. What percentage would choose each response category?\n\nIn Brazil, what share of adults have a bank or mobile money account?\nA) Under 50%\nB) 50% to 75%\nC) 75% to 90%\nD) Over 90%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q29_IN",
+  "size": 4,
+  "text": "Predict how Survey respondents in India would respond in 2026. What percentage would choose each response category?\n\nIn India, what share of adults have a bank or mobile money account?\nA) Under 50%\nB) 50% to 75%\nC) 75% to 90%\nD) Over 90%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q30_US",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United States would respond in 2026. What percentage would choose each response category?\n\nIn the United States, how many young people go to university, as a share?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q30_GB",
+  "size": 4,
+  "text": "Predict how Survey respondents in the United Kingdom would respond in 2026. What percentage would choose each response category?\n\nIn the United Kingdom, how many young people go to university, as a share?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q30_DE",
+  "size": 4,
+  "text": "Predict how Survey respondents in Germany would respond in 2026. What percentage would choose each response category?\n\nIn Germany, how many young people go to university, as a share?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q30_BR",
+  "size": 4,
+  "text": "Predict how Survey respondents in Brazil would respond in 2026. What percentage would choose each response category?\n\nIn Brazil, how many young people go to university, as a share?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ },
+ {
+  "id": "q30_IN",
+  "size": 4,
+  "text": "Predict how Survey respondents in India would respond in 2026. What percentage would choose each response category?\n\nIn India, how many young people go to university, as a share?\nA) Under 25%\nB) 25% to 50%\nC) 50% to 75%\nD) Over 75%\n\nReply with a JSON array of 4 percentages in the listed order, totaling 100. Give numbers only inside the array."
+ }
+]

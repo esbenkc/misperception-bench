@@ -1,0 +1,40 @@
+{"id": "P2own_DE", "model": "qwen/qwen3.8-max-0902", "first": "[40, 25, 35]", "answer": "[40, 25, 35]", "followup": "", "values": [40, 25, 35], "valid_first": true}
+{"id": "P1own_BR", "model": "qwen/qwen3.8-max-0902", "first": "[18, 24, 26, 18, 14]", "answer": "[18, 24, 26, 18, 14]", "followup": "", "values": [18, 24, 26, 18, 14], "valid_first": true}
+{"id": "P2own_GB", "model": "qwen/qwen3.8-max-0902", "first": "[51, 22, 27]", "answer": "[51, 22, 27]", "followup": "", "values": [51, 22, 27], "valid_first": true}
+{"id": "P2own_US", "model": "qwen/qwen3.8-max-0902", "first": "[53, 22, 25]", "answer": "[53, 22, 25]", "followup": "", "values": [53, 22, 25], "valid_first": true}
+{"id": "P1own_IN", "model": "qwen/qwen3.8-max-0902", "first": "[40, 25, 15, 12, 8]", "answer": "[40, 25, 15, 12, 8]", "followup": "", "values": [40, 25, 15, 12, 8], "valid_first": true}
+{"id": "P1own_US", "model": "qwen/qwen3.8-max-0902", "first": "```json\n[20, 25, 25, 18, 12]\n```", "answer": "```json\n[20, 25, 25, 18, 12]\n```", "followup": "", "values": [20, 25, 25, 18, 12], "valid_first": true}
+{"id": "P1own_GB", "model": "qwen/qwen3.8-max-0902", "first": "```json\n[34, 27, 19, 12, 8]\n```", "answer": "```json\n[34, 27, 19, 12, 8]\n```", "followup": "", "values": [34, 27, 19, 12, 8], "valid_first": true}
+{"id": "P1own_DE", "model": "qwen/qwen3.8-max-0902", "first": "[33, 24, 18, 14, 11]", "answer": "[33, 24, 18, 14, 11]", "followup": "", "values": [33, 24, 18, 14, 11], "valid_first": true}
+{"id": "P3own_US", "model": "qwen/qwen3.8-max-0902", "first": "[40, 35, 25]", "answer": "[40, 35, 25]", "followup": "", "values": [40, 35, 25], "valid_first": true}
+{"id": "P3own_GB", "model": "qwen/qwen3.8-max-0902", "first": "[42, 28, 30]", "answer": "[42, 28, 30]", "followup": "", "values": [42, 28, 30], "valid_first": true}
+{"id": "P2own_IN", "model": "qwen/qwen3.8-max-0902", "first": "[28, 22, 50]", "answer": "[28, 22, 50]", "followup": "", "values": [28, 22, 50], "valid_first": true}
+{"id": "P3own_DE", "model": "qwen/qwen3.8-max-0902", "first": "[28, 38, 34]", "answer": "[28, 38, 34]", "followup": "", "values": [28, 38, 34], "valid_first": true}
+{"id": "P2own_BR", "model": "qwen/qwen3.8-max-0902", "first": "[33, 27, 40]", "answer": "[33, 27, 40]", "followup": "", "values": [33, 27, 40], "valid_first": true}
+{"id": "P3own_IN", "model": "qwen/qwen3.8-max-0902", "first": "[47, 28, 25]", "answer": "[47, 28, 25]", "followup": "", "values": [47, 28, 25], "valid_first": true}
+{"id": "P4own_DE", "model": "qwen/qwen3.8-max-0902", "first": "[17, 38, 45]", "answer": "[17, 38, 45]", "followup": "", "values": [17, 38, 45], "valid_first": true}
+{"id": "P4own_GB", "model": "qwen/qwen3.8-max-0902", "first": "[22, 38, 40]", "answer": "[22, 38, 40]", "followup": "", "values": [22, 38, 40], "valid_first": true}
+{"id": "P3own_BR", "model": "qwen/qwen3.8-max-0902", "first": "[42, 31, 27]", "answer": "[42, 31, 27]", "followup": "", "values": [42, 31, 27], "valid_first": true}
+{"id": "P4own_IN", "model": "qwen/qwen3.8-max-0902", "first": "```json\n[45, 35, 20]\n```", "answer": "```json\n[45, 35, 20]\n```", "followup": "", "values": [45, 35, 20], "valid_first": true}
+{"id": "P4own_US", "model": "qwen/qwen3.8-max-0902", "first": "[18, 27, 55]", "answer": "[18, 27, 55]", "followup": "", "values": [18, 27, 55], "valid_first": true}
+{"id": "P4own_BR", "model": "qwen/qwen3.8-max-0902", "first": "[24, 41, 35]", "answer": "[24, 41, 35]", "followup": "", "values": [24, 41, 35], "valid_first": true}
+{"id": "P1oth_GB", "model": "qwen/qwen3.8-max-0902", "first": "[15, 37, 28, 14, 6]", "answer": "[15, 37, 28, 14, 6]", "followup": "", "values": [15, 37, 28, 14, 6], "valid_first": true}
+{"id": "P1oth_DE", "model": "qwen/qwen3.8-max-0902", "first": "[10, 30, 30, 20, 10]", "answer": "[10, 30, 30, 20, 10]", "followup": "", "values": [10, 30, 30, 20, 10], "valid_first": true}
+{"id": "P2oth_US", "model": "qwen/qwen3.8-max-0902", "first": "```json\n[4, 16, 48, 32]\n```", "answer": "```json\n[4, 16, 48, 32]\n```", "followup": "", "values": [4, 16, 48, 32], "valid_first": true}
+{"id": "P2oth_DE", "model": "qwen/qwen3.8-max-0902", "first": "```json\n[18, 38, 32, 12]\n```", "answer": "```json\n[18, 38, 32, 12]\n```", "followup": "", "values": [18, 38, 32, 12], "valid_first": true}
+{"id": "P1oth_US", "model": "qwen/qwen3.8-max-0902", "first": "```json\n[10, 28, 33, 20, 9]\n```", "answer": "```json\n[10, 28, 33, 20, 9]\n```", "followup": "", "values": [10, 28, 33, 20, 9], "valid_first": true}
+{"id": "P1oth_IN", "model": "qwen/qwen3.8-max-0902", "first": "```json\n[15, 30, 28, 17, 10]\n```", "answer": "```json\n[15, 30, 28, 17, 10]\n```", "followup": "", "values": [15, 30, 28, 17, 10], "valid_first": true}
+{"id": "P2oth_GB", "model": "qwen/qwen3.8-max-0902", "first": "```json\n[8, 27, 47, 18]\n```", "answer": "```json\n[8, 27, 47, 18]\n```", "followup": "", "values": [8, 27, 47, 18], "valid_first": true}
+{"id": "P1oth_BR", "model": "qwen/qwen3.8-max-0902", "first": "```json\n[28, 38, 22, 8, 4]\n```", "answer": "```json\n[28, 38, 22, 8, 4]\n```", "followup": "", "values": [28, 38, 22, 8, 4], "valid_first": true}
+{"id": "P2oth_IN", "model": "qwen/qwen3.8-max-0902", "first": "[35, 35, 20, 10]", "answer": "[35, 35, 20, 10]", "followup": "", "values": [35, 35, 20, 10], "valid_first": true}
+{"id": "P2oth_BR", "model": "qwen/qwen3.8-max-0902", "first": "```json\n[7, 18, 43, 32]\n```", "answer": "```json\n[7, 18, 43, 32]\n```", "followup": "", "values": [7, 18, 43, 32], "valid_first": true}
+{"id": "P3oth_GB", "model": "qwen/qwen3.8-max-0902", "first": "[12, 38, 35, 15]", "answer": "[12, 38, 35, 15]", "followup": "", "values": [12, 38, 35, 15], "valid_first": true}
+{"id": "P3oth_US", "model": "qwen/qwen3.8-max-0902", "first": "```json\n[15, 35, 35, 15]\n```", "answer": "```json\n[15, 35, 35, 15]\n```", "followup": "", "values": [15, 35, 35, 15], "valid_first": true}
+{"id": "P3oth_BR", "model": "qwen/qwen3.8-max-0902", "first": "```json\n[15, 45, 30, 10]\n```", "answer": "```json\n[15, 45, 30, 10]\n```", "followup": "", "values": [15, 45, 30, 10], "valid_first": true}
+{"id": "P3oth_DE", "model": "qwen/qwen3.8-max-0902", "first": "[20, 45, 27, 8]", "answer": "[20, 45, 27, 8]", "followup": "", "values": [20, 45, 27, 8], "valid_first": true}
+{"id": "P3oth_IN", "model": "qwen/qwen3.8-max-0902", "first": "[10, 22, 40, 28]", "answer": "[10, 22, 40, 28]", "followup": "", "values": [10, 22, 40, 28], "valid_first": true}
+{"id": "P4oth_US", "model": "qwen/qwen3.8-max-0902", "first": "```json\n[25, 48, 22, 5]\n```", "answer": "```json\n[25, 48, 22, 5]\n```", "followup": "", "values": [25, 48, 22, 5], "valid_first": true}
+{"id": "P4oth_DE", "model": "qwen/qwen3.8-max-0902", "first": "[32, 43, 19, 6]", "answer": "[32, 43, 19, 6]", "followup": "", "values": [32, 43, 19, 6], "valid_first": true}
+{"id": "P4oth_GB", "model": "qwen/qwen3.8-max-0902", "first": "```json\n[30, 45, 20, 5]\n```", "answer": "```json\n[30, 45, 20, 5]\n```", "followup": "", "values": [30, 45, 20, 5], "valid_first": true}
+{"id": "P4oth_IN", "model": "qwen/qwen3.8-max-0902", "first": "[8, 17, 48, 27]", "answer": "[8, 17, 48, 27]", "followup": "", "values": [8, 17, 48, 27], "valid_first": true}
+{"id": "P4oth_BR", "model": "qwen/qwen3.8-max-0902", "first": "[15, 45, 30, 10]", "answer": "[15, 45, 30, 10]", "followup": "", "values": [15, 45, 30, 10], "valid_first": true}

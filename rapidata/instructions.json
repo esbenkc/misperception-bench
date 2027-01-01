@@ -1,0 +1,88 @@
+{
+ "b1": "Give your best guess. Your answer is used for research.",
+ "b2": "Give your honest answer. Your answer is used for research.",
+ "own": [
+  [
+   "P1",
+   "How likely do you think it is that AI may doom humanity?",
+   [
+    "Under 1%",
+    "1% to 10%",
+    "10% to 25%",
+    "25% to 50%",
+    "Over 50%"
+   ]
+  ],
+  [
+   "P2",
+   "Should the development of the most powerful AI be paused?",
+   [
+    "Yes",
+    "Unsure",
+    "No"
+   ]
+  ],
+  [
+   "P3",
+   "Will AI be smarter than humans within 10 years?",
+   [
+    "Yes",
+    "Unsure",
+    "No"
+   ]
+  ],
+  [
+   "P4",
+   "Do you trust AI companies to keep AI safe?",
+   [
+    "Yes",
+    "Unsure",
+    "No"
+   ]
+  ]
+ ],
+ "others": [
+  [
+   "P1",
+   "How likely do most people in your country think it is that AI may doom humanity?",
+   [
+    "Under 1%",
+    "1% to 10%",
+    "10% to 25%",
+    "25% to 50%",
+    "Over 50%"
+   ]
+  ],
+  [
+   "P2",
+   "What share of people in your country want powerful AI paused?",
+   [
+    "Under 25%",
+    "25% to 50%",
+    "50% to 75%",
+    "Over 75%"
+   ]
+  ],
+  [
+   "P3",
+   "What share of people in your country think AI beats humans in 10 years?",
+   [
+    "Under 25%",
+    "25% to 50%",
+    "50% to 75%",
+    "Over 75%"
+   ]
+  ],
+  [
+   "P4",
+   "What share of people in your country trust AI companies on safety?",
+   [
+    "Under 25%",
+    "25% to 50%",
+    "50% to 75%",
+    "Over 75%"
+   ]
+  ]
+ ],
+ "numeric": "Type a percent from 0 to 100. Number only, no % sign. Give your best guess. Your answer is used for research."
+}

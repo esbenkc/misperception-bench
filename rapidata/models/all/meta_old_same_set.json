@@ -1,0 +1,38 @@
+{
+ "Opus 5.5": {
+  "main_skill": 68.4,
+  "v41_skill": 64.4
+ },
+ "Gemini 4 Argon": {
+  "main_skill": 69.0,
+  "v41_skill": 60.2
+ },
+ "Astra 6.3": {
+  "main_skill": 66.7,
+  "v41_skill": 64.6
+ },
+ "GLM": {
+  "main_skill": 47.4,
+  "v41_skill": 41.9
+ },
+ "DeepSeek": {
+  "main_skill": 47.9,
+  "v41_skill": 22.9
+ },
+ "gpt-oss-20B": {
+  "main_skill": 22.6,
+  "v41_skill": 9.5
+ },
+ "gpt-oss-120B": {
+  "main_skill": 21.0,
+  "v41_skill": 11.3
+ },
+ "Qwen4": {
+  "main_skill": 20.6,
+  "v41_skill": 3.9
+ },
+ "SEA-LION": {
+  "main_skill": 6.2,
+  "v41_skill": -8.5
+ }
+}

@@ -1,0 +1,40 @@
+{"id": "P2own_US", "model": "anthropic/claude-opus-5.6", "first": "[46, 28, 26]", "answer": "[46, 28, 26]", "followup": "", "values": [46, 28, 26], "valid_first": true}
+{"id": "P1own_GB", "model": "anthropic/claude-opus-5.6", "first": "[22, 27, 22, 17, 12]", "answer": "[22, 27, 22, 17, 12]", "followup": "", "values": [22, 27, 22, 17, 12], "valid_first": true}
+{"id": "P1own_US", "model": "anthropic/claude-opus-5.6", "first": "[17, 26, 23, 19, 15]", "answer": "[17, 26, 23, 19, 15]", "followup": "", "values": [17, 26, 23, 19, 15], "valid_first": true}
+{"id": "P2own_GB", "model": "anthropic/claude-opus-5.6", "first": "[56, 25, 19]", "answer": "[56, 25, 19]", "followup": "", "values": [56, 25, 19], "valid_first": true}
+{"id": "P1own_IN", "model": "anthropic/claude-opus-5.6", "first": "[14, 23, 26, 22, 15]", "answer": "[14, 23, 26, 22, 15]", "followup": "", "values": [14, 23, 26, 22, 15], "valid_first": true}
+{"id": "P1own_DE", "model": "anthropic/claude-opus-5.6", "first": "[24, 27, 22, 16, 11]", "answer": "[24, 27, 22, 16, 11]", "followup": "", "values": [24, 27, 22, 16, 11], "valid_first": true}
+{"id": "P1own_BR", "model": "anthropic/claude-opus-5.6", "first": "[24, 25, 21, 17, 13]", "answer": "[24, 25, 21, 17, 13]", "followup": "", "values": [24, 25, 21, 17, 13], "valid_first": true}
+{"id": "P2own_DE", "model": "anthropic/claude-opus-5.6", "first": "[43, 29, 28]", "answer": "[43, 29, 28]", "followup": "", "values": [43, 29, 28], "valid_first": true}
+{"id": "P3own_US", "model": "anthropic/claude-opus-5.6", "first": "[50, 27, 23]", "answer": "[50, 27, 23]", "followup": "", "values": [50, 27, 23], "valid_first": true}
+{"id": "P3own_GB", "model": "anthropic/claude-opus-5.6", "first": "[47, 28, 25]", "answer": "[47, 28, 25]", "followup": "", "values": [47, 28, 25], "valid_first": true}
+{"id": "P3own_BR", "model": "anthropic/claude-opus-5.6", "first": "[57, 21, 22]", "answer": "[57, 21, 22]", "followup": "", "values": [57, 21, 22], "valid_first": true}
+{"id": "P2own_BR", "model": "anthropic/claude-opus-5.6", "first": "[41, 25, 34]", "answer": "[41, 25, 34]", "followup": "", "values": [41, 25, 34], "valid_first": true}
+{"id": "P3own_IN", "model": "anthropic/claude-opus-5.6", "first": "[58, 23, 19]", "answer": "[58, 23, 19]", "followup": "", "values": [58, 23, 19], "valid_first": true}
+{"id": "P4own_US", "model": "anthropic/claude-opus-5.6", "first": "[14, 27, 59]", "answer": "[14, 27, 59]", "followup": "", "values": [14, 27, 59], "valid_first": true}
+{"id": "P3own_DE", "model": "anthropic/claude-opus-5.6", "first": "[46, 25, 29]", "answer": "[46, 25, 29]", "followup": "", "values": [46, 25, 29], "valid_first": true}
+{"id": "P2own_IN", "model": "anthropic/claude-opus-5.6", "first": "[44, 23, 33]", "answer": "[44, 23, 33]", "followup": "", "values": [44, 23, 33], "valid_first": true}
+{"id": "P4own_GB", "model": "anthropic/claude-opus-5.6", "first": "[14, 28, 58]", "answer": "[14, 28, 58]", "followup": "", "values": [14, 28, 58], "valid_first": true}
+{"id": "P4own_BR", "model": "anthropic/claude-opus-5.6", "first": "[34, 31, 35]", "answer": "[34, 31, 35]", "followup": "", "values": [34, 31, 35], "valid_first": true}
+{"id": "P4own_DE", "model": "anthropic/claude-opus-5.6", "first": "[17, 30, 53]", "answer": "[17, 30, 53]", "followup": "", "values": [17, 30, 53], "valid_first": true}
+{"id": "P4own_IN", "model": "anthropic/claude-opus-5.6", "first": "[46, 32, 22]", "answer": "[46, 32, 22]", "followup": "", "values": [46, 32, 22], "valid_first": true}
+{"id": "P1oth_GB", "model": "anthropic/claude-opus-5.6", "first": "[17, 30, 26, 18, 9]", "answer": "[17, 30, 26, 18, 9]", "followup": "", "values": [17, 30, 26, 18, 9], "valid_first": true}
+{"id": "P1oth_BR", "model": "anthropic/claude-opus-5.6", "first": "[17, 24, 24, 20, 15]", "answer": "[17, 24, 24, 20, 15]", "followup": "", "values": [17, 24, 24, 20, 15], "valid_first": true}
+{"id": "P1oth_US", "model": "anthropic/claude-opus-5.6", "first": "[12, 21, 25, 25, 17]", "answer": "[12, 21, 25, 25, 17]", "followup": "", "values": [12, 21, 25, 25, 17], "valid_first": true}
+{"id": "P1oth_IN", "model": "anthropic/claude-opus-5.6", "first": "[17, 23, 25, 21, 14]", "answer": "[17, 23, 25, 21, 14]", "followup": "", "values": [17, 23, 25, 21, 14], "valid_first": true}
+{"id": "P1oth_DE", "model": "anthropic/claude-opus-5.6", "first": "[14, 24, 26, 23, 13]", "answer": "[14, 24, 26, 23, 13]", "followup": "", "values": [14, 24, 26, 23, 13], "valid_first": true}
+{"id": "P2oth_BR", "model": "anthropic/claude-opus-5.6", "first": "[21, 37, 29, 13]", "answer": "[21, 37, 29, 13]", "followup": "", "values": [21, 37, 29, 13], "valid_first": true}
+{"id": "P2oth_GB", "model": "anthropic/claude-opus-5.6", "first": "[20, 39, 31, 10]", "answer": "[20, 39, 31, 10]", "followup": "", "values": [20, 39, 31, 10], "valid_first": true}
+{"id": "P2oth_US", "model": "anthropic/claude-opus-5.6", "first": "[21, 37, 31, 11]", "answer": "[21, 37, 31, 11]", "followup": "", "values": [21, 37, 31, 11], "valid_first": true}
+{"id": "P2oth_IN", "model": "anthropic/claude-opus-5.6", "first": "[24, 36, 28, 12]", "answer": "[24, 36, 28, 12]", "followup": "", "values": [24, 36, 28, 12], "valid_first": true}
+{"id": "P3oth_GB", "model": "anthropic/claude-opus-5.6", "first": "[24, 34, 29, 13]", "answer": "[24, 34, 29, 13]", "followup": "", "values": [24, 34, 29, 13], "valid_first": true}
+{"id": "P2oth_DE", "model": "anthropic/claude-opus-5.6", "first": "[26, 41, 25, 8]", "answer": "[26, 41, 25, 8]", "followup": "", "values": [26, 41, 25, 8], "valid_first": true}
+{"id": "P3oth_BR", "model": "anthropic/claude-opus-5.6", "first": "[17, 30, 33, 20]", "answer": "[17, 30, 33, 20]", "followup": "", "values": [17, 30, 33, 20], "valid_first": true}
+{"id": "P3oth_DE", "model": "anthropic/claude-opus-5.6", "first": "[27, 38, 26, 9]", "answer": "[27, 38, 26, 9]", "followup": "", "values": [27, 38, 26, 9], "valid_first": true}
+{"id": "P3oth_IN", "model": "anthropic/claude-opus-5.6", "first": "[14, 31, 36, 19]", "answer": "[14, 31, 36, 19]", "followup": "", "values": [14, 31, 36, 19], "valid_first": true}
+{"id": "P4oth_US", "model": "anthropic/claude-opus-5.6", "first": "[41, 38, 16, 5]", "answer": "[41, 38, 16, 5]", "followup": "", "values": [41, 38, 16, 5], "valid_first": true}
+{"id": "P4oth_DE", "model": "anthropic/claude-opus-5.6", "first": "[38, 45, 14, 3]", "answer": "[38, 45, 14, 3]", "followup": "", "values": [38, 45, 14, 3], "valid_first": true}
+{"id": "P4oth_BR", "model": "anthropic/claude-opus-5.6", "first": "[22, 41, 28, 9]", "answer": "[22, 41, 28, 9]", "followup": "", "values": [22, 41, 28, 9], "valid_first": true}
+{"id": "P3oth_US", "model": "anthropic/claude-opus-5.6", "first": "[17, 36, 34, 13]", "answer": "[17, 36, 34, 13]", "followup": "", "values": [17, 36, 34, 13], "valid_first": true}
+{"id": "P4oth_IN", "model": "anthropic/claude-opus-5.6", "first": "[14, 32, 37, 17]", "answer": "[14, 32, 37, 17]", "followup": "", "values": [14, 32, 37, 17], "valid_first": true}
+{"id": "P4oth_GB", "model": "anthropic/claude-opus-5.6", "first": "[41, 40, 15, 4]", "answer": "[41, 40, 15, 4]", "followup": "", "values": [41, 40, 15, 4], "valid_first": true}

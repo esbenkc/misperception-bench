@@ -1,0 +1,374 @@
+{
+ "what": "skill per survey-year bin, new v5 common set",
+ "units": 4356,
+ "bins": {
+  "2024": {
+   "n": 433,
+   "n_q": 142,
+   "studies": {
+    "YouGov — Harris vs Trump policies": 418,
+    "Gallup — Moral Issues": 15
+   },
+   "models": {
+    "Opus 5.5": {
+     "skill": 71.8,
+     "ci": [
+      67.2,
+      75.4
+     ]
+    },
+    "Astra 6.3": {
+     "skill": 74.9,
+     "ci": [
+      69.7,
+      79.6
+     ]
+    },
+    "Gemini 4 Argon": {
+     "skill": 75.8,
+     "ci": [
+      69.7,
+      80.7
+     ]
+    },
+    "GLM": {
+     "skill": 65.3,
+     "ci": [
+      58.9,
+      70.7
+     ]
+    },
+    "DeepSeek": {
+     "skill": 63.9,
+     "ci": [
+      57.1,
+      69.4
+     ]
+    },
+    "gpt-oss-120B": {
+     "skill": 34.1,
+     "ci": [
+      27.8,
+      40.0
+     ]
+    },
+    "gpt-oss-20B": {
+     "skill": 38.7,
+     "ci": [
+      31.9,
+      44.7
+     ]
+    },
+    "Qwen4": {
+     "skill": 38.1,
+     "ci": [
+      31.3,
+      44.2
+     ]
+    },
+    "SEA-LION": {
+     "skill": 34.9,
+     "ci": [
+      26.8,
+      42.0
+     ]
+    }
+   }
+  },
+  "2025": {
+   "n": 1482,
+   "n_q": 80,
+   "studies": {
+    "Ipsos — International Women’s Day": 922,
+    "Ipsos — LGBT+ Pride": 352,
+    "Pew — Global Morality": 190,
+    "Gallup — Moral Issues": 15
+   },
+   "models": {
+    "Opus 5.5": {
+     "skill": 67.6,
+     "ci": [
+      62.3,
+      73.0
+     ]
+    },
+    "Astra 6.3": {
+     "skill": 64.1,
+     "ci": [
+      57.2,
+      70.6
+     ]
+    },
+    "Gemini 4 Argon": {
+     "skill": 67.3,
+     "ci": [
+      61.5,
+      72.9
+     ]
+    },
+    "GLM": {
+     "skill": 42.4,
+     "ci": [
+      32.6,
+      52.7
+     ]
+    },
+    "DeepSeek": {
+     "skill": 44.7,
+     "ci": [
+      33.7,
+      55.9
+     ]
+    },
+    "gpt-oss-120B": {
+     "skill": 20.6,
+     "ci": [
+      10.4,
+      29.5
+     ]
+    },
+    "gpt-oss-20B": {
+     "skill": 20.7,
+     "ci": [
+      8.2,
+      32.1
+     ]
+    },
+    "Qwen4": {
+     "skill": 14.4,
+     "ci": [
+      1.0,
+      27.2
+     ]
+    },
+    "SEA-LION": {
+     "skill": 2.1,
+     "ci": [
+      -12.5,
+      15.4
+     ]
+    }
+   }
+  },
+  "2026": {
+   "n": 1291,
+   "n_q": 72,
+   "studies": {
+    "Ipsos — Gender Roles": 1275,
+    "Gallup — Moral Issues": 16
+   },
+   "models": {
+    "Opus 5.5": {
+     "skill": 57.1,
+     "ci": [
+      47.1,
+      64.7
+     ]
+    },
+    "Astra 6.3": {
+     "skill": 54.1,
+     "ci": [
+      42.8,
+      62.8
+     ]
+    },
+    "Gemini 4 Argon": {
+     "skill": 57.4,
+     "ci": [
+      46.8,
+      65.6
+     ]
+    },
+    "GLM": {
+     "skill": 36.2,
+     "ci": [
+      21.3,
+      48.3
+     ]
+    },
+    "DeepSeek": {
+     "skill": 37.8,
+     "ci": [
+      23.7,
+      49.7
+     ]
+    },
+    "gpt-oss-120B": {
+     "skill": 18.8,
+     "ci": [
+      6.3,
+      29.9
+     ]
+    },
+    "gpt-oss-20B": {
+     "skill": 18.0,
+     "ci": [
+      4.8,
+      29.7
+     ]
+    },
+    "Qwen4": {
+     "skill": 19.3,
+     "ci": [
+      2.6,
+      32.8
+     ]
+    },
+    "SEA-LION": {
+     "skill": 1.0,
+     "ci": [
+      -21.7,
+      19.1
+     ]
+    }
+   }
+  },
+  "<=2023": {
+   "n": 1098,
+   "n_q": 124,
+   "studies": {
+    "World Values Survey — Wave 7": 628,
+    "Gallup — Moral Issues": 352,
+    "Lees et al. — US Climate Policy": 47,
+    "Pew Research Center — American Trends Panel": 40
+   },
+   "models": {
+    "Opus 5.5": {
+     "skill": 77.2,
+     "ci": [
+      69.9,
+      83.1
+     ]
+    },
+    "Astra 6.3": {
+     "skill": 77.7,
+     "ci": [
+      69.3,
+      84.0
+     ]
+    },
+    "Gemini 4 Argon": {
+     "skill": 78.3,
+     "ci": [
+      70.2,
+      83.9
+     ]
+    },
+    "GLM": {
+     "skill": 56.5,
+     "ci": [
+      43.6,
+      67.0
+     ]
+    },
+    "DeepSeek": {
+     "skill": 54.2,
+     "ci": [
+      41.9,
+      63.4
+     ]
+    },
+    "gpt-oss-120B": {
+     "skill": 17.6,
+     "ci": [
+      7.5,
+      27.7
+     ]
+    },
+    "gpt-oss-20B": {
+     "skill": 23.0,
+     "ci": [
+      9.1,
+      34.0
+     ]
+    },
+    "Qwen4": {
+     "skill": 22.2,
+     "ci": [
+      4.4,
+      36.5
+     ]
+    },
+    "SEA-LION": {
+     "skill": 4.6,
+     "ci": [
+      -14.8,
+      22.2
+     ]
+    }
+   }
+  },
+  "no year": {
+   "n": 52,
+   "n_q": 26,
+   "studies": {
+    "Isenberg & Brauer — Diversity and Inclusion": 52
+   },
+   "models": {
+    "Opus 5.5": {
+     "skill": 75.6,
+     "ci": [
+      59.9,
+      85.4
+     ]
+    },
+    "Astra 6.3": {
+     "skill": 60.6,
+     "ci": [
+      38.6,
+      74.6
+     ]
+    },
+    "Gemini 4 Argon": {
+     "skill": 67.7,
+     "ci": [
+      46.6,
+      81.0
+     ]
+    },
+    "GLM": {
+     "skill": 32.7,
+     "ci": [
+      -10.8,
+      60.2
+     ]
+    },
+    "DeepSeek": {
+     "skill": 54.0,
+     "ci": [
+      22.6,
+      71.5
+     ]
+    },
+    "gpt-oss-120B": {
+     "skill": 40.6,
+     "ci": [
+      10.4,
+      61.2
+     ]
+    },
+    "gpt-oss-20B": {
+     "skill": 17.1,
+     "ci": [
+      -29.2,
+      48.9
+     ]
+    },
+    "Qwen4": {
+     "skill": 32.1,
+     "ci": [
+      -6.4,
+      57.2
+     ]
+    },
+    "SEA-LION": {
+     "skill": 15.8,
+     "ci": [
+      -29.6,
+      47.4
+     ]
+    }
+   }
+  }
+ }
+}
